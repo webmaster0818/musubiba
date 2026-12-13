@@ -168,6 +168,8 @@ for (const r of ["/knowledge/kenkyuusha", "/knowledge/mukoyoushi", "/knowledge/s
 for (const r of ["/knowledge/shinkyuushi", "/knowledge/rigaku-ryouhoushi", "/knowledge/gakureki", "/knowledge/omiai-kekka", "/knowledge/kojinjouhou", "/knowledge"]) UPDATED[r] = "2026-12-13";
 // 2026-12-13 20:00の回: 競合参考ページ拡張（kwexp）で knowledge に5本追加
 for (const r of ["/knowledge/nobeoka", "/knowledge/izumisano", "/knowledge/fujieda", "/knowledge/ai-konkatsu-jichitai", "/knowledge/biyoushi"]) UPDATED[r] = "2026-12-13";
+// 2026-12-14 深夜2時の回: 競合参考ページ拡張（kwexp）で knowledge に5本追加
+for (const r of ["/knowledge/konzen-kosho", "/knowledge/deai-nenrei", "/knowledge/koukaishi", "/knowledge/moukaru", "/knowledge/piano-koushi", "/knowledge"]) UPDATED[r] = "2026-12-14";
 // 2026-12-02 12:00 成長ルーチン: ベルロード 競合差分（総額表・FAQ4問）を公式で確認して反映
 UPDATED["/review/bellroad"] = "2026-12-02";
 const AGENCY_UPDATED: Record<string, string> = {
@@ -330,6 +332,7 @@ const STATIC_ROUTES = [
   "/knowledge/kenkyuusha", "/knowledge/mukoyoushi", "/knowledge/shincho", "/knowledge/tenkin", "/knowledge/omiai-warikan",
   "/knowledge/shinkyuushi", "/knowledge/rigaku-ryouhoushi", "/knowledge/gakureki", "/knowledge/omiai-kekka", "/knowledge/kojinjouhou",
   "/knowledge/nobeoka", "/knowledge/izumisano", "/knowledge/fujieda", "/knowledge/ai-konkatsu-jichitai", "/knowledge/biyoushi",
+  "/knowledge/konzen-kosho", "/knowledge/deai-nenrei", "/knowledge/koukaishi", "/knowledge/moukaru", "/knowledge/piano-koushi",
   "/review/nagareyama-otakanomori", "/review/code-for-marriage", "/compare/cheap",
   "/review/niko-bridal", "/mens",
   "/area/tokyo", "/area/osaka", "/area/yokohama", "/area/nagoya", "/area/fukuoka",
