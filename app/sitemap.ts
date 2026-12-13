@@ -269,6 +269,9 @@ for (const r of ["/review/partner-agent"]) UPDATED[r] = "2026-12-11";
 // 2026-12-12 朝③: 料金10社（マーズカフェ・ウェルスマ・流山・リングベル・niko・ツヴァイ・オーネット・マリッジプロ・チューリップ・セブン）を公式で照合（FEE_CHECKED 12/12）。
 // マリッジプロは公式 price の 12/11 更新で乗換えプランの掲載がなくなったため外した。8社のレビュー本文の料金確認日の直書きを FEE_CHECKED 由来に。スマリッジ停止告知継続（12/12確認）
 for (const r of ["/review/marriage-pro", "/review/wellsma", "/review/nagareyama-otakanomori", "/review/ringbell", "/review/niko-bridal", "/review/zwei", "/review/onet", "/review/bridal-tulip", "/review/seven", "/review/smartread", "/compare", "/compare/cheap", "/compare/online", "/compare/tulip-vs-musbell", "/compare/musbell-vs-ringbell", "/knowledge/renmei"]) UPDATED[r] = "2026-12-12";
+// 2026-12-13 朝③: 料金4社（ベルロード・P!っと・パートナーエージェント・フィオーレ）を公式で照合し一致（FEE_CHECKED 12/13。P!っとのレビューは確認日の直書きのため据え置き）。/compare/cheap/ のフィオーレ注記の旧コース名・月会費を公式の現行コースに訂正。
+// ベルロードのレビュー本文の料金確認日の直書きを FEE_CHECKED 由来に。スマリッジ停止告知継続（12/13確認）
+for (const r of ["/review/bellroad", "/review/partner-agent", "/review/fiore", "/review/smartread", "/compare", "/compare/cheap", "/compare/tulip-vs-musbell", "/compare/musbell-vs-ringbell"]) UPDATED[r] = "2026-12-13";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [

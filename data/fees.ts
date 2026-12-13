@@ -93,6 +93,12 @@
  *   あわせて Bridalチューリップ（https://bridal-tulip.info/BasicPlan.htm ・3プランと入会金の内訳・ /Trial.htm ）・セブン（https://seven-007.net/price/ ）も公式と一致し、FEE_CHECKED を 2026-12-12 に。
  *   両社と上記のうちマーズカフェを除く7社（マーズカフェ・ベルロードは 0:00 受け皿強化の10日ルール対象のため据え置き）のレビュー本文に残っていた料金確認日の直書きを feeCheckedOn() 由来にした。
  *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社 https://www.semo.co.jp/ のお知らせにも続報なし）で、FEE_CHECKED は 11-15 のまま。
+ * 2026-12-13: ベルロード（https://online.bell-road.com/plan/ の料金表画像2枚）・P!っと縁結び（https://pi-enmusubi.pipjapan.co.jp/plan/ ・2プラン）・
+ *   パートナーエージェント（https://www.p-a.jp/guide/course/ ・3コースと割引プラン）・フィオーレ（https://www.total-marriage.com/pricing/ ・6プラン）の料金を公式で照合し、
+ *   FEES の値はすべて一致（金額の変更なし）。4社の FEE_CHECKED を 2026-12-13 に更新。/compare/cheap/ のフィオーレの注記に残っていた
+ *   旧「フレキシブル（月会費7,700円）」を、公式の現行コース「スマートコース（月会費17,600円・成婚料220,000円）」に訂正。
+ *   ベルロードのレビュー本文の料金確認日の直書き（11/21）を feeCheckedOn() 由来にした（対象ファイルの最終変更 12/2 から10日経過）。
+ *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社 https://www.semo.co.jp/ のお知らせにも続報なし）で、FEE_CHECKED は 11-15 のまま。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -158,11 +164,11 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   // 2026-11-22: スマリッジは /compare/online/ で 2026-11-15 に公式料金を再照合済み（一致）。11/19 からサービス一時停止中で、
   // 11/22 時点は公式サイトがメンテナンス表示のため料金ページを確認できない。最後に確認できた 11-15 を記録する。
   smartread: { date: "2026-11-15" },
-  bellroad: { date: "2026-12-09" },
+  bellroad: { date: "2026-12-13" },
   "nagareyama-otakanomori": { date: "2026-12-12" },
   "mars-cafe": { date: "2026-12-12" },
   "code-for-marriage": { date: "2026-12-11" },
-  pitto: { date: "2026-12-09" },
+  pitto: { date: "2026-12-13" },
   wellsma: { date: "2026-12-12" },
   "niko-bridal": { date: "2026-12-12" },
   "en-konkatsu": { date: "2026-12-11" },
@@ -173,8 +179,8 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   sunmarie: { date: "2026-12-11" },
   "folli-partner": { date: "2026-12-11" },
   "ibj-members": { date: "2026-12-11" },
-  "partner-agent": { date: "2026-12-09" },
-  fiore: { date: "2026-12-09" },
+  "partner-agent": { date: "2026-12-13" },
+  fiore: { date: "2026-12-13" },
   "marriage-pro": { date: "2026-12-12" },
   ringbell: { date: "2026-12-12" },
 };
