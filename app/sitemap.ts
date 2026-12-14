@@ -286,6 +286,8 @@ for (const r of ["/review/fiore", "/review/folli-partner", "/review/excellence-a
 // 2026-12-14: シュタインズの5ブランド（お酒婚・ペット婚・セレブ婚・ヲタ婚・ぽちゃ婚）とPhotojoy・エンスポーツ・エンジェルのレビューを新設（公式で12/14確認）。
 // 既存4ブランドのレビューは姉妹ブランドへのリンクと運営会社の節を更新。ブライダルチューリップは白衣コンの提携リンクを追加
 for (const r of ["/review/osakekon", "/review/petkon", "/review/celebkon", "/review/otakon", "/review/pochakon", "/review/photojoy", "/review/ensports", "/review/angel", "/review/komochikon", "/review/rkon", "/review/inakakon", "/review/purekon", "/review/bridal-tulip", "/knowledge/income-male-1000", "/knowledge/akihabara", "/compare/online"]) UPDATED[r] = "2026-12-14";
+// 2026-12-15 0:00受け皿強化: スマリッジ jm-h 口コミ10件目を加えて集計を更新
+UPDATED["/review/smartread"] = "2026-12-15";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [
