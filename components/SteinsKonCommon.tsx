@@ -1,11 +1,13 @@
 import Link from "next/link";
-import { KON_BRANDS, KON_CHECKED, KON_MONTHLY_STAT, KON_OPERATOR, KON_PLANS, konUrl, type KonBrand } from "@/data/steins-kon";
+import { KON_BRANDS, KON_CHECKED, KON_CHECKED_1214, KON_MONTHLY_STAT, KON_MONTHLY_STAT_1214, KON_NEW_1214, KON_OPERATOR, KON_PLANS, konUrl, type KonBrand } from "@/data/steins-kon";
 import { feeOf, oneYearTotal, checkedByDate } from "@/data/fees";
 
 /*
  * 子持ち婚・R婚・田舎婚・ピュア婚の4レビューに共通する「料金・解約・運営会社・公式の数値」のブロック（2026-12-03 新設）。
  * 4ブランドは料金・規約・会員数表示が共通のため、同じ内容を4ページで別々に書かず、ここで1か所にまとめる。
  * 出典は表示中のブランドの公式URLを出す（4サイトとも同じ記載であることは 2026-12-03 に確認済み）。
+ * 2026-12-14: お酒婚・ペット婚・セレブ婚・ヲタ婚・ぽちゃ婚を追加。5ブランドのページでは確認日・会員数表示を 12/14 の値で出す
+ * （既存4ブランドのページの表示は 12/3 確認のまま変えない）。
  */
 
 const yen = (n: number) => `${n.toLocaleString("ja-JP")}円`;
@@ -24,6 +26,11 @@ export default function SteinsKonCommon({ current }: { current: KonBrand }) {
   const siblings = (Object.keys(KON_BRANDS) as KonBrand[]).filter((k) => k !== current);
   const sixMonth = KON_PLANS[2];
   const oneMonth = KON_PLANS[0];
+  const isNew = KON_NEW_1214.includes(current);
+  const CHECKED = b.checked ?? KON_CHECKED;
+  const STAT = isNew ? KON_MONTHLY_STAT_1214 : KON_MONTHLY_STAT;
+  const TERMS_CHECKED = isNew ? KON_CHECKED_1214 : "2026年12月9日";
+  const newNames = KON_NEW_1214.map((k) => KON_BRANDS[k].name);
 
   return (
     <>
@@ -53,7 +60,7 @@ export default function SteinsKonCommon({ current }: { current: KonBrand }) {
               ))}
               <tr className="border-t border-gray-50">
                 <td className={`${td} font-medium text-[#2C2C2C]/70`}>入会金・登録料・お見合い料・成婚料</td>
-                <td className={td} colSpan={3}>0円（公式サイトに「お見合い料0円、その他追加費用一切なしの完全月額制」と記載）。ただし利用規約第10条では、お相手と日程が確定したお見合いを合理的な理由なくキャンセルした場合、1件につき5,500円（税込）のキャンセル手数料がかかると定められています（2026年12月9日確認）</td>
+                <td className={td} colSpan={3}>0円（公式サイトに「お見合い料0円、その他追加費用一切なしの完全月額制」と記載）。ただし利用規約第10条では、お相手と日程が確定したお見合いを合理的な理由なくキャンセルした場合、1件につき5,500円（税込）のキャンセル手数料がかかると定められています（{TERMS_CHECKED}確認）</td>
               </tr>
               <tr className="border-t border-gray-50">
                 <td className={`${td} font-medium text-[#2C2C2C]/70`}>お見合い時のお茶代</td>
@@ -63,7 +70,7 @@ export default function SteinsKonCommon({ current }: { current: KonBrand }) {
           </table>
         </div>
         <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">
-          ※支払額は<a href={konUrl(current, "traninfo")} {...ext} className="underline">特定商取引法に基づく表示</a>・<a href={konUrl(current, "question")} {...ext} className="underline">よくあるご質問</a>の記載です（{KON_CHECKED}確認）。「1ヶ月あたり」「12ヶ月続けた場合」は当サイトが支払額を月数で割り戻した値で、公式の表示額ではありません。無料会員の期間は含めていません。支払方法は、特定商取引法に基づく表示ではクレジットカードと銀行振込、よくあるご質問ではクレジットカードと記載されているため、申込時にご確認ください。
+          ※支払額は<a href={konUrl(current, "traninfo")} {...ext} className="underline">特定商取引法に基づく表示</a>・<a href={konUrl(current, "question")} {...ext} className="underline">よくあるご質問</a>の記載です（{CHECKED}確認）。「1ヶ月あたり」「12ヶ月続けた場合」は当サイトが支払額を月数で割り戻した値で、公式の表示額ではありません。無料会員の期間は含めていません。支払方法は、特定商取引法に基づく表示ではクレジットカードと銀行振込、よくあるご質問では{b.faqPayment ?? "クレジットカード"}と記載されているため、申込時にご確認ください。
         </p>
       </section>
 
@@ -104,7 +111,7 @@ export default function SteinsKonCommon({ current }: { current: KonBrand }) {
           </table>
         </div>
         <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">
-          {`※${b.name}は${KON_CHECKED}、他社は${checkedByDate(COMPARE_SLUGS, "＝")}に各社公式サイトで確認した金額です（税込）。他社の金額は当サイトの料金比較と同じ下限値です。比較した2社は結婚相談所の連盟・共有データベース（ベルロード縁結びサポートはIBJ、naco-doはJBA・CONNECT-ship・SCRUM）を利用しており、お相手を探せる会員の範囲が${b.name}とは異なります。料金だけでなく、出会える会員の範囲とサポート内容をあわせてご確認ください。`}
+          {`※${b.name}は${CHECKED}、他社は${checkedByDate(COMPARE_SLUGS, "＝")}に各社公式サイトで確認した金額です（税込）。他社の金額は当サイトの料金比較と同じ下限値です。比較した2社は結婚相談所の連盟・共有データベース（ベルロード縁結びサポートはIBJ、naco-doはJBA・CONNECT-ship・SCRUM）を利用しており、お相手を探せる会員の範囲が${b.name}とは異なります。料金だけでなく、出会える会員の範囲とサポート内容をあわせてご確認ください。`}
         </p>
       </section>
 
@@ -118,7 +125,7 @@ export default function SteinsKonCommon({ current }: { current: KonBrand }) {
           <li><strong>サポート窓口の営業時間</strong>：12:00〜19:00（土日・祝祭日・年末年始を除く）。回答は原則1〜3営業日程度です（よくあるご質問）。</li>
         </ul>
         <p className="text-xs text-[#2C2C2C]/50 leading-relaxed mt-3">
-          出典：<a href={konUrl(current, "question")} {...ext} className="underline">よくあるご質問「解約方法について」</a>・<a href={konUrl(current, "userpolicy")} {...ext} className="underline">利用規約</a>（{KON_CHECKED}確認）。解約・返金の条件は契約時の書面が優先されるため、契約前に必ずご確認ください。
+          出典：<a href={konUrl(current, "question")} {...ext} className="underline">よくあるご質問「解約方法について」</a>・<a href={konUrl(current, "userpolicy")} {...ext} className="underline">利用規約</a>（{CHECKED}確認）。解約・返金の条件は契約時の書面が優先されるため、契約前に必ずご確認ください。
         </p>
       </section>
 
@@ -144,10 +151,13 @@ export default function SteinsKonCommon({ current }: { current: KonBrand }) {
           </div>
         </div>
         <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-3">
-          {b.name}・{siblings.map((s) => KON_BRANDS[s].name).join("・")}は、いずれもシュタインズ株式会社が運営する専門婚活サービスです。当サイトが{KON_CHECKED}に4サイトを確認したところ、料金・利用規約・特定商取引法に基づく表示（販売業者・所在地・電話番号）は共通で、異なるのは対象とする会員と入会資格の記載でした。公式サイトのフッターには、このほか「ぽちゃ婚」「ヲタ婚」「セレブ婚」「お酒婚」「ペット婚」も掲載されています。
+          {b.name}・{siblings.map((s) => KON_BRANDS[s].name).join("・")}は、いずれもシュタインズ株式会社が運営する専門婚活サービスです。
+          {isNew
+            ? `当サイトが${KON_CHECKED_1214}に${newNames.join("・")}の5サイトを確認し、子持ち婚と突き合わせたところ、料金・利用規約・特定商取引法に基づく表示（販売業者・所在地・電話番号）は共通で、異なるのは対象とする会員と入会資格の記載でした（子持ち婚・R婚・田舎婚・ピュア婚の4サイトが共通であることは${KON_CHECKED}に確認）。`
+            : `当サイトが${KON_CHECKED}に4サイトを確認したところ、料金・利用規約・特定商取引法に基づく表示（販売業者・所在地・電話番号）は共通で、異なるのは対象とする会員と入会資格の記載でした。公式サイトのフッターに掲載されている${newNames.join("・")}の5サイトも、${KON_CHECKED_1214}に料金・利用規約・特定商取引法に基づく表示が共通であることを確認しました。`}
         </p>
         <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-3">
-          公式サイトの主要ページ（トップ・サービス・料金・入会資格・よくあるご質問・利用規約）には、IBJなど結婚相談所の連盟に加盟している旨の記載はありません。お相手の紹介は、担当の婚活アドバイザー（仲人）が自社の会員の中から提案する形式と案内されています。なお利用規約第9条には、同社が運営する姉妹サービスの会員を提案する場合があること、提案する地域は原則として同社が指定する地域範囲とし、範囲外に住む会員には毎月の紹介人数を保証しないことが定められています（2026年12月9日確認）。
+          公式サイトの主要ページ（トップ・サービス・料金・入会資格・よくあるご質問・利用規約）には、IBJなど結婚相談所の連盟に加盟している旨の記載はありません。お相手の紹介は、担当の婚活アドバイザー（仲人）が自社の会員の中から提案する形式と案内されています。なお利用規約第9条には、同社が運営する姉妹サービスの会員を提案する場合があること、提案する地域は原則として同社が指定する地域範囲とし、範囲外に住む会員には毎月の紹介人数を保証しないことが定められています（{TERMS_CHECKED}確認）。
         </p>
         <ul className="space-y-2 text-sm">
           {siblings.map((s) => (
@@ -155,7 +165,7 @@ export default function SteinsKonCommon({ current }: { current: KonBrand }) {
           ))}
         </ul>
         <p className="text-xs text-[#2C2C2C]/50 leading-relaxed mt-3">
-          出典：<a href={konUrl(current, "traninfo")} {...ext} className="underline">特定商取引法に基づく表示</a>・<a href={KON_OPERATOR.url} {...ext} className="underline">シュタインズ株式会社 会社案内</a>（{KON_CHECKED}確認）。
+          出典：<a href={konUrl(current, "traninfo")} {...ext} className="underline">特定商取引法に基づく表示</a>・<a href={KON_OPERATOR.url} {...ext} className="underline">シュタインズ株式会社 会社案内</a>（{CHECKED}確認）。
         </p>
       </section>
 
@@ -166,12 +176,12 @@ export default function SteinsKonCommon({ current }: { current: KonBrand }) {
             <thead><tr className="bg-[#FAF7F2]"><th className={th}>公式の表示</th><th className={th}>当サイトの確認結果</th></tr></thead>
             <tbody>
               <tr className="border-t border-gray-50 align-top">
-                <td className={`${td} font-medium text-[#2C2C2C]/70`}>{`今月の実績：活動会員数 ${KON_MONTHLY_STAT.activeMembers.toLocaleString("ja-JP")}人・マッチング件数 ${KON_MONTHLY_STAT.matchings.toLocaleString("ja-JP")}組`}</td>
-                <td className={td}>4サイトのトップページに同じ数値が表示されていました。このため、{b.name}単独の会員数ではないと考えられます。{b.name}単独の会員数は公表されていません。また、ページの説明文（meta description）には「登録会員数は2万人超え」とあり、トップページの表示と一致していません。</td>
+                <td className={`${td} font-medium text-[#2C2C2C]/70`}>{`今月の実績：活動会員数 ${STAT.activeMembers.toLocaleString("ja-JP")}人・マッチング件数 ${STAT.matchings.toLocaleString("ja-JP")}組`}</td>
+                <td className={td}>{isNew ? `当サイトが${KON_CHECKED_1214}に確認した姉妹ブランド9サイトのトップページに同じ数値が表示されていました。` : "4サイトのトップページに同じ数値が表示されていました。"}このため、{b.name}単独の会員数ではないと考えられます。{b.name}単独の会員数は公表されていません。また、ページの説明文（meta description）には「登録会員数は2万人超え」とあり、トップページの表示と一致していません。</td>
               </tr>
               <tr className="border-t border-gray-50 align-top">
                 <td className={`${td} font-medium text-[#2C2C2C]/70`}>成婚率62.1%</td>
-                <td className={td}>公式サイトでは「2019年度7月時点」の数値と記載されています。算出方法（分母・分子）の記載はなく、4サイトとも同じ数値です。</td>
+                <td className={td}>公式サイトでは「2019年度7月時点」の数値と記載されています。算出方法（分母・分子）の記載はなく、{isNew ? "姉妹ブランドの各サイト" : "4サイト"}とも同じ数値です。</td>
               </tr>
               <tr className="border-t border-gray-50 align-top">
                 <td className={`${td} font-medium text-[#2C2C2C]/70`}>平均活動期間3ヶ月</td>
@@ -185,7 +195,7 @@ export default function SteinsKonCommon({ current }: { current: KonBrand }) {
           </table>
         </div>
         <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">
-          出典：<a href={konUrl(current, "")} {...ext} className="underline">{b.name} 公式トップ</a>（{KON_CHECKED}確認）。成婚率は相談所ごとに算出方法が異なるため、他社の数値と単純に比較することはできません。最新の数値と定義は無料登録時または公式サイトでご確認ください。
+          出典：<a href={konUrl(current, "")} {...ext} className="underline">{b.name} 公式トップ</a>（{CHECKED}確認）。成婚率は相談所ごとに算出方法が異なるため、他社の数値と単純に比較することはできません。最新の数値と定義は無料登録時または公式サイトでご確認ください。
         </p>
       </section>
     </>

@@ -294,6 +294,9 @@ export default function OnlineComparePage() {
             <li><Link href="/review/wellsma/" className="text-[#A08447] underline">ウェルスマの口コミ・評判</Link></li>
             <li><Link href="/review/en-konkatsu/" className="text-[#A08447] underline">エン婚活エージェントの口コミ・評判</Link></li>
             <li><Link href="/review/naco-do/" className="text-[#A08447] underline">naco-doの口コミ・評判</Link></li>
+            <li><Link href="/review/angel/" className="text-[#A08447] underline">エンジェル（性格分析で紹介する結婚情報サービス・月額1,980円〜）の評判・料金</Link></li>
+            <li><Link href="/review/ensports/" className="text-[#A08447] underline">エンスポーツ（スポーツで繋がる恋活・婚活マッチングアプリ）の評判・料金</Link></li>
+            <li><Link href="/review/photojoy/" className="text-[#A08447] underline">Photojoy（婚活用プロフィール写真の出張撮影）の評判・料金</Link></li>
             <li><Link href="/compare/" className="text-[#A08447] underline">結婚相談所の料金比較（24社一覧）</Link></li>
           </ul>
         </section>

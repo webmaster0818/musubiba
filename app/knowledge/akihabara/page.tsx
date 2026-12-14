@@ -370,6 +370,7 @@ export default function KnowledgeAkihabara() {
             <Link href="/knowledge/kichijoji/" className={pill}>吉祥寺の結婚相談所・婚活支援</Link>
             <Link href="/area/tokyo/" className={pill}>東京の結婚相談所一覧</Link>
             <Link href="/compare/online/" className={pill}>オンライン結婚相談所の比較</Link>
+            <Link href="/review/otakon/" className={pill}>ヲタ婚（アニメ・マンガ・ゲーム好き男女専門）の評判・料金</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
             <Link href="/compare/" className={pill}>24社の料金比較</Link>
             <Link href="/knowledge/kitasenju/" className={pill}>北千住（足立区）の結婚相談所・婚活支援</Link>

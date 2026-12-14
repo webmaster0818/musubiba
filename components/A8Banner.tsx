@@ -124,6 +124,43 @@ const ADS: Record<string, { label: string; html: string }> = {
     label: "IBJ Matching（PARTY☆PARTY）",
     html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGQ+D44X6+FOG+3H5BCY" rel="nofollow">結婚活動を真剣に考えるあなたへ素敵な出会いを贈ります！</a> <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B8DGQ+D44X6+FOG+3H5BCY" alt="">`,
   },
+  // 2026-12-14 追加 saburo-2（make_page：A8 承認済み9件。text_link_code をそのまま・改変禁止）
+  osakekon: {
+    label: "お酒婚",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGP+GEMLPM+3LOM+15OK2A" rel="nofollow">【お酒婚】お酒好き男女専門の結婚相談所・お見合い・婚活サービス</a> <img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B8DGP+GEMLPM+3LOM+15OK2A" alt="">`,
+  },
+  petkon: {
+    label: "ペット婚",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGQ+4S2GA+3LOM+ZQFQA" rel="nofollow">【ペット婚】</a> <img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4B8DGQ+4S2GA+3LOM+ZQFQA" alt="">`,
+  },
+  celebkon: {
+    label: "セレブ婚",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGP+GE163U+3LOM+TRVYQ" rel="nofollow">医師・経営者・会社役員・投資家・金融マン・商社マンなど<br>年収1000万円以上のハイクラス男性/ハイスペック男性専門の結婚相談所・お見合い・婚活サービス【セレブ婚】</a> <img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4B8DGP+GE163U+3LOM+TRVYQ" alt="">`,
+  },
+  otakon: {
+    label: "ヲタ婚",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGQ+5YXNU+3LOM+BZ8OY" rel="nofollow">一緒にアニメ・ゲームを楽しめるパートナーを探すなら【ヲタ婚】</a> <img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4B8DGQ+5YXNU+3LOM+BZ8OY" alt="">`,
+  },
+  pochakon: {
+    label: "ぽちゃ婚",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGQ+5DI22+3LOM+5YJRM" rel="nofollow">【ぽちゃ婚】</a> <img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4B8DGQ+5DI22+3LOM+5YJRM" alt="">`,
+  },
+  hakuikon: {
+    label: "白衣コン（ブライダルチューリップ）",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGQ+9JJAI+32P0+BWVTE" rel="nofollow">看護師のための結婚相談所サービス【白衣コン】</a> <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B8DGQ+9JJAI+32P0+BWVTE" alt="">`,
+  },
+  photojoy: {
+    label: "Photojoy",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGQ+BBU3U+4HMW+5YJRM" rel="nofollow">Photojoy</a> <img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B8DGQ+BBU3U+4HMW+5YJRM" alt="">`,
+  },
+  angel: {
+    label: "エンジェル",
+    html: `<A HREF="https://px.a8.net/svt/ejp?a8mat=4B8DGQ+8Y3OQ+2M6+HWPVM" rel="nofollow">日経・朝日でも紹介！老舗の婚活サイトで、20万人が受けた性格分析を無料体験！</A> <img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4B8DGQ+8Y3OQ+2M6+HWPVM" alt="">`,
+  },
+  ensports: {
+    label: "エンスポーツ（ENSPORTS）",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B650J+3X4BZE+5LUY+5YJRM" rel="nofollow">エンスポーツ</a> <img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4B650J+3X4BZE+5LUY+5YJRM" alt="">`,
+  },
 };
 
 export default function A8Banner({ ad }: { ad: keyof typeof ADS | string }) {

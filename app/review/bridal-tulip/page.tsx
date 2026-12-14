@@ -307,6 +307,8 @@ export default function BridalTulipReview() {
           <ul className="space-y-1 text-xs text-[#2C2C2C]/60 leading-relaxed">
             <li>※出典：Bridalチューリップ公式サイト「<a href="https://bridal-tulip.info/SpecialCourse.htm" target="_blank" rel="nofollow noopener noreferrer" className="underline">職業別の特別プラン</a>」「<a href="https://bridal-tulip.info/friend.htm" target="_blank" rel="nofollow noopener noreferrer" className="underline">お友達ご紹介制度</a>」（いずれも2026年12月14日確認・税込）。割引同士や他の特典との併用条件、割引の適用対象となる費用の範囲は、契約前に書面でご確認ください。</li>
           </ul>
+          {/* 2026-12-14 白衣コン（A8 s00000014346002・ブライダルチューリップの看護師向けプラン）の計測リンク。公式「職業別の特別プラン」で白衣コンプランの掲載を同日確認 */}
+          <A8Banner ad="hakuikon" />
         </section>
 
         <section className="mb-12">

@@ -31,9 +31,28 @@ export const KON_PLANS = [
 /** 4サイトのトップに同じ値で表示されていた「今月の実績」（2026-12-03 確認） */
 export const KON_MONTHLY_STAT = { activeMembers: 118792, matchings: 3306 };
 
-export type KonBrand = "komochikon" | "rkon" | "inakakon" | "purekon";
+/** 2026-12-14 に追加した5ブランドのトップに表示されていた「今月の実績」（同日、既存4ブランドを含む9サイトとも同じ値） */
+export const KON_MONTHLY_STAT_1214 = { activeMembers: 118824, matchings: 3149 };
 
-export const KON_BRANDS: Record<KonBrand, { name: string; site: string; path: string; target: string; eligibility: string }> = {
+/** 2026-12-14 追加5ブランドの確認日 */
+export const KON_CHECKED_1214 = "2026年12月14日";
+
+export type KonBrand = "komochikon" | "rkon" | "inakakon" | "purekon" | "osakekon" | "petkon" | "celebkon" | "otakon" | "pochakon";
+
+export const KON_BRANDS: Record<
+  KonBrand,
+  {
+    name: string;
+    site: string;
+    path: string;
+    target: string;
+    eligibility: string;
+    /** 確認日（未指定は KON_CHECKED） */
+    checked?: string;
+    /** よくあるご質問の支払方法の記載（未指定は「クレジットカード」） */
+    faqPayment?: string;
+  }
+> = {
   komochikon: {
     name: "子持ち婚",
     site: "https://komochikon.jp/",
@@ -62,7 +81,53 @@ export const KON_BRANDS: Record<KonBrand, { name: string; site: string; path: st
     target: "恋愛経験が少ない男女",
     eligibility: "恋愛経験が少ないこと。そして男性は法的に婚姻が可能な独身状態の方かつ定職に就いている方。女性は法的に婚姻が可能な独身状態の方です。",
   },
+  // 2026-12-14 追加（5サイトの /traninfo・/price・/question・/userpolicy・トップを取得し、子持ち婚と突き合わせて料金・規約・特商法表示が共通であることを確認）
+  osakekon: {
+    name: "お酒婚",
+    site: "https://osakekon.jp/",
+    path: "/review/osakekon/",
+    target: "お酒が好きな男女",
+    eligibility: "お酒が好きなこと。そして男性は法的に婚姻が可能な独身状態の方かつ定職に就いている方。女性は法的に婚姻が可能な独身状態の方です。",
+    checked: "2026年12月14日",
+  },
+  petkon: {
+    name: "ペット婚",
+    site: "https://petkon.jp/",
+    path: "/review/petkon/",
+    target: "動物好き・ペット好きの男女",
+    eligibility: "動物が好きで、ペットとの生活を希望していること。そして男性は法的に婚姻が可能な独身状態の方かつ定職に就いている方。女性は法的に婚姻が可能な独身状態の方です。",
+    checked: "2026年12月14日",
+  },
+  celebkon: {
+    name: "セレブ婚",
+    site: "https://celebkon.jp/",
+    path: "/review/celebkon/",
+    target: "年収1,000万円以上の男性と、その男性との結婚を希望する女性",
+    eligibility: "男性は法的に婚姻が可能な独身状態の方かつ高収入（最低基準：年収1,000万円程度）な方。女性は法的に婚姻が可能な独身状態の方です。",
+    checked: "2026年12月14日",
+  },
+  otakon: {
+    name: "ヲタ婚",
+    site: "https://otakon.jp/",
+    path: "/review/otakon/",
+    target: "アニメ・マンガ・ゲームが好きな男女",
+    eligibility: "アニメ・マンガ・ゲームが好きなこと。そして男性は法的に婚姻が可能な独身状態の方かつ定職に就いている方。女性は法的に婚姻が可能な独身状態の方です。",
+    checked: "2026年12月14日",
+    faqPayment: "原則クレジットカード（カードをお持ちでない方は銀行振込で対応）",
+  },
+  pochakon: {
+    name: "ぽちゃ婚",
+    site: "https://pochakon.jp/",
+    path: "/review/pochakon/",
+    target: "ぽっちゃり体型の女性と、ぽっちゃり女性が好きな男性",
+    eligibility: "男性は法的に婚姻が可能な独身状態の方かつ定職に就いており、ぽっちゃり女性が好きな方。女性は法的に婚姻が可能な状態である事でぽっちゃり体型の独身の方です。",
+    checked: "2026年12月14日",
+    faqPayment: "原則クレジットカード（カードをお持ちでない方は銀行振込で対応）",
+  },
 };
+
+/** 新しく追加した5ブランド（2026-12-14） */
+export const KON_NEW_1214: KonBrand[] = ["osakekon", "petkon", "celebkon", "otakon", "pochakon"];
 
 export const konUrl = (brand: KonBrand, page: "" | "price" | "traninfo" | "question" | "member" | "service" | "success" | "userpolicy") =>
   `${KON_BRANDS[brand].site}${page}`;
