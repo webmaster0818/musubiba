@@ -56,7 +56,7 @@ const cons = [
   "成婚料220,000円がかかる成功報酬型（成婚時の総額は要確認）",
   "自社の成婚率・成婚実績数は非公表（掲載データはIBJ全体の数値）",
   "エントリープランはお見合い料5,500円/回が別途かかる",
-  "お見合いキャンセル1万円・当日変更/15分以上の遅刻2万円など違約金規定がある",
+  "成立したお見合いのキャンセルに1万円〜2万円の違約金がかかる（15分以上の遅刻もキャンセル扱いになることがある）",
 ];
 
 const faqs = [
@@ -192,7 +192,7 @@ export default function PittoReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           P!っと縁結び（ピッと縁結び）の口コミ・評判｜ピップ株式会社運営のIBJ正規加盟店を公式情報で検証
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月2日（料金は2026年12月2日に公式「プラン・料金」ページで再確認・変更なし。IBJ会員数を公式「会員データ」の2026年7月末時点の値に更新し、支払方法・成婚の定義・公式の成婚事例をFAQに追加。料金・休会・解約規定は2026年10月23日に公式「プラン・料金」「よくあるご質問」で再確認。運営会社の本社所在地を訂正し、口コミ4媒体のテーマ別集計と悪い口コミのFAQを追加）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月14日（お見合いキャンセルの違約金の記載を2026年12月14日に公式「よくある質問」の表記に訂正。料金は2026年12月2日に公式「プラン・料金」ページで再確認・変更なし。IBJ会員数を公式「会員データ」の2026年7月末時点の値に更新し、支払方法・成婚の定義・公式の成婚事例をFAQに追加。料金・休会・解約規定は2026年10月23日に公式「プラン・料金」「よくあるご質問」で再確認。運営会社の本社所在地を訂正し、口コミ4媒体のテーマ別集計と悪い口コミのFAQを追加）</p>
 
         <div className="bg-white rounded-2xl p-6 mb-4 border border-gray-100">
           <h2 className="text-base font-medium text-[#A08447] mb-3 tracking-widest">P!っと縁結び（ピッと縁結び）とは</h2>
@@ -447,7 +447,7 @@ export default function PittoReview() {
               <li className="flex gap-2"><span className="text-[#A08447] shrink-0">1.</span>最新の料金表（初期費用88,000円〜110,000円・月会費11,000円〜16,500円・成婚料220,000円の現行料金と一致するか）</li>
               <li className="flex gap-2"><span className="text-[#A08447] shrink-0">2.</span>自社としての活動会員数・成婚実績（公式サイトの数値はIBJ全体のもの。自社の実績を聞いて回答が具体的か）</li>
               <li className="flex gap-2"><span className="text-[#A08447] shrink-0">3.</span>担当カウンセラーは誰になるか（公式サイトで実名紹介されている2名の体制・相性を面談で確認）</li>
-              <li className="flex gap-2"><span className="text-[#A08447] shrink-0">4.</span>違約金規定の詳細（お見合いキャンセル1万円・当日変更/15分以上の遅刻2万円・交際中止2万円の適用条件）</li>
+              <li className="flex gap-2"><span className="text-[#A08447] shrink-0">4.</span>違約金規定の詳細（成立したお見合いのキャンセル時の1万円〜2万円の区分と、15分以上の遅刻がキャンセル扱いになる条件）</li>
               <li className="flex gap-2"><span className="text-[#A08447] shrink-0">5.</span>休会（月1,100円・最大3ヶ月・10日前申請）と中途退会時の費用の扱い（月会費の日割り返金なし。契約書面で必ず確認）</li>
             </ul>
           </div>

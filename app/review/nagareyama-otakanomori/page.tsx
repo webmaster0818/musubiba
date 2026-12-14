@@ -26,8 +26,8 @@ const overview = {
 
 const strengths = [
   {
-    title: "カウンセラー歴23年の代表が最初から最後まで担当する1名運営",
-    desc: "公式プロフィールによれば、代表カウンセラーは業界歴23年を経て48歳で独立しています。大手のように担当が交代する仕組みではなく、入会相談から成婚まで同じカウンセラーが担当します。担当が変わる心配がない一方、相性の見極めが重要になるため、入会前の無料相談で話しやすさを確認することをおすすめします。",
+    title: "仲人歴24年の代表が最初から最後まで担当する1名運営",
+    desc: "公式サイトでは代表カウンセラーを「仲人歴24年」と紹介しており、公式プロフィールによれば、29歳から結婚相談所・パーティーイベント会社に19年間勤めたのち、48歳で独立しています（2026年12月14日確認）。大手のように担当が交代する仕組みではなく、入会相談から成婚まで同じカウンセラーが担当します。担当が変わる心配がない一方、相性の見極めが重要になるため、入会前の無料相談で話しやすさを確認することをおすすめします。",
   },
   {
     title: "IBJ加盟で全国規模の会員ネットワークを利用できる",
@@ -122,7 +122,7 @@ export default function NagareyamaOtakanomoriReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           流山おおたかの森結婚相談所の料金・評判｜月会費9,900円・お見合い料0円・IBJ加盟
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月12日（料金・中途解約の規定は{feeCheckedOn("nagareyama-otakanomori")}に公式の料金ページで再確認・変更なし。成婚率は2026年12月4日、お客様の声は2026年10月27日に<a href="https://n-otakanomori.com/price/" target="_blank" rel="noopener noreferrer" className="underline">公式サイトの料金ページ</a>・<a href="https://n-otakanomori.com/faq/" target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>・<a href="https://n-otakanomori.com/voice/" target="_blank" rel="noopener noreferrer" className="underline">お客様の声</a>で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月14日（代表の経歴の表記を2026年12月14日に公式サイトで確認。料金・中途解約の規定は{feeCheckedOn("nagareyama-otakanomori")}に公式の料金ページで再確認・変更なし。成婚率は2026年12月4日、お客様の声は2026年10月27日に<a href="https://n-otakanomori.com/price/" target="_blank" rel="noopener noreferrer" className="underline">公式サイトの料金ページ</a>・<a href="https://n-otakanomori.com/faq/" target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>・<a href="https://n-otakanomori.com/voice/" target="_blank" rel="noopener noreferrer" className="underline">お客様の声</a>で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -133,7 +133,7 @@ export default function NagareyamaOtakanomoriReview() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>成婚率</strong>：公式FAQで<strong>2025年は68.4%</strong>、<strong>2026年は11月現在70.1%</strong>と、退会者に占める成婚退会者の割合（IBJの基準）を公表しています（2026年12月4日確認。10月27日の確認時点では、2025年は成婚退会13名・成婚以外の退会6名と人数も記載されていました）。登録会員はおよそ40名で、代表1名で担当できる40名までを目安としています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>成婚者の声</strong>：公式「お客様の声」に成婚年月つきで掲載されている37件（2022年11月〜2026年10月）を当サイトで集計すると、30代が25件、流山市在住が15件でした（<a href="#voice-summary" className="underline text-[#A08447]">集計表</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>面談の形式</strong>：事務所ではなく、流山おおたかの森駅・柏駅近くのカフェで面談する出張型です（流山・柏・野田・松戸エリア）。初回・2回目のカウンセリングは電話・オンラインでも受けられます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>担当</strong>：公式サイトで「婚活カウンセラー歴23年」と紹介されている代表が1名で担当します。IBJ加盟のため、お相手探しはIBJの会員ネットワークが対象です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>担当</strong>：公式サイトで「仲人歴24年」と紹介されている代表が1名で担当します（2026年12月14日確認）。IBJ加盟のため、お相手探しはIBJの会員ネットワークが対象です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>評判</strong>：Googleマップの評点は<strong>4.9（口コミ53件）</strong>です（2026年9月2日 当サイト取得、<Link href={`/agency/${encodeURIComponent("流山おおたかの森結婚相談所-d5aa")}/`} className="underline text-[#A08447]">店舗ページ</Link>に掲載）。評点は高評価が集まりやすいため、口コミ本文と無料カウンセリングでの相性確認をあわせてご判断ください。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>注意点</strong>：公式FAQでは、入会カウンセリングが審査を兼ねており、入会をお断りする場合があると記載されています。</span></li>
           </ul>

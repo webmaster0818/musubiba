@@ -276,6 +276,10 @@ for (const r of ["/review/marriage-pro", "/review/wellsma", "/review/nagareyama-
 // 2026-12-13 朝③: 料金4社（ベルロード・P!っと・パートナーエージェント・フィオーレ）を公式で照合し一致（FEE_CHECKED 12/13。P!っとのレビューは確認日の直書きのため据え置き）。/compare/cheap/ のフィオーレ注記の旧コース名・月会費を公式の現行コースに訂正。
 // ベルロードのレビュー本文の料金確認日の直書きを FEE_CHECKED 由来に。スマリッジ停止告知継続（12/13確認）
 for (const r of ["/review/bellroad", "/review/partner-agent", "/review/fiore", "/review/smartread", "/compare", "/compare/cheap", "/compare/tulip-vs-musbell", "/compare/musbell-vs-ringbell"]) UPDATED[r] = "2026-12-13";
+// 2026-12-14 朝③: 料金9社（エン婚活・ムスベル・エクセレンス青山・CFM・サンマリエ・フォリ・IBJメンバーズ・naco-do・ヒーロー）を公式で照合し一致（FEE_CHECKED 12/14）。
+// naco-do の入会金0円キャンペーン（12/11〜12/19予約分）を是正。/compare/cheap/ の流山（仲人歴24年）・ヒーロー（成婚料50%の条件）・P!っと（違約金）・naco-do（中途解約の精算）の注記を公式表記に訂正。
+// 流山・P!っとのレビューも同じ訂正。スマリッジ停止告知継続（12/14確認）
+for (const r of ["/review/en-konkatsu", "/review/musbell", "/review/excellence-aoyama", "/review/code-for-marriage", "/review/sunmarie", "/review/folli-partner", "/review/ibj-members", "/review/naco-do", "/review/hero-marriage", "/review/nagareyama-otakanomori", "/review/pitto", "/review/smartread", "/compare", "/compare/cheap", "/compare/online", "/compare/ibj-vs-musbell", "/compare/sunmarie-vs-musbell", "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/knowledge/cost"]) UPDATED[r] = "2026-12-14";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [
