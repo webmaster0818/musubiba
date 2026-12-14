@@ -280,6 +280,7 @@ for (const r of ["/review/bellroad", "/review/partner-agent", "/review/fiore", "
 // naco-do の入会金0円キャンペーン（12/11〜12/19予約分）を是正。/compare/cheap/ の流山（仲人歴24年）・ヒーロー（成婚料50%の条件）・P!っと（違約金）・naco-do（中途解約の精算）の注記を公式表記に訂正。
 // 流山・P!っとのレビューも同じ訂正。スマリッジ停止告知継続（12/14確認）
 for (const r of ["/review/en-konkatsu", "/review/musbell", "/review/excellence-aoyama", "/review/code-for-marriage", "/review/sunmarie", "/review/folli-partner", "/review/ibj-members", "/review/naco-do", "/review/hero-marriage", "/review/nagareyama-otakanomori", "/review/pitto", "/review/smartread", "/compare", "/compare/cheap", "/compare/online", "/compare/ibj-vs-musbell", "/compare/sunmarie-vs-musbell", "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/knowledge/cost"]) UPDATED[r] = "2026-12-14";
+for (const r of ["/review/fiore", "/review/folli-partner", "/review/excellence-aoyama", "/review/bridal-tulip", "/review/mars-cafe"]) UPDATED[r] = "2026-12-14";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [

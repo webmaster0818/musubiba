@@ -79,7 +79,11 @@ const faqs = [
   },
   {
     q: "フィオーレについて「勧誘がしつこい」「やばい」という口コミがありますが、実際はどうですか？",
-    a: "口コミサイトには婚活パーティー参加後の勧誘や、契約前の説明と実際が違ったという声が掲載されています（Smartlog・みん評）。一方で担当者のサポートを評価する声もあります（オリコン顧客満足度調査）。無料相談では総額と中途解約時の精算方法を書面で確認し、その場で契約しないことをおすすめします。",
+    a: "口コミサイトには婚活パーティー参加後の勧誘や、契約前の説明と実際が違ったという声が掲載されています（Smartlog・みん評）。一方で担当者のサポートを評価する声もあります（オリコン顧客満足度調査）。公式サイトでは、よくあるご質問で「その場で入会を決めなくても大丈夫ですか？」に対し「無理に入会をさせることは一切いたしません。無料相談の際には、主にサービスについての説明を聞いていただきます」と回答し、料金ページでも「無料相談では、あなたの場合の総額やコースの選び方をご説明するだけで、勧誘はいたしません」と案内しています（2026年12月14日確認）。実際の対応は店舗や担当者によって異なる可能性があるため、無料相談では総額と中途解約時の精算方法を書面で確認し、その場で契約しないことをおすすめします。",
+  },
+  {
+    q: "フィオーレの入会時の費用はどのように支払えますか？分割はできますか？",
+    a: "公式の料金ページ（2026年12月14日確認）では、入会時の初期費用は各種クレジットカード・お振込み・現金などから選べ、管理費・月会費は預金口座振替（当社指定）と案内しています。分割払いについては「分割のご希望など、詳しくは無料相談でご相談ください」とあり、回数や手数料は公式サイトに記載がありません。分割やローンを利用する場合は、手数料を含めた支払総額と、中途解約時の精算方法を契約前に書面で確認することをおすすめします。",
   },
   {
     q: "フィオーレを途中で解約したら返金はありますか？",
@@ -121,7 +125,7 @@ export default function FioreReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           結婚相談所フィオーレ（FIORE）の口コミ・評判｜オリコン18件の集計・料金3コース・割引まで
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月9日（料金と12月28日までのキャンペーンを{feeCheckedOn("fiore")}に公式の料金ページで再確認し、変更はありません。割引・解約条件・会員数の内訳・成婚率の注記・店舗数は2026年12月2日に公式サイトで再確認し、店舗数を17店舗から16店舗に訂正し、キャンペーンを追記。料金・割引・解約条件は2026年11月11日にも確認。オリコン顧客満足度の利用者の声18件を同日に集計）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月14日（コース別のサービス内容・お支払い方法・無料相談の案内・料金表を2026年12月14日に公式サイトで確認し、コース別のサービス内容の表とお支払い方法のFAQを追加しました。料金・会員数・成婚率・店舗数に変更はありません。LiPro婚活の口コミ件数と投稿年を同日に集計しました。料金と12月28日までのキャンペーンは{feeCheckedOn("fiore")}にも公式の料金ページで確認しています。割引・解約条件・会員数の内訳・成婚率の注記・店舗数は2026年12月2日に公式サイトで再確認し、店舗数を17店舗から16店舗に訂正し、キャンペーンを追記。料金・割引・解約条件は2026年11月11日にも確認。オリコン顧客満足度の利用者の声18件を同日に集計）</p>
 
         <div className="rounded-xl overflow-hidden border border-gray-200 shadow-sm mb-8">
           <img src="/ss-fiore.jpg" alt="FIORE（フィオーレ） 公式サイト" className="w-full h-auto" />
@@ -197,7 +201,7 @@ export default function FioreReview() {
             "スマートコースの入会時の費用には、初期サポート費60,500円が含まれます。リミテッドコースで全国結婚相談事業者連盟にプロフィールを載せる場合は、別に33,000円かかります。",
             "活動開始から6ヶ月経過後（7ヶ月目以降）は、月額1,100円で活動を一部制限できます（リミテッドコースを除く。制限した月数分、会員期間が延長されます）。",
             "公式は、フィオーレコース ショートで1年活動した場合の総額を、成婚した場合もしなかった場合も同じ金額と示しています。2026年12月2日の確認時は、12月28日までのキャンペーンでフィオーレコースの入会登録費が0円（入会時 ショート287,100円・スタンダード346,500円・プレミアム405,900円）となっており、公式の総額表示は357,060円（キャンペーン価格の適用時）です。キャンペーン期間外に公式サイト割を適用した場合は、下の試算のとおり373,560円です。",
-            "2026年10月19日に当サイトで確認した時点の「フレキシブル（会員検索）」コースは、10月21日の公式料金表には掲載がありません。",
+            "2026年10月19日に当サイトで確認した時点の「フレキシブル（会員検索）」コースは、10月21日の公式料金表には掲載がありません。2026年12月14日の公式料金表もリミテッド・スマート・フィオーレの3コースで、「セレクト」「フレキシブル」の名称は掲載されていません。4コースと記載している比較記事は、以前の料金体系にもとづいている可能性があります。",
           ]}
           estimate={[
             { label: "リミテッド プラン2（成婚した場合）", formula: "16,500円＋9,900円×12＋110,000円", total: "245,300円" },
@@ -226,9 +230,34 @@ export default function FioreReview() {
             { name: "オリコン顧客満足度 FIORE", url: "https://life.oricon.co.jp/rank_marriage/company/fiore/" },
             { name: "みん評 FIORE", url: "https://minhyo.jp/fiore" },
             { name: "Smartlog", url: "https://smartlog.jp/284011" },
+            { name: "LiPro婚活 FIORE（フィオーレ）の口コミ・評判", url: "https://marriage.iid.co.jp/buzzlist/tms/" },
           ]}
         />
 
+        <section className="mb-12">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">コース別のサービス内容（2026年12月14日公式確認）</h2>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            公式サイトでは、サービスの特徴として「検索も申し込みも申し受けも“無制限”」「AIマッチング紹介」「推薦紹介」「データ分析によるフィードバック」「自己分析＆セミナー」「交際温度感機能」を挙げています。ただし、会員検索やAIマッチング紹介はコースによって使えない場合があります。公式の「サービス・料金一覧」をもとに、当サイトでコースごとの違いを整理しました。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
+              <thead>
+                <tr className="bg-[#F5F0EB]"><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">サービス</th><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">フィオーレコース</th><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">スマートコース</th><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">リミテッドコース</th></tr>
+              </thead>
+              <tbody>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">会員検索（お見合いの申し込み・申し受けは無制限）</td><td className="px-4 py-3">あり</td><td className="px-4 py-3">あり</td><td className="px-4 py-3">なし</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">AIマッチング紹介</td><td className="px-4 py-3">あり（毎月2名）</td><td className="px-4 py-3">なし</td><td className="px-4 py-3">あり（プラン2＝毎月2名／プラン4＝毎月4名）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">担当者による推薦紹介</td><td className="px-4 py-3">あり</td><td className="px-4 py-3">あり</td><td className="px-4 py-3">あり（お見合い成立時にリクエストセッティング費5,500円）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">お見合い回数の保証</td><td className="px-4 py-3">6回／9回／12回（プラン別）</td><td className="px-4 py-3">なし</td><td className="px-4 py-3">なし</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">TMS連盟へのプロフィール掲載</td><td className="px-4 py-3">あり</td><td className="px-4 py-3">あり</td><td className="px-4 py-3">あり（全国結婚相談事業者連盟への掲載は別途33,000円）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            料金ページには「各コース共通のサポート」として、専任コーディネーターによるサポート、毎月の定期コンタクト、活動分析レポート、「お気に入り」機能、交際温度感、おでかけ記録、交際チャット、プロフィール写真の撮影、婚約後のサポートが掲載されています。交際温度感は、デートの内容やお相手への気持ちを入力して担当カウンセラーと共有する機能です。セミナーは、活動履歴をもとに「5つの婚活力」を5段階でチャート化し、「基礎知識」「自己成長とマインド」「関係構築」に分かれたセミナーで課題に取り組む仕組みと説明されています。セミナーの参加費用や受講できる回数は公式サイトに記載がないため、無料相談でご確認ください。
+          </p>
+          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">※出典：<a href="https://www.total-marriage.com/pricing/" target="_blank" rel="nofollow noopener noreferrer" className="underline">フィオーレ公式 コース・料金</a>・<a href="https://www.total-marriage.com/service/system/" target="_blank" rel="nofollow noopener noreferrer" className="underline">検索もお見合い申し込み・申し受けも“無制限”</a>・<a href="https://www.total-marriage.com/service/seminar/" target="_blank" rel="nofollow noopener noreferrer" className="underline">自己分析＆セミナーで成婚確率を高める</a>（いずれも2026年12月14日確認）。サービス内容は変更される場合があります。</p>
+        </section>
 
         <section id="oricon-voices" className="mb-12 scroll-mt-20">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">フィオーレの口コミ：オリコン顧客満足度の利用者の声18件をテーマ別に集計（2026年11月11日確認）</h2>
@@ -257,8 +286,11 @@ export default function FioreReview() {
             <li>※投稿者の内訳は女性13件・男性5件で、30代女性が11件と過半数です。投稿日は表示されていないため、現在の料金体系になる前の利用経験が含まれる可能性があります。</li>
             <li>※口コミは投稿者個人の見解で、当サイトでは事実関係を確認していません。</li>
           </ul>
-          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed">
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
             集計からは、紹介やお見合いの組みやすさ、担当者の対応を評価する声が多い一方で、費用負担と担当者による対応の差に触れた声もあることがわかります。無料相談では、担当者の経験年数と担当変更の可否、ご自身の希望条件で紹介できる会員の人数を確認しておくことをおすすめします。勧誘やローンに関する声は、上の表とは別にSmartlog・みん評に掲載されています（前述の「口コミの傾向」をご参照ください）。
+          </p>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed">
+            口コミ媒体の<a href="https://marriage.iid.co.jp/buzzlist/tms/" target="_blank" rel="nofollow noopener noreferrer" className="text-[#A08447] underline">LiPro婚活</a>では、フィオーレの口コミ評価が3.54（全55件。星5つ18件・星4つ20件・星3つ8件・星2つ3件・星1つ6件）と表示されています（2026年12月14日確認）。当サイトでページ上の投稿日を確認できた54件を年別に数えると、2018年が23件と最も多く、2016〜2021年が37件、2023年が14件、2025年が3件で、2024年以降の投稿は3件でした。いずれも、当サイトが現在の3コースの料金表を確認した2026年10月より前の投稿のため、料金や勧誘に関する内容は現在の公式の案内とあわせてご確認ください。
           </p>
         </section>
 

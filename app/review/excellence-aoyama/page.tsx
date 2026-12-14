@@ -39,7 +39,11 @@ const strengths = [
   },
   {
     title: "青山1拠点＋オンライン相談で忙しい人にも対応",
-    desc: "店舗は東京・南青山の1拠点（火曜定休）ですが、オンライン相談にも対応しています。多忙で来店の時間が取りにくいエグゼクティブ層でも相談しやすい体制です。",
+    desc: "店舗は東京・南青山の1拠点（火曜定休）ですが、オンライン相談にも対応しています。公式サイトには、交際中の相談を平日夜20時・土日祝夜19時まで電話で、メールでは24時間受け付けていると記載されています（2026年12月14日確認）。多忙で来店の時間が取りにくいエグゼクティブ層でも相談しやすい体制です。",
+  },
+  {
+    title: "毎月最大200名までお見合いを申し込める",
+    desc: "公式の料金ページには、全コース共通の特徴として「ご活動の状況に応じて毎月最大200名までお見合いお申込み可能」「ご活動の状況に応じて最大20名様の個別紹介」「お相手の方からの申し受けを無制限にご紹介」と記載されています（2026年12月14日確認）。自分から申し込む件数を多くしたい方に向いた設定です。なお、上限は「活動の状況に応じて」とされているため、実際の運用は無料相談で確認することをおすすめします。",
   },
 ];
 
@@ -48,6 +52,8 @@ const pros = [
   "2003年設立・業界25年の運営実績とIBJ AWARD PREMIUM受賞歴",
   "月会費7,700円（スタンダード）と月々の負担を抑えた料金設計",
   "20代限定トライアル11,000円（1ヶ月）で若年層は試しやすい",
+  "毎月最大200名までお見合いを申し込める（活動状況に応じて・公式料金ページ）",
+  "40代以上限定のPLATINUMコースなど、年代・職業別の限定コースがある",
 ];
 
 const cons = [
@@ -74,6 +80,18 @@ const faqs = [
     a: `公式の料金ページ（${feeCheckedOn("excellence-aoyama")}確認）では、女性のプライム・エグゼクティブ、男性のエグゼクティブ、男女のラグジュアリーコースで、お見合い料が月4名まで無料です。5名以降は1名5,500円で、男性のラグジュアリーコースのみ1名8,800円です。男性のプライムコースはお見合い料5,500円/回で、無料の対象ではありません。お見合い回数が多くなりそうな方は、スタンダードコースとの総額を比較することをおすすめします。`,
   },
   {
+    q: "スタンダードとプライムは、お見合い何回から総額が逆転しますか？",
+    a: "公式の料金（2026年12月14日確認・キャンペーン割引と成婚料を除く）をもとに当サイトで12か月の総額を計算すると、女性は年25回（平均で月2回強）以上、男性は年17回（平均で月1.5回程度）以上お見合いをする場合に、プライムコースのほうがスタンダードコースより安くなります。女性のプライムはお見合い料が月4名まで無料となるため、月4回以内であれば12か月の総額は281,600円で一定です。プライムは入会に審査があります。回数別の総額は本ページの「お見合い回数別の12か月総額」をご覧ください。",
+  },
+  {
+    q: "エクセレンス青山PLATINUMと通常のコースは何が違いますか？",
+    a: "公式のPLATINUMページ（2026年12月14日確認）では、PLATINUMコースは40代以上の方限定のコースと案内されています。再婚を希望される方やお子様がいらっしゃる方の登録も歓迎しており、初婚の方も入会できます。料金は初期費用55,000円（キャンペーン中は33,000円）、月額7,700円、お見合い料は男性8,800円・女性5,500円（いずれも税込）で、月額とお見合い料はスタンダードコースと同じ金額です。成婚料は220,000円です。キャンペーンの適用と入会には審査があり、他のキャンペーンとは併用できません。",
+  },
+  {
+    q: "周囲に知られずに資料請求や活動ができますか？",
+    a: "公式サイト（2026年12月14日確認）によると、資料は無地の封筒で郵送されます。また、会員以外は写真を見ることができず、写真を掲載しないことも可能で、ネット上の情報には個人を特定する内容を含めていないと説明されています。成婚・退会時には写真を含む書類が返却されます。ご家族などに知られないかどうかは郵送先や連絡方法にもよるため、連絡方法（メール・電話）の希望は申込み時に伝えることをおすすめします。",
+  },
+  {
     q: "20代でも入会しやすいプランはありますか？",
     a: "20代限定のトライアルコースが11,000円（税込・1ヶ月）で用意されています。エグゼクティブ向け相談所を低コストで試せる位置づけのコースです。適用条件の詳細は公式サイトでご確認ください。",
   },
@@ -83,7 +101,7 @@ const faqs = [
   },
   {
     q: "エクセレンス青山に悪い口コミはありますか？",
-    a: "IBJ公式サイトの口コミ41件のうち、星1は4件です（2026年10月25日確認）。入会前のカウンセリングで年収に関する助言の伝え方に配慮がなかったという内容が2件（本文が完全に一致する投稿）、カウンセラーの口調が強く、お見合い申込み後のフォローを感じなかったという内容が1件、仮交際中の相手会員の行動への不満が1件です。いずれも「8ヵ月前」〜「1年前」の表示で、残る37件は星4以上です。",
+    a: "IBJ公式サイトの口コミ41件のうち、星1は4件です（2026年10月25日確認）。入会前のカウンセリングで年収に関する助言の伝え方に配慮がなかったという内容が2件（本文が完全に一致する投稿）、カウンセラーの口調が強く、お見合い申込み後のフォローを感じなかったという内容が1件、仮交際中の相手会員の行動への不満が1件です。いずれも「8ヵ月前」〜「1年前」の表示で、残る37件は星4以上です。Googleの口コミを含むTrustindexのページ（34件・平均4.6、2026年12月14日確認）でも、表示された最新20件のうち星1は3件で、内容はカウンセラーの口調とお見合い申込み後のフォロー、入会前カウンセリングでの年収に関する助言の伝え方、仮交際中の相手会員の行動の3つでした。3件ともエクセレンス青山からの返信が掲載されています。",
   },
   {
     q: "解約・返金の条件を教えてください",
@@ -122,6 +140,13 @@ const REVIEW_EXTRA = {
       "count": "41件",
       "detail": "星5が36件（88%）・星4が1件（2%）・星1が4件（10%）（2026年10月25日に全件を確認。11月11日・12月2日の再確認でも41件・平均4.5で変わりありません）。テーマ別の集計は本ページの「IBJ口コミ41件のテーマ別集計」をご覧ください。",
       "url": "https://www.ibjapan.com/area/tokyo/66626/"
+    },
+    {
+      "media": "Trustindex（Googleの口コミを含む）",
+      "score": "平均4.6",
+      "count": "34件",
+      "detail": "Trustindexのページでは、口コミの出典はGoogleとTrustindexで、投稿者の88%が星5と表示されています。表示された最新20件（2025年1月〜2026年10月の投稿）のうち星1は3件で、3件ともエクセレンス青山からの返信があります（2026年12月14日確認）。以前掲載していたGoogleマップの31件・4.6（2026年8月18日取得）から件数を更新しました。",
+      "url": "https://www.trustindex.io/reviews/www.excellence-aoyama.jp"
     }
   ],
   "ratingNotes": [
@@ -177,7 +202,7 @@ export default function ExcellenceAoyamaReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           エクセレンス青山の口コミ・評判｜4連盟33万人・料金コース・成婚率の注意点まで検証
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月11日（料金を{feeCheckedOn("excellence-aoyama")}に公式の料金ページで再確認・変更なし。料金・解約条件・4連盟の会員数・成婚率の注記・キャンペーンを2026年12月2日に公式サイトで再確認し、ラグジュアリーコースのお見合い料を男女別に修正。IBJ公式サイトの口コミ41件のテーマ別集計を追加）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月14日（2026年12月14日に公式サイトで、全コース共通の特徴（毎月最大200名までのお見合い申込み・最大20名の個別紹介）、電話・メールの相談受付時間、40代以上限定のPLATINUMコースと花形コース・エグゼクティブプレミアムコースの料金、資料の郵送方法を確認して追記し、お見合い回数別の12か月総額を追加。口コミ件数をTrustindex（Googleの口コミを含む）の34件・平均4.6に更新。料金を{feeCheckedOn("excellence-aoyama")}に公式の料金ページで再確認・変更なし。料金・解約条件・4連盟の会員数・成婚率の注記・キャンペーンを2026年12月2日に公式サイトで再確認し、ラグジュアリーコースのお見合い料を男女別に修正。IBJ公式サイトの口コミ41件のテーマ別集計を追加）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-6">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -261,8 +286,75 @@ export default function ExcellenceAoyamaReview() {
             </table>
           </div>
           <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">
-            ※2026年10月21日に公式の料金ページで確認し、10月25日・11月11日・11月21日・12月2日にも同じ金額であることを再確認した税込料金です（以前「公式サイト参照」としていたプライム・エグゼクティブの月会費は、10月21日の確認で公式に男女別の金額が載っていたため反映しました。ラグジュアリーコースの5名以降のお見合い料は、12月2日の確認で男性が1名8,800円・女性が1名5,500円と記載されていたため、男女別の表記に改めました）。このほか、女性限定の花形プラン・医師/歯科医師向けのドクターコース（いずれもプライムの初期費用が66,000円になる特別限定）、誕生月の方の入会金10%OFFなどのキャンペーンが告知されています（併用不可）。料金は改定される場合があるため、最新の金額・条件は必ず公式サイトまたは無料相談でご確認ください。
+            ※2026年10月21日に公式の料金ページで確認し、10月25日・11月11日・11月21日・12月2日・12月14日にも同じ金額であることを再確認した税込料金です（以前「公式サイト参照」としていたプライム・エグゼクティブの月会費は、10月21日の確認で公式に男女別の金額が載っていたため反映しました。ラグジュアリーコースの5名以降のお見合い料は、12月2日の確認で男性が1名8,800円・女性が1名5,500円と記載されていたため、男女別の表記に改めました）。このほか、女性限定の花形プラン・医師/歯科医師向けのドクターコース（いずれもプライムの初期費用が66,000円になる特別限定）、誕生月の方の入会金10%OFFなどのキャンペーンが告知されています（併用不可）。料金は改定される場合があるため、最新の金額・条件は必ず公式サイトまたは無料相談でご確認ください。
           </p>
+        </section>
+
+        <section id="total-cost" className="mb-12 scroll-mt-20">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">
+            お見合い回数別の12か月総額（スタンダードとプライムの比較）
+          </h2>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            スタンダードコースはお見合いのたびにお見合い料がかかるため、12か月の総額はお見合いの回数で大きく変わります。当サイトでは、公式の料金ページの金額（2026年12月14日確認・税込）をもとに、入会金＋月会費12か月分＋お見合い料で総額を計算しました。成婚料220,000円と、誕生月割引などのキャンペーンは含めていません。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
+              <thead>
+                <tr className="bg-[#F5F0EB]">
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">年間のお見合い回数</th>
+                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">スタンダード（女性）</th>
+                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">プライム（女性）</th>
+                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">スタンダード（男性）</th>
+                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">プライム（男性）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">0回</td><td className="px-4 py-3 text-center">147,400円</td><td className="px-4 py-3 text-center">281,600円</td><td className="px-4 py-3 text-center">147,400円</td><td className="px-4 py-3 text-center">202,400円</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">12回（月1回）</td><td className="px-4 py-3 text-center">213,400円</td><td className="px-4 py-3 text-center">281,600円</td><td className="px-4 py-3 text-center">253,000円</td><td className="px-4 py-3 text-center">268,400円</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">24回（月2回）</td><td className="px-4 py-3 text-center">279,400円</td><td className="px-4 py-3 text-center">281,600円</td><td className="px-4 py-3 text-center">358,600円</td><td className="px-4 py-3 text-center">334,400円</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">36回（月3回）</td><td className="px-4 py-3 text-center">345,400円</td><td className="px-4 py-3 text-center">281,600円</td><td className="px-4 py-3 text-center">464,200円</td><td className="px-4 py-3 text-center">400,400円</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">48回（月4回）</td><td className="px-4 py-3 text-center">411,400円</td><td className="px-4 py-3 text-center">281,600円</td><td className="px-4 py-3 text-center">569,800円</td><td className="px-4 py-3 text-center">466,400円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mt-4">
+            計算上、女性は年25回以上、男性は年17回以上お見合いをする場合に、プライムコースのほうが安くなります。女性のプライムはお見合い料が月4名まで無料のため、毎月4回以内であれば総額は変わりません。男性のプライムはお見合い料が1回5,500円（スタンダードは8,800円）で、月会費はスタンダードと同じ7,700円です。実際のお見合い回数は活動状況によって異なり、プライムは入会に審査があるため、目安としてご覧ください。
+          </p>
+          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">
+            ※出典：<a href="https://www.excellence-aoyama.jp/price.html" target="_blank" rel="noopener noreferrer" className="underline">エクセレンス青山公式「料金」</a>（2026年12月14日確認）。計算式：スタンダード＝55,000円＋7,700円×12＋お見合い料（女性5,500円・男性8,800円）×回数、プライム女性＝110,000円＋14,300円×12（月4名まで無料）、プライム男性＝110,000円＋7,700円×12＋5,500円×回数。総額の算出は当サイトによるものです。
+          </p>
+        </section>
+
+        <section className="mb-12">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">
+            年代・職業別の限定コース（PLATINUM・花形・エグゼクティブプレミアム）
+          </h2>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            エクセレンス青山には、通常のコースのほかに対象者を限定したコースがあります。公式のPLATINUMページ（2026年12月14日確認）に掲載されている料金は次のとおりです（税込）。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
+              <thead>
+                <tr className="bg-[#F5F0EB]">
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">コース（対象）</th>
+                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">初期費用</th>
+                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">月額</th>
+                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">お見合い料</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">PLATINUM（40代以上の方限定）</td><td className="px-4 py-3 text-center">55,000円（キャンペーン中33,000円）</td><td className="px-4 py-3 text-center">7,700円</td><td className="px-4 py-3 text-center">男性8,800円・女性5,500円</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">花形（女性のみ・対象職業の方）</td><td className="px-4 py-3 text-center">110,000円（キャンペーン中66,000円）</td><td className="px-4 py-3 text-center">14,300円</td><td className="px-4 py-3 text-center">4人まで無料（5人目から5,500円）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">エグゼクティブプレミアム（男性のみ）</td><td className="px-4 py-3 text-center">33,000円（キャンペーン中5,500円）</td><td className="px-4 py-3 text-center">7,700円</td><td className="px-4 py-3 text-center">11,000円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul className="space-y-1 text-xs text-[#2C2C2C]/60 leading-relaxed mt-4">
+            <li>※PLATINUMコースは、再婚を希望される方やお子様がいらっしゃる方の登録も歓迎するコースで、初婚の方も入会できると案内されています。月額とお見合い料はスタンダードコースと同じ金額です。</li>
+            <li>※花形コースの対象職業の例として、公式トップには医師・歯科医師・弁護士・税理士・会社経営者・国家公務員・国家資格職・モデル・キャビンアテンダントなどが挙げられています。</li>
+            <li>※いずれのコースも成婚時に成婚料220,000円がかかります。キャンペーンの適用と入会には審査があり、他のキャンペーンとは併用できません。キャンペーン価格は月ごとの告知のため、申込み前に公式サイトでご確認ください。</li>
+            <li>※出典：<a href="https://excellence-aoyama.com/platinum/" target="_blank" rel="noopener noreferrer" className="underline">エクセレンス青山PLATINUM 公式ページ</a>・<a href="https://excellence-aoyama.com/" target="_blank" rel="noopener noreferrer" className="underline">エクセレンス青山 公式サイト（excellence-aoyama.com）</a>（いずれも運営は有限会社ランドコム・2026年12月14日確認）</li>
+          </ul>
         </section>
 
         {/* Success rate caution */}
@@ -352,8 +444,8 @@ export default function ExcellenceAoyamaReview() {
         {/* Reviews / How to verify */}
         <ReviewVoices
           name="エクセレンス青山"
-          checkedOn="2026年10月25日"
-          reviewNote="Googleマップの「結婚相談所エクセレンス青山」には口コミ31件・評価4.6がありました（当サイトが2026年8月18日に取得）。2026年10月14日に公式サイトを再確認し、スタンダード（入会金55,000円・月会費7,700円・成婚料220,000円）ほかの料金に変更はありませんでした。キャンペーンとして、男性限定プレミアムコースの初期費用5,500円（通常33,000円・毎月先着10名）、月中の「無料オンラインカウンセリング」で入会金10%OFFなどが告知されています（併用不可）。定休日は公式サイト内で火曜・水曜の表記が混在しているため、来店前にご確認ください。"
+          checkedOn="2026年12月14日"
+          reviewNote="Googleの口コミを含むTrustindexのエクセレンス青山のページには、口コミ34件・平均4.6が掲載されています（2026年12月14日確認。以前は2026年8月18日取得のGoogleマップ31件・4.6を掲載していました）。2026年12月14日に公式サイトを再確認し、スタンダード（入会金55,000円・月会費7,700円・成婚料220,000円）ほかの料金に変更はありませんでした。キャンペーンとして、男性限定プレミアムコースの初期費用5,500円（通常33,000円・毎月先着10名）、月中の「無料オンラインカウンセリング」で入会金10%OFFなどが告知されています（併用不可）。定休日は公式サイトの本文では火曜日ですが、問い合わせバナーの画像には「水曜日定休」の表記が残っているため、来店前にご確認ください。2026年12月29日〜2027年1月3日は年末年始休業です。"
         />
 
 
@@ -397,7 +489,7 @@ export default function ExcellenceAoyamaReview() {
             エクセレンス青山の評判・口コミに関する当サイトの調査結果
           </h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            当サイトで「エクセレンス青山 評判」「エクセレンス青山 口コミ」を調査しました。件数がまとまっている媒体はIBJ公式サイトのクチコミ（41件・テーマ別の集計は前述）とGoogleマップ（31件・2026年8月18日取得）です。比較記事には体験談を掲載したものもありますが、投稿元や投稿時期が示されていないものが多いため、当サイトでは引用していません。以下では、公式情報をもとにした「入会前の見極め方」を整理しています。
+            当サイトで「エクセレンス青山 評判」「エクセレンス青山 口コミ」を調査しました。件数がまとまっている媒体はIBJ公式サイトのクチコミ（41件・テーマ別の集計は前述）と、Googleの口コミを含むTrustindexのページ（34件・平均4.6・2026年12月14日確認）です。比較記事には体験談を掲載したものもありますが、投稿元や投稿時期が示されていないものが多いため、当サイトでは引用していません。以下では、公式情報をもとにした「入会前の見極め方」を整理しています。
           </p>
           <div className="bg-[#FAFAF8] rounded-xl border border-gray-100 p-6">
             <h3 className="font-medium text-[#A08447] mb-4 tracking-wider">無料相談で確認したい5つの見極めポイント</h3>
@@ -409,7 +501,7 @@ export default function ExcellenceAoyamaReview() {
               <li className="flex gap-2"><span className="text-[#A08447] shrink-0">5.</span>担当カウンセラーとの相性（専属仲人型は担当者次第で活動の質が大きく変わるため、面談で必ず確認）</li>
             </ul>
           </div>
-          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本記事は2026年7月31日時点の公式サイト掲載情報を基に作成し、料金は2026年10月21日・10月25日・11月21日、解約条件と4連盟の会員数は2026年10月25日に公式サイトで再確認しています。サービス内容・料金は変更される場合があります。</p>
+          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本記事は2026年7月31日時点の公式サイト掲載情報を基に作成し、料金は2026年10月21日・10月25日・11月21日・12月14日、解約条件と4連盟の会員数は2026年10月25日・12月14日に公式サイトで再確認しています。サービス内容・料金は変更される場合があります。</p>
         </section>
 
         {/* Compare links */}

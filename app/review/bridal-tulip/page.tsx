@@ -57,6 +57,7 @@ const pros = [
   "面談回数無制限＋サブカウンセラー体制",
   "成婚料180,000円は仲人型の相場（20万円前後）よりやや低め",
   "成婚率の算出定義を公式に開示している",
+  "看護師向けプラン・シングルペアレントプラン・シニア割など対象者別の割引制度がある",
 ];
 
 const cons = [
@@ -127,9 +128,16 @@ const REVIEW_EXTRA = {
     {
       "media": "IBJ公式サイト Bridalチューリップのクチコミ",
       "score": "平均4.8",
-      "count": "269件（2026年11月11日時点）",
-      "detail": "10月25日に全件を確認した268件の内訳は、星5が244件（91%）・星4が16件（6%）・星1が8件（3%）です。11月11日の再確認で1件増えて269件となり、増えた1件（表示は「1週間前」）は星3で、ネット型の相談所に不安があり、費用を抑えて担当者付きでIBJのシステムを使いたい方に勧めるという内容でした。IBJの相談所ページには成婚者エピソードも18件掲載されています。",
+      "count": "270件（2026年12月14日時点）",
+      "detail": "10月25日に全件を確認した268件の内訳は、星5が244件（91%）・星4が16件（6%）・星1が8件（3%）です。11月11日の再確認で1件増えて269件となり、増えた1件（表示は「1週間前」）は星3で、ネット型の相談所に不安があり、費用を抑えて担当者付きでIBJのシステムを使いたい方に勧めるという内容でした。12月14日の再確認では270件・平均4.8で、新着順の先頭に「2週間前」表示の星5が1件増えていました（スタッフの明るさと相談対応に触れた内容）。IBJの相談所ページには成婚者エピソードも18件掲載されています。",
       "url": "https://www.ibjapan.com/area/tokyo/80557/"
+    },
+    {
+      "media": "結婚相談所の口コミ投稿サイト（jm-h.com）ブライダルチューリップの口コミ",
+      "score": "4.65",
+      "count": "234件（2026年12月14日確認）",
+      "detail": "掲載件数は234件で、平均4.65は直近5年の星評価157件の平均と記載されています。利用者が投稿する第三者の口コミサイトで、当サイトでは投稿内容の事実関係を確認していません。",
+      "url": "https://jm-h.com/kuchikomi-tyuripe/"
     },
     {
       "media": "エキテン Bridalチューリップの口コミ",
@@ -171,7 +179,7 @@ export default function BridalTulipReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           ブライダルチューリップの口コミ・評判｜料金3プラン・成婚率の定義まで公式情報で検証
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月12日（料金表・入会金の内訳・費用項目の説明・14日間お試し会員の料金を{feeCheckedOn("bridal-tulip")}に公式サイトで再確認・変更なし。成婚率の注記の範囲を2026年12月2日に公式トップで再確認し、期間の注記が1年以内成婚率にだけ付いている点を本文に反映。IBJの口コミ件数を同日に再確認。10月25日にIBJ公式サイトの口コミ268件のテーマ別集計と、公式「お客様の声」205件の内訳を追加）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月14日（公式「職業別の特別プラン」「ご紹介制度」ページで看護師向け白衣コンプラン・シングルペアレントプラン・ライフステージ割引・紹介割引・J婚の一時停止を確認し、特別プランと割引制度の節を追加。IBJの口コミ件数（270件）と口コミ投稿サイトjm-h.comの件数を同日に確認。料金表・入会金の内訳・費用項目の説明・14日間お試し会員の料金を{feeCheckedOn("bridal-tulip")}に公式サイトで再確認・変更なし。成婚率の注記の範囲を2026年12月2日に公式トップで再確認し、期間の注記が1年以内成婚率にだけ付いている点を本文に反映。IBJの口コミ件数を同日に再確認。10月25日にIBJ公式サイトの口コミ268件のテーマ別集計と、公式「お客様の声」205件の内訳を追加）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -267,6 +275,38 @@ export default function BridalTulipReview() {
           <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">
             ※金額はすべて税込・{feeCheckedOn("bridal-tulip")}に公式「料金プラン」ページで確認した公表値です（2026年10月21日の初回確認から変更はありません）。入会金の内訳は、42歳未満のA・Bプランが登録費32,740円・活動初期費43,740円・活動サポート費28,520円、42歳以上プランが登録費33,400円・活動初期費88,000円・活動サポート費29,400円です。公式の費用項目の説明では、登録費と活動初期費は中途解約時に返金の対象にならないと記載されています。また、成婚料の対象には「結婚の口約束」「宿泊を伴う旅行」「婚前交渉」「同棲」「交際期間が6ヶ月を経過した場合」を含むと定められています。総額目安は「入会金＋月会費×12＋お見合い料×12件＋交際成立時の手数料×1件＋成婚料180,000円」の当サイト試算で、お見合い・交際の件数により変動します。交際成立時の手数料は10月21日の確認で新たに反映しました（以前の目安はAプラン約481,200円・42歳以上プラン約571,400円で、この手数料を含んでいませんでした）。仲人型の一般的な相場は<Link href="/knowledge/cost/" className="underline text-[#A08447]">料金相場の解説</Link>をご参照ください。
           </p>
+        </section>
+
+        <section className="mb-12">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">特別プランと割引制度（税込・2026年12月14日確認）</h2>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            上記の基本3プランのほかに、公式サイトでは職業や家族構成に応じた特別プランと、年齢・再婚・紹介による割引制度が案内されています。対象条件があるため、該当するかどうかは無料相談でご確認ください。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
+              <thead>
+                <tr className="bg-[#F5F0EB]">
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C] whitespace-nowrap">プラン・制度</th>
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">対象</th>
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">内容（公式表記）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 whitespace-nowrap">白衣コンプラン</td><td className="px-4 py-3">看護師の方</td><td className="px-4 py-3">個別面談を土日祝日以外の平日に限定する代わりに、月会費が通常プランの2割引（Aプラン6,040円・Bプラン10,360円・42歳以上プラン9,000円）。入会金・お見合い費・成婚料などは通常プランと同額です。料金表には任意オプションとして「LINEグループサポート 3,300円／月」の記載があります。</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 whitespace-nowrap">シングルペアレントプラン</td><td className="px-4 py-3">お子様をお持ちの再婚希望者（お子様が未成年かつ無収入の場合に限る）</td><td className="px-4 py-3">初期費用57,200円（登録費32,740円・活動初期費24,460円・活動サポート費0円）、月会費7,300円、お見合い費4,390円／件、交際成立時の手数料0円／件、成婚料59,800円。</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 whitespace-nowrap">シニア割</td><td className="px-4 py-3">60歳以上の方</td><td className="px-4 py-3">初期費用から3万円を割引。</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 whitespace-nowrap">リベンジ割</td><td className="px-4 py-3">再婚の方（再々婚以上も対象）</td><td className="px-4 py-3">初期費用から1万円を割引。</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 whitespace-nowrap">お友達ご紹介制度</td><td className="px-4 py-3">会員・成婚者から紹介を受けた方</td><td className="px-4 py-3">紹介された方は入会時に総費用から3万円を割引。紹介した方には、紹介から入会に至った場合に謝礼3万円。特典の併用はできないと記載されています。</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 whitespace-nowrap">J婚（自衛隊婚活）</td><td className="px-4 py-3">自衛官とのご縁を望む方</td><td className="px-4 py-3">月額制のオプションサービス（料金表の記載はJ婚利用料5,000円／月）ですが、公式ページには「現在サービスを一時停止しています」と記載されています。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            上記の料金表と同じ前提（お見合い年12件・交際成立1件・1年で成婚）で当サイトが試算すると、シングルペアレントプランの1年総額の目安は約257,280円（57,200円＋7,300円×12＋4,390円×12＋成婚料59,800円）です。白衣コンプランは月会費だけが下がるため、通常プランと比べた1年間の差額はAプラン18,120円・Bプラン31,080円・42歳以上プラン27,000円となります。
+          </p>
+          <ul className="space-y-1 text-xs text-[#2C2C2C]/60 leading-relaxed">
+            <li>※出典：Bridalチューリップ公式サイト「<a href="https://bridal-tulip.info/SpecialCourse.htm" target="_blank" rel="nofollow noopener noreferrer" className="underline">職業別の特別プラン</a>」「<a href="https://bridal-tulip.info/friend.htm" target="_blank" rel="nofollow noopener noreferrer" className="underline">お友達ご紹介制度</a>」（いずれも2026年12月14日確認・税込）。割引同士や他の特典との併用条件、割引の適用対象となる費用の範囲は、契約前に書面でご確認ください。</li>
+          </ul>
         </section>
 
         <section className="mb-12">
