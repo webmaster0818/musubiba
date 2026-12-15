@@ -106,6 +106,12 @@
  *   FEES・各レビューの料金表の値はすべて一致（金額の変更なし）。9社の FEE_CHECKED を 2026-12-14 に更新。naco-do の入会金0円キャンペーンは公式トップで新たに
  *   「12/11〜12/19に無料面談を予約した方」が対象と告知されており、レビューの「受付期間は終了」の記載を是正。
  *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社 https://www.semo.co.jp/ のお知らせにも続報なし）で、FEE_CHECKED は 11-15 のまま。
+ * 2026-12-15: セブン（https://seven-007.net/price/ ）・Bridalチューリップ（https://bridal-tulip.info/BasicPlan.htm ・3プランと入会金の内訳・ /SpecialCourse.htm ・ /Trial.htm ）・
+ *   流山おおたかの森（https://n-otakanomori.com/price/ ）・マーズカフェ（https://marzcafe.com/price/ ・3コース）・nikoブライダル（https://www.niko-bridal.jp/plan ・2プラン）・
+ *   ツヴァイ（https://www.zwei.com/price/ ・2プランと割引、headless で取得）・オーネット（https://onet.co.jp/service/entry/ ・ /service/entry/prestige/ ・ /service/qa/ ）・
+ *   マリッジプロ（https://prop-p.com/price/ ・5プラン）・リングベル（https://ringbell-marriage.com/price ・3プラン）の料金を公式で照合し、
+ *   FEES・PLAN_FEES・各レビューの料金表の値はすべて一致（金額の変更なし）。9社の FEE_CHECKED を 2026-12-15 に更新。
+ *   スマリッジは公式サイト（https://s-marriage.jp/ → /maintenance/）が引き続き緊急メンテナンス表示（11/19 第一報のまま・運営会社 https://www.semo.co.jp/ のお知らせにも続報なし）で、FEE_CHECKED は 11-15 のまま。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -165,31 +171,31 @@ export const FEES: Fee[] = [
 export type FeeChecked = { date: string; approx?: boolean };
 export const FEE_CHECKED: Record<string, FeeChecked> = {
   "naco-do": { date: "2026-12-14" },
-  seven: { date: "2026-12-12" },
-  "bridal-tulip": { date: "2026-12-12" },
+  seven: { date: "2026-12-15" },
+  "bridal-tulip": { date: "2026-12-15" },
   "excellence-aoyama": { date: "2026-12-14" },
   // 2026-11-22: スマリッジは /compare/online/ で 2026-11-15 に公式料金を再照合済み（一致）。11/19 からサービス一時停止中で、
   // 11/22 時点は公式サイトがメンテナンス表示のため料金ページを確認できない。最後に確認できた 11-15 を記録する。
   smartread: { date: "2026-11-15" },
   bellroad: { date: "2026-12-13" },
-  "nagareyama-otakanomori": { date: "2026-12-12" },
-  "mars-cafe": { date: "2026-12-12" },
+  "nagareyama-otakanomori": { date: "2026-12-15" },
+  "mars-cafe": { date: "2026-12-15" },
   "code-for-marriage": { date: "2026-12-14" },
   pitto: { date: "2026-12-13" },
   wellsma: { date: "2026-12-12" },
-  "niko-bridal": { date: "2026-12-12" },
+  "niko-bridal": { date: "2026-12-15" },
   "en-konkatsu": { date: "2026-12-14" },
   "hero-marriage": { date: "2026-12-14" },
   musbell: { date: "2026-12-14" },
-  zwei: { date: "2026-12-12" },
-  onet: { date: "2026-12-12" },
+  zwei: { date: "2026-12-15" },
+  onet: { date: "2026-12-15" },
   sunmarie: { date: "2026-12-14" },
   "folli-partner": { date: "2026-12-14" },
   "ibj-members": { date: "2026-12-14" },
   "partner-agent": { date: "2026-12-13" },
   fiore: { date: "2026-12-13" },
-  "marriage-pro": { date: "2026-12-12" },
-  ringbell: { date: "2026-12-12" },
+  "marriage-pro": { date: "2026-12-15" },
+  ringbell: { date: "2026-12-15" },
 };
 
 /** "2026-10-14" → "2026年10月14日"、"2026-06" → "2026年6月" */
