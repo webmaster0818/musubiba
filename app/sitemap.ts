@@ -292,6 +292,8 @@ for (const r of ["/review/osakekon", "/review/petkon", "/review/celebkon", "/rev
 UPDATED["/review/smartread"] = "2026-12-15";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
+// 2026-12-15 12:00成長ルーチン: ウェルスマ（IBJ口コミ234件・直近10件の傾向・Trustindex 177件）
+UPDATED["/review/wellsma"] = "2026-12-15";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",
