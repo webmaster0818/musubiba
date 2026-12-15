@@ -294,6 +294,8 @@ UPDATED["/review/smartread"] = "2026-12-15";
 
 // 2026-12-15 12:00成長ルーチン: ウェルスマ（IBJ口コミ234件・直近10件の傾向・Trustindex 177件）
 UPDATED["/review/wellsma"] = "2026-12-15";
+// 2026-12-15 12:00成長ルーチン: マリッジプロ（公式の成婚者インタビュー55本の集計）
+UPDATED["/review/marriage-pro"] = "2026-12-15";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",

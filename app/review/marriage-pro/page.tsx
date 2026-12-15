@@ -9,7 +9,7 @@ import FlowGuide from "@/components/FlowGuide";
 export const metadata = {
   title: "マリッジプロ（婚活サロン marriage pro）の評判・口コミ・料金｜新宿・成婚率80.4%【2026年10月】",
   description:
-    `婚活サロン marriage pro（マリッジプロ・東京都新宿区）の評判・口コミ・料金を解説しています。月会費9,000〜13,000円・成婚料180,000〜220,000円（プラン別・${feeCheckedOn("marriage-pro")}公式確認）、2025年成婚率80.4%の定義、公式「お客様の声」の内容を整理しています。`,
+    `マリッジプロ（婚活サロン marriage pro・新宿区）の評判・口コミ・料金を解説しています。月会費9,000〜13,000円・成婚料18〜22万円（${feeCheckedOn("marriage-pro")}公式確認）、成婚率80.4%の定義、成婚者インタビュー55本の集計を掲載しています。`,
 };
 
 const overview = {
@@ -109,7 +109,11 @@ const faqs = [
   },
   {
     q: "マリッジプロの成婚退会までの平均期間はどのくらいですか？",
-    a: "公式サイトでは、2025年の平均活動期間を7.9ヶ月（最頻値4ヶ月）と記載しています。2025年の成婚者は38名、成婚率は80.4%（成婚退会者数÷全退会者数）です（公式サイト記載・2026年12月5日確認）。期間には個人差があります。",
+    a: "公式サイトでは、2025年の平均活動期間を7.9ヶ月（最頻値4ヶ月）と記載しています。2025年の成婚者は38名、成婚率は80.4%（成婚退会者数÷全退会者数）です（公式サイト記載・2026年12月5日確認）。公式の成婚者インタビュー55本（56名）を当サイトで集計すると、活動期間の中央値は7ヶ月、範囲は2ヶ月〜2年4ヶ月でした（2026年12月15日取得）。いずれも成婚した方の数値で、期間には個人差があります。",
+  },
+  {
+    q: "マリッジプロで成婚した方は、お見合いを何回していますか？",
+    a: "公式の成婚者インタビュー55本（56名）を当サイトで集計すると、お見合い回数の中央値は16.5回、仮交際の人数の中央値は6人（記載のある52名）でした（2026年12月15日取得）。お見合い10回以下の方が11名いる一方、41回以上の方も9名おり、個人差があります。インタビューに応じた成婚者だけの数値です。",
   },
 ];
 
@@ -142,7 +146,7 @@ export default function MarriageProReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           マリッジプロ（婚活サロン marriage pro）の口コミ・評判｜新宿・料金・成婚率80.4%
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月12日（料金とクーリングオフ・中途解約の規定は{feeCheckedOn("marriage-pro")}に公式の料金ページで再確認し、乗換えプランの掲載終了を反映。成婚実績・お客様の声は2026年12月5日、会社概要は2026年10月27日に<a href="https://prop-p.com/" target="_blank" rel="noopener noreferrer" className="underline">公式サイト</a>で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月15日（成婚者インタビュー55本の集計を追加。料金とクーリングオフ・中途解約の規定は{feeCheckedOn("marriage-pro")}に公式の料金ページで再確認し、乗換えプランの掲載終了を反映。成婚実績・お客様の声は2026年12月5日、会社概要は2026年10月27日に<a href="https://prop-p.com/" target="_blank" rel="noopener noreferrer" className="underline">公式サイト</a>で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -152,7 +156,7 @@ export default function MarriageProReview() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>どんな相談所か</strong>：東京都新宿区西新宿（東京メトロ丸ノ内線「西新宿駅」徒歩2分）の20代・30代専門のIBJ加盟相談所です。正式名称は「婚活サロン marriage pro」で、運営はプロパティプロフェッショナル株式会社です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>実績</strong>：<strong>2025年の成婚率80.4%</strong>（成婚退会者数÷全退会者数）・成婚者38名・平均活動期間7.9ヶ月、開業以来の累計成婚100名突破を公式に掲載しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：月会費9,000〜13,000円＋成婚料180,000〜220,000円（プラン別・お見合い料無料・{feeCheckedOn("marriage-pro")}公式確認）。男性プランで1年成婚した場合の総額目安は<strong>約48.6万円</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>評判・口コミ</strong>：公式「お客様の声」4件は、勧誘のない無料相談、同世代の担当者による服装・デートプランの助言、ルールの明確さに触れています。相談所が掲載した声である点にご留意ください（<a href="#reviews" className="underline text-[#A08447]">詳細</a>）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>評判・口コミ</strong>：公式「お客様の声」4件は、勧誘のない無料相談、同世代の担当者による服装・デートプランの助言、ルールの明確さに触れています。成婚者インタビュー55本を当サイトで集計したところ、活動期間の中央値は7ヶ月、お見合い回数の中央値は16.5回でした。いずれも相談所が掲載した内容である点にご留意ください（<a href="#reviews" className="underline text-[#A08447]">詳細</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：20代・30代で同世代のカウンセラーに相談したい方、平日夜（22:30まで）や新宿での対面・オンラインで相談したい方に適しています。</span></li>
           </ul>
           <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金・実績は公式サイトの公表情報にもとづきます（料金は{feeCheckedOn("marriage-pro")}、実績は2026年12月5日、会社概要は2026年10月27日確認）。ご利用前に、<strong>公式サイトおよび無料相談</strong>にて最新の数値・契約条件をご確認ください。</p>
@@ -285,6 +289,30 @@ export default function MarriageProReview() {
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-3">
             4件のうち3件が「担当者の年代が近いこと」に触れており、公式が掲げる「同世代カウンセラー」の方針と一致しています。成婚者については、公式サイトの<a href="https://prop-p.com/married-interview/" target="_blank" rel="noopener noreferrer" className="underline text-[#A08447]">成婚者インタビュー</a>が#55（2026年10月4日公開）まで掲載されています。
           </p>
+          <h3 id="interviews" className="text-lg font-medium mt-8 mb-3">成婚者インタビュー55本の集計（活動期間・お見合い回数・仮交際の人数）</h3>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            公式の成婚者インタビューには、成婚した会員の活動期間やお見合い回数が記載されています。#1〜#55の全55本（1本は会員同士の成婚のため計56名・女性46名、男性10名）を当サイトで集計しました（2026年12月15日取得）。活動期間の中央値は<strong>7ヶ月</strong>、お見合い回数の中央値は<strong>16.5回</strong>です。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-gray-100 rounded-lg overflow-hidden">
+              <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">項目</th><th className="px-4 py-3">中央値</th><th className="px-4 py-3">平均</th><th className="px-4 py-3">範囲</th><th className="px-4 py-3">内訳</th></tr></thead>
+              <tbody>
+                {[
+                  ["活動期間（56名）", "7ヶ月", "7.8ヶ月", "2ヶ月〜2年4ヶ月", "4ヶ月以内14名／5〜6ヶ月13名／7〜9ヶ月14名／10〜12ヶ月8名／1年超7名"],
+                  ["お見合い回数（56名）", "16.5回", "26.2回", "0〜133回", "10回以下11名／11〜20回19名／21〜40回17名／41回以上9名"],
+                  ["仮交際の人数（記載のある52名）", "6人", "7.5人", "1〜22人", "3人以下11名／4〜6人18名／7〜10人10名／11人以上13名"],
+                ].map((r) => (
+                  <tr key={r[0]} className="border-t border-gray-50">{r.map((c, i) => (<td key={i} className={i === 0 ? "px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]" : "px-4 py-3"}>{c}</td>))}</tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#2C2C2C]/80 leading-relaxed mb-3">
+            <li>6ヶ月以内に成婚した方は56名中27名、1年以内では49名です。公式が掲げる「10ヶ月で成婚を目指す」という目安と比べる際の参考になります。</li>
+            <li>居住地は東京都43名、神奈川県6名、埼玉県4名、千葉県2名、愛知県1名で、首都圏の会員が中心です。</li>
+            <li>お見合い0回の1名は、他の相談所から移籍した方です。同様に、他社での活動分を含まない数値が一部にあります。</li>
+          </ul>
+          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed mb-3">※出典：<a href="https://prop-p.com/married-interview/" target="_blank" rel="noopener noreferrer" className="underline">マリッジプロ公式「成婚ストーリー」</a>。成婚した方のうちインタビューに応じた方だけの数値で、成婚に至らず退会した方は含まれません。入会者全体の活動期間や成婚のしやすさを示すものではありません。「65日」と記載された1名は約2.2ヶ月として計算しています。</p>
           <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">※いずれも相談所が掲載している声のため、否定的な評価は含まれていません。料金面では、初期費用8〜11万円・成婚料18〜22万円がかかる点も踏まえ、無料相談で担当者との相性と契約条件をご確認ください。</p>
         </section>
 
