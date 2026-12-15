@@ -283,6 +283,7 @@ export default function KnowledgeKariKousaiKakuritsu() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/shinken-kousai/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">真剣交際とは・何回目のデートで進むか</Link>
             <Link href="/knowledge/omiai-cancel/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">お見合いのキャンセル料</Link>
             <Link href="/knowledge/tomobataraki/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">共働きを希望する方の婚活</Link>
             <Link href="/knowledge/flow/" className={pill}>入会から成婚までの流れ</Link>
