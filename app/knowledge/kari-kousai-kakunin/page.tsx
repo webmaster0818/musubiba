@@ -528,6 +528,7 @@ export default function KnowledgeKariKousaiKakunin() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/konkatsu-line-hindo/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">婚活のLINE頻度と連絡がないとき</Link>
             <Link href="/knowledge/omiai-moshikomi/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">お見合いは女性から申し込める？</Link>
             <Link href="/knowledge/kari-kousai-kakuritsu/" className={pill}>仮交際から真剣交際に進む確率</Link>
             <Link href="/knowledge/kari-kousai-shuryo/" className={pill}>仮交際の終了</Link>

@@ -398,6 +398,7 @@ export default function KnowledgeKekkonFuanDansei() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/konkatsu-tettai-dansei/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">婚活からの撤退と休会</Link>
             <Link href="/knowledge/youshi-dansei/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">結婚相談所で男性の容姿はどれくらい見られるか</Link>
             <Link href="/knowledge/wedding-planner/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">ウエディングプランナーの結婚と婚活</Link>
             <Link href="/knowledge/30sai/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">30歳で結婚できないと感じたら</Link>
