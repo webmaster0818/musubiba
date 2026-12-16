@@ -85,7 +85,7 @@ const faqs = [
   },
   {
     q: "北見市から参加できる北海道主催の婚活イベントはありますか？",
-    a: "北海道主催のオンライン婚活イベントは参加費無料で、自宅から参加できます。2026年12月11日（金）19時30分からの回は、30〜45歳の独身で北海道在住または北海道への移住を希望する方が対象で、男女最大各8名、申込みは12月6日（日）まで（応募多数の場合は抽選）です（2026年11月27日時点で受付中）。",
+    a: "北海道主催のオンライン婚活イベントは参加費無料で、自宅から参加できます。2026年12月11日（金）19時30分からの回は、30〜45歳の独身で北海道在住または北海道への移住を希望する方が対象で、男女最大各8名、申込みは12月6日（日）に締め切られました（応募多数の場合は抽選）。次回以降の日程は北海道の結婚サポートセンターの公式サイトでご確認ください。",
   },
 ];
 
@@ -104,7 +104,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-27",
-  dateModified: "2026-11-27",
+  dateModified: "2026-12-16",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/kitami/",
 };
 
@@ -136,7 +136,7 @@ export default function KnowledgeKitami() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           北見市で婚活する方へ：市の「出会いのつどい」、北海道の結婚サポートセンター、オホーツク管内の婚活事業と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月27日（北見市の結婚支援事業と計画、北海道の結婚支援事業、北海道コンカツ情報コンシェルの支援内容とイベントは、同日に北見市・北海道・同センターの公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月16日（受付を終えたイベントの表示を更新）。前回更新: 2026年11月27日（北見市の結婚支援事業と計画、北海道の結婚支援事業、北海道コンカツ情報コンシェルの支援内容とイベントは、同日に北見市・北海道・同センターの公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -144,7 +144,7 @@ export default function KnowledgeKitami() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>北見市は、子ども未来部<strong>青少年課</strong>の結婚支援事業として、若者が集い交流する出会いの場を設けています。市の公式ページには、<strong>2026年3月8日</strong>（男性7名・女性7名）と<strong>2026年8月29日</strong>（男性5名・女性4名）の「出会いのつどい」の開催結果が掲載されています。北海道の取りまとめでは、対象は<strong>概ね20〜39歳の市内在住者</strong>（予定）とされています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市が運営する1対1の紹介・お見合いの窓口は、2026年11月27日時点で確認できませんでした。北海道の結婚サポートセンターも<strong>お相手の紹介・マッチングは行っていません</strong>。道主催のオンライン婚活イベントは<strong>参加費無料</strong>で、12月11日の回（30〜45歳）は12月6日まで受付中です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市が運営する1対1の紹介・お見合いの窓口は、2026年11月27日時点で確認できませんでした。北海道の結婚サポートセンターも<strong>お相手の紹介・マッチングは行っていません</strong>。道主催のオンライン婚活イベントは<strong>参加費無料</strong>で、2026年12月11日の回（30〜45歳）の申込みは12月6日に締め切られました。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新居の家賃や引越費用を補助する<strong>結婚新生活支援</strong>は、北海道の令和8年度実施市町村一覧に<strong>北見市の掲載がありません</strong>（オホーツク管内では美幌町・小清水町など6町村）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>継続してお相手の紹介を受けたい場合は民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は125,400円〜709,500円です。</span></li>
           </ul>
@@ -223,7 +223,7 @@ export default function KnowledgeKitami() {
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>開催日・名称</th><th className={th}>対象・定員</th><th className={th}>会場</th><th className={th}>参加費・募集状況</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_DEC11_URL} {...ext}>2026年12月11日（金）19:30〜「イヤーエンド・ダイアリーde縁結び」</a>（北海道主催）</td><td className={td}>30〜45歳の独身で、北海道在住または北海道への移住を希望する方。男女最大各8名</td><td className={td}>オンライン</td><td className={td}>無料（通信費は自己負担）。12月6日まで受付（応募多数の場合は抽選）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_DEC11_URL} {...ext}>2026年12月11日（金）19:30〜「イヤーエンド・ダイアリーde縁結び」</a>（北海道主催）</td><td className={td}>30〜45歳の独身で、北海道在住または北海道への移住を希望する方。男女最大各8名</td><td className={td}>オンライン</td><td className={td}>無料（通信費は自己負担）。申込期限は12月6日（受付終了・開催日を過ぎています）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_ABASHIRI_URL} {...ext}>2026年12月19日（土）18:00〜「あばしり農コン」</a>（JAオホーツク網走主催）</td><td className={td}>45歳位までの独身女性8名（網走市・大空町東藻琴の農業青年との交流）</td><td className={td}>網走市南3条西2丁目</td><td className={td}>女性無料。12月14日締切（定員になり次第締切）。締切後・参加確定後のキャンセル料5,000円</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_KUNNEPPU_URL} {...ext}>2026年11月28日（土）〜29日（日）「くんねっぷ農コンin札幌」</a>（訓子府町農業担い手対策推進委員会主催）</td><td className={td}>35歳位までの独身女性5名（訓子府町の農業青年との交流）</td><td className={td}>札幌市内</td><td className={td}>女性無料。募集は11月23日に締め切られました</td></tr>
                 </tbody>

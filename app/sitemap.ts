@@ -300,6 +300,10 @@ UPDATED["/review/smartread"] = "2026-12-15";
 UPDATED["/review/wellsma"] = "2026-12-15";
 // 2026-12-15 12:00成長ルーチン: マリッジプロ（公式の成婚者インタビュー55本の集計）
 UPDATED["/review/marriage-pro"] = "2026-12-15";
+// 2026-12-16 朝③: 料金5社（ウェルスマ・ベルロード・P!っと・パートナーエージェント・フィオーレ）を公式で照合し一致（FEE_CHECKED 12/16）。トップのP!っとの月会費7,700円〜→11,000円〜、
+// /compare/cheap/ のP!っとのお見合い料（基準のエントリープランは5,500円/回）を是正。パートナーエージェントに12月のキャンペーンと乗換特典、P!っとに実施中の特典を追記。
+// 12/14新設の review 8本を公式で再照合（料金は一致、シュタインズの会員数・マッチング件数を更新）。受付を終えたイベントを「受付中」としていた6ページを是正
+for (const r of ["", "/compare", "/compare/cheap", "/compare/online", "/mens", "/review/wellsma", "/review/bellroad", "/review/pitto", "/review/partner-agent", "/review/fiore", "/review/osakekon", "/review/petkon", "/review/celebkon", "/review/otakon", "/review/pochakon", "/review/photojoy", "/review/ensports", "/review/angel", "/knowledge/cost", "/knowledge/renmei", "/knowledge/kanazawa", "/knowledge/kitami", "/knowledge/tomakomai", "/knowledge/obihiro", "/knowledge/kitakyushu", "/knowledge/kakogawa"]) UPDATED[r] = "2026-12-16";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",

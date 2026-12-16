@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     q: "帯広市の農業青年交流会には誰が参加できますか？費用はいくらですか？",
-    a: "帯広市農業者結婚推進協議会が、帯広市の独身農業男性と独身女性の交流会を開いています。2026年12月5日の交流会は、概ね25〜45歳の独身女性が対象で参加費は2,000円、定員6名（先着・初回参加優先）、申込みは11月27日までです。2026年6月20日の回は概ね20〜35歳の女性が対象で参加費1,000円でした。男性側の参加者は帯広市の農業者で、令和7年度の計画では男性の負担額は5,000円または2,000円とされていました。",
+    a: "帯広市農業者結婚推進協議会が、帯広市の独身農業男性と独身女性の交流会を開いています。2026年12月5日の交流会は、概ね25〜45歳の独身女性が対象で、参加費は2,000円、定員6名（先着・初回参加優先）でした（申込みは11月27日に締め切られました）。2026年6月20日の回は概ね20〜35歳の女性が対象で参加費1,000円でした。男性側の参加者は帯広市の農業者で、令和7年度の計画では男性の負担額は5,000円または2,000円とされていました。",
   },
   {
     q: "北海道の結婚サポートセンターでは何ができますか？",
@@ -99,7 +99,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-20",
-  dateModified: "2026-11-20",
+  dateModified: "2026-12-16",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/obihiro/",
 };
 
@@ -130,14 +130,14 @@ export default function KnowledgeObihiro() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           帯広市・十勝で婚活する方へ：帯広市の農業青年交流会、北海道の結婚サポートセンター、十勝16市町村の婚活事業と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月20日（帯広市の交流会、北海道の結婚支援事業、北海道コンカツ情報コンシェルの支援内容とイベント、帯広信用金庫の結婚相談所は同日に帯広市・北海道・各運営団体の公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月16日（受付を終えたイベントの表示を更新）。前回更新: 2026年11月20日（帯広市の交流会、北海道の結婚支援事業、北海道コンカツ情報コンシェルの支援内容とイベント、帯広信用金庫の結婚相談所は同日に帯広市・北海道・各運営団体の公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />帯広市の公的な婚活支援は農業青年との交流会が中心で、北海道のセンターは1対1の紹介を行っていません
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>帯広市・帯広市農業委員会・市内2農協で組織する<strong>帯広市農業者結婚推進協議会</strong>が、帯広市の独身農業男性と独身女性の交流会を開いています。次回は<strong>2026年12月5日</strong>で、概ね25〜45歳の女性が対象、<strong>参加費2,000円</strong>・定員6名・申込みは11月27日までです。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>帯広市・帯広市農業委員会・市内2農協で組織する<strong>帯広市農業者結婚推進協議会</strong>が、帯広市の独身農業男性と独身女性の交流会を開いています。直近の回は<strong>2026年12月5日</strong>で、概ね25〜45歳の女性が対象、<strong>参加費2,000円</strong>・定員6名でした（申込みは11月27日に締め切られました）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>北海道の結婚サポートセンター「<strong>北海道コンカツ情報コンシェル</strong>」は、無料のオンライン相談とイベントの開催が中心で、<strong>お相手の紹介・マッチングは行っていません</strong>。道主催のオンライン婚活イベントは参加費無料です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>北海道の取りまとめ（令和7年5月時点）では、十勝管内の<strong>16市町村</strong>が結婚支援事業を計画しており、そのうち<strong>{farmCount}市町村は主な対象者を農業従事者</strong>としています（当サイト集計）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>十勝管内で1対1の紹介を受けられる窓口として、帯広信用金庫の「<strong>おびしんキューピット</strong>」（十勝管内在住の20〜50歳、入会預り金10,000円は退会時に全額返却）があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
@@ -156,12 +156,12 @@ export default function KnowledgeObihiro() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={OBIHIRO_JUN_URL} {...ext}>2026年6月20日「GreenFarmersと出逢う夏2026」</a>（終了）</td><td className={td}>概ね20〜35歳の独身女性・8名程度（先着順）</td><td className={td}>概ね20〜35歳</td><td className={td}>1,000円</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={OBIHIRO_JUL_URL} {...ext}>2026年7月4日「PrimeFarmersとめぐり逢えた夏2026」</a>（終了）</td><td className={td}>概ね25〜45歳の独身女性・10名程度（先着順）</td><td className={td}>概ね35〜45歳</td><td className={td}>2,000円</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={OBIHIRO_DEC_URL} {...ext}>2026年12月5日「PrimeFarmersとめぐり逢えた冬2026」</a>（募集中・11月27日締切）</td><td className={td}>概ね25〜45歳の独身女性・6名（先着・初回参加優先）</td><td className={td}>概ね35〜45歳</td><td className={td}>2,000円</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={OBIHIRO_DEC_URL} {...ext}>2026年12月5日「PrimeFarmersとめぐり逢えた冬2026」</a>（終了）</td><td className={td}>概ね25〜45歳の独身女性・6名（先着・初回参加優先）</td><td className={td}>概ね35〜45歳</td><td className={td}>2,000円</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              12月5日の交流会は、帯広市西1条南11丁目のワインバルで18時から20時30分まで開かれます。交流会の前には、農家に嫁いだ女性に仕事や結婚生活について質問できる事前企画（参加無料・交流会の申込者が対象）が予定されています。いずれの回も、申込みの際のアンケートをもとに協議会がプロフィールシートを作成し、当日はそのシートを使って交流する形式です。6月・7月の回は、公式ページで定員に達したと案内されていました。
+              12月5日の交流会は、帯広市西1条南11丁目のワインバルで18時から20時30分までの日程で案内されていました。交流会の前には、農家に嫁いだ女性に仕事や結婚生活について質問できる事前企画（参加無料・交流会の申込者が対象）も案内されていました。いずれの回も、申込みの際のアンケートをもとに協議会がプロフィールシートを作成し、当日はそのシートを使って交流する形式です。6月・7月の回は、公式ページで定員に達したと案内されていました。
             </p>
             <p>
               男性側の参加費は各回のページに記載がありません。北海道が取りまとめた令和7年度の開催計画では、帯広市農業青年交流会の参加者負担額は男性5,000円または2,000円、女性1,000円とされています。この交流会は帯広市の農業者との出会いを目的とした事業で、農業以外の職業の男性が参加する事業ではありません。

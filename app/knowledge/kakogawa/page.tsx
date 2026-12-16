@@ -120,7 +120,7 @@ const cityEvents = [
     date: "2026年12月5日（土）",
     name: "GAME×BEAUTY×LOVE",
     host: "加古川市立日岡山体育館",
-    detail: "23〜35歳・男女各3名・参加費 男性2,500円／女性1,500円。受付期間は11月27日まで",
+    detail: "23〜35歳・男女各3名・参加費 男性2,500円／女性1,500円。受付期間は11月27日まで（終了）",
     href: EV_20261205,
   },
 ];
@@ -170,7 +170,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-24",
-  dateModified: "2026-11-24",
+  dateModified: "2026-12-16",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/kakogawa/",
 };
 
@@ -202,7 +202,7 @@ export default function KnowledgeKakogawa() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           加古川市で結婚相談所を探す方へ：市の婚活支援補助金、ひょうご出会いサポートセンター、市内の婚活イベント、結婚新生活支援と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月24日（市の事業は同日に加古川市公式サイト、県のセンターとイベントはひょうご出会いサポートセンター公式サイトと兵庫県公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月16日（受付を終えたイベントの表示を更新）。前回更新: 2026年11月24日（市の事業は同日に加古川市公式サイト、県のセンターとイベントはひょうご出会いサポートセンター公式サイトと兵庫県公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -211,7 +211,7 @@ export default function KnowledgeKakogawa() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>加古川市には、市が運営する1対1のお見合い事業（市営の結婚相談所）の案内はありません（2026年11月24日時点）。代わりに、兵庫県の<strong>「ひょうご出会いサポートセンター」</strong>のはばタン会員の<strong>登録料・更新料5,000円を市が補助</strong>しています。対象は市内在住の<strong>20〜39歳</strong>の独身の方です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターは、スマートフォンで会員を検索してお見合いを申し込む仕組みで、令和7年度のはばタン会員は3,351人です。補助を使えば、20〜39歳の加古川市民は実質0円で利用できます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターのイベント情報に掲載された加古川市内の婚活イベント・登録会は、当サイトの集計で<strong>2025年度{fy2025}件、2026年度{fy2026}件</strong>です。2026年度の4件のうち、12月5日の市立日岡山体育館のイベントは掲載上11月27日まで受付中です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターのイベント情報に掲載された加古川市内の婚活イベント・登録会は、当サイトの集計で<strong>2025年度{fy2025}件、2026年度{fy2026}件</strong>です。2026年度の4件のうち、12月5日の市立日岡山体育館のイベントは、掲載上の受付期間（11月27日まで）と開催日を過ぎています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、新居の住居費や引越費用に使える<strong>結婚新生活支援補助金（最大60万円）</strong>があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
           </ul>
         </div>
@@ -317,7 +317,7 @@ export default function KnowledgeKakogawa() {
               加古川市内では、市立日岡山体育館がスポーツやボードゲームを取り入れた少人数の婚活イベントを年2〜3回開いており、上表の{cityEvents.length}件のうち5件を占めます。定員は男女各3〜10名で、参加費は1,500円〜2,500円です。市（こども政策課）が主催した出会いイベントは、2026年1月18日の「うどん作りで婚活しよう」で、参加費は無料でした。2026年度の市主催イベントは、11月24日時点で市の公式サイトとセンターのイベント情報に掲載されていません。
             </p>
             <p>
-              近隣では、2025年5月17日に高砂市・加古川市・播磨町・稲美町の4市町が合同で婚活イベントを開いており（会場は高砂市役所分庁舎・参加無料）、稲美町でも2026年6月13日に商工会主催の婚活イベントが開かれました。2026年12月5日のイベントは定員が男女各3名と少ないため、申込み前に主催者のページで募集状況をご確認ください。
+              近隣では、2025年5月17日に高砂市・加古川市・播磨町・稲美町の4市町が合同で婚活イベントを開いており（会場は高砂市役所分庁舎・参加無料）、稲美町でも2026年6月13日に商工会主催の婚活イベントが開かれました。2026年12月5日のイベントは、定員が男女各3名でした。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={HABATAN_EAST_URL} {...ext}>ひょうご出会いサポートセンター イベント情報（東播磨）</a>と上表の各ページ・<a href={KOHO_202512_URL} {...ext}>加古川市「広報かこがわ 2025年12月号」</a>（いずれも2026年11月24日確認）。件数・割合は当サイトが掲載ページから数えたもので、センターに掲載されていない催しは含まれません。</p>
           </div>

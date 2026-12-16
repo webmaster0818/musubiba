@@ -88,7 +88,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-28",
-  dateModified: "2026-11-28",
+  dateModified: "2026-12-16",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/tomakomai/",
 };
 
@@ -127,7 +127,7 @@ export default function KnowledgeTomakomai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           苫小牧の婚活パーティー：市主催パーティーの参加条件・参加費と開催結果、マッチングアプリ利用料の助成、北海道の婚活支援と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月28日（苫小牧市の婚活パーティー・助成金・結婚支援事業・統計書、北海道の結婚支援事業、北海道コンカツ情報コンシェルのイベントは、同日に苫小牧市・北海道・同センターの公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月16日（受付を終えたイベントの表示を更新）。前回更新: 2026年11月28日（苫小牧市の婚活パーティー・助成金・結婚支援事業・統計書、北海道の結婚支援事業、北海道コンカツ情報コンシェルのイベントは、同日に苫小牧市・北海道・同センターの公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -136,7 +136,7 @@ export default function KnowledgeTomakomai() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>苫小牧市（政策推進課）は<strong>2026年10月25日（日）</strong>に、苫小牧市民文化ホール ART CUBESで市主催の婚活パーティーを開催しました。対象は<strong>25〜39歳以下の就業している独身者</strong>で、市内在住の方または将来苫小牧市に住む意思のある方、<strong>参加費は1,000円</strong>、定員は男女各20名でした。当日は<strong>男女35名が参加し、8組のカップル</strong>が成立しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>この回は<strong>受付を終了し、開催済み</strong>です。2026年11月28日時点で、次回の日程は市の公式ページで確認できませんでした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>パーティー以外に、苫小牧市は<strong>マッチングアプリの利用料を一律1万円助成</strong>しています（市内在住の18〜39歳の独身者、令和8年4月1日以降の基本料金の合計が1万円に達した場合）。北海道主催のオンライン婚活イベントは<strong>参加費無料</strong>で、12月11日の回（30〜45歳）は12月6日まで受付中です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>パーティー以外に、苫小牧市は<strong>マッチングアプリの利用料を一律1万円助成</strong>しています（市内在住の18〜39歳の独身者、令和8年4月1日以降の基本料金の合計が1万円に達した場合）。北海道主催のオンライン婚活イベントは<strong>参加費無料</strong>で、2026年12月11日の回（30〜45歳）の申込みは12月6日に締め切られました。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>継続してお相手の紹介を受けたい場合は民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
@@ -251,7 +251,7 @@ export default function KnowledgeTomakomai() {
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>開催日・名称</th><th className={th}>対象・定員</th><th className={th}>会場</th><th className={th}>参加費・募集状況</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_DEC11_URL} {...ext}>2026年12月11日（金）19:30〜「イヤーエンド・ダイアリーde縁結び」</a>（北海道主催）</td><td className={td}>30〜45歳の独身で、北海道在住または北海道への移住を希望する方。男女最大各8名</td><td className={td}>オンライン</td><td className={td}>無料（通信費は自己負担）。12月6日まで受付（応募多数の場合は抽選）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_DEC11_URL} {...ext}>2026年12月11日（金）19:30〜「イヤーエンド・ダイアリーde縁結び」</a>（北海道主催）</td><td className={td}>30〜45歳の独身で、北海道在住または北海道への移住を希望する方。男女最大各8名</td><td className={td}>オンライン</td><td className={td}>無料（通信費は自己負担）。申込期限は12月6日（受付終了・開催日を過ぎています）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_CHITOSE_URL} {...ext}>2026年12月19日（土）15:00〜18:00「北海道 陸上自衛隊婚活パーティin千歳」</a>（主催：第7警備地区曹友会連合、運営：民間の結婚相談所）</td><td className={td}>日本国籍を有する30〜53歳の女性20名（独身男性陸上自衛官との交流）</td><td className={td}>千歳市錦町4丁目</td><td className={td}>女性6,000円。12月4日17:00締切（申込多数の場合は抽選）。参加決定後のキャンセルは全額負担</td></tr>
                 </tbody>
               </table>

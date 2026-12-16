@@ -131,7 +131,7 @@ const allAgencies: AgencyCard[] = [
   { name: "ヒーローマリッジ", slug: "hero-marriage", path: "/review/hero-marriage/", fee: "月会費14,300円〜" },
   { name: "エクセレンス青山", slug: "excellence-aoyama", path: "/review/excellence-aoyama/", fee: "月会費7,700円〜" },
   { name: "IBJメンバーズ", slug: "ibj-members", path: "/review/ibj-members/", fee: "月会費18,700円" },
-  { name: "P!っと縁結び", slug: "pitto", path: "/review/pitto/", fee: "月会費7,700円〜" },
+  { name: "P!っと縁結び", slug: "pitto", path: "/review/pitto/", fee: "月会費11,000円〜" },
   { name: "ベルロード縁結びサポート", slug: "bellroad", path: "/review/bellroad/", fee: "月会費9,800円（サブスク型）" },
   { name: "流山おおたかの森結婚相談所", slug: "nagareyama-otakanomori", path: "/review/nagareyama-otakanomori/", fee: "月会費9,900円", noImage: true },
   { name: "Code For Marriage", slug: "code-for-marriage", path: "/review/code-for-marriage/", fee: "月会費11,000円（スタンダード）", noImage: true },
