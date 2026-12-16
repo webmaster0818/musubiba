@@ -64,6 +64,7 @@ const breadcrumbJsonLd = {
 };
 
 const relatedLinks = [
+  { href: "/knowledge/jiko-bunseki/", label: "婚活の自己分析シート（無料相談の準備）" },
   { href: "/compare/", label: "結婚相談所の料金比較（24社一覧）でタイプ別に見比べる" },
   { href: "/review/musbell/", label: "ムスベルの評判・料金を見る（仲人＋データ併用のハイブリッド型）" },
   { href: "/review/ringbell/", label: "リングベルの評判・料金を見る（IBJ加盟のオンライン結婚相談所）" },

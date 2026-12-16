@@ -400,6 +400,7 @@ export default function KnowledgeKonkatsuUmakuikanaiJosei() {
         <section className="mb-12">
           <h2 className={h2Cls}>関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/futsuu-josei/" className={pill}>統計でみる「普通の女性」</Link>
             <Link href="/knowledge/konkatsu-shashin-josei/" className={pill}>婚活写真の女性の服装</Link>
             <Link href="/knowledge/konkatsu-line-hindo/" className={pill}>婚活のLINE頻度</Link>
             <Link href="/knowledge/omiai-moshikomi/" className={pill}>お見合いは女性から申し込めるか</Link>

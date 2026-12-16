@@ -605,6 +605,7 @@ export default function KnowledgeShumi() {
         <section className="mb-12">
           <h2 className={h2}>関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/community/" className={pill}>婚活コミュニティの種類と独身確認</Link>
             <Link href="/knowledge/ibj-profile/" className={pill}>IBJのプロフィール</Link>
             <Link href="/knowledge/kekkonsoudanjo-toha/" className={pill}>結婚相談所とは</Link>
             <Link href="/knowledge/omiai-shitsumon/" className={pill}>お見合いで聞くこと・控える話題</Link>
