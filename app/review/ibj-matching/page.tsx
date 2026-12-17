@@ -392,6 +392,7 @@ export default function IbjMatchingReview() {
         <section className="mb-12">
           <h2 className={H2}>関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/yurakucho/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">有楽町の婚活パーティー</Link>
             <Link href="/review/ibj-members/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">IBJメンバーズ（IBJ直営の結婚相談所）</Link>
             <Link href="/knowledge/kekkonsoudanjo-toha/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">結婚相談所とは（婚活パーティーとの違い）</Link>
             <Link href="/knowledge/shumi/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">趣味コンの参加費</Link>

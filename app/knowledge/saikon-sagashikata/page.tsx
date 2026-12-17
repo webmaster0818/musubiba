@@ -680,6 +680,7 @@ export default function KnowledgeSaikonSagashikata() {
         <section className="mb-12">
           <h2 className={h2}>関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/batsuichi/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">バツイチの婚活と再婚の割合</Link>
             <Link href="/knowledge/saikon/" className={pill}>離婚後の再婚</Link>
             <Link href="/knowledge/saikon-age/" className={pill}>再婚の平均年齢</Link>
             <Link href="/knowledge/saikon-50dai/" className={pill}>50代の再婚</Link>
