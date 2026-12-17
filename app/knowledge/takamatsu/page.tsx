@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-19 確認）。
 // ・登録できる方・登録方法・必要書類・入会登録料10,000円・登録期間2年・返金なし・閲覧45分・申込み3人まで・回答期限・お引合せ費用2,000円・当日不参加時の2,000円・交際開始後の連絡先の伝達・成婚の定義：かがわ縁結び支援センター「縁結びマッチング 利用規約」
@@ -103,6 +104,8 @@ export default function KnowledgeTakamatsu() {
           高松市で結婚相談所を探す方へ：県の「EN-MUSUかがわ」の料金・登録条件と、高松市内の会場、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月19日（料金・登録条件・利用規約・会員数・会場は同日にかがわ縁結び支援センター公式サイト、キャンペーンと市町の支援は香川県公式サイトで確認）</p>
+
+        <CenterStopNotice center="kagawa" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

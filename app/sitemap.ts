@@ -308,6 +308,9 @@ UPDATED["/review/marriage-pro"] = "2026-12-15";
 // /compare/cheap/ のP!っとのお見合い料（基準のエントリープランは5,500円/回）を是正。パートナーエージェントに12月のキャンペーンと乗換特典、P!っとに実施中の特典を追記。
 // 12/14新設の review 8本を公式で再照合（料金は一致、シュタインズの会員数・マッチング件数を更新）。受付を終えたイベントを「受付中」としていた6ページを是正
 for (const r of ["", "/compare", "/compare/cheap", "/compare/online", "/mens", "/review/wellsma", "/review/bellroad", "/review/pitto", "/review/partner-agent", "/review/fiore", "/review/osakekon", "/review/petkon", "/review/celebkon", "/review/otakon", "/review/pochakon", "/review/photojoy", "/review/ensports", "/review/angel", "/knowledge/cost", "/knowledge/renmei", "/knowledge/kanazawa", "/knowledge/kitami", "/knowledge/tomakomai", "/knowledge/obihiro", "/knowledge/kitakyushu", "/knowledge/kakogawa"]) UPDATED[r] = "2026-12-16";
+// 2026-12-17 朝③: 料金8社を公式で照合し一致（FEE_CHECKED 12/17）。岡山・熊本・香川・石川のセンターのシステム停止を8ページに追記、金沢のイベントの受付状況、
+// セブンのLINE特典（IBJオンラインは3か月4,500円）、ヒーローマリッジの模擬お見合い（7,700円）を是正
+for (const r of ["/review/naco-do", "/review/seven", "/review/hero-marriage", "/review/kekkon-hikaku-net", "/review/musbell", "/review/excellence-aoyama", "/review/code-for-marriage", "/review/sunmarie", "/review/folli-partner", "/review/ibj-members", "/compare", "/compare/cheap", "/knowledge/okayama", "/knowledge/kurashiki", "/knowledge/kumamoto", "/knowledge/takamatsu", "/knowledge/marugame", "/knowledge/kanazawa", "/knowledge/ishikawa", "/knowledge/kaga", "/knowledge/ai-konkatsu-jichitai"]) UPDATED[r] = "2026-12-17";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",

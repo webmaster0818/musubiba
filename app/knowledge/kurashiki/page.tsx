@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-26 確認）。
 // ・倉敷市の婚活支援事業の一覧（イベント3件・施策等6件）、担当課（企画財政部 くらしき移住定住推進室・086-426-3153）：倉敷市「婚活支援事業」
@@ -137,6 +138,8 @@ export default function KnowledgeKurashiki() {
           倉敷市の婚活支援：市主催の婚活イベント（くら婚・くら婚Light・Winter Party）、同窓会開催支援補助金、婚姻件数の推移と民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月26日（市の事業と統計は同日に倉敷市公式サイト、県のセンターはおかやま出会い・結婚サポートセンター公式サイトで確認）</p>
+
+        <CenterStopNotice center="okayama" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

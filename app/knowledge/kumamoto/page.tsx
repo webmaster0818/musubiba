@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-20 確認）。
 // ・熊本県の事業と県内市町村・広域組合の結婚支援事業の一覧（Kumarry・定住自立圏結婚サポートセンター・KOIBANA、宇土市・宇城市・大津町の結婚チャレンジ事業、結婚新生活支援19市町村）：
@@ -140,6 +141,8 @@ export default function KnowledgeKumamoto() {
           熊本の結婚相談所選び：公的な「くまもと出会いサポートセンター“Kumarry”」の料金・入会条件と、八代・荒尾玉名のセンター、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月20日（料金・入会条件・会員数・利用規約・各地域のセンターは同日にくまもと出会いサポートセンター公式サイト、熊本県・熊本市・氷川町・八代市の公式サイト、荒尾・玉名地域結婚サポートセンター公式サイトで確認）</p>
+
+        <CenterStopNotice center="kumamoto" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

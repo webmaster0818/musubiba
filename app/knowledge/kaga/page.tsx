@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-02 確認）。
 // ・加賀市公式サイト「結婚する」の掲載は婚姻届の案内1件のみ：加賀市「結婚する」（ライフシーン 結婚・離婚）
@@ -171,6 +172,8 @@ export default function KnowledgeKaga() {
           加賀市で婚活をする方へ：市の新婚生活支援事業、市内の婚活イベント、婚姻件数と未婚率、県センター・民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月2日（加賀市の結婚関連ページ・新婚生活支援事業・地域少子化対策重点推進事業の実施計画書、いしかわ結婚支援センターの市町窓口一覧・イベントサイト・お知らせ、加賀商工会議所婚活プロジェクトの開催報告は、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+
+        <CenterStopNotice center="ishikawa" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

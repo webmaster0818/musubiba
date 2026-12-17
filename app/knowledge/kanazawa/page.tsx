@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-06 確認）。
 // ・金沢市の窓口（子育て支援課 076-220-2285）と実施事業「かなざわ婚活支援事業」（市の外郭団体と連携し、団体の特徴を生かした婚活事業を開催。金沢の魅力や子育て施策も発信）、金沢市の欄に結婚新生活支援事業の掲載なし：いしかわ結婚支援センター「市町窓口・事業一覧」の石川中央・金沢市の欄
@@ -37,6 +38,7 @@ const IK_MATCHING_URL = "https://kekkon.i-oyacomi.net/matching/";
 const IK_CAMPAIGN_URL = "https://kekkon.i-oyacomi.net/news/2026/02/17/219/";
 const IK_CAFE_URL = "https://kekkon.i-oyacomi.net/cafe/";
 const IK_ABOUT_URL = "https://kekkon.i-oyacomi.net/ikyun/about/";
+const IK_STOP_EVENTS_URL = "https://kekkon.i-oyacomi.net/news/2026/12/11/260/";
 const EVENT_LIST_URL = "https://www.ishikawa-kekkon.jp/event/event/list.php?place=%E9%87%91%E6%B2%A2%E5%B8%82";
 const EVENT_DETAIL = "https://www.ishikawa-kekkon.jp/event/event/detail.php?id=";
 const VITAL_2024_URL = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040320345";
@@ -86,10 +88,11 @@ const cityEvents = [
 // いしかわ縁結びイベントの地域「金沢市」の検索結果のうち、2026年12月6日時点で受付中のもの（開催日順）
 const openEvents = [
   { id: 964, name: "2026年最後の 100人規模 婚活パーティ", date: "2026年12月13日（日）", org: "Brilliant Stars合同会社", place: "カフェレストラン「Fusion21」（金沢21世紀美術館内）", target: "男女とも25〜46歳／男性70名・女性50名", fee: "男性11,000円・女性5,000円（早期申込の割引あり）", status: "開催日を過ぎています" },
-  { id: 978, name: "MEN'S MEET（オンライン）", date: "2026年12月19日（土）", org: "HEROs", place: "バーチャル空間（オンライン）", target: "23〜35歳の独身男性／12名", fee: "男性2,000円", status: "受付期限（12月9日）を過ぎています" },
-  { id: 977, name: "少人数×秋のちょい呑み婚活 Vol.3", date: "2026年12月20日（日）", org: "ベスティ婚活サポート", place: "Dolce notte（片町2丁目）", target: "40歳までの独身男性・35歳までの独身女性／男女12人", fee: "男性5,000円・女性2,000円", status: "12月6日時点で女性のみ受付" },
-  { id: 975, name: "片町ナイトカジュアル合コン", date: "2026年12月26日（土）", org: "HEROs", place: "餃子のかっちゃん金沢片町店（片町2丁目）", target: "20〜32歳の独身男女／男女各8名", fee: "男性6,000円・女性3,000円", status: "12月6日時点で女性のみ受付（期限12月16日・抽選）" },
-  { id: 979, name: "2026年 締め括り婚活パーティ in 隠れ家サロン 茶々", date: "2026年12月29日（火）", org: "Brilliant Stars合同会社", place: "隠れ家 salon 茶々（駅西本町2丁目）", target: "男女とも25〜46歳／男性20名・女性15名", fee: "男性6,000円・女性1,000円", status: "受付期限（12月15日）を過ぎています" },
+  { id: 978, name: "MEN'S MEET（オンライン）", date: "2026年12月19日（土）", org: "HEROs", place: "バーチャル空間（オンライン）", target: "23〜35歳の独身男性／12名", fee: "男性2,000円", status: "中止（公式の12月11日付のお知らせ）" },
+  { id: 977, name: "少人数×秋のちょい呑み婚活 Vol.3", date: "2026年12月20日（日）", org: "ベスティ婚活サポート", place: "Dolce notte（片町2丁目）", target: "40歳までの独身男性・35歳までの独身女性／男女12人", fee: "男性5,000円・女性2,000円", status: "12月6日時点で女性のみ受付（12月11日付のお知らせの一覧には掲載なし）" },
+  { id: 975, name: "片町ナイトカジュアル合コン", date: "2026年12月26日（土）", org: "HEROs", place: "餃子のかっちゃん金沢片町店（片町2丁目）", target: "20〜32歳の独身男女／男女各8名", fee: "男性6,000円・女性3,000円", status: "受付期限（12月16日）を過ぎています" },
+  { id: 979, name: "2026年 締め括り婚活パーティ in 隠れ家サロン 茶々", date: "2026年12月29日（火）", org: "Brilliant Stars合同会社", place: "隠れ家 salon 茶々（駅西本町2丁目）", target: "男女とも25〜46歳／男性40名・女性30名", fee: "男性6,000円・女性1,000円", status: "受付中（期限が12月25日に延長・抽選・主催者へメールで申込み）" },
+  { id: 0, name: "新春婚活パーティー in 隠れ家サロン 茶々", date: "2027年1月11日（月）", org: "Brilliant Stars合同会社", place: "隠れ家 salon 茶々（駅西本町2丁目）", target: "男女とも25〜46歳／男性20名・女性15名", fee: "男性6,000円・女性1,000円", status: "受付中（期限2027年1月1日・抽選・主催者へメールで申込み）" },
 ];
 
 export const metadata: Metadata = {
@@ -179,7 +182,9 @@ export default function KnowledgeKanazawa() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           金沢市で婚活をする方へ：市主催の恋フェス、結婚新生活支援の有無、市内の婚活イベント、婚姻件数と未婚率、県センター・民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月16日（受付を終えたイベントの表示を更新）。前回更新: 2026年12月6日（金沢市の予算概要・こども計画・プレ妊活健診のページ、石川県の結婚新生活支援事業の実施市町一覧、いしかわ結婚支援センターの市町窓口一覧・お知らせ・イベントサイトは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月17日（センターのシステム停止とイベントの受付状況を更新）。前回更新: 2026年12月6日（金沢市の予算概要・こども計画・プレ妊活健診のページ、石川県の結婚新生活支援事業の実施市町一覧、いしかわ結婚支援センターの市町窓口一覧・お知らせ・イベントサイトは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+
+        <CenterStopNotice center="ishikawa" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -252,7 +257,7 @@ export default function KnowledgeKanazawa() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">いしかわ縁結びイベントに掲載された金沢市内の婚活イベント</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              いしかわ結婚支援センターのイベントサイト「いしかわ縁結びイベント」には、県に登録した民間の団体・企業が開く婚活イベントが掲載されます。地域を「金沢市」に指定して検索したところ、開催日が2025年のイベントは65件（うち中止15件）、2026年は12月6日時点で45件（うち中止12件）でした（当サイトが一覧を数えたもの。オンライン開催の一部を含みます）。なお、市主催の恋フェスはこの一覧には掲載されていません。2026年12月6日の確認時に受付中だったイベントは次の5件です（受付期限と開催日の経過は12月16日時点の状況です）。
+              いしかわ結婚支援センターのイベントサイト「いしかわ縁結びイベント」には、県に登録した民間の団体・企業が開く婚活イベントが掲載されます。地域を「金沢市」に指定して検索したところ、開催日が2025年のイベントは65件（うち中止15件）、2026年は12月6日時点で45件（うち中止12件）でした（当サイトが一覧を数えたもの。オンライン開催の一部を含みます）。なお、市主催の恋フェスはこの一覧には掲載されていません。2026年12月6日の確認時に受付中だったイベント5件と、センターの2026年12月11日付のお知らせに掲載された2027年1月の1件は次のとおりです（受付状況は12月17日に同お知らせで確認）。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[720px] text-sm border border-[#E5DCCF]">
@@ -260,7 +265,7 @@ export default function KnowledgeKanazawa() {
                 <tbody>
                   {openEvents.map((e) => (
                     <tr key={e.id} className="border-t border-[#E5DCCF] align-top">
-                      <td className={td}>{e.date}<br /><a href={`${EVENT_DETAIL}${e.id}`} {...ext}>{e.name}</a></td>
+                      <td className={td}>{e.date}<br /><a href={e.id ? `${EVENT_DETAIL}${e.id}` : IK_STOP_EVENTS_URL} {...ext}>{e.name}</a></td>
                       <td className={td}>{e.org}<br />{e.place}</td>
                       <td className={td}>{e.target}</td>
                       <td className={td}>{e.fee}<br />{e.status}</td>
@@ -270,9 +275,9 @@ export default function KnowledgeKanazawa() {
               </table>
             </div>
             <p>
-              参加費は男女で異なり、この5件では男性2,000円〜11,000円、女性1,000円〜5,000円です。申込みには同サイトの「あいきゅん」会員登録（無料）が必要で、多くのイベントの詳細ページには同時に申し込めるのは3件までと記載されています。キャンセル料の有無や参加者の決定方法（抽選・先着順）はイベントごとに異なるため、各詳細ページで確認するのが目安です。
+              参加費は男女で異なり、この6件では男性2,000円〜11,000円、女性1,000円〜5,000円です。申込みには通常、同サイトの「あいきゅん」会員登録（無料）が必要ですが、システムの停止中は各主催団体へ直接申し込みます。多くのイベントの詳細ページには同時に申し込めるのは3件までと記載されています。キャンセル料の有無や参加者の決定方法（抽選・先着順）はイベントごとに異なるため、各詳細ページで確認するのが目安です。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={EVENT_LIST_URL} {...ext}>いしかわ縁結びイベント「イベント・セミナー一覧」（地域：金沢市）</a>と各イベントの詳細ページ（2026年12月6日確認）。掲載内容は主催者が登録したもので、受付状況は日々変わります。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={EVENT_LIST_URL} {...ext}>いしかわ縁結びイベント「イベント・セミナー一覧」（地域：金沢市）</a>と各イベントの詳細ページ（2026年12月6日確認）・<a href={IK_STOP_EVENTS_URL} {...ext}>「システム停止期間中のあいきゅんイベント・セミナーへの申込について」</a>（2026年12月11日公開・12月17日確認）。掲載内容は主催者が登録したもので、受付状況は日々変わります。</p>
           </div>
         </section>
 

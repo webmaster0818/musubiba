@@ -161,7 +161,7 @@ export default function NacoDoReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           naco-do（ナコード）の口コミ・評判｜料金・返金保証・運営会社を公式情報で確認
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月14日（料金と成婚お祝い金は{feeCheckedOn("naco-do")}、入会金0円キャンペーンは2026年12月14日、会員データ・実績・運営会社は2026年12月7日に公式サイトで確認。オリコンの口コミは2026年10月14日時点）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月17日（料金と成婚お祝い金は{feeCheckedOn("naco-do")}、入会金0円キャンペーンは2026年12月17日、会員データ・実績・運営会社は2026年12月7日に公式サイトで確認。オリコンの口コミは2026年10月14日時点）</p>
 
         <div className="rounded-xl overflow-hidden border border-gray-200 shadow-sm mb-8">
           <img src="/ss-naco-do.jpg" alt="naco-do（ナコード） 公式サイト" className="w-full h-auto" />
@@ -246,7 +246,7 @@ export default function NacoDoReview() {
           officialUrl="https://naco-do.com/"
           feeHead={["項目", "金額", "補足"]}
           feeRows={[
-            ["初期費用", "66,000円", `シンプルプラン（${feeCheckedOn("naco-do")}確認）。公式トップの「冬の入会金0円キャンペーン」は、12月11日〜12月19日に無料面談を予約した方を対象に入会金33,000円を0円としています（他キャンペーンとの併用不可・2026年12月14日確認・出典：https://naco-do.com/ ）`],
+            ["初期費用", "66,000円", `シンプルプラン（${feeCheckedOn("naco-do")}確認）。公式トップの「冬の入会金0円キャンペーン」は、12月11日〜12月19日に無料面談を予約した方を対象に入会金33,000円を0円としています（他キャンペーンとの併用不可・2026年12月17日確認・出典：https://naco-do.com/ ）`],
             ["月会費", "16,800円", "シンプルプラン（プレミアムプランは初期費用220,000円・月会費17,600円）"],
             ["成婚料", "0円", ""],
             ["成婚お祝い金（支給）", "シンプルプラン上限1万円／プレミアムプラン上限5万円", "2026年10月22日開始。成婚退会後の所定の手続きが条件で、金額は支払総額の20%まで（出典：https://naco-do.com/ ・2026年12月7日確認）"],

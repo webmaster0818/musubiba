@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-18 確認）。
 // ・入会登録料・無料期間・有効期間・お引合せ費用・登録要件・必要書類・申込みの上限：おかやま出会い・結婚サポートセンター「入会申込みについて」「よくある質問」「マッチング」
@@ -97,6 +98,8 @@ export default function KnowledgeOkayama() {
           岡山県の結婚相談所選び：県の「おかやま縁むすびネット」の料金・登録要件と、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月18日（料金・登録要件・成婚数・センターの開所時間は同日におかやま出会い・結婚サポートセンター公式サイトと岡山県公式サイトで確認）</p>
+
+        <CenterStopNotice center="okayama" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

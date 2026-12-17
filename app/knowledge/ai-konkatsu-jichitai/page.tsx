@@ -58,7 +58,7 @@ const running: Row[] = [
   { pref: "茨城県", name: "であイバ", fee: "11,000円（県内在住・在勤などに該当しない方は22,000円）", feeNum: 11000, years: 3, record: "会員3,644人・新システムの成婚者359組（2021年4月1日から）", ai: "公式サイト", src: "https://www.ibccnet.com/new-system/", srcLabel: "いばらき出会いサポートセンター", page: "/knowledge/deaiba/" },
   { pref: "埼玉県", name: "恋たま", fee: "16,000円（住所地の市町村や勤務先が会員の方は11,000円）", feeNum: 16000, years: 2, record: "成婚退会772組・お見合い47,791組・交際18,294組（2018年10月の開設から）", ai: "こども家庭庁資料（2018年導入）", src: "https://koitama.jp/term/", srcLabel: "恋たま「入会金・条件」", page: "/knowledge/kumagaya/" },
   { pref: "東京都", name: "TOKYO縁結び", fee: "11,000円", feeNum: 11000, years: 2, record: "累計入会申込数 約42,000人（令和8年11月15日時点）", ai: "公式サイト", src: "https://www.futari-story.metro.tokyo.lg.jp/ai-matching/", srcLabel: "TOKYOふたりSTORY「AIマッチングシステム」", page: "/knowledge/kanto/" },
-  { pref: "石川県", name: "縁結びマッチング", fee: "10,000円", feeNum: 10000, years: 2, record: "公式ページでは確認できず", ai: "こども家庭庁資料（2022年導入）", src: "https://kekkon.i-oyacomi.net/matching/", srcLabel: "いしかわ結婚支援センター", page: "/knowledge/ishikawa/" },
+  { pref: "石川県", name: "縁結びマッチング（12月17日時点でシステム停止中）", fee: "10,000円", feeNum: 10000, years: 2, record: "公式ページでは確認できず", ai: "こども家庭庁資料（2022年導入）", src: "https://kekkon.i-oyacomi.net/matching/", srcLabel: "いしかわ結婚支援センター", page: "/knowledge/ishikawa/" },
   { pref: "福井県", name: "ふく恋", fee: "10,000円（新規の女性は半額、嶺南にお住まいの女性は無料のキャンペーンあり・令和9年3月31日まで）", feeNum: 10000, years: 2, record: "公式ページでは確認できず", ai: "公式サイト", src: "https://www.fukui-konkatsucafe.jp/matching_system", srcLabel: "ふくい婚活サポートセンター", page: "/knowledge/fukui/" },
   { pref: "愛知県", name: "あいマリ", fee: "無料（入会料・登録更新料・成婚料なし）", feeNum: 0, years: 2, record: "会員4,836名・マッチング6,253組・成婚62組（2026年10月31日時点）", ai: "公式サイト", src: "https://ai-mari.pref.aichi.jp/beginner", srcLabel: "あいち結婚サポートセンター", page: "/knowledge/okazaki/" },
   { pref: "滋賀県", name: "しが結", fee: "15,000円", feeNum: 15000, years: 2, record: "公式ページでは確認できず", ai: "県公式ページ", src: "https://www.pref.shiga.lg.jp/ja00/11635.html", srcLabel: "滋賀県「しが結」", page: "/knowledge/shiga/" },
@@ -182,7 +182,7 @@ export default function KnowledgeAiKonkatsuJichitai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           自治体のAI婚活（AIマッチング）の全体像：国の資料にある導入状況、各都道府県の登録料と実績、2026年12月のシステム停止状況
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月13日（こども家庭庁の資料と、各都道府県・結婚支援センターの公式サイトを同日に確認。1年あたりの登録料などの計算値は当サイト算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月17日（香川県・石川県・熊本市などの停止状況を追記）。前回更新: 2026年12月13日（こども家庭庁の資料と、各都道府県・結婚支援センターの公式サイトを同日に確認。1年あたりの登録料などの計算値は当サイト算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -249,7 +249,10 @@ export default function KnowledgeAiKonkatsuJichitai() {
             <p>
               鳥取県と島根県のセンターは、12月10日の続報で「新潟県の事案において原因調査が難航しているため、早期の再開は困難」としています。岡山県は、システムの停止中に回答期限が来るお見合いの申込みについて、期限を延ばす措置を取ると案内しています。日時と場所が決まっているお見合いは予定どおり実施するとしたセンター（岡山県・静岡県）もあります。登録中の方や登録を考えている方は、各センターの公式サイトや電話窓口で最新の状況をご確認ください。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={NIIGATA_1_URL} {...ext}>新潟県「県が運営する婚活マッチングシステムへの不正アクセスによる個人情報の漏えいについて（第1報）」（2026年12月8日更新）</a>・<a href={NIIGATA_2_URL} {...ext}>「ハートマッチにいがた会員及び退会された旧会員の皆様へのお知らせ」（2026年12月11日更新）</a>、表内の各センター・県の公式ページ（いずれも2026年12月13日確認）。</p>
+<p>
+              <strong>2026年12月17日の追記：</strong>香川県の「EN-MUSUかがわ」は、12月8日17時から予防措置として全てのサービスを一時停止しています（<a href="https://www.pref.kagawa.lg.jp/kosodate/shoshika/en-musu/index.html" {...ext}>香川県</a>）。石川県の「あいきゅん」は、緊急メンテナンスのためシステムを停止しており、期間は未定です（<a href="https://kekkon.i-oyacomi.net/" {...ext}>いしかわ結婚支援センター</a>）。上で理由の記載がないとした熊本市などの「Kumarry」は、管理委託先の愛媛電算株式会社から、他の自治体のシステムで不正アクセスが発生したとの報告を受けて一時停止したと、熊本市が公表しています（<a href="https://www.city.kumamoto.jp/kiji00358895/index.html" {...ext}>熊本市・12月15日更新</a>）。3つのセンターはいずれも、自らのセンターでの不正アクセスの被害や個人情報の流出は確認されていない、または発生していないと説明しています。
+            </p>
+                        <p className="text-xs text-[#2C2C2C]/55">出典：<a href={NIIGATA_1_URL} {...ext}>新潟県「県が運営する婚活マッチングシステムへの不正アクセスによる個人情報の漏えいについて（第1報）」（2026年12月8日更新）</a>・<a href={NIIGATA_2_URL} {...ext}>「ハートマッチにいがた会員及び退会された旧会員の皆様へのお知らせ」（2026年12月11日更新）</a>、表内の各センター・県の公式ページ（いずれも2026年12月13日確認）。</p>
           </div>
         </section>
 

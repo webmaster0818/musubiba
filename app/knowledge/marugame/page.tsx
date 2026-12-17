@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-01 確認）。
 // ・丸亀市「結婚・離婚」の掲載内容（おしらせ2件：かがわ結婚応援パスポートcomete・かがわ縁結び支援センター丸亀市の出張窓口の会場変更）：丸亀市「結婚・離婚」（ページID C000005）
@@ -154,6 +155,8 @@ export default function KnowledgeMarugame() {
           丸亀市で結婚相談所を探す方へ：県のセンターのマルタス特設会場、結婚新生活支援補助金、婚姻率と未婚率、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月1日（丸亀市の結婚関連ページと結婚新生活支援事業補助金、かがわ縁結び支援センターの特設会場とイベント一覧、香川県の市町の結婚支援の取組と保健統計年報は、同日に各公式サイトで確認。未婚率は令和2年国勢調査から算出）</p>
+
+        <CenterStopNotice center="kagawa" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

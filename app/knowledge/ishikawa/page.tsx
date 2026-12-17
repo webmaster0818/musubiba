@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-17 確認）。
 // ・3つの制度・あいきゅん会員の条件（18歳以上・県内在住/在勤または県内で結婚を考えている方・登録無料）：いしかわ結婚支援センター公式「あいきゅん」「あいきゅん会員登録について」
@@ -108,6 +109,8 @@ export default function KnowledgeIshikawa() {
           いしかわ結婚支援センターの料金・登録条件と、石川県で結婚相談所を選ぶときの費用比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月17日（料金・条件・拠点・キャンペーンは同日にセンター公式サイトで、運用開始日と会員登録者数は石川県の資料で確認）</p>
+
+        <CenterStopNotice center="ishikawa" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
