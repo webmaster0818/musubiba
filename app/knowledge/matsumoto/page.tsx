@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-20 確認）。
 // ・対象（配偶者のいない結婚の意思がある方・市外在住も可・家族の相談可）・費用（相談・登録料・会費・成功報酬なし）・利用の流れ・相談日時と場所・LINE相談・NAGANO ai MATCH女性無料キャンペーンの案内・国の地域少子化対策重点推進交付金の活用：松本市「結婚支援事業のご案内」（2026年5月8日更新）
@@ -136,6 +137,8 @@ export default function KnowledgeMatsumoto() {
           松本市の結婚相談所選び：市の結婚支援の料金・登録条件・登録者数と、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月20日（費用・登録条件・相談日時・登録者数・成婚実績・イベント・補助金は同日に松本市公式サイト、長野県の結婚・子育て応援サイト「チアフルながの」で確認）</p>
+
+        <CenterStopNotice center="nagano" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

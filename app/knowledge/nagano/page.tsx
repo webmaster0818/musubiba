@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-18 確認）。
 // ・登録料・利用できる方・キャンペーン：ながの結婚マッチングシステム「NAGANO ai MATCH」公式ページ、チアフルながの（長野県の結婚・子育て応援サイト）「新規女性限定キャンペーン」
@@ -99,6 +100,8 @@ export default function KnowledgeNagano() {
           長野県の結婚相談所選び：県の「NAGANO ai MATCH」の料金・登録の仕組みと、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月18日（料金・登録条件・利用規約・相談所の掲載数・実績は同日にNAGANO ai MATCH公式サイト、長野県の結婚・子育て応援サイト「チアフルながの」、長野県公式サイトで確認）</p>
+
+        <CenterStopNotice center="nagano" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

@@ -66,7 +66,7 @@ const running: Row[] = [
   { pref: "兵庫県", name: "はばタン会員", fee: "5,000円（年間）", feeNum: 5000, years: 1, record: "会員登録者3,351人（R7年度実績）・累積成婚2,300組（イベント等による成婚を含む）", ai: "公式サイト", src: "https://habatan-hyogo.jp/pages/habatan_top", srcLabel: "ひょうご出会いサポートセンター", page: "/knowledge/hyogo-deai/" },
   { pref: "佐賀県", name: "さが出会いサポートセンター", fee: "5,000円（年間）", feeNum: 5000, years: 1, record: "これまでの成婚数331・現在の交際数49（2026年9月末現在）", ai: "公式サイト", src: "https://sagadeai.com/main/422.html", srcLabel: "さが出会いサポートセンター「ご利用案内」", page: "/knowledge/saga/" },
   { pref: "大分県", name: "OITAえんむす部", fee: "10,000円", feeNum: 10000, years: 2, record: "登録者 男性928名・女性756名、交際266組、成婚295組（2026年12月13日現在）", ai: "公式サイト", src: "https://oita-enmusubu.com/beginner/", srcLabel: "OITAえんむす部 出会いサポートセンター", page: "/knowledge/oita/" },
-  { pref: "宮崎県", name: "みやざき結婚サポートセンター", fee: "10,000円＋税", feeNum: 11000, years: 2, record: "成婚383組（うち会員同士194組・2026年11月30日更新）", ai: "こども家庭庁資料（2021年導入）", src: "https://www.miyazakikekkon.com/admission-information", srcLabel: "みやざき結婚サポートセンター「入会のご案内」", page: "/knowledge/miyazaki/" },
+  { pref: "宮崎県", name: "みやざき結婚サポートセンター（12月17日時点でシステム停止中）", fee: "10,000円＋税", feeNum: 11000, years: 2, record: "成婚383組（うち会員同士194組・2026年11月30日更新）", ai: "こども家庭庁資料（2021年導入）", src: "https://www.miyazakikekkon.com/admission-information", srcLabel: "みやざき結婚サポートセンター「入会のご案内」", page: "/knowledge/miyazaki/" },
 ];
 
 // 2026年12月13日にシステムの停止を確認したもの
@@ -182,7 +182,7 @@ export default function KnowledgeAiKonkatsuJichitai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           自治体のAI婚活（AIマッチング）の全体像：国の資料にある導入状況、各都道府県の登録料と実績、2026年12月のシステム停止状況
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月17日（香川県・石川県・熊本市などの停止状況を追記）。前回更新: 2026年12月13日（こども家庭庁の資料と、各都道府県・結婚支援センターの公式サイトを同日に確認。1年あたりの登録料などの計算値は当サイト算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月17日（香川県・石川県・熊本市・長野県・宮崎県・鹿児島県の停止状況と、愛媛電算の発表を追記）。前回更新: 2026年12月13日（こども家庭庁の資料と、各都道府県・結婚支援センターの公式サイトを同日に確認。1年あたりの登録料などの計算値は当サイト算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -250,7 +250,10 @@ export default function KnowledgeAiKonkatsuJichitai() {
               鳥取県と島根県のセンターは、12月10日の続報で「新潟県の事案において原因調査が難航しているため、早期の再開は困難」としています。岡山県は、システムの停止中に回答期限が来るお見合いの申込みについて、期限を延ばす措置を取ると案内しています。日時と場所が決まっているお見合いは予定どおり実施するとしたセンター（岡山県・静岡県）もあります。登録中の方や登録を考えている方は、各センターの公式サイトや電話窓口で最新の状況をご確認ください。
             </p>
 <p>
-              <strong>2026年12月17日の追記：</strong>香川県の「EN-MUSUかがわ」は、12月8日17時から予防措置として全てのサービスを一時停止しています（<a href="https://www.pref.kagawa.lg.jp/kosodate/shoshika/en-musu/index.html" {...ext}>香川県</a>）。石川県の「あいきゅん」は、緊急メンテナンスのためシステムを停止しており、期間は未定です（<a href="https://kekkon.i-oyacomi.net/" {...ext}>いしかわ結婚支援センター</a>）。上で理由の記載がないとした熊本市などの「Kumarry」は、管理委託先の愛媛電算株式会社から、他の自治体のシステムで不正アクセスが発生したとの報告を受けて一時停止したと、熊本市が公表しています（<a href="https://www.city.kumamoto.jp/kiji00358895/index.html" {...ext}>熊本市・12月15日更新</a>）。3つのセンターはいずれも、自らのセンターでの不正アクセスの被害や個人情報の流出は確認されていない、または発生していないと説明しています。
+              <strong>2026年12月17日の追記：</strong>香川県の「EN-MUSUかがわ」は、12月8日17時から予防措置として全てのサービスを一時停止しています（<a href="https://www.pref.kagawa.lg.jp/kosodate/shoshika/en-musu/index.html" {...ext}>香川県</a>）。石川県の「あいきゅん」は、緊急メンテナンスのためシステムを停止しており、期間は未定です（<a href="https://kekkon.i-oyacomi.net/" {...ext}>いしかわ結婚支援センター</a>）。上で理由の記載がないとした熊本市などの「Kumarry」は、管理委託先の愛媛電算株式会社から、他の自治体のシステムで不正アクセスが発生したとの報告を受けて一時停止したと、熊本市が公表しています（<a href="https://www.city.kumamoto.jp/kiji00358895/index.html" {...ext}>熊本市・12月15日更新</a>）。長野県の「NAGANO ai MATCH」は、運用事業者が運用する他団体のシステムで不正なアクセスが確認されたため、12月8日から予防措置として停止しています（<a href="https://www.cheerful-nagano.com/news-marriage/33293/" {...ext}>チアフルながの</a>）。宮崎県のセンターも、同様のシステムを導入している他の自治体の事案を受け、12月8日の発表で当面の利用停止を案内しています（<a href="https://www.miyazakikekkon.com/post-news/3848/" {...ext}>みやざき結婚サポートセンター</a>）。鹿児島県のセンターは、不正アクセス防止に向けた対応のためのメンテナンスと説明しています（<a href="https://www.msc-kagoshima.jp/" {...ext}>12月15日付のお知らせ</a>）。これらのセンターはいずれも、自らのセンターでの不正アクセスの被害や個人情報の流出は確認されていない、または発生していないと説明しています。
+            </p>
+            <p>
+              株式会社愛媛電算は12月14日に第1報を公表し（15日更新）、新潟県の「ハートマッチにいがた」で不正アクセスによる情報漏えいが発生したことを認めています。発生原因と影響範囲は調査中で、外部のセキュリティ専門機関に相談しているとしています（<a href="https://www.ehime-densan.co.jp/pdf/top/%E5%BD%93%E7%A4%BE%E3%81%8C%E4%BF%9D%E5%AE%88%E3%83%BB%E9%81%8B%E7%94%A8%E3%82%92%E5%8F%97%E8%A8%97%E3%81%99%E3%82%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E7%AC%AC1%E5%A0%B1%EF%BC%89.pdf" {...ext}>愛媛電算「当社が保守・運用を受託するシステムにおける個人情報漏えいについて（第1報）」</a>・2026年12月17日確認）。
             </p>
                         <p className="text-xs text-[#2C2C2C]/55">出典：<a href={NIIGATA_1_URL} {...ext}>新潟県「県が運営する婚活マッチングシステムへの不正アクセスによる個人情報の漏えいについて（第1報）」（2026年12月8日更新）</a>・<a href={NIIGATA_2_URL} {...ext}>「ハートマッチにいがた会員及び退会された旧会員の皆様へのお知らせ」（2026年12月11日更新）</a>、表内の各センター・県の公式ページ（いずれも2026年12月13日確認）。</p>
           </div>

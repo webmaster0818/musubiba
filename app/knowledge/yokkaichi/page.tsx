@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-01 確認）。
 // ・四日市マリッジサポート事業の開始（令和5年9月・市として初めてのセミナー・出会いイベント）：四日市市「令和05年08月08日 記者会見資料 出会い・結婚応援！四日市マリッジサポート事業が始まります」（2023年8月8日更新）
@@ -154,6 +155,8 @@ export default function KnowledgeYokkaichi() {
           四日市市で結婚相談所を探す方へ｜市の出会いイベント・LINE相談と結婚祝金10万円、婚姻件数・未婚率と民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月1日（四日市マリッジサポート事業のイベント・セミナー・LINE相談、四日市市の結婚祝金・住み替え支援、三重県の統計書と交付金採択事業は、同日に各公式サイトで確認。未婚率は令和2年国勢調査から算出）</p>
+
+        <CenterStopNotice center="mie" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

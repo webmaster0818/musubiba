@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-23 確認）。
 // ・上田市結婚支援ネットワーク実行委員会の構成団体・取組、令和8年度のイベント（10/18・11/1・11/29・メタバース）、令和7年度・令和6年度のイベント、公式LINE、R7結婚新生活支援の終了：上田市「結婚支援」（2026年11月14日更新）
@@ -154,6 +155,8 @@ export default function KnowledgeUeda() {
           上田市で婚活する方へ：市の婚活イベントの開催実績と参加費、上田市社会福祉協議会の結婚相談、新婚世帯への補助、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月23日（イベント・補助制度・事業計画は同日に上田市公式サイト、結婚相談は上田市社会福祉協議会公式サイトと長野県の結婚・子育て応援サイト「チアフルながの」、NAGANO ai MATCHは公式サイトで確認）</p>
+
+        <CenterStopNotice center="nagano" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

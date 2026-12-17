@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-05 確認）。
 // ・結婚支援希望者の登録（登録条件 おおむね25歳から50歳・婚姻後に黒部市に居住する意思・登録票と関係書類を提出・提出先 結婚支援相談窓口／くろべ結婚応援サポーター「こいさぽ」／あおーよ2階 移住・人つなぎ支援センター）、担当 企画政策室 地域協働課 0765-54-1272：黒部市「黒部市結婚支援事業」（2026年5月1日更新）と登録様式（写真・身分証明書の写し・誓約書）
@@ -158,6 +159,8 @@ export default function KnowledgeKurobe() {
           黒部市で婚活する方へ：市の結婚支援希望者登録と婚活イベント、結婚新生活支援補助金、婚姻件数と未婚率、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月5日（黒部市の結婚支援事業の各ページ・令和8年度実施計画書、とやまマリッジサポートセンターは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
+
+        <CenterStopNotice center="toyama" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

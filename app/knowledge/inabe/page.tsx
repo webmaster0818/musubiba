@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-05 確認）。
 // ・結婚応援事業の掲載一覧（市主催婚活イベント・みえ結婚支援プロジェクト・みえむすび・出逢いイベント会場募集・結婚新生活支援事業補助金）：いなべ市「結婚応援事業」（ページ番号1005197）
@@ -150,6 +151,8 @@ export default function KnowledgeInabe() {
           いなべ市で婚活する方へ：市主催の婚活イベント、結婚新生活支援事業補助金（最大30万円）、婚姻件数と未婚率、県のみえむすびと民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月5日（いなべ市の結婚応援事業の各ページと補助金のQ&A、みえ出逢いサポートセンターの市町紹介ページは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
+
+        <CenterStopNotice center="mie" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-30 確認）。
 // ・センターの設置（平成27年11月27日）・一般社団法人の設立（平成28年4月1日、社員に島根県・市長会・町村会など）、松江・浜田センターの所在地・電話・開所時間・休所日：しまね縁結びサポートセンター公式「しまね縁結びサポートセンターとは」
@@ -196,6 +197,8 @@ export default function KnowledgeShimane() {
           島根県の結婚相談所選び：県の「しまね縁結びサポートセンター（はぴこ・しまコ）」の料金・入会条件と実績、県の婚姻件数・未婚率と、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月30日（料金・入会条件・会員数・実績・市町村の支援・統計は、同日にしまね縁結びサポートセンター公式サイト、島根県公式サイト、e-Statで確認）</p>
+
+        <CenterStopNotice center="shimane" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-07 確認）。
 // ・米子市の「婚活サポート・つながりづくり」カテゴリの掲載内容（米子でつながる応援プロジェクト・つながりづくり応援ギフト・Company×Company交流会・島根スサノオマジック応援マッチングイベント・えんトリー登録者募集・出会いサポーター募集）、担当 総合政策課（総合戦略室 0859-23-5319）：米子市「婚活サポート・つながりづくり」
@@ -182,6 +183,8 @@ export default function KnowledgeYonago() {
           米子市で婚活をする方へ：市の「米子でつながる応援プロジェクト」、合同の出会いイベント、えんトリー米子センター、婚姻件数と未婚率
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月7日（米子市の婚活サポート・つながりづくり、地域少子化対策重点推進事業の計画、米子でつながる応援プロジェクト特設サイト、えんトリー公式サイト、鳥取県の結婚新生活支援のページは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+
+        <CenterStopNotice center="tottori" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

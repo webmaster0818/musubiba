@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-26 確認）。
 // ・NAGANO ai MATCHの登録・利用の相談支援（担当：地域づくり課 移住定住係）・利用できる方の4条件・利用の流れ（仮登録→来所→本登録→お見合い→交際→成婚報告）・必要書類・システム登録料（2年間で10,000円）・有効期間2年：塩尻市「ながの結婚マッチングシステム『NAGANO ai MATCH』で婚活を支援します」（2024年10月1日更新）
@@ -108,6 +109,8 @@ export default function KnowledgeShiojiri() {
           塩尻市の結婚相談所選び：市役所のNAGANO ai MATCH窓口の登録条件・料金と、新婚補助・民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月26日（登録条件・費用・相談日時・イベント・補助金・婚姻件数は同日に塩尻市公式サイト、長野県の結婚・子育て応援サイト「チアフルながの」で確認）</p>
+
+        <CenterStopNotice center="nagano" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

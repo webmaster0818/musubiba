@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-04 確認）。対象は富山県下新川郡朝日町（他県の朝日町ではない）。
 // ・朝日町公式サイト「結婚・婚活支援」（住民・子ども課）の掲載ページは3件のみ（マリピタ掲載のお知らせ（2023年3月14日更新）・adoor入会登録料の補助・adoorの案内）：朝日町「結婚・婚活支援」一覧（2026-12-04 確認）
@@ -162,6 +163,8 @@ export default function KnowledgeAsahiToyama() {
           富山県朝日町で婚活する方へ：adoor入会登録料の町補助と結婚新生活支援、新婚世帯の家賃・住宅取得補助、婚姻件数と未婚率、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月4日（朝日町公式サイトの各ページ・令和8年度実施計画書、とやまマリッジサポートセンターは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）。このページは富山県下新川郡朝日町を対象としています。</p>
+
+        <CenterStopNotice center="toyama" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

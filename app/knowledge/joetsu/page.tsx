@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-28 確認）。
 // ・上越市結婚活動支援補助金（ハートマッチにいがた登録料の2分の1を助成・通常11,000円なら5,500円・対象要件・登録前の申請・申請期限令和9年3月5日・実績報告期限令和9年3月19日・電子申請・予算到達で締切・令和8年4月から20代30代の登録料無料・問合せ先 総合政策課企画政策係 025-520-5624・掲載日2026年4月1日）：上越市「新潟県婚活マッチングシステム「ハートマッチにいがた」入会登録料の助成」
@@ -136,6 +137,8 @@ export default function KnowledgeJoetsu() {
           上越市で結婚相談所を探す方へ：ハートマッチにいがたの登録料補助、上越サポートセンター、市の婚姻件数と民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月28日（上越市の結婚支援・統計・委員会資料、新潟県の結婚新生活支援、にいがた出会いサポートセンターの開設日と規約は、同日に上越市・新潟県・同センターの公式サイトで確認）</p>
+
+        <CenterStopNotice center="niigata" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-18 確認）。
 // ・登録できる方・成婚数291組（582名・2026年11月8日現在）・お引合せ費用2,100円・センター所在地と営業時間：にいがた出会いサポートセンター 公式サイト「ハートマッチにいがた」「アクセス」
@@ -91,6 +92,8 @@ export default function KnowledgeNiigata() {
           新潟市で婚活する方へ：県の「ハートマッチにいがた」の料金・登録条件と、新潟市の補助、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月18日（料金・登録条件・利用規約・成婚数は同日ににいがた出会いサポートセンター公式サイト、補助制度は新潟市公式サイトで確認）</p>
+
+        <CenterStopNotice center="niigata" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-19 確認）。
 // ・入会登録料・有効期間・会員登録の条件・必要書類・返金なし・振込手数料：かごしま出会いサポートセンター「マッチングTOP」「入会申し込みについて」「ご利用の流れ」「マッチング会員利用規約」
@@ -167,6 +168,8 @@ export default function KnowledgeKagoshima() {
           鹿児島県の結婚相談所選び：県の「かごしま出会いサポートセンター」の料金・会員登録の条件と、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月19日（料金・会員登録の条件・利用規約・成婚者数・市町の助成は同日にかごしま出会いサポートセンター公式サイト、鹿児島県公式サイト、各市町の公式サイトで確認）</p>
+
+        <CenterStopNotice center="kagoshima" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

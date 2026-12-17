@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-21 確認）。
 // ・会員資格（18歳以上の独身・県内在住または移住の意向がある県外在住者・PCかスマートフォン必須）、入会登録料10,000円＋税（2年間有効・返金なし）、必要書類、都城・延岡センターで登録する場合の入金方法、登録方法：みやざき結婚サポートセンター「入会のご案内」
@@ -133,6 +134,8 @@ export default function KnowledgeMiyazaki() {
           宮崎県の結婚相談所選び：県の「みやざき結婚サポートセンター」の料金・入会条件・成婚数、都城市の「ONIAI」と、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月21日（料金・入会条件・成婚数・会員規約・利用規程は同日にみやざき結婚サポートセンター公式サイト、宮崎県公式サイト、都城市公式サイトで確認）</p>
+
+        <CenterStopNotice center="miyazaki" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

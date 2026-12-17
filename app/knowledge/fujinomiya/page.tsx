@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-03 確認）。
 // ・社会福祉協議会の結婚相談（相談日 毎月第2水曜日・第3土曜日・第4日曜日 10時〜12時・13時〜15時、総合福祉会館1階 第2相談室、対象 独身の男女・住所地不問、30代〜40代中心、登録料無料、身分証を持参し申込書に記入、1対1のお見合いと複数対複数のパーティー、電話 0544-22-0294）：富士宮市「出会いが広がる『結婚相談』(富士宮市社会福祉協議会事業)」（2026年6月4日更新）
@@ -159,6 +160,8 @@ export default function KnowledgeFujinomiya() {
           富士宮市の婚活｜社会福祉協議会の無料結婚相談、市の婚活イベントと新婚補助、婚姻件数の推移と民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月3日（富士宮市の出会い・交流応援の各ページと交付金実施計画書、富士宮市社会福祉協議会の結婚相談、しずおかマリッジ、人口動態統計は、同日に各公式サイトで確認。未婚率は令和2年国勢調査から算出）</p>
+
+        <CenterStopNotice center="shizuoka" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-22 確認）。
 // ・adoorの位置づけ（富山県の結婚支援の一環として提供する公的サービス、会員制マッチングシステム、サポーターの同席・交際フォロー）、会場3か所の所在地・受付時間：とやまマリッジサポートセンター公式「adoorについて」
@@ -126,6 +127,8 @@ export default function KnowledgeToyama() {
           富山県の結婚相談所選び：県の「とやまマリッジサポートセンター（adoor）」の料金・入会条件、市町村の支援と、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月22日（料金・入会条件・会場・会員数・市町村の助成は同日にとやまマリッジサポートセンター公式サイト、富山県公式サイト、とやま出会い応援ポータル、高岡地区広域圏事務組合公式サイト、魚津市の公表資料で確認）</p>
+
+        <CenterStopNotice center="toyama" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

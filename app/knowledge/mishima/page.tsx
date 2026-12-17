@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-04 確認）。
 // ・ハッピーマリッジ事業（担当 こども・健幸まちづくり部 こども未来課 一緒に描く未来室・北田町4-47・電話055-983-2755）と新着情報の一覧：三島市「ハッピーマリッジ事業」（新着一覧 index-2.html）
@@ -171,6 +172,8 @@ export default function KnowledgeMishima() {
           三島市で結婚相談所を探す方へ｜市の縁結びイベントの開催実績、新婚補助としずおかマリッジの優待、婚姻件数と未婚者の男女差
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月4日（三島市の「ハッピーマリッジ事業」の各ページ・交付金実施計画、三島市社会福祉協議会、しずおかマリッジ、人口動態統計は同日に各公式サイトで確認。未婚率は令和2年国勢調査から当サイトが算出）</p>
+
+        <CenterStopNotice center="shizuoka" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

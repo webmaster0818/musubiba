@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-02 確認）。
 // ・入善町 結婚応援サイトのトップの掲載内容（2026年度のイベント予定と結果：6/6 初夏のラベンダーでリース作り 2組／8/22 恋旅にゅうぜん 6組／9/26 にゅうぜんカキ婚2026 男女各19名 計38名 6組／11/14 にゅうぜん再婚活 3組／2/20 ペア合コン飲み会（仮称）、お見合いサポート・入善世話やき隊・令和7年度からの移住婚支援、担当 結婚・子育て応援課 少子化対策係 0765-72-1853）：入善町「結婚応援サイト」トップ（更新日の表示なし）
@@ -181,6 +182,8 @@ export default function KnowledgeNyuzen() {
           入善町で婚活する方へ：「それ行け！結婚プロジェクト」のお見合いサポートと婚活イベント、新婚世帯の住居費補助、婚姻件数と未婚率、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月2日（入善町の結婚応援サイトと各ページ・令和8年度実施計画書、とやまマリッジサポートセンターは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
+
+        <CenterStopNotice center="toyama" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

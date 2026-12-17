@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-17 確認）。
 // ・導入時期・登録開始日・運営の委託先：三重県 報道発表「マッチングシステム『みえむすび』の会員登録を開始します」
@@ -91,6 +92,8 @@ export default function KnowledgeMie() {
           三重県の結婚相談所選び：県の「みえむすび」の料金・登録要件と、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月17日（料金・登録要件・申込者数・相談窓口は同日にみえ出逢いサポートセンター公式サイトと三重県公式サイトで確認）</p>
+
+        <CenterStopNotice center="mie" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

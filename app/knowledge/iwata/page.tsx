@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-09 確認）。
 // ・「婚活・結婚支援」の掲載ページ3件（磐田市恋活イベント・結婚新生活支援事業助成金・静岡県地域少子化対策重点推進交付金事業）：磐田市「婚活・結婚支援」（ページ番号1010694）
@@ -181,6 +182,8 @@ export default function KnowledgeIwata() {
           磐田市で婚活をする方へ：市の恋活イベントの開催実績、結婚新生活支援事業助成金、社会福祉協議会の結婚相談所の閉所、婚姻件数と未婚率
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月9日（磐田市の「婚活・結婚支援」の各ページと交付金事業の実施計画書、磐田市社会福祉協議会のお知らせ、静岡県の結婚支援のページは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+
+        <CenterStopNotice center="shizuoka" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

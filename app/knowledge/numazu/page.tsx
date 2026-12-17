@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-03 確認）。
 // ・「沼津の出逢い応援課」の位置づけ・担当課（政策推進部ぬまづプロモーション課プロモーション戦略室・電話）・新着情報：沼津市「沼津の出逢い応援課」（2026年10月28日更新）・「沼津の出逢い応援課とは」（2025年4月1日更新）
@@ -175,6 +176,8 @@ export default function KnowledgeNumazu() {
           沼津市で結婚相談所を探す方へ｜社会福祉協議会の無料結婚相談、市の出会いイベントと新婚補助、婚姻件数の推移と民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月3日（沼津市の「沼津の出逢い応援課」・結婚新生活支援補助金・交付金実施計画書、沼津市社会福祉協議会の結婚相談、しずおかマリッジ、静岡県の結婚支援事業、人口動態統計は、同日に各公式サイトで確認。未婚率は沼津市統計書に掲載の令和2年国勢調査から算出）</p>
+
+        <CenterStopNotice center="shizuoka" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
