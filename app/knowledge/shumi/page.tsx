@@ -612,6 +612,7 @@ export default function KnowledgeShumi() {
             <Link href="/knowledge/kari-kousai-kakunin/" className={pill}>仮交際で確認すること</Link>
             <Link href="/knowledge/shinken-kousai/" className={pill}>真剣交際とは</Link>
             <Link href="/knowledge/miai-renai/" className={pill}>お見合い結婚と恋愛結婚の割合</Link>
+            <Link href="/review/ibj-matching/" className={pill}>IBJ Matchingの口コミ・参加費</Link>
             <Link href="/review/otakon/" className={pill}>ヲタ婚</Link>
             <Link href="/review/ensports/" className={pill}>エンスポーツ</Link>
             <Link href="/compare/" className={pill}>結婚相談所の料金比較</Link>

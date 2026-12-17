@@ -509,6 +509,7 @@ export default function KnowledgeHimeji() {
             <Link href="/knowledge/ehime/" className={pill}>愛媛県の婚活支援（えひめ結婚支援センター）</Link>
             <Link href="/knowledge/kanazawa/" className={pill}>金沢市の婚活支援</Link>
             <Link href="/knowledge/hyogo-deai/" className={pill}>ひょうご出会いサポートセンター（兵庫県）</Link>
+            <Link href="/review/mirayu/" className={pill}>みらいゆ結婚相談所（姫路市）の口コミ・料金</Link>
             <Link href="/area/kobe/" className={pill}>神戸・兵庫の結婚相談所</Link>
             <Link href="/knowledge/kakogawa/" className={pill}>加古川市の婚活（婚活支援補助金）</Link>
             <Link href="/knowledge/shiso/" className={pill}>宍粟市の婚活支援</Link>

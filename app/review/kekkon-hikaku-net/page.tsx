@@ -8,9 +8,11 @@ import { feeOf, feeCheckedOn } from "@/data/fees";
 // 2026-12-03 新設：結婚相談所比較ネット（資料一括請求・株式会社じげん運営）の口コミ・評判（受け皿）。
 // 公式（kekkon.kuraveil.jp）のトップ・FAQ・婚活支援金ページと、じげんの会社概要で 2026-12-03 に確認した表記のみ。
 // 一次情報：トップに掲載された相談所ロゴ18社の名称を当サイトで書き出し、当サイトでレビューを掲載している8社の料金（data/fees.ts）と突き合わせた。
+// 2026-12-17（12:00成長）: 公式トップ・FAQ・支援金・じげん会社概要・ロゴ18社を再照合（変更なし）。無記名封筒は「フォームで選択」（FAQ）と追記。
+// 請求フォーム（/pack_form/step1_5）の1画面目の入力項目を確認（送信はしていない）。知恵袋の質問1件、類似サービス（婚活・結婚おうえんネット）との比較を追加。
 // 本文中の「17社」「18社」「3〜6社」「最大5社」は公式ページ内で表記が混在しているため、それぞれの記載箇所を明記する。
 
-const CHECKED = "2026年12月3日";
+const CHECKED = "2026年12月17日";
 const SITE = "https://kekkon.kuraveil.jp";
 
 export const metadata: Metadata = {
@@ -47,23 +49,27 @@ const reviewed = listed.filter((l) => l.review);
 const faqs = [
   {
     q: "結婚相談所比較ネットの口コミ・評判はどうですか？",
-    a: "当サイトのウェブ検索（2026年12月3日）では、資料請求サービスとしての結婚相談所比較ネットについて、第三者の口コミサイトに投稿された口コミは見つかりませんでした。公式サイトでは「サービス開始から18年間」の運営と記載されています。資料請求後に相談所から電話がかかることは公式FAQにも記載されているため、電話を受けたくない場合の対応（下記）をあわせてご確認ください。",
+    a: "当サイトのウェブ検索（2026年12月17日）では、資料請求サービスとしての結婚相談所比較ネットについて、口コミサイトに投稿された口コミは見つかりませんでした。Yahoo!知恵袋には2025年6月の質問が1件あり、請求後の電話について「確認の連絡はあったが無理な勧誘はなかった」という趣旨と「営業電話がかかってくる」という趣旨の回答がついています。資料請求後に相談所から電話がかかることは公式FAQにも記載されているため、電話を受けたくない場合の対応（下記）をあわせてご確認ください。",
   },
   {
     q: "結婚相談所比較ネットの運営会社はどこですか？",
-    a: "公式サイトのフッターの会社概要は株式会社じげん（東京都港区虎ノ門3-4-8、東証プライム上場・証券コード3679）の会社概要ページにつながっており、著作権表記も「ZIGExN Co., Ltd.」です（2026年12月3日確認）。同社は求人・不動産・引越し・エネルギーなどの比較サイトも運営しています。",
+    a: "公式サイトのフッターの会社概要は株式会社じげん（東京都港区虎ノ門3-4-8、東証プライム上場・証券コード3679）の会社概要ページにつながっており、著作権表記も「ZIGExN Co., Ltd.」です（2026年12月17日確認）。同社は求人・不動産・引越し・エネルギーなどの比較サイトも運営しています。",
   },
   {
     q: "資料請求すると電話がかかってきますか？",
-    a: "公式FAQでは、住所の確認や資料到着の確認のために電話をする場合があり、入会の勧誘ではないと説明されています。家族に知られたくない場合は自分の携帯電話番号を入力すること、連絡を止めたい場合は連絡が来た際に各相談所へ利用停止を伝えることが案内されています。個人情報の削除も、本人から各相談所へ依頼する方式です（2026年12月3日確認）。",
+    a: "公式FAQでは、住所の確認や資料到着の確認のために電話をする場合があり、入会の勧誘ではないと説明されています。家族に知られたくない場合は自分の携帯電話番号を入力すること、連絡を止めたい場合は連絡が来た際に各相談所へ利用停止を伝えることが案内されています。個人情報の削除も、本人から各相談所へ依頼する方式です（2026年12月17日確認）。",
   },
   {
     q: "何社まで資料請求できますか？",
-    a: "公式FAQでは「1回の資料請求で最大5社」と記載され、トップページでは地域などから「3〜6社を厳選してご紹介」と記載されています。対象の相談所数もトップページ内で「厳選大手17社」「厳選大手18社」の両方の表記があり、ロゴは18社分が掲載されています（2026年12月3日確認）。実際に選べる社数は、請求フォームでお住まいの地域などを入力した時点の表示でご確認ください。",
+    a: "公式FAQでは「1回の資料請求で最大5社」と記載され、トップページでは地域などから「3〜6社を厳選してご紹介」と記載されています。対象の相談所数もトップページ内で「厳選大手17社」「厳選大手18社」の両方の表記があり、ロゴは18社分が掲載されています（2026年12月17日確認）。実際に選べる社数は、請求フォームでお住まいの地域などを入力した時点の表示でご確認ください。",
   },
   {
     q: "家族に知られずに資料を受け取れますか？",
-    a: "公式サイトでは、デジタルパンフレットに対応している相談所は入力したメールアドレスに届き、対応していない相談所の資料は相談所名のない無記名封筒で送ると案内されています（2026年12月3日確認）。",
+    a: "公式サイトでは、デジタルパンフレットに対応している相談所は入力したメールアドレスに届き、対応していない相談所の資料は相談所名のない無記名封筒で送ると案内されています。公式FAQでは、社名の記載がない封筒は請求フォームで選択する方式とされているため、請求時に選択欄をご確認ください（2026年12月17日確認）。",
+  },
+  {
+    q: "資料請求では何を入力しますか？",
+    a: "請求フォームの最初の画面で入力するのは、生年月日と性別です（2026年12月17日に画面を確認）。公式サイトでは、その後に職業などを選び、資料を取り寄せたい相談所を選ぶ流れと案内されています。資料の発送と確認のため、住所・電話番号・メールアドレスも必要です。電話番号に不備があると資料を発送できない場合があるとされています。",
   },
   {
     q: "婚活支援金最大10万円はどのような条件ですか？",
@@ -111,7 +117,7 @@ export default function KekkonHikakuNetReview() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>どのようなサービスか</strong>：複数の結婚相談所のパンフレットを無料で一括請求できるサイトです。運営は東証プライム上場の<strong>株式会社じげん</strong>で、公式には「サービス開始から18年間」と記載されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>請求できる相談所</strong>：公式トップのロゴは<strong>18社</strong>で、うち8社は当サイトでもレビューを掲載しています（<a href="#companies" className="underline text-[#A08447]">一覧</a>）。IBJメンバーズ・オーネットなど、掲載されていない大手もあります。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミ・評判</strong>：第三者の口コミサイトでの投稿は確認できませんでした。公式FAQでは、資料請求後に<strong>相談所から確認の電話がある場合がある</strong>と案内されています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミ・評判</strong>：口コミサイトへの投稿は確認できず、Q&Aサイトに質問が1件ありました。主な関心は請求後の電話で、公式FAQでも<strong>相談所から確認の電話がある場合がある</strong>と案内されています（<a href="#points" className="underline text-[#A08447]">良い点・注意点</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：結婚相談所を数社に絞る前に、料金表やキャンペーンを資料で見比べたい方に適しています。2026年12月中の請求は、入会・3か月活動などの条件を満たすと婚活支援金（最大10万円）の対象になります。</span></li>
           </ul>
           <p className={`${NOTE} mt-4`}>※本ページの内容は公式サイトの表記にもとづきます（{CHECKED}確認）。ご利用前に、公式サイトにて最新情報をご確認ください。</p>
@@ -126,8 +132,9 @@ export default function KekkonHikakuNetReview() {
                   ["サービス内容", "結婚相談所の資料（パンフレット）の一括請求・無料カウンセリング予約"],
                   ["料金", "無料（会費・資料手配費なし）"],
                   ["運営会社", "株式会社じげん（東京都港区虎ノ門3-4-8・東証プライム 証券コード3679）"],
+                  ["入力項目", "最初の画面は生年月日・性別。続いて職業などを選択し、相談所を選ぶ。住所・電話番号・メールアドレスも必要"],
                   ["対象年齢", "20〜79歳（資料請求・入会とも）"],
-                  ["受け取り方", "デジタルパンフレットはメールで届く。非対応の相談所は無記名封筒で郵送"],
+                  ["受け取り方", "デジタルパンフレットはメールで届く。非対応の相談所は無記名封筒で郵送（FAQでは、社名のない封筒は請求フォームで選択と記載）"],
                   ["請求できる社数", "FAQでは1回最大5社。トップでは地域などから3〜6社を厳選と記載"],
                   ["掲載基準（公式記載）", "マル適マーク・Pマークなどを審査し通過した相談所を掲載。1社ずつ訪問・利用者へのヒアリングを行っている"],
                   ["複数社への請求の割合（公式記載）", "当サイト経由の約97%が複数社への資料請求"],
@@ -143,6 +150,34 @@ export default function KekkonHikakuNetReview() {
           <p className={NOTE}>
             出典：<a href={`${SITE}/`} target="_blank" rel="noopener noreferrer" className="underline">結婚相談所比較ネット 公式トップ</a>／<a href={`${SITE}/faq`} target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>／<a href="https://zigexn.co.jp/about/company" target="_blank" rel="noopener noreferrer" className="underline">株式会社じげん 会社概要</a>（{CHECKED}確認）。掲載基準と97%の数値は公式の記載で、当サイトでは検証していません。
           </p>
+        </section>
+
+        <section className="mb-12" id="points">
+          <h2 className={H2}>結婚相談所比較ネットの良い点と注意点</h2>
+          <div className="grid sm:grid-cols-2 gap-4 mb-4">
+            <div className="border border-[#E5DCCF] rounded-xl p-5">
+              <p className="text-sm font-medium text-[#A08447] mb-2">良い点</p>
+              <ul className="space-y-1.5 text-sm text-[#2C2C2C]/80 leading-relaxed list-disc pl-5">
+                <li>会費・資料手配費がかからず、1回で最大5社に請求できる</li>
+                <li>デジタルパンフレット対応の相談所は、メールで届いた資料をすぐに確認できる</li>
+                <li>郵送の場合も、社名の記載がない封筒を選べる</li>
+                <li>条件を満たすと、婚活支援金（最大10万円）の対象になる</li>
+              </ul>
+            </div>
+            <div className="border border-[#E5DCCF] rounded-xl p-5">
+              <p className="text-sm font-medium text-[#A08447] mb-2">注意点</p>
+              <ul className="space-y-1.5 text-sm text-[#2C2C2C]/80 leading-relaxed list-disc pl-5">
+                <li>電話番号の入力が必要で、住所や資料到着の確認のため電話がある場合がある</li>
+                <li>連絡の停止や個人情報の削除は、請求した各相談所へ本人が依頼する</li>
+                <li>IBJメンバーズ・オーネットなど、掲載されていない大手がある</li>
+                <li>先に相談所へ直接問い合わせていると、婚活支援金の対象外になる</li>
+              </ul>
+            </div>
+          </div>
+          <p className={P}>
+            電話を減らしたい場合は、請求先を本当に比較したい2〜3社に絞り、最初の電話で「資料を確認してからこちらで連絡する」と伝える方法があります。公式FAQでも、不要の旨を伝えればそれ以上の連絡はなくなると説明されています。
+          </p>
+          <p className={NOTE}>出典：<a href={`${SITE}/`} target="_blank" rel="noopener noreferrer" className="underline">公式トップ</a>・<a href={`${SITE}/faq`} target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>・<a href={`${SITE}/intro/campaign`} target="_blank" rel="noopener noreferrer" className="underline">婚活支援金について</a>（{CHECKED}確認）。請求先を絞る方法は当サイトの提案です。</p>
         </section>
 
         <section className="mb-12" id="companies">
@@ -181,7 +216,10 @@ export default function KekkonHikakuNetReview() {
         <section className="mb-12">
           <h2 className={H2}>結婚相談所比較ネットの口コミ・評判の掲載状況</h2>
           <p className={P}>
-            当サイトのウェブ検索（{CHECKED}）では、資料請求サービスとしての結婚相談所比較ネットについて、第三者の口コミサイトに投稿された口コミは見つかりませんでした。同サイトには相談所ごとの「クチコミ比較」ページがありますが、これは各結婚相談所に対する口コミで、資料請求サービス自体の評判ではありません。
+            当サイトのウェブ検索（{CHECKED}）では、資料請求サービスとしての結婚相談所比較ネットについて、口コミサイトに投稿された口コミは見つかりませんでした。同サイトには相談所ごとの「クチコミ比較」ページがありますが、これは各結婚相談所に対する口コミで、資料請求サービス自体の評判ではありません。
+          </p>
+          <p className={P}>
+            Q&Aサイトでは、<a href="https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14316483929" target="_blank" rel="noopener noreferrer nofollow" className="text-[#A08447] underline">Yahoo!知恵袋の質問</a>が1件見つかりました（2025年6月19日投稿・回答3件）。質問の中心は電話営業と個人情報の扱いです。回答のうち1件は、請求後に確認の連絡はあったものの無理な勧誘はなかったという内容、別の1件は、請求した相談所から営業の電話がかかってくるという内容でした。回答には運営会社を別の会社と説明する誤りも含まれるため、個別の体験としてではなく、電話を気にする方が多いことを示す例として紹介しています。
           </p>
           <p className={P}>
             利用前に把握しておきたい点として、公式FAQには次の内容が記載されています。
@@ -230,6 +268,40 @@ export default function KekkonHikakuNetReview() {
           </p>
         </section>
 
+        <section className="mb-12">
+          <h2 className={H2}>類似サービス「婚活・結婚おうえんネット」との違い</h2>
+          <p className={P}>
+            名称や仕組みが似た資料一括請求サービスに「婚活・結婚おうえんネット」があります。運営会社が異なる別のサービスのため、両方の公式サイトの記載を並べました。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full min-w-[600px] text-sm border border-[#E5DCCF]">
+              <thead>
+                <tr className="bg-[#FAF7F2]">
+                  {["項目", "結婚相談所比較ネット", "婚活・結婚おうえんネット"].map((h) => <th key={h} className="text-left p-3 border-b border-[#E5DCCF]">{h}</th>)}
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  ["運営会社", "株式会社じげん（東証プライム上場）", "パスクリエイト株式会社（2008年11月設立）"],
+                  ["利用料金", "無料", "無料"],
+                  ["相談所の数（公式の表記）", "厳選大手17社・18社（ロゴは18社）", "厳選18社"],
+                  ["対象年齢", "20〜79歳", "20歳以上（上限なし）"],
+                  ["資料の受け取り", "デジタルパンフレット（メール）または郵送", "郵送（結婚相談所と分からない封筒）"],
+                  ["電話での請求", "公式FAQに記載なし", "可能（平日9:30〜18:00・通話無料）"],
+                  ["請求後の電話", "住所・到着の確認で電話がある場合あり", "資料送付の確認で電話がある場合あり"],
+                ].map((r) => (
+                  <tr key={r[0]}>
+                    <th className={`${TD} text-left bg-[#FAF7F2] font-medium`}>{r[0]}</th>
+                    <td className={TD}>{r[1]}</td>
+                    <td className={TD}>{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className={NOTE}>出典：<a href={`${SITE}/faq`} target="_blank" rel="noopener noreferrer" className="underline">結婚相談所比較ネット よくある質問</a>／婚活・結婚おうえんネット <a href="https://www.kekkon-ouen.net/faq" target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>・<a href="https://www.kekkon-ouen.net/company" target="_blank" rel="noopener noreferrer" className="underline">会社概要</a>（{CHECKED}確認）。両サービスに共通して掲載されている相談所もあり、同じ相談所へ重複して請求すると婚活支援金の対象外になる場合があります。</p>
+        </section>
+
         <A8Banner ad="hikakunet" />
 
         <section className="mb-12">
@@ -263,6 +335,7 @@ export default function KekkonHikakuNetReview() {
             <li>・結婚相談所比較ネット 公式サイト「トップ」「よくある質問」「婚活支援金について」（kekkon.kuraveil.jp・{CHECKED}確認）</li>
             <li>・株式会社じげん「会社概要・アクセス」（zigexn.co.jp・{CHECKED}確認）</li>
             <li>・掲載8社の料金：各社の公式料金ページ（当サイトの各レビューに出典と確認日を記載）</li>
+            <li>・婚活・結婚おうえんネット 公式サイト「トップ」「よくある質問」「会社概要」（kekkon-ouen.net・{CHECKED}確認）</li>
             <li>・第三者の口コミの掲載状況：当サイトによるウェブ検索（{CHECKED}）</li>
           </ul>
         </section>

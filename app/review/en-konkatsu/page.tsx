@@ -9,6 +9,8 @@ import BrandStores from "@/components/BrandStores";
 import ReviewFacts from "@/components/ReviewFacts";
 import ReviewExtra from "@/components/ReviewExtra";
 
+// 2026-12-17（12:00成長）: LiPro の口コミ（83件の★分布・閲覧できた71件の投稿年と★を当サイトで集計）と、「会えない・返事が来ない」という声と公式の定めを組にした節を追加。
+// 公式 en-konkatsu.com は同日メンテナンス中（503）で照合できないため、公式由来の値はすべて既確認日（FEE/RULE/RATE_CHECKED・会員データ 11/28）のまま。
 export const metadata = {
   title: "エン婚活エージェントの口コミ・評判｜オリコン オンライン型1位・返金保証の対象外7条件・料金【2026年10月】",
   description:
@@ -66,7 +68,11 @@ const faqs = [
   },
   {
     q: "エン婚活エージェントの口コミ・評判はどうですか？",
-    a: "オリコン顧客満足度調査（回答3,922人）のページ（オンライン型で2024年・2025年・2026年の1位、70.8点）には、利用者コメント18件（良い点12件・気になる点6件）が掲載されており、始めやすさ・アドバイザーの伴走・オンラインお見合いの手軽さを評価する声と、マッチングや返信が少ない・日程調整がわずらわしいという声の両方が掲載されています。Googleマップの事業所には口コミ41件・評価3.3（当サイトが2026年8月に取得）がありました。",
+    a: "オリコン顧客満足度調査（回答3,922人）のページ（オンライン型で2024年・2025年・2026年の1位、70.8点）には、利用者コメント18件（良い点12件・気になる点6件）が掲載されており、始めやすさ・アドバイザーの伴走・オンラインお見合いの手軽さを評価する声と、マッチングや返信が少ない・日程調整がわずらわしいという声の両方が掲載されています。Googleマップの事業所には口コミ41件・評価3.3（当サイトが2026年8月に取得）、口コミサイト「LiPro」には83件が掲載されています（2026年12月17日確認）。LiProの内訳は星4〜5が46件、星1〜2が25件で、評価が分かれています。",
+  },
+  {
+    q: "エン婚活エージェントは「会えない」「マッチングしない」と言われるのはなぜですか？",
+    a: `紹介や申込みは、双方が希望して初めてお見合いになるためです。LiProの口コミにも、申込みが期限切れで見送りになった、紹介された方と会えなかったという声があります。一方で、約半年で26人とお見合いしたという投稿もあり、地域や年代、申込みの量によって差があります。公式は、会員の多い地域以外では毎月6名以上の紹介が難しい場合があるとしており（${ruleCheckedOn("en-konkatsu")}確認）、入会前にお住まいの地域の会員数を問い合わせることをおすすめします。`,
   },
   {
     q: "毎月何人紹介されますか？地方でも利用できますか？",
@@ -116,6 +122,13 @@ const REVIEW_EXTRA = {
       "count": "利用者コメント18件（調査全体の回答者3,922人）",
       "detail": "コメント18件の内訳は「良い点」12件・「気になる点」6件です。投稿者は30代男性7件・40代男性5件と男性が多めです。",
       "url": "https://life.oricon.co.jp/rank_marriage/company/en-konkatsu/"
+    },
+    {
+      "media": "LiPro エン婚活の口コミ・評判",
+      "score": "3.72（同サイトの総合評価）",
+      "count": "83件（2026年12月17日確認）",
+      "detail": "星5が17件・星4が29件・星3が12件・星2が10件・星1が15件です。単純平均は3.28です（当サイト計算）。",
+      "url": "https://marriage.iid.co.jp/buzzlist/en/"
     }
   ],
   "ratingNotes": [
@@ -188,7 +201,7 @@ export default function EnKonkatsuReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           エン婚活エージェントの口コミ・評判｜料金・返金保証・利用者の声の傾向
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月11日（料金は{feeCheckedOn("en-konkatsu")}、全額返金保証規約・よくある質問は{ruleCheckedOn("en-konkatsu")}、成婚率の表記は{rateCheckedOn("en-konkatsu")}に公式サイトで確認。{ruleCheckedOn("en-konkatsu")}に全額返金保証規約の条件・対象外となる7つの場合・返金時期、よくある質問の紹介人数・提供エリア、料金・累計成婚数の表記を公式サイトで照合し、変更がないことを確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月17日（LiProの口コミ83件の集計を追加。公式サイトは同日メンテナンス中のため、公式の記載は次の各日に確認した内容です。料金は{feeCheckedOn("en-konkatsu")}、全額返金保証規約・よくある質問は{ruleCheckedOn("en-konkatsu")}、成婚率の表記は{rateCheckedOn("en-konkatsu")}に公式サイトで確認。{ruleCheckedOn("en-konkatsu")}に全額返金保証規約の条件・対象外となる7つの場合・返金時期、よくある質問の紹介人数・提供エリア、料金・累計成婚数の表記を公式サイトで照合し、変更がないことを確認）</p>
 
         <div className="rounded-xl overflow-hidden border border-gray-200 shadow-sm mb-8">
           <img src="/ss-en-konkatsu.jpg" alt="エン婚活エージェント 公式サイト" className="w-full h-auto" />
@@ -290,6 +303,57 @@ export default function EnKonkatsuReview() {
           </div>
           <p className="text-xs text-[#999] mt-3">出典: エン婚活エージェント公式「よくある質問」「全額返金保証規約」（{ruleCheckedOn("en-konkatsu")}確認）、オリコン顧客満足度 エン婚活エージェント（2026年10月27日確認）。論点は口コミ記事の見出しから当サイトが整理したもので、件数を示すものではありません。</p>
         </section>
+        <section className="mb-12" id="lipro">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">LiProの口コミ83件の評価の分布</h2>
+          <p className="text-sm text-[#2C2C2C]/70 leading-relaxed mb-4">
+            口コミサイト「LiPro」に掲載されているエン婚活エージェントの口コミ83件について、評価の内訳を確認しました（2026年12月17日確認）。星4〜5が46件（55.4%）、星1〜2が25件（30.1%）で、満足した方と不満を持った方に分かれています。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-gray-100">
+              <thead><tr className="bg-[#F5F0EB]"><th className="px-4 py-3 text-left font-medium">評価</th><th className="px-4 py-3 text-left font-medium">全83件</th><th className="px-4 py-3 text-left font-medium">2016〜2021年の投稿（41件）</th><th className="px-4 py-3 text-left font-medium">2022〜2025年の投稿（30件）</th></tr></thead>
+              <tbody>
+                {[
+                  ["星5", "17件", "11件", "3件"],
+                  ["星4", "29件", "15件", "12件"],
+                  ["星3", "12件", "4件", "5件"],
+                  ["星2", "10件", "5件", "4件"],
+                  ["星1", "15件", "6件", "6件"],
+                  ["単純平均（当サイト計算）", "3.28", "3.49", "3.07"],
+                ].map((r) => (
+                  <tr key={r[0]} className="border-t border-gray-50">{r.map((c, i) => <td key={i} className="px-4 py-3">{c}</td>)}</tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-[#2C2C2C]/70 leading-relaxed mt-4">
+            2022年以降の投稿に限ると星5の割合が下がり、単純平均も低くなっています。件数が少ないため傾向の断定はできませんが、古い口コミには現在と異なる料金（登録料9,800円など）を前提にした評価が含まれます。投稿日を確認しながらお読みください。
+          </p>
+          <p className="text-xs text-[#999] mt-3">出典: <a href="https://marriage.iid.co.jp/buzzlist/en/" target="_blank" rel="noopener noreferrer nofollow" className="underline">LiPro「エン婚活の口コミ・評判」</a>（2026年12月17日確認・当サイト集計）。投稿年別の件数は、同ページで投稿日と評価を確認できた71件によるもので、全83件とは一致しません。同サイトが表示する総合評価（3.72）は算出方法が示されておらず、単純平均とは異なります。口コミの本文は転載していません。</p>
+        </section>
+
+        <section className="mb-12" id="aenai">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">「会えない」という声と、公式の仕組みから考えられる対処</h2>
+          <p className="text-sm text-[#2C2C2C]/70 leading-relaxed mb-4">
+            気になる口コミの中には、申込みに返事が来ない、紹介された方と会えないという声があります。LiProの2022年以降の30件では、3件がこの点に触れていました。口コミで挙がる状況ごとに、公式の定めと入会前後にできる対処を整理しました。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[680px] text-sm border border-gray-100">
+              <thead><tr className="bg-[#F5F0EB]"><th className="px-4 py-3 text-left font-medium">状況</th><th className="px-4 py-3 text-left font-medium">公式の定め・データ</th><th className="px-4 py-3 text-left font-medium">対処（当サイトの提案）</th></tr></thead>
+              <tbody>
+                {[
+                  ["お住まいの地域に会員が少ない", `関東・関西・東海と、福岡・熊本・佐賀・広島・岡山・山口・静岡・宮城・北海道以外では、毎月6名以上の紹介が難しい場合がある（${ruleCheckedOn("en-konkatsu")}確認）`, "入会前の無料相談で、通える範囲・希望年齢の会員数を問い合わせる"],
+                  ["同年代の相手が少ない", "会員の年齢比は、40代以上が男性51%・女性29%。女性は30代が59%を占める（2026年11月28日確認の会員データから当サイト計算）", "40代以上の男性は、同年代の女性に絞ると候補が限られるため、希望年齢に幅を持たせる"],
+                  ["紹介を待つだけで成立しない", "データマッチングの紹介は毎月6名以上。IBJ Onlineも追加料金なしで利用できる", "紹介への回答に加え、会員検索から自分でも申し込む"],
+                  ["3ヵ月たっても一度も会えない", `登録料と3ヵ月分の月会費が返金される。ただし、毎月最低1名に「会いたい」と回答していることなどが条件（${ruleCheckedOn("en-konkatsu")}確認）`, "回答の期限と希望条件の変更に注意し、毎月の回答を欠かさない。条件を大きく変えると対象外になる場合がある"],
+                ].map((r) => (
+                  <tr key={r[0]} className="border-t border-gray-50">{r.map((c, i) => <td key={i} className="px-4 py-3 align-top">{c}</td>)}</tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-[#999] mt-3">出典: エン婚活エージェント公式「よくある質問」「全額返金保証規約」「会員データ」、LiPro「エン婚活の口コミ・評判」（2026年12月17日確認）。公式サイトは2026年12月17日時点でメンテナンス中のため、公式の内容は表中の日付に確認したものです。年齢比は公式の会員データの値で、コネクトシップやIBJ Onlineなど外部データベースの会員を含むかどうかの記載はありません。</p>
+        </section>
+
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">全額返金保証の適用条件と対象外となる7つの場合</h2>
           <p className="text-sm text-[#2C2C2C]/70 leading-relaxed mb-4">

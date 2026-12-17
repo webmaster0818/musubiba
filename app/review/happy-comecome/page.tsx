@@ -12,9 +12,14 @@ import { IBJ_MEMBERS_LABEL } from "@/data/ibj";
 // 店舗ページからは lib/agencies.ts の BRAND_REVIEWS で本ページへ導線を張る（同じ事実を店舗ページに複製しない）。
 // 料金・成婚率・退会規定・会社概要は公式（1rankue.com の /system/・トップ・/faq/・/company/）で 2026-12-03 に確認。
 // Googleマップの口コミ件数は Places API で 2026-12-03 に取得（恵比寿86件・銀座76件）。評価点は転記しない。
-// IBJ公式サイトの相談所ページ（クチコミ件数）は当日特定できなかったため掲載していない。
+// 2026-12-17（12:00成長）: IBJ公式サイトの相談所ページ（加盟番号48385）を特定。料金5項目・成婚率・累計成婚の表記が一致することを確認し、
+// クチコミ68件・エピソード1件、申込み数・支払い方法を追加。JM（jm-h.com）の件数と直近8件の傾向を当サイトで集計（評価点・本文は転記しない）。
+// 同日、公式 1rankue.com は証明書の不一致で閲覧できなかったため、公式サイト由来の記載の確認日は 12/3 のまま据え置く。
 
 const CHECKED = "2026年12月3日";
+const IBJ_CHECKED = "2026年12月17日";
+const IBJ_PAGE = "https://www.ibjapan.com/area/tokyo/48385/";
+const JMH = "https://jm-h.com/kuchikomi-kamukamu";
 const OFFICIAL = "https://www.1rankue.com";
 const EBISU_SLUG = "結婚相談所ハッピーカムカム恵比寿サロン-7874";
 const GINZA_SLUG = "結婚相談所ハッピーカムカム銀座サロン-becd";
@@ -22,7 +27,7 @@ const GINZA_SLUG = "結婚相談所ハッピーカムカム銀座サロン-becd"
 export const metadata: Metadata = {
   title: "ハッピーカムカムの口コミ・評判と料金｜恵比寿・銀座・1年以内成婚率51.0%の定義【2026年12月確認】",
   description:
-    "結婚相談所ハッピーカムカム（恵比寿・銀座）の口コミ・評判と料金を公式サイトで確認しました。入会金88,000円・月会費16,500円・成婚料242,000円（税込）、1年以内成婚率51.0%の定義、退会規定、両サロンの口コミ件数を整理しています。",
+    "結婚相談所ハッピーカムカム（恵比寿・銀座）の口コミ・評判と料金を公式サイトとIBJの相談所ページで確認しました。入会金88,000円・月会費16,500円・成婚料242,000円（税込）、1年以内成婚率51.0%の定義、退会規定、両サロンの口コミ件数を整理しています。",
   alternates: { canonical: "/review/happy-comecome/" },
 };
 
@@ -33,7 +38,7 @@ const yearTotal = initial + fee.monthly * 12 + fee.omiai * 6 + fee.success;
 const faqs = [
   {
     q: "ハッピーカムカムの口コミ・評判はどうですか？",
-    a: "2026年12月3日に当サイトがGoogleマップの掲載情報を取得したところ、口コミ件数は恵比寿サロン86件・銀座サロン76件でした。公式サイトには成婚者の手紙や体験談が掲載されています。料金は月会費16,500円・成婚料242,000円と、当サイトが料金を掲載している相談所の中では高めの水準のため、公式が示す成婚率の定義とあわせて判断することをおすすめします。",
+    a: "2026年12月3日に当サイトがGoogleマップの掲載情報を取得したところ、口コミ件数は恵比寿サロン86件・銀座サロン76件でした。IBJ公式サイトの相談所ページにはクチコミ68件、結婚相談所の口コミサイト「JM」には263件が掲載されています（2026年12月17日確認）。JMの直近8件では、6件が担当者のサポートや連絡の速さを評価する一方、連絡の遅さや急な入金依頼に触れた投稿も1件ありました。料金は月会費16,500円・成婚料242,000円と、当サイトが料金を掲載している相談所の中では高めの水準のため、公式が示す成婚率の定義とあわせて判断することをおすすめします。",
   },
   {
     q: "ハッピーカムカムの料金は総額いくらですか？",
@@ -50,6 +55,10 @@ const faqs = [
   {
     q: "ハッピーカムカムに年齢制限はありますか？",
     a: "公式サイトでは、年齢によって入会を制限しておらず、これまで23〜80歳の方の成婚実績があると記載されています。サービスの質を保つため、月の新規入会者を50名に絞っているとも案内されています（2026年12月3日確認）。",
+  },
+  {
+    q: "ハッピーカムカムでは月に何人までお見合いを申し込めますか？",
+    a: "IBJの相談所ページでは、申込みは月100件まで、申受けは無制限と記載されています。お見合い料は1件11,000円のため、成立した件数に応じて費用が増えます。支払い方法は振込・口座振替・現金です（2026年12月17日確認）。",
   },
   {
     q: "恵比寿サロンと銀座サロンのどちらで相談できますか？",
@@ -88,7 +97,7 @@ export default function HappyComecomeReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           ハッピーカムカムの口コミ・評判と料金｜恵比寿・銀座の仲人型結婚相談所
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CHECKED}（料金・成婚実績・退会規定・会社概要は同日に<a href={`${OFFICIAL}/`} target="_blank" rel="noopener noreferrer" className="underline">公式サイト</a>で確認）／当ページは提携広告（PR）を含みます</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: {IBJ_CHECKED}（料金・成婚実績は同日に<a href={IBJ_PAGE} target="_blank" rel="noopener noreferrer" className="underline">IBJの相談所ページ</a>、退会規定・会社概要は{CHECKED}に<a href={`${OFFICIAL}/`} target="_blank" rel="noopener noreferrer" className="underline">公式サイト</a>で確認）／当ページは提携広告（PR）を含みます</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -98,10 +107,10 @@ export default function HappyComecomeReview() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>どんな相談所か</strong>：東京の恵比寿・銀座にサロンを置くIBJ加盟の仲人型結婚相談所です。運営は株式会社ハッピーカムカム（2002年設立）で、アドバイザーがお相手を厳選して紹介する「時短婚活®」を掲げています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>実績</strong>：<strong>1年以内成婚率51.0%</strong>（2024年4月〜2025年3月の入会者のうち1年以内に成婚退会した割合）、成婚まで平均10か月、累計2,800組と公表しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：初期費用121,000円（入会金＋登録料）、月会費16,500円、お見合い料11,000円/件、成婚料242,000円（税込）の1プランです。1年で成婚した場合の総額目安は<strong>約62.7万円</strong>（当サイト計算）です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミ・評判</strong>：Googleマップの口コミは恵比寿サロン86件・銀座サロン76件です（2026年12月3日取得・<a href="#reviews" className="underline text-[#A08447]">詳細</a>）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミ・評判</strong>：Googleマップに計162件（恵比寿86件・銀座76件・2026年12月3日取得）、IBJ公式サイトに68件、口コミサイト「JM」に263件が掲載されています。担当者のサポートを評価する声が多く、費用面では評価が分かれます（<a href="#reviews" className="underline text-[#A08447]">詳細</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：費用よりも、少ないお見合い回数で早く成婚することを重視する方、都内のサロンで対面の相談を受けたい方に適しています。</span></li>
           </ul>
-          <p className={`${NOTE} mt-4`}>※本ページの料金・実績は公式サイトの公表情報にもとづきます（{CHECKED}確認）。ご利用前に、公式サイトおよび無料相談にて最新の料金・契約条件をご確認ください。</p>
+          <p className={`${NOTE} mt-4`}>※本ページの料金・実績は、公式サイト（{CHECKED}確認）とIBJの相談所ページ（{IBJ_CHECKED}確認）の公表情報にもとづきます。ご利用前に、公式サイトおよび無料相談にて最新の料金・契約条件をご確認ください。</p>
         </div>
 
         <section className="mb-12">
@@ -116,6 +125,9 @@ export default function HappyComecomeReview() {
                   ["タイプ・加盟連盟", `仲人型（担当制＋男女チームのサポート）・IBJ加盟店。お相手探しはIBJの会員が対象（IBJ全体 ${IBJ_MEMBERS_LABEL}）`],
                   ["アドバイザー", "12名体制（公式サイトのアドバイザー紹介に12名を掲載）"],
                   ["認証", "マル適マーク（CMS）取得"],
+                  ["お見合いの申込み", "申込みは月100件まで・申受けは無制限（IBJの相談所ページ）"],
+                  ["支払い方法", "振込・口座振替・現金（IBJの相談所ページ）"],
+                  ["対応地域", "日本全国・オンライン面談可能（IBJの相談所ページ）"],
                   ["受付", "相談予約の電話は年中無休 8:00〜22:00。無料相談はサロンまたはオンライン（Zoom）"],
                   ["入会の受け入れ", "月の新規入会者を50名に限定。年齢による入会制限なし"],
                 ].map(([k, v]) => (
@@ -128,7 +140,7 @@ export default function HappyComecomeReview() {
             </table>
           </div>
           <p className={NOTE}>
-            出典：<a href={`${OFFICIAL}/company/`} target="_blank" rel="noopener noreferrer" className="underline">公式「会社概要」</a>／<a href={`${OFFICIAL}/system/`} target="_blank" rel="noopener noreferrer" className="underline">システム・料金</a>／<a href={`${OFFICIAL}/faq/`} target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>／<a href={`${OFFICIAL}/`} target="_blank" rel="noopener noreferrer" className="underline">公式トップ</a>（{CHECKED}確認）。公式トップでは加盟連盟の会員数を「10万人（2026年3月時点）」と記載しています。
+            出典：<a href={`${OFFICIAL}/company/`} target="_blank" rel="noopener noreferrer" className="underline">公式「会社概要」</a>／<a href={`${OFFICIAL}/system/`} target="_blank" rel="noopener noreferrer" className="underline">システム・料金</a>／<a href={`${OFFICIAL}/faq/`} target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>／<a href={`${OFFICIAL}/`} target="_blank" rel="noopener noreferrer" className="underline">公式トップ</a>（{CHECKED}確認）／<a href={IBJ_PAGE} target="_blank" rel="noopener noreferrer" className="underline">IBJ「ハッピーカムカム」</a>（加盟番号48385・{IBJ_CHECKED}確認）。公式トップでは加盟連盟の会員数を「10万人（2026年3月時点）」と記載しています。
           </p>
         </section>
 
@@ -155,7 +167,7 @@ export default function HappyComecomeReview() {
             </table>
           </div>
           <p className={NOTE}>
-            ※すべて税込で、公式「<a href={`${OFFICIAL}/system/`} target="_blank" rel="noopener noreferrer" className="underline">システム・料金</a>」の「アガペAコース（1プランのみ）」の表記です（{CHECKED}確認）。同ページには期間限定の特典の案内がありますが、内容が変わるため本ページには掲載していません。公式は、1年間の活動費用の業界相場を約32万〜45万円（2025年度「IBJ成婚白書」をもとに同社が算出）とし、同社は約50万〜60万円と説明しています。初期費用・月会費・成婚料の相場は<Link href="/knowledge/cost/" className="underline">結婚相談所の料金相場</Link>で整理しています。
+            ※すべて税込で、公式「<a href={`${OFFICIAL}/system/`} target="_blank" rel="noopener noreferrer" className="underline">システム・料金</a>」の「アガペAコース（1プランのみ）」の表記です（{CHECKED}確認）。<a href={IBJ_PAGE} target="_blank" rel="noopener noreferrer" className="underline">IBJの相談所ページ</a>でも、入会時初期費用121,000円・月会費16,500円・お見合い料11,000円・成婚料242,000円（税込）と同額です（{IBJ_CHECKED}確認）。同ページには期間限定の特典の案内がありますが、内容が変わるため本ページには掲載していません。公式は、1年間の活動費用の業界相場を約32万〜45万円（2025年度「IBJ成婚白書」をもとに同社が算出）とし、同社は約50万〜60万円と説明しています。初期費用・月会費・成婚料の相場は<Link href="/knowledge/cost/" className="underline">結婚相談所の料金相場</Link>で整理しています。
           </p>
         </section>
 
@@ -173,7 +185,7 @@ export default function HappyComecomeReview() {
                 <tr><td className={TD}>1年以内成婚率 51.0%</td><td className={TD}>2024年4月1日〜2025年3月31日に入会した方のうち、1年以内に成婚退会した方の割合（分母は入会者）</td></tr>
                 <tr><td className={TD}>成婚まで平均10か月</td><td className={TD}>算出期間の注記なし</td></tr>
                 <tr><td className={TD}>累計2,800組</td><td className={TD}>成婚退会した方の全体数</td></tr>
-                <tr><td className={TD}>平均お見合い回数6件／初回お見合いまで平均33日</td><td className={TD}>成婚した方の平均お見合い回数／契約から初回お見合いまでの平均日数</td></tr>
+                <tr><td className={TD}>平均お見合い回数6件／初回お見合いまで平均33日</td><td className={TD}>成婚した方の平均お見合い回数／契約から初回お見合いまでの平均日数。IBJの相談所ページでは「平均5回のお見合でのご成婚」と記載され、表記が異なります</td></tr>
               </tbody>
             </table>
           </div>
@@ -196,15 +208,39 @@ export default function HappyComecomeReview() {
               <tbody>
                 <tr><td className={TD}>Googleマップ（恵比寿サロン）</td><td className={TD}>86件</td><td className={TD}><Link href={`/agency/${encodeURIComponent(EBISU_SLUG)}/`} className="text-[#A08447] underline">恵比寿サロンの店舗ページ</Link></td></tr>
                 <tr><td className={TD}>Googleマップ（銀座サロン）</td><td className={TD}>76件</td><td className={TD}><Link href={`/agency/${encodeURIComponent(GINZA_SLUG)}/`} className="text-[#A08447] underline">銀座サロンの店舗ページ</Link></td></tr>
+                <tr><td className={TD}><a href={IBJ_PAGE} target="_blank" rel="noopener noreferrer" className="underline">IBJ公式サイト（相談所ページ）</a></td><td className={TD}>クチコミ68件・成婚者エピソード1件</td><td className={TD}>－</td></tr>
+                <tr><td className={TD}><a href={JMH} target="_blank" rel="noopener noreferrer nofollow" className="underline">JM（結婚相談所の口コミサイト）</a></td><td className={TD}>263件</td><td className={TD}>－</td></tr>
                 <tr><td className={TD}><a href={`${OFFICIAL}/voice/`} target="_blank" rel="noopener noreferrer" className="underline">公式サイト「成婚者の喜びの声」</a></td><td className={TD}>体験談・成婚者の手紙を掲載</td><td className={TD}>－</td></tr>
               </tbody>
             </table>
           </div>
+          <h3 className="text-base font-medium mb-3 text-[#2C2C2C]">直近の口コミで触れられている内容（JMの8件を当サイトで分類）</h3>
+          <p className={P}>
+            口コミサイト「JM」の最新8件（2026年2月12日〜10月22日の投稿）を、触れられている内容ごとに数えました。1件の投稿が複数の項目に該当する場合があります。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full min-w-[420px] text-sm border border-[#E5DCCF]">
+              <thead><tr className="bg-[#FAF7F2]"><th className="text-left p-3 border-b border-[#E5DCCF]">内容</th><th className="text-left p-3 border-b border-[#E5DCCF]">件数</th></tr></thead>
+              <tbody>
+                {[
+                  ["担当者のサポート・助言、連絡の速さを評価", "6件"],
+                  ["成婚退会（成婚）に至ったと記載", "4件"],
+                  ["連絡の遅さ・急な入金依頼に戸惑った", "1件"],
+                  ["男性側の負担が大きい料金の仕組みに違和感", "1件"],
+                ].map((r) => (
+                  <tr key={r[0]}>{r.map((c) => <td key={c} className={TD}>{c}</td>)}</tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className={P}>
+            同サイトが2026年11月15日時点の260件を分析した結果でも、サポート・カウンセラーに関する意見は89.1%が肯定的である一方、料金・費用対効果では肯定的な意見が29.7%、否定的な意見が45.3%とされています。無料相談では、お見合いの件数を含めた総額と、担当者との連絡方法・返信の目安を確認しておくことをおすすめします。
+          </p>
           <p className={P}>
             公式サイトでは、無料相談に2時間程度かけて要望を聞くこと、無料相談で無理に入会を勧めないこと、専任の担当者と男女のアドバイザーがチームでサポートすることを特徴としています。一方、月会費16,500円・お見合い料11,000円/件・成婚料242,000円は、当サイトが料金を掲載している相談所の中でも高めの水準です。費用と、公表されている成婚率・活動期間の両方を踏まえてご検討ください。
           </p>
           <p className={NOTE}>
-            ※Googleマップの件数は当サイトが Google Places API で{CHECKED}に取得した値です（店舗ページの数値は2026年8月18日取得のため、件数が異なります）。当サイトでは各媒体の評価点は転記していません。公式サイトの体験談は相談所が掲載している声です。
+            ※Googleマップの件数は当サイトが Google Places API で{CHECKED}に取得した値です（店舗ページの数値は2026年8月18日取得のため、件数が異なります）。IBJ公式サイトとJMの件数は{IBJ_CHECKED}時点で、口コミの本文は転載せず内容のみを分類しています。当サイトでは各媒体の評価点は転記していません。公式サイトの体験談は相談所が掲載している声です。
           </p>
         </section>
 
@@ -241,6 +277,8 @@ export default function HappyComecomeReview() {
           <h2 className={H2}>出典</h2>
           <ul className="space-y-2 text-xs text-[#2C2C2C]/65 leading-relaxed">
             <li>・結婚相談所ハッピーカムカム 公式サイト「トップ」「システム・料金」「よくある質問」「会社概要」「恵比寿サロン」「銀座サロン」（1rankue.com・{CHECKED}確認）</li>
+            <li>・IBJ公式サイト「ハッピーカムカム」（加盟番号48385・{IBJ_CHECKED}確認）</li>
+            <li>・JM「ハッピーカムカムの口コミと評判」（jm-h.com・{IBJ_CHECKED}確認）</li>
             <li>・Googleマップの口コミ件数：当サイトが Google Places API で取得（{CHECKED}）</li>
           </ul>
         </section>

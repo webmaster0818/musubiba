@@ -516,6 +516,7 @@ export default function ExcellenceAoyamaReview() {
           </p>
           <ul className="space-y-2 text-sm">
             <li><Link href="/compare/" className="text-[#A08447] underline">結婚相談所の料金比較（一覧）を見る</Link></li>
+            <li><Link href="/review/happy-comecome/" className="text-[#A08447] underline">ハッピーカムカム（恵比寿・銀座）の口コミ・料金を見る</Link></li>
             <li><Link href="/review/wellsma/" className="text-[#A08447] underline">ウェルスマの評判・料金を見る</Link></li>
             <li><Link href="/review/partner-agent/" className="text-[#A08447] underline">パートナーエージェントの評判・料金を見る</Link></li>
             <li><Link href="/review/sunmarie/" className="text-[#A08447] underline">サンマリエの評判・料金を見る</Link></li>

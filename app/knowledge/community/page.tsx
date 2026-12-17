@@ -600,6 +600,7 @@ export default function KnowledgeCommunity() {
             <Link href="/knowledge/kojinjouhou/" className={pill}>結婚相談所の個人情報の扱い</Link>
             <Link href="/knowledge/stalker/" className={pill}>婚活で知り合った相手のストーカー被害</Link>
             <Link href="/review/onet/" className={pill}>オーネット</Link>
+            <Link href="/review/ibj-matching/" className={pill}>IBJ Matching（婚活パーティー）の口コミ</Link>
             <Link href="/review/ensports/" className={pill}>エンスポーツ</Link>
             <Link href="/compare/" className={pill}>結婚相談所の料金比較</Link>
           </div>
