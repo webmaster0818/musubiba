@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-06 確認）。
 // ・センターの設置（平成20年11月11日開設）・県から一般社団法人愛媛県法人会連合会への委託・de愛イベント（10人〜20人程度）・愛結び（平成23年度開始）：愛媛県「えひめ結婚支援センターについて」（2023年1月24日更新）
@@ -174,6 +175,8 @@ export default function KnowledgeEhime() {
           愛媛県で婚活をする方へ：えひめ結婚支援センター（愛結び・de愛イベント）の料金と仕組み、市町の支援、婚姻件数の推移と民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月6日（料金・登録条件・実績・愛結びコーナーは同日にえひめ結婚支援センター公式サイトと愛媛県公式サイトで、市町の支援は大洲市・松山市・新居浜市・宇和島市の公式サイトで確認。婚姻件数は人口動態統計から転記）</p>
+
+        <CenterStopNotice center="ehime" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

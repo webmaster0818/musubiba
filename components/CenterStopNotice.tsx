@@ -134,6 +134,15 @@ const NOTICES = {
       { label: "チアフルながの「『NAGANO ai MATCH』一時停止のお知らせ」（2026年12月8日）", url: "https://www.cheerful-nagano.com/news-marriage/33293/" },
     ],
   },
+  ehime: {
+    title: "「えひめ結婚支援センター」は、県の公式ページで一時停止が案内されています",
+    body: [
+      "愛媛県の公式ページでは、緊急メンテナンスの実施に伴い、ホームページ等を含むシステムを一時停止していると案内されています。再開については、目途が立ち次第、県のページで改めて知らせるとされています。",
+    ],
+    links: [
+      { label: "愛媛県「えひめ結婚支援センターについて」", url: "https://www.pref.ehime.jp/page/7035.html" },
+    ],
+  },
 };
 
 export default function CenterStopNotice({ center }: { center: keyof typeof NOTICES }) {
