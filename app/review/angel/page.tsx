@@ -113,7 +113,7 @@ export default function AngelReview() {
         </section>
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">運営会社と公式に掲載されている実績</h2>
-          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">運営は株式会社カンキョーアイ（東京都港区）です。会社案内では、経済産業省の中小企業新事業活動促進法にもとづく経営革新事業の認定（結婚情報事業者として日本初）、東京都中小企業振興公社の新製品・新技術開発助成事業の認定などを実績として挙げています。公式トップでは、経営革新事業として神奈川県知事の承認を受けた日を平成18年12月5日と記載しています。</p>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">運営は株式会社カンキョーアイ（東京都港区）です。会社案内では、経済産業省の中小企業新事業活動促進法にもとづく経営革新事業の認定（結婚情報事業者として日本初）、東京都中小企業振興公社の新製品・新技術開発助成事業の認定などを実績として挙げています。公式のお知らせでは、平成18年11月20日に経営革新事業として神奈川県知事の承認を受けたと案内しています（公式トップには平成18年12月5日付けで掲載）。</p>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">会社案内の社長メッセージには「エンジェルを運営して早18年」「30,000組を超える会員様のご成婚」、サービスのページには「創業から26年間」と記載されています。いずれも掲載時期や算出方法の記載はなく、当サイトでは確認できていません。</p>
           <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">出典：<a href="https://www.angelclub.jp/company/" {...ext} className="underline">会社案内</a>・<a href="https://www.angelclub.jp/" {...ext} className="underline">エンジェル 公式トップ</a>（{CHECKED}確認）。なお、当サイトは利用者の口コミを独自に集めていません。</p>
         </section>
