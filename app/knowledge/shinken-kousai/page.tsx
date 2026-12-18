@@ -627,6 +627,7 @@ export default function KnowledgeShinkenKousai() {
         <section className="mb-12">
           <h2 className={h2}>関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/shinken-dashin/" className={pill}>真剣交際の打診の手順</Link>
             <Link href="/knowledge/kari-kousai-kakunin/" className={pill}>仮交際で確認すること</Link>
             <Link href="/knowledge/kari-kousai-kakuritsu/" className={pill}>仮交際から真剣交際に進む確率</Link>
             <Link href="/knowledge/kari-kousai-shuryo/" className={pill}>仮交際の終了</Link>

@@ -398,6 +398,7 @@ export default function KnowledgeMachida() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/kawasaki/" className={pill}>川崎市の婚活</Link>
             <Link href="/knowledge/setagaya/" className={pill}>世田谷区の婚活支援（せた婚）</Link>
             <Link href="/knowledge/ota/" className={pill}>大田区の結婚相談・婚活支援</Link>
             <Link href="/knowledge/suginami/" className={pill}>杉並区の結婚相談所</Link>

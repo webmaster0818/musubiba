@@ -415,6 +415,7 @@ export default function KnowledgeOdawara() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/yokosuka/" className={pill}>横須賀市の婚活</Link>
             <Link href="/knowledge/kumagaya/" className={pill}>熊谷市の婚活支援</Link>
             <Link href="/knowledge/kushiro/" className={pill}>釧路市の婚活支援</Link>
             <Link href="/knowledge/nagaoka/" className={pill}>長岡市の婚活支援</Link>
