@@ -21,6 +21,7 @@ export default function AreaPage() {
         <p className="leading-relaxed text-[#555]">
           大手(オーネット・ツヴァイ・IBJメンバーズ等)の費用・仕組みは、<Link href="/compare/" className="underline">当サイトの比較レビュー</Link>でご確認いただけます。
           個人経営の仲人型相談所については、掲載しているGoogleマップのリンクから雰囲気や口コミをご確認ください。
+          福岡市内のIBJ加盟74件の1年総額は、<Link href="/knowledge/fukuoka-yasui/" className="underline">福岡の結婚相談所の料金比較</Link>で集計しています。
           相談所選びの基本は、<Link href="/knowledge/how-to-choose/" className="underline">選び方ガイド</Link>にまとめています。
         </p>
       </div>

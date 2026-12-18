@@ -400,6 +400,7 @@ export default function KnowledgeSuginami() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/nerima/" className={pill}>練馬区の結婚相談所の料金</Link>
             <Link href="/knowledge/nakano/" className={pill}>中野区の結婚相談所・婚活支援</Link>
             <Link href="/knowledge/kichijoji/" className={pill}>吉祥寺（武蔵野市）の結婚相談所・婚活支援</Link>
             <Link href="/knowledge/setagaya/" className={pill}>世田谷区の結婚相談・婚活支援</Link>

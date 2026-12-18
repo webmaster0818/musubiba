@@ -475,6 +475,7 @@ export default function KnowledgeOmiai50dai() {
         <section className={sec}>
           <h2 className={h2}>関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/onet-superior/" className={pill}>オーネットスーペリアの料金</Link>
             <Link href="/knowledge/50s/" className={pill}>50代の婚活の現状</Link>
             <Link href="/knowledge/saikon-50dai/" className={pill}>50代の再婚と相続・年金</Link>
             <Link href="/knowledge/senior/" className={pill}>60代・70代のシニア婚活</Link>
