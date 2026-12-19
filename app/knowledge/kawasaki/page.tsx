@@ -359,6 +359,7 @@ export default function KnowledgeKawasaki() {
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
             <Link href="/compare/online/" className={pill}>オンライン結婚相談所の比較</Link>
             <Link href="/review/zwei/" className={pill}>ツヴァイの料金と特徴</Link>
+            <Link href="/knowledge/fujisawa/" className={pill}>藤沢市の結婚相談所の料金</Link>
             <Link href="/knowledge/mikon-danjohi/" className={pill}>未婚者の男女比</Link>
             <Link href="/knowledge/how-to-choose/" className={pill}>結婚相談所の選び方</Link>
           </div>

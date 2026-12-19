@@ -424,6 +424,7 @@ export default function KnowledgeOdawara() {
             <Link href="/knowledge/numazu/" className={pill}>沼津市の婚活支援</Link>
             <Link href="/knowledge/mishima/" className={pill}>三島市の婚活支援</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
+            <Link href="/knowledge/hiratsuka/" className={pill}>平塚市と近隣の結婚相談所の料金</Link>
             <Link href="/knowledge/how-to-choose/" className={pill}>結婚相談所の選び方</Link>
             <Link href="/knowledge/flow/" className={pill}>結婚相談所の流れ</Link>
             <Link href="/compare/" className={pill}>24社の料金比較</Link>

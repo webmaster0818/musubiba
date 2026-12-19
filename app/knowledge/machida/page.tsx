@@ -413,6 +413,7 @@ export default function KnowledgeMachida() {
             <Link href="/knowledge/mikon-danjohi/" className={pill}>未婚者の男女比</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
             <Link href="/knowledge/how-to-choose/" className={pill}>結婚相談所の選び方</Link>
+            <Link href="/knowledge/sagamihara/" className={pill}>相模原市の婚活イベントと相談所の料金</Link>
             <Link href="/knowledge/flow/" className={pill}>結婚相談所の流れ</Link>
             <Link href="/compare/online/" className={pill}>オンライン結婚相談所の比較</Link>
             <Link href="/compare/" className={pill}>24社の料金比較</Link>

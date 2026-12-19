@@ -421,6 +421,7 @@ export default function KnowledgeTahara() {
             <Link href="/knowledge/20s/" className={pill}>20代女性の婚活</Link>
             <Link href="/knowledge/kofu/" className={pill}>甲府市の結婚相談所・婚活支援</Link>
             <Link href="/knowledge/yokkaichi/" className={pill}>四日市市の婚活支援</Link>
+            <Link href="/knowledge/toyokawa/" className={pill}>豊川市の婚活支援と相談所の料金</Link>
             <Link href="/knowledge/marugame/" className={pill}>丸亀市の婚活支援</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
             <Link href="/compare/" className={pill}>24社の料金比較</Link>

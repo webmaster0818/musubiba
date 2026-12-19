@@ -333,6 +333,7 @@ export default function KnowledgeKariya() {
             <Link href="/knowledge/shimonoseki/" className={pill}>下関市の婚活支援</Link>
             <Link href="/knowledge/ueno/" className={pill}>上野・台東区の結婚相談所</Link>
             <Link href="/knowledge/gifu/" className={pill}>おみサポ・ぎふ（岐阜県）</Link>
+            <Link href="/knowledge/anjo/" className={pill}>安城市の婚活支援と相談所の料金</Link>
             <Link href="/knowledge/mie/" className={pill}>三重県の結婚支援</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
             <Link href="/compare/" className={pill}>24社の料金比較</Link>
