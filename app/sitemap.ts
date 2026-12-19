@@ -327,6 +327,8 @@ for (const r of ["/review/ibj-matching", "/review/happy-comecome", "/review/mira
 for (const r of ["/review/naco-do", "/review/sunmarie"]) UPDATED[r] = "2026-12-18";
 // 2026-12-19 朝③: 岡山県の12/18更新（日時未定のお引合せ・チャット停止中の連絡先交換・相談受付・年末年始）を停止告知に反映
 for (const r of ["/knowledge/okayama", "/knowledge/kurashiki"]) UPDATED[r] = "2026-12-19";
+// 2026-12-19 12:00成長: pitto（活動期間・親の相談・お見合いと交際終了の連絡・メディア掲載・口コミ媒体の再確認）とベルロード（Googleマップ彦根店7件・審査日数・都道府県別会員数の照会）
+for (const r of ["/review/pitto", "/review/bellroad"]) UPDATED[r] = "2026-12-19";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",
