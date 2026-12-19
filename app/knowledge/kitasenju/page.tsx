@@ -368,6 +368,7 @@ export default function KnowledgeKitasenju() {
             <Link href="/knowledge/shimanto/" className={pill}>四万十市の結婚相談所・婚活支援</Link>
             <Link href="/knowledge/ube/" className={pill}>宇部市の結婚相談所・婚活支援</Link>
             <Link href="/knowledge/oogata/" className={pill}>大潟村の婚活支援</Link>
+            <Link href="/knowledge/katsushika/" className={pill}>葛飾区の結婚相談所の料金</Link>
           </div>
         </section>
 
