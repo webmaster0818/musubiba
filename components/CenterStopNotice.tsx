@@ -1,15 +1,22 @@
 // 自治体の結婚支援センターのシステム停止のお知らせ（2026-12-17 新設）。
-// 各センターの公式サイト・県市の公式ページで 2026-12-17 に確認した内容のみ。再開が発表されたら該当ページから外す。
+// 各センターの公式サイト・県市の公式ページで 2026-12-17 に確認した内容のみ（岡山は 12-18 更新分を 12-19 に反映し checked で個別表示）。再開が発表されたら該当ページから外す。
 const CHECKED = "2026年12月17日";
+
+type Notice = { checked?: string; title: string; body: string[]; links: { label: string; url: string }[] };
 
 const NOTICES = {
   okayama: {
+    checked: "2026年12月19日",
     title: "「おかやま縁むすびネット」はシステムとホームページを停止しています",
     body: [
       "岡山県の発表によると、他県の結婚支援システムへの不正アクセスを受けた予防措置として、2026年12月8日から停止しています。おかやま縁むすびネットでは不正アクセスは確認されておらず、再開の時期は未定とされています。",
-      "停止中は、登録・閲覧を行う各センターが閉所しており、初回登録・閲覧・更新はできません。日時と場所が決まっているお引合せは予定どおり行われる予定です。事務局（086-236-0802）は開所しています。",
+      "停止中は、登録・閲覧を行う各センターが閉所しており、初回登録・閲覧・更新はできません。"
+        + "日時と場所が決まっているお引合せは予定どおり行われる予定です。"
+        + "日時と場所が決まっていないお引合せは、双方の希望を確認したうえでセンターで行われ、センターで行わない場合はシステム再開後になります。",
+      "停止中はチャットを利用できません。連絡先の交換を希望する場合は、会員双方から事務局へ連絡すると、事務局から電話番号が伝えられます。"
+        + "結婚相談は通常どおり受け付けています。事務局（086-236-0802）は開所しており、年末年始は2026年12月27日〜2027年1月4日が休みです。",
     ],
-    links: [{ label: "岡山県「システム及びホームページの停止に係る対応について」（2026年12月11日更新）", url: "https://www.pref.okayama.lg.jp/page/1070417.html" }],
+    links: [{ label: "岡山県「システム及びホームページの停止に係る対応について」（2026年12月18日更新）", url: "https://www.pref.okayama.lg.jp/page/1070417.html" }],
   },
   kumamoto: {
     title: "「Kumarry」は専用サイトと結婚支援システムを一時停止しています",
@@ -143,13 +150,13 @@ const NOTICES = {
       { label: "愛媛県「えひめ結婚支援センターについて」", url: "https://www.pref.ehime.jp/page/7035.html" },
     ],
   },
-};
+} satisfies Record<string, Notice>;
 
 export default function CenterStopNotice({ center }: { center: keyof typeof NOTICES }) {
-  const n = NOTICES[center];
+  const n: Notice = NOTICES[center];
   return (
     <div className="border border-[#C9A36A] bg-[#FFF9EE] rounded-2xl p-5 sm:p-6 mb-8 text-sm text-[#2C2C2C]/85 leading-relaxed">
-      <p className="font-medium text-[#2C2C2C] mb-2">【重要】{n.title}（{CHECKED}確認）</p>
+      <p className="font-medium text-[#2C2C2C] mb-2">【重要】{n.title}（{n.checked ?? CHECKED}確認）</p>
       {n.body.map((t) => (
         <p key={t} className="mb-2">{t}</p>
       ))}

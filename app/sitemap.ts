@@ -325,6 +325,8 @@ for (const r of ["/knowledge/ehime", "/knowledge/niigata", "/knowledge/nagaoka",
 for (const r of ["/review/ibj-matching", "/review/happy-comecome", "/review/mirayu", "/review/kekkon-hikaku-net", "/review/minaoshi-madoguchi", "/review/en-konkatsu", "/review/excellence-aoyama", "/knowledge/kekkonsoudanjo-toha", "/knowledge/shumi", "/knowledge/community", "/knowledge/himeji", "/knowledge/omotesando"]) UPDATED[r] = "2026-12-17";
 // 2026-12-18 12:00成長: naco-do（返金保証の6条件・中途解約の精算・サポート体制・お見合いの違約金・みん評64件）とサンマリエ（23店舗の内訳・男性年収・セット料金と総額・みん評163件・「ひどい」の節）の差分反映
 for (const r of ["/review/naco-do", "/review/sunmarie"]) UPDATED[r] = "2026-12-18";
+// 2026-12-19 朝③: 岡山県の12/18更新（日時未定のお引合せ・チャット停止中の連絡先交換・相談受付・年末年始）を停止告知に反映
+for (const r of ["/knowledge/okayama", "/knowledge/kurashiki"]) UPDATED[r] = "2026-12-19";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",
