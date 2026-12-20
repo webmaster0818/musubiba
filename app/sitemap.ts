@@ -329,6 +329,10 @@ for (const r of ["/knowledge/ehime", "/knowledge/niigata", "/knowledge/nagaoka",
 for (const r of ["/review/ibj-matching", "/review/happy-comecome", "/review/mirayu", "/review/kekkon-hikaku-net", "/review/minaoshi-madoguchi", "/review/en-konkatsu", "/review/excellence-aoyama", "/knowledge/kekkonsoudanjo-toha", "/knowledge/shumi", "/knowledge/community", "/knowledge/himeji", "/knowledge/omotesando"]) UPDATED[r] = "2026-12-17";
 // 2026-12-18 12:00成長: naco-do（返金保証の6条件・中途解約の精算・サポート体制・お見合いの違約金・みん評64件）とサンマリエ（23店舗の内訳・男性年収・セット料金と総額・みん評163件・「ひどい」の節）の差分反映
 for (const r of ["/review/naco-do", "/review/sunmarie"]) UPDATED[r] = "2026-12-18";
+// 2026-12-20 朝③: naco-do 冬の入会金0円キャンペーン（12/11〜12/19予約分）を終了表記に（公式トップ 12/20 確認・延長なし）
+UPDATED["/review/naco-do"] = "2026-12-20";
+// 2026-12-20 朝③: 島根（12/17 停止長期化・はぴこ交流サロン通常）・宮崎（12/14 有効期限延長・停止前の申込み無効）を停止告知に反映
+for (const r of ["/knowledge/shimane", "/knowledge/izumo", "/knowledge/miyazaki"]) UPDATED[r] = "2026-12-20";
 // 2026-12-19 朝③: 岡山県の12/18更新（日時未定のお引合せ・チャット停止中の連絡先交換・相談受付・年末年始）を停止告知に反映
 for (const r of ["/knowledge/okayama", "/knowledge/kurashiki"]) UPDATED[r] = "2026-12-19";
 // 2026-12-19 12:00成長: pitto（活動期間・親の相談・お見合いと交際終了の連絡・メディア掲載・口コミ媒体の再確認）とベルロード（Googleマップ彦根店7件・審査日数・都道府県別会員数の照会）
