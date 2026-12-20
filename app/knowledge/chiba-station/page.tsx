@@ -432,6 +432,7 @@ export default function KnowledgeChibaStation() {
             <Link href="/knowledge/saikon-age/" className={pill}>再婚の平均年齢</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
             <Link href="/compare/" className={pill}>24社の料金比較</Link>
+            <Link href="/knowledge/matsudo/" className={pill}>松戸の婚活と相談所の料金</Link>
           </div>
         </section>
 

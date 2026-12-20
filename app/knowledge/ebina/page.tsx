@@ -395,6 +395,7 @@ export default function KnowledgeEbina() {
             <Link href="/compare/online/" className={pill}>オンライン結婚相談所の比較</Link>
             <Link href="/knowledge/mikon-danjohi/" className={pill}>未婚者の男女比</Link>
             <Link href="/knowledge/how-to-choose/" className={pill}>結婚相談所の選び方</Link>
+            <Link href="/knowledge/yamato/" className={pill}>大和市の結婚相談所と料金</Link>
           </div>
         </section>
 

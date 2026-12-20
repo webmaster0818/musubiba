@@ -406,6 +406,7 @@ export default function KnowledgeKatsushika() {
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
             <Link href="/knowledge/how-to-choose/" className={pill}>結婚相談所の選び方</Link>
             <Link href="/compare/" className={pill}>24社の料金比較</Link>
+            <Link href="/knowledge/koto/" className={pill}>江東区の結婚相談所と料金</Link>
           </div>
         </section>
 
