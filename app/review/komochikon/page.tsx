@@ -116,6 +116,34 @@ export default function KomochikonReview() {
           </div>
         </section>
 
+        <section className="mb-12" id="members">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">子持ち婚の会員層とお相手の紹介の仕組み（公式の記載）</h2>
+          <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <p>公式トップの「どんな人が子持ち婚に登録しているの？」では、会員層を次のように案内しています。いずれも運営会社による表示で、集計の時点や対象人数の記載はありません。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm border border-gray-100 rounded-lg overflow-hidden">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">項目</th><th className="px-4 py-3">公式トップの記載</th></tr></thead>
+                <tbody>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">男女比</td><td className="px-4 py-3">約5:5（男性と女性がほぼ均等）</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">年齢層</td><td className="px-4 py-3">20代〜40代が中心で、全世代の方が活動</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">学歴</td><td className="px-4 py-3">男女とも約6割が大学卒業以上</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">交際開始までの期間</td><td className="px-4 py-3">初めてのお見合いから交際開始までの平均活動期間は3ヶ月で、85%近くが6ヶ月以内に交際を開始</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">カップルの掲載例</td><td className="px-4 py-3">3組（女性28〜35歳・男性30〜34歳、交際成立まで3〜6ヶ月）。年齢・職業・年収帯・期間のみの掲載で、感想文はありません</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>お相手の紹介については、利用規約第9条で次のように定められています。</p>
+            <ul className="list-disc pl-5 space-y-1.5">
+              <li>お見合いの重複を避けるため、同時に提案されるお相手は<strong>3名まで</strong>です。提案中のお相手に回答した後に、新しいお相手が提案されます。</li>
+              <li>提案から<strong>7日以内</strong>にお見合い希望の有無を回答しない場合、提案が取り消されることがあります。</li>
+              <li>お見合いの申込みを受け取ってから返事をするまでの期間は最長30日で、過ぎると自動的にお見送りになります。</li>
+              <li>毎月の提案人数やお相手との相性、お見合い・交際・成婚などの成果は保証されません。</li>
+            </ul>
+            <p>子育てをしながら活動する場合は、提案への回答期限（7日）に間に合うよう、通知を確認する時間をあらかじめ決めておくと進めやすくなります。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("komochikon", "")} {...ext} className="underline">子持ち婚 公式トップ</a>・<a href={konUrl("komochikon", "userpolicy")} {...ext} className="underline">利用規約 第9条</a>（2026年12月21日確認）。</p>
+          </div>
+        </section>
+
         <SteinsKonCommon current="komochikon" />
 
         <section className="mb-12" id="reviews">
