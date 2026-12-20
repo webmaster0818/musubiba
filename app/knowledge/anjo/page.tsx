@@ -401,6 +401,7 @@ export default function KnowledgeAnjo() {
             <Link href="/knowledge/single-mother/" className={pill}>シングルマザーの婚活</Link>
             <Link href="/knowledge/mikon-danjohi/" className={pill}>未婚者の男女比</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
+            <Link href="/knowledge/handa/" className={pill}>半田市の婚活と相談所の料金</Link>
             <Link href="/knowledge/how-to-choose/" className={pill}>結婚相談所の選び方</Link>
             <Link href="/compare/" className={pill}>24社の料金比較</Link>
           </div>

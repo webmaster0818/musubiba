@@ -402,6 +402,7 @@ export default function KnowledgeSagamihara() {
             <Link href="/knowledge/kawasaki/" className={pill}>川崎市の婚活</Link>
             <Link href="/knowledge/kanto/" className={pill}>関東の公的な結婚支援</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
+            <Link href="/knowledge/ebina/" className={pill}>海老名の婚活と相談所の料金</Link>
             <Link href="/review/onet/" className={pill}>オーネットの料金と特徴</Link>
             <Link href="/knowledge/mikon-danjohi/" className={pill}>未婚者の男女比</Link>
             <Link href="/knowledge/how-to-choose/" className={pill}>結婚相談所の選び方</Link>

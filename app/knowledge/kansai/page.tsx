@@ -614,6 +614,7 @@ export default function KnowledgeKansai() {
             <Link href="/knowledge/kanto/" className={pill}>関東の結婚相談所・公的な結婚支援</Link>
             <Link href="/compare/online/" className={pill}>オンライン結婚相談所の比較</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
+            <Link href="/knowledge/kashihara/" className={pill}>橿原の婚活と相談所の料金</Link>
             <Link href="/compare/" className={pill}>料金比較</Link>
           </div>
         </section>
