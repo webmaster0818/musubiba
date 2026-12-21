@@ -343,6 +343,7 @@ export default function KnowledgeYokkaichi() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>
           <div className="flex flex-wrap gap-3">
             <Link href="/knowledge/mie/" className={pill}>三重県の結婚支援（みえむすび）</Link>
+            <Link href="/knowledge/suzuka/" className={pill}>鈴鹿市の婚活イベントと相談所の料金</Link>
             <Link href="/area/nagoya/" className={pill}>名古屋・愛知の結婚相談所</Link>
             <Link href="/knowledge/kariya/" className={pill}>刈谷市の婚活支援</Link>
             <Link href="/knowledge/ichinomiya/" className={pill}>一宮市の婚活支援（いち婚・あいマリ）</Link>

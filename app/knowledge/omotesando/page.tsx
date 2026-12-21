@@ -442,6 +442,7 @@ export default function KnowledgeOmotesando() {
           <h2 className={h2}>関連ページ</h2>
           <div className="flex flex-wrap gap-3">
             <Link href="/area/tokyo/" className={pill}>東京の結婚相談所一覧</Link>
+            <Link href="/knowledge/roppongi/" className={pill}>六本木の結婚相談所と料金</Link>
             <Link href="/review/happy-comecome/" className={pill}>ハッピーカムカム（恵比寿・銀座）の口コミ・料金</Link>
             <Link href="/knowledge/jiyugaoka/" className={pill}>自由が丘（目黒区）の結婚相談・婚活支援</Link>
             <Link href="/knowledge/akihabara/" className={pill}>秋葉原（千代田区）の結婚相談所・婚活支援</Link>

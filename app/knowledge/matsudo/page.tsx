@@ -358,6 +358,7 @@ export default function KnowledgeMatsudo() {
           <h2 className={h2}>関連ページ</h2>
           <div className="flex flex-wrap gap-3">
             <Link href="/area/chiba/" className={pill}>千葉の結婚相談所</Link>
+            <Link href="/knowledge/ichikawa/" className={pill}>市川市の婚活・結婚相談所</Link>
             <Link href="/knowledge/katsushika/" className={pill}>葛飾区の婚活</Link>
             <Link href="/knowledge/chiba-station/" className={pill}>千葉駅周辺の婚活</Link>
             <Link href="/knowledge/kanto/" className={pill}>関東の公的な結婚支援</Link>

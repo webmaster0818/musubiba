@@ -327,6 +327,7 @@ export default function KnowledgeInabe() {
           <div className="flex flex-wrap gap-3">
             <Link href="/knowledge/mie/" className={pill}>三重県の結婚支援（みえむすび）</Link>
             <Link href="/knowledge/yokkaichi/" className={pill}>四日市市の婚活支援</Link>
+            <Link href="/knowledge/kuwana/" className={pill}>桑名市の婚活イベントと新婚補助</Link>
             <Link href="/area/nagoya/" className={pill}>名古屋の結婚相談所</Link>
             <Link href="/knowledge/ogaki/" className={pill}>大垣市の婚活支援</Link>
             <Link href="/knowledge/shiga/" className={pill}>滋賀県の結婚支援</Link>
