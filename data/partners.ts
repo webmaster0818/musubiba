@@ -123,7 +123,7 @@ export const PARTNERS: Partner[] = [
     clickUrl: "https://t.felmat.net/fmcl?ak=T4375L.1.T84236V.Z1361712",
     nationwide: false,
     prefs: ["tokyo", "kanagawa", "aichi", "osaka", "hyogo", "fukuoka"],
-    area: "全国9店舗（東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・神戸・福岡）",
+    area: "全国9店舗（東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・神戸・福岡）。神戸店は2026年12月末で営業終了・大阪店へ統合",
     fee: "登録料33,000円＋活動サポート費275,000円／月会費18,700円／成婚料275,000円（税込）",
     point: `IBJの直営店です。IBJの登録会員${IBJ_MEMBERS.count}（${IBJ_MEMBERS.asOf}）からお相手を探せます。`,
   },

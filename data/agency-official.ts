@@ -266,10 +266,10 @@ export const AGENCY_OFFICIAL: Record<string, AgencyOfficial> = {
   // 2026-12-07: /price の料金が12/4のサイトリニューアル後に改定（活動サポート費199,500→250,000円・月会費15,500→17,000円・成婚料200,000→250,000円、税抜）。
   //   /kobe/ の住所・営業時間・定休日・アクセスも同日に再確認し一致。
   "結婚相談所IBJメンバーズ-神戸店-f92b": {
-    checkedAt: "2026-12-07",
+    checkedAt: "2026-12-22",
     note: {
-      value: "公式サイトの神戸店案内では、JR三ノ宮駅から徒歩3分の「井門三宮ビル」9階と記載されています。",
-      sourceUrl: "https://www.loungemembers.com/kobe/",
+      value: "公式サイトのお知らせによると、神戸店の営業は2026年12月末までで、2027年1月より大阪店へ統合されます。所在地はJR三ノ宮駅から徒歩3分の「井門三宮ビル」9階です。",
+      sourceUrl: "https://www.loungemembers.com/newstopics/ejLFhZ6O",
     },
     fees: {
       sourceUrl: "https://www.loungemembers.com/price",

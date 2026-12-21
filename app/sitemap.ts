@@ -208,7 +208,7 @@ const AGENCY_UPDATED: Record<string, string> = {
   "とら婚-福岡オフィス-オタクに寄り添う結婚相談所-オタク婚活なら-fea0": "2026-10-30",
   "マリアージュサロン-ブーゼ-6129": "2026-10-30",
   "結婚相談所ハッピーカムカム銀座サロン-becd": "2026-10-31",
-  "結婚相談所IBJメンバーズ-神戸店-f92b": "2026-10-31",
+  "結婚相談所IBJメンバーズ-神戸店-f92b": "2026-12-22",
   "エンエール-de0c": "2026-10-31",
   "結婚相談所-結婚物語-大阪ベース-53f3": "2026-10-31",
   "みやぎ結婚支援センター-244a": "2026-10-31",
@@ -343,6 +343,8 @@ for (const r of ["/knowledge/shimane", "/knowledge/izumo", "/knowledge/miyazaki"
 for (const r of ["/knowledge/okayama", "/knowledge/kurashiki"]) UPDATED[r] = "2026-12-19";
 // 2026-12-19 12:00成長: pitto（活動期間・親の相談・お見合いと交際終了の連絡・メディア掲載・口コミ媒体の再確認）とベルロード（Googleマップ彦根店7件・審査日数・都道府県別会員数の照会）
 for (const r of ["/review/pitto", "/review/bellroad"]) UPDATED[r] = "2026-12-19";
+// 2026-12-22 0:00受け皿強化: IBJメンバーズ（神戸店の統合・会員数・公表値・みん評の集計）
+for (const r of ["/review/ibj-members", "/compare/ibj-vs-musbell"]) UPDATED[r] = "2026-12-22";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",

@@ -18,8 +18,8 @@ export const metadata = {
 const overview = {
   name: "IBJメンバーズ",
   type: "ハイブリッド型（株式会社IBJ直営）",
-  members: "111,572名（2026年10月時点・IBJ登録会員数）",
-  area: "全国9店舗（東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・神戸・福岡）",
+  members: "111,442名（2026年11月時点・IBJ登録会員数）",
+  area: "全国9店舗（東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・神戸・福岡）。神戸店は2026年12月末で営業を終了し、2027年1月から大阪店へ統合",
   initialFee: "308,000円（登録料33,000円＋活動サポート費275,000円）",
   monthlyFee: "18,700円",
   matchingFee: "275,000円",
@@ -33,8 +33,8 @@ const strengths = [
     desc: "IBJメンバーズは、結婚相談所ネットワーク「IBJ（日本結婚相談所連盟）」を運営する株式会社IBJ（東証プライム上場・証券コード6071）の直営結婚相談所です。連盟の仕組みを構築した会社自体が運営しているため、IBJのシステムとノウハウを直接活用できる点が特徴です。",
   },
   {
-    title: "登録会員数111,572名の会員基盤にアクセス",
-    desc: "IBJの登録会員数は111,572名（2026年10月時点）です。会員データ（2026年1月1日時点）では男性の90.2%が年収500万円以上、四大・大学院卒が全体の85%と、会員の属性も公表されています。このネットワークから検索・申込みができます。",
+    title: "登録会員数111,442名の会員基盤にアクセス",
+    desc: "IBJの登録会員数は111,442名（2026年11月時点）です。会員データ（2026年1月1日時点・2026年12月の入会基準改定前の構成を含む）では男性の90.2%が年収500万円以上、四大・大学院卒が全体の85%と、会員の属性も公表されています。このネットワークから検索・申込みができます。",
   },
   {
     title: "「成婚＝婚約」と定義したうえでのフルサポート",
@@ -48,7 +48,7 @@ const strengths = [
 
 const pros = [
   "東証プライム上場企業の直営でシステム・ノウハウを直接活用できる",
-  "登録会員数111,572名（2026年10月時点）の会員基盤",
+  "登録会員数111,442名（2026年11月時点）の会員基盤",
   "「成婚＝婚約」定義で成婚退会者の割合1/2以上の実績を公表",
   "休会制度あり（1ヶ月単位で最長3ヶ月・休会中は月会費不要）",
   "クーリングオフ・未活動分返金の制度が明示されている",
@@ -57,7 +57,7 @@ const pros = [
 const cons = [
   "初期費用308,000円は当サイト掲載24社の中で最も高い水準（サポート内容との比較で判断）",
   "成婚料275,000円が発生する（婚約まで至った場合のみ）",
-  "店舗は9店舗で首都圏・主要都市中心（通える範囲の店舗の有無は要確認）",
+  "店舗は9店舗で首都圏・主要都市中心（通える範囲の店舗の有無は要確認）。神戸店は2026年12月末で営業を終了し、2027年1月から大阪店へ統合されます",
 ];
 
 const fees = [
@@ -79,7 +79,7 @@ const faqs = [
   },
   {
     q: "IBJメンバーズとIBJ加盟店の違いは何ですか？",
-    a: "IBJメンバーズは株式会社IBJが直接運営する直営店、IBJ加盟店はIBJ連盟に加盟する独立した結婚相談所です。どちらも同じIBJの会員ネットワーク（111,572名・2026年10月時点）で活動できますが、料金体系やサポート方針は運営元ごとに異なります。広告の「会員数No.1」等はIBJ連盟全体の実績を指す場合が多いので、どの主体の数字かを確認したうえで比較することをおすすめします。",
+    a: "IBJメンバーズは株式会社IBJが直接運営する直営店、IBJ加盟店はIBJ連盟に加盟する独立した結婚相談所です。どちらも同じIBJの会員ネットワーク（111,442名・2026年11月時点）で活動できますが、料金体系やサポート方針は運営元ごとに異なります。広告の「会員数No.1」等はIBJ連盟全体の実績を指す場合が多いので、どの主体の数字かを確認したうえで比較することをおすすめします。",
   },
   {
     q: "IBJメンバーズは休会できますか？",
@@ -95,7 +95,7 @@ const faqs = [
   },
   {
     q: "IBJメンバーズの悪い口コミにはどのような内容がありますか？",
-    a: "オリコン顧客満足度調査に掲載されたIBJメンバーズの利用者コメント21件のうち、「気になる点」は6件です。当サイトで分類すると、担当者からの働きかけが少ない・サポートを十分に受けられなかったという内容が3件、お見合いが成立しにくい・会える人数が少なかったという内容が3件でした（2026年10月24日確認）。料金に触れたコメントはありませんが、同じ調査の項目別得点では「コストパフォーマンス」が63.9点と8項目の中で最も低くなっています。",
+    a: "オリコン顧客満足度調査に掲載されたIBJメンバーズの利用者コメント21件のうち、「気になる点」は6件です。当サイトで分類すると、担当者からの働きかけが少ない・サポートを十分に受けられなかったという内容が3件、お見合いが成立しにくい・会える人数が少なかったという内容が3件でした（2026年10月24日確認）。料金に触れたコメントはありませんが、同じ調査の項目別得点では「コストパフォーマンス」が63.9点と8項目の中で最も低くなっています。みん評では、2024年以降の投稿35件のうち、サポートが受け身・定型的という内容が17件、費用が高い・見合わないという内容が17件（うち2件は結果には満足しているという内容）、希望に合う相手と会えない・お見合いが成立しないという内容が12件でした（2026年12月22日確認。1件に複数の論点がある場合は重複して集計）。",
   },
   {
     q: "IBJメンバーズに割引制度はありますか？",
@@ -108,6 +108,14 @@ const faqs = [
   {
     q: "IBJメンバーズではどのくらいの会員が婚約していますか？",
     a: "公式の実績ページでは「1日に約6組が婚約しています」と表示されています。算出方法は、2025年1月〜12月の成婚退会者数を期間の日数で割ったものと注記されています（2026年11月20日確認）。成婚の定義は婚約です。",
+  },
+  {
+    q: "IBJメンバーズの神戸店はいつまで営業していますか？",
+    a: "公式サイトのお知らせ「神戸店 統合のご案内（2027年1月より）」によると、神戸店の営業は2026年12月末までで、2027年1月より大阪店へ統合されます。統合後の店舗は東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・福岡の8店舗となる見込みです。兵庫県で入会を検討されている方は、大阪店への通いやすさや、統合後の担当者・面談の方法を無料カウンセリングで確認されることをおすすめします（2026年12月22日確認）。",
+  },
+  {
+    q: "IBJメンバーズでお見合いをキャンセルすると違約金はかかりますか？",
+    a: "IBJメンバーズの公式サイトの料金ページとよくあるご質問には、お見合いのキャンセル料の金額は記載されていません（2026年12月22日確認）。加盟元のIBJ連盟は、お見合いは原則として取り消せず、キャンセルする場合は所定のキャンセル料がかかると案内しています。金額と免除の条件は、契約前に書面でご確認ください。",
   },
 ];
 
@@ -168,10 +176,22 @@ const REVIEW_EXTRA = {
     {
       "seen": "会員数約9万人・入会から平均8.7ヶ月で婚約（2023年1〜12月の成婚退会者）",
       "source": "オリコン顧客満足度 IBJメンバーズの企業情報欄（2026年10月24日確認時点の掲載）",
-      "now": "公式サイトの登録会員数は111,572名（2026年10月時点・2026年11月20日確認）です。成婚までの平均期間は、2026年10月24日時点の公式「実績」ページには掲載されていません。"
+      "now": "公式サイトの登録会員数は111,442名（2026年11月時点・2026年12月22日確認）です。成婚までの平均期間は、2026年10月24日時点の公式「実績」ページには掲載されていません。"
     }
   ]
 };
+
+// 2026-12-22: みん評（headless で閲覧）の2024年1月以降47件のうち、本文なし3・パーティーのみ4・加盟店/連盟全体5を除く35件を当サイトで分類
+const MINHYO_THEMES = [
+  { good: false, theme: "サポートが受け身・定型的", count: 17, desc: "返答が事務的・定型的だった、返信が遅い、日程調整のほかに助言がなかったという内容" },
+  { good: false, theme: "費用が高い・見合わない", count: 17, desc: "サポートや成果に対して費用が高いという内容（うち2件は、費用は高いが結果に満足しているという内容）" },
+  { good: false, theme: "希望に合う相手と会えない・成立しない", count: 12, desc: "申し込んでもお見合いが成立しない、希望の条件に合う方と会えなかったという内容" },
+  { good: false, theme: "入会相談・勧誘への不満", count: 5, desc: "その日のうちの契約を勧められた、相談時の言葉づかいや態度が気になったという内容" },
+  { good: false, theme: "判断を急かされた・助言が強い", count: 3, desc: "交際の継続やお相手の選択について、助言の仕方が負担だったという内容" },
+  { good: false, theme: "お茶代などは男性負担という慣習", count: 3, desc: "お見合いやデートの費用を男性が負担する考え方が古いと感じたという内容" },
+  { good: true, theme: "身元が確認されている安心感", count: 4, desc: "年収や独身であることなど、お相手の情報が正確で安心できたという内容" },
+  { good: true, theme: "成婚した・担当者に感謝している", count: 3, desc: "半年で成婚退会した、短期間で結婚相手と出会えたという内容" },
+];
 
 export default function IbjMembersReview() {
   return (
@@ -183,20 +203,20 @@ export default function IbjMembersReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           IBJメンバーズの口コミ・評判｜料金・成婚の定義・加盟店との違いを公式情報で確認
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月11日（料金を{feeCheckedOn("ibj-members")}に公式の料金ページで再確認・変更なし。2026年12月7日に公式サイトで確認し、改定後の金額に更新。会員数・のりかえ割・お見合い後の流れ・婚約実績を2026年11月20日に公式サイトで確認。入会条件は2026年12月4日の公式サイトのリニューアルに合わせて更新。オリコンの利用者コメント21件のテーマ別集計を追加）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月22日（神戸店の営業終了・大阪店への統合、会員数、会員の年収と入会審査の公表値を公式サイトで確認し、みん評の投稿の集計を追加。料金を{feeCheckedOn("ibj-members")}に公式の料金ページで再確認・変更なし。2026年12月7日に公式サイトで確認し、改定後の金額に更新。のりかえ割・お見合い後の流れ・婚約実績を2026年11月20日に公式サイトで確認。入会条件は2026年12月4日の公式サイトのリニューアルに合わせて更新。オリコンの利用者コメント21件のテーマ別集計を追加）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />IBJメンバーズとは（運営・料金・入会条件・口コミの傾向）
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>運営・形態</strong>：結婚相談所の連盟「IBJ」を運営する株式会社IBJ（東証プライム上場）の<strong>直営の結婚相談所</strong>です。全国9店舗で、IBJの登録会員111,572名（2026年10月時点）からお相手を探せます。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>運営・形態</strong>：結婚相談所の連盟「IBJ」を運営する株式会社IBJ（東証プライム上場）の<strong>直営の結婚相談所</strong>です。全国9店舗（神戸店は2026年12月末で営業を終了し、大阪店へ統合）で、IBJの登録会員111,442名（2026年11月時点）からお相手を探せます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：登録料33,000円＋活動サポート費275,000円＋月会費18,700円＋成婚料275,000円（税込・{feeCheckedOn("ibj-members")}公式確認）。<strong>1年で婚約・成婚退会した場合の総額目安は約80.7万円</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>入会条件</strong>：男性25〜44歳・女性20〜39歳（年収250万円以上）。男性は店舗のエリアと年代に応じた年収基準（400万〜650万円以上）があります。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミの傾向</strong>：オリコンの利用者コメント21件では、担当者の助言・対応を評価する内容が5件と最も多い一方、「気になる点」6件はサポートが受け身だったという内容3件、お見合いが成立しにくかったという内容3件に分かれます（<a href="#review-themes" className="underline text-[#A08447]">テーマ別の集計</a>）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミの傾向</strong>：オリコンの利用者コメント21件では、担当者の助言・対応を評価する内容が5件と最も多い一方、「気になる点」6件はサポートが受け身だったという内容3件、お見合いが成立しにくかったという内容3件に分かれます（<a href="#review-themes" className="underline text-[#A08447]">テーマ別の集計</a>）。みん評の2024年以降の投稿35件では、サポートが受け身・定型的という内容と、費用が高いという内容がそれぞれ17件で最多です（<a href="#minhyo-themes" className="underline text-[#A08447]">みん評の集計</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>実績の表記</strong>：成婚の定義は「婚約」で、成婚退会者の割合は1/2以上（2025年1〜12月の主要コース実績）です。公式サイトの「成婚率No.1」は、日本マーケティングリサーチ機構による2024年8月の主要8社を対象とした調査（公開情報と関係者へのヒアリングにもとづく比較）が根拠として注記されています。</span></li>
           </ul>
-          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※料金は公式「料金・費用」ページで2026年12月7日に、会員数は公式サイト（会員データ・実績の各ページ）で2026年10月24日に、入会条件は公式「よくあるご質問」で2026年12月4日に確認した掲載値です。最新の条件は公式サイトおよび無料カウンセリングでご確認ください。</p>
+          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※料金は公式「料金・費用」ページで2026年12月7日に、会員数は公式サイト（会員データ・実績の各ページ）で2026年12月22日に、入会条件は公式「よくあるご質問」で2026年12月4日に確認した掲載値です。最新の条件は公式サイトおよび無料カウンセリングでご確認ください。</p>
         </div>
 
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden mb-6">
@@ -294,7 +314,7 @@ export default function IbjMembersReview() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">※出典：IBJメンバーズ公式「よくあるご質問」（2026年12月4日確認）。年収は昨年度1年間の収入が対象です。基準に満たない場合でも資産3,000万円以上の方は対象となり、男性のパート・アルバイトは対象外です。入会資格を満たさない場合は無料カウンセリングにも案内できないとされています。必要書類は身分証明書・独身証明書・収入証明書・最終学歴証明書などです。公式の会員データ（2026年1月1日時点）では、男性の90.2%が年収500万円以上、70.8%が600万円以上、大学卒以上は男性88.6%・女性82.4%と公表されています。オリコンの「気になる点」には、年収などの条件面で会える人が少なかったという男性の声もあるため、基準ぎりぎりの方は無料カウンセリングで活動見込みを確認されることをおすすめします。</p>
+          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">※出典：IBJメンバーズ公式「よくあるご質問」（2026年12月4日確認、12月22日に再確認し変更なし）。神戸店の営業は2026年12月末までです。年収は昨年度1年間の収入が対象です。基準に満たない場合でも資産3,000万円以上の方は対象となり、男性のパート・アルバイトは対象外です。入会資格を満たさない場合は無料カウンセリングにも案内できないとされています。必要書類は身分証明書・独身証明書・収入証明書・最終学歴証明書などです。公式の会員データ（2026年1月1日時点）では、男性の90.2%が年収500万円以上、70.8%が600万円以上、大学卒以上は男性88.6%・女性82.4%と公表されています。オリコンの「気になる点」には、年収などの条件面で会える人が少なかったという男性の声もあるため、基準ぎりぎりの方は無料カウンセリングで活動見込みを確認されることをおすすめします。</p>
         </section>
 
         <section className="mb-12">
@@ -302,7 +322,7 @@ export default function IbjMembersReview() {
             IBJメンバーズ（直営）とIBJ加盟店（連盟）の違い
           </h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            「IBJ」と名の付くサービスには、株式会社IBJが直接運営する<strong>直営店のIBJメンバーズ</strong>と、IBJ連盟（日本結婚相談所連盟）に加盟する<strong>独立した結婚相談所（IBJ加盟店）</strong>の2種類があります。どちらも同じIBJの会員ネットワーク（登録会員数111,572名・2026年10月時点）でお相手検索・お見合いができる点は共通ですが、運営元・料金・サポート方針が異なります。
+            「IBJ」と名の付くサービスには、株式会社IBJが直接運営する<strong>直営店のIBJメンバーズ</strong>と、IBJ連盟（日本結婚相談所連盟）に加盟する<strong>独立した結婚相談所（IBJ加盟店）</strong>の2種類があります。どちらも同じIBJの会員ネットワーク（登録会員数111,442名・2026年11月時点）でお相手検索・お見合いができる点は共通ですが、運営元・料金・サポート方針が異なります。
           </p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
@@ -315,10 +335,10 @@ export default function IbjMembersReview() {
               </thead>
               <tbody>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">運営元</td><td className="px-4 py-3 text-center">株式会社IBJ（東証プライム上場）</td><td className="px-4 py-3 text-center">各加盟相談所（独立運営）</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">出会える会員</td><td className="px-4 py-3 text-center" colSpan={2}>同じIBJネットワーク（111,572名・2026年10月時点）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">出会える会員</td><td className="px-4 py-3 text-center" colSpan={2}>同じIBJネットワーク（111,442名・2026年11月時点）</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">料金体系</td><td className="px-4 py-3 text-center">全店共通（初期費用308,000円・月会費18,700円・成婚料275,000円）</td><td className="px-4 py-3 text-center">相談所ごとに異なる</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">サポート</td><td className="px-4 py-3 text-center">カウンセラー約60人担当制・婚約までフルサポート</td><td className="px-4 py-3 text-center">仲人の個性・少人数担当など相談所ごとに特色</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">店舗</td><td className="px-4 py-3 text-center">全国9店舗（主要都市）</td><td className="px-4 py-3 text-center">全国各地に多数</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">店舗</td><td className="px-4 py-3 text-center">全国9店舗（主要都市。2027年1月に神戸店が大阪店へ統合）</td><td className="px-4 py-3 text-center">全国各地に多数</td></tr>
               </tbody>
             </table>
           </div>
@@ -368,11 +388,63 @@ export default function IbjMembersReview() {
           <ul className="space-y-1 text-xs text-[#2C2C2C]/60 leading-relaxed">
             <li>※出典：<a href="https://life.oricon.co.jp/rank_marriage/company/loungemembers/" target="_blank" rel="nofollow noopener noreferrer" className="underline">オリコン顧客満足度 IBJメンバーズ 結婚相談所の評判・口コミ</a>（調査全体の回答者3,922人。2026年10月24日に確認）。分類は当サイトによるもので、コメントの本文は転載していません。</li>
             <li>※回答者の内訳は30代が15件と最も多く、20代1件・40代4件・60代以上1件です。件数が少ないため、傾向は目安としてご覧ください。</li>
-            <li>※口コミサイト「みん評」にもIBJメンバーズの投稿がありますが、当サイトからはページを閲覧できなかったため、件数・内容は集計に含めていません。</li>
+            <li>※口コミサイト「みん評」の投稿は、次の項目で別に集計しています。</li>
           </ul>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mt-4">
             集計からは、担当者の助言を評価する声が多い一方で、「決まった面談がなく自分のペースで活動できる」という評価と「自分から動かないと助言がない」という不満が同じ特徴の裏表になっていることがわかります。また、お見合いが成立しにくいという声はいずれも男性からで、年収などの条件面に触れたものもあります。無料カウンセリングでは、面談の頻度（定期面談の有無）と、ご自身の年齢・年収に近い会員のお見合い成立状況を確認しておくことをおすすめします。
           </p>
+        </section>
+
+        <section id="minhyo-themes" className="mb-12 scroll-mt-20">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">みん評の投稿をテーマ別に集計（2024年以降・2026年12月22日確認）</h2>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            口コミサイト「みん評」のIBJメンバーズのページには、2026年12月22日時点で152件の投稿があります。このうち2024年1月以降の47件を当サイトが全件確認しました。本文のない3件、婚活パーティーだけについての4件、加盟店やIBJ連盟全体についてと読み取れる5件を除いた35件を、テーマ別に分類しています。1件に複数の論点がある場合は、それぞれのテーマで数えています。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
+              <thead>
+                <tr className="bg-[#F5F0EB]">
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">テーマ</th>
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C] whitespace-nowrap">件数</th>
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">内容の傾向</th>
+                </tr>
+              </thead>
+              <tbody>
+                {MINHYO_THEMES.map((t) => (
+                  <tr key={t.theme} className={t.good ? "border-t border-gray-50" : "border-t border-gray-50 bg-red-50/40"}><td className="px-4 py-3">{t.theme}</td><td className="px-4 py-3 whitespace-nowrap">{t.count}件</td><td className="px-4 py-3">{t.desc}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <ul className="space-y-1 text-xs text-[#2C2C2C]/60 leading-relaxed">
+            <li>※出典：<a href="https://minhyo.jp/loungemembers" target="_blank" rel="nofollow noopener noreferrer" className="underline">みん評 IBJメンバーズの口コミ・評判</a>（2026年12月22日確認）。分類は当サイトによるもので、投稿の本文は転載していません。投稿者が実際に利用したかどうかは、当サイトでは確認できません。</li>
+            <li>※投稿には、2026年12月の料金改定・入会基準の改定より前の利用についての内容が含まれます。</li>
+          </ul>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mt-4">
+            みん評は批判的な投稿が大半を占めており、「良い点」が15件、「気になる点」が6件のオリコンとは傾向が大きく異なります。一方で、担当者のサポートが受け身・定型的という指摘と、お見合いが成立しにくいという指摘は、どちらの媒体にも見られます。無料カウンセリングでは、担当者からの連絡の頻度、返信までの日数、1ヶ月に申し込める人数、休日の連絡先を具体的に確認し、当日に契約を決めずに他社と比較されることをおすすめします。お見合いの取り消しにかかる費用は<Link href="/knowledge/omiai-cancel/" className="text-[#A08447] underline">お見合いのキャンセル料の比較</Link>で解説しています。
+          </p>
+        </section>
+
+        <section className="mb-12">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">会員の年収・入会審査・成婚実績の公表値（2026年12月22日公式確認）</h2>
+          <div className="overflow-x-auto mb-3">
+            <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
+              <thead>
+                <tr className="bg-[#F5F0EB]">
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">項目</th>
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">公表値</th>
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">時点・注意点</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">平均年収</td><td className="px-4 py-3">男性806万円・女性549万円</td><td className="px-4 py-3">2026年10月時点</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">成婚カップルの平均世帯年収</td><td className="px-4 py-3">1,336万円</td><td className="px-4 py-3">2026年10月時点</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">入会審査の通過率</td><td className="px-4 py-3">69.2%</td><td className="px-4 py-3">無料カウンセリング時に審査があります。集計時点の記載は確認できませんでした</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">成婚実績</td><td className="px-4 py-3">21,236名</td><td className="px-4 py-3">2010年〜2026年10月の累計</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">※出典：IBJメンバーズ公式「サービス」ページ（2026年12月22日確認）。通過率69.2%は、審査を受けた方のおよそ3割が通過していない計算です。年収基準に加えて審査がある点を踏まえ、無料カウンセリングの前に入会条件をご確認ください。</p>
         </section>
 
         <section className="mb-12">
