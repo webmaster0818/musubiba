@@ -582,6 +582,7 @@ export default function Knowledge30sDeai() {
             <Link href="/knowledge/kekkonsoudanjo-toha/" className={pill}>結婚相談所とは</Link>
             <Link href="/review/onet/" className={pill}>オーネット</Link>
             <Link href="/review/partner-agent/" className={pill}>パートナーエージェント</Link>
+            <Link href="/knowledge/20s-deai/" className={pill}>20代で出会いがない人の割合ときっかけ</Link>
           </div>
         </section>
 

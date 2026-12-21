@@ -336,6 +336,7 @@ export default function KnowledgeTsukuba() {
           <div className="flex flex-wrap gap-3">
             <Link href="/knowledge/takasaki/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">高崎市の結婚相談・婚活支援</Link>
             <Link href="/knowledge/deaiba/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">であイバ（いばらき出会いサポートセンター）の料金と入会条件</Link>
+            <Link href="/knowledge/tsuchiura/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">土浦市の婚活イベントと結婚祝金</Link>
             <Link href="/knowledge/tochigi/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">栃木県の婚活（とちぎ結婚支援センター）</Link>
             <Link href="/knowledge/gunma/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">群馬県の婚活</Link>
             <Link href="/knowledge/asahi/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">旭市の婚活（旭市出会いコンシェルジュ）</Link>
