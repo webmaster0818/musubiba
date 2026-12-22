@@ -15,7 +15,7 @@ const extNofollow = { target: "_blank", rel: "nofollow noopener noreferrer" } as
 export const metadata = {
   title: "R婚の評判・口コミ・料金｜中高年専門の婚活サービスの年齢条件と注意点を公式で確認【2026年12月】",
   description:
-    "R婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、「35歳以上」の表記の有無、入会資格、解約条件を2026年12月3日に公式サイトで確認しました。",
+    "R婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、「35歳以上」の表記の有無、入会資格、解約条件を2026年12月23日に公式サイトで確認しました。",
 };
 
 const overview = {
@@ -23,7 +23,7 @@ const overview = {
   タイプ: "仲人型のオンライン婚活サービス（担当の婚活アドバイザーがお相手を提案）",
   対象: "中高年の男女（公式トップの記載。具体的な年齢の記載なし）",
   加盟連盟: "公式サイトに連盟加盟の記載なし（自社会員の中から紹介）",
-  会員数: "R婚単独の会員数は非公表（トップの「活動会員数118,792人」は姉妹ブランド4サイトで同じ値）",
+  会員数: "R婚単独の会員数は非公表（トップの「活動会員数118,792人」は姉妹ブランド4サイトで同じ値。2026年12月3日確認時点）",
   初期費用: "0円（入会金・登録料なし）",
   月会費: "1ヶ月21,780円／3ヶ月54,780円／6ヶ月98,780円（税込・自動更新）",
   お見合い料: "0円（お茶代は男性負担）",
@@ -50,7 +50,15 @@ const faqs = [
   },
   {
     q: "R婚の解約方法を教えてください",
-    a: "氏名・登録電話番号・登録メールアドレス・現在の会員プランを記載して、サポート窓口のメールアドレス（support@rkon.jp）に連絡します。会費は自動更新のため、次回更新日の7日前までに連絡する必要があります。中途退会の場合は、契約残額からその20%（2万円以下）を差し引いて精算すると利用規約に定められています。",
+    a: "氏名・登録電話番号・登録メールアドレス・現在の会員プランを記載して、サポート窓口のメールアドレス（support@rkon.jp）に連絡します。会費は自動更新のため、次回更新日の7日前までに連絡する必要があります。公式の例では、1月1日に1ヶ月プランへ入会した場合、次回更新日は2月1日、解約の申請締切日は1月24日です。中途退会の場合は、契約残額からその20%（2万円以下）を差し引いて精算すると利用規約に定められています。",
+  },
+  {
+    q: "R婚は50代・60代でも利用できますか？",
+    a: "公式サイトの入会資格に年齢の上限の記載はなく、公式トップでは「全世代の方がご活動されています」と案内しています。ただし、年代別の会員数は公表されておらず、掲載されているカップル3組は女性35〜41歳・男性42〜46歳です（2026年12月23日確認）。利用規約第4条には「当社の定める収入や年齢その他の条件を満たしていること」とあるため、無料登録の際に条件をご確認ください。",
+  },
+  {
+    q: "初婚でもR婚を利用できますか？",
+    a: "利用できると考えられます。よくあるご質問の入会資格に、離婚歴の有無に関する条件はありません。公式トップでは、離婚歴のある方のほかに、仕事が忙しくて婚期を逃してしまった方も対象に挙げています（2026年12月23日確認）。",
   },
 ];
 
@@ -70,7 +78,7 @@ export default function RkonReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           R婚の評判・口コミ｜中高年専門の婚活サービスの料金・年齢条件・注意点
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {KON_CHECKED}（料金・入会資格・利用規約・会社情報は{KON_CHECKED}に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月23日（料金・入会資格・利用規約・会社情報は2026年12月23日に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -110,6 +118,27 @@ export default function RkonReview() {
             <blockquote className="border-l-4 border-[#E5DCCF] bg-[#FAFAF8] px-4 py-3 text-[#2C2C2C]/70">「{B.eligibility}」</blockquote>
             <p>当サイトが{KON_CHECKED}に公式サイトの表示文を確認したところ、「35歳以上」という表記は見当たらず、ページの検索用キーワード（meta keywords）にのみ含まれていました。また、公式トップの見出しには「恋愛経験が少ない男女専門の婚活サービスです」という文言もあり、対象の説明が統一されていません。年齢の条件や対象となる会員の年代は、無料登録の際に確認されることをおすすめします。</p>
             <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("rkon", "")} {...ext} className="underline">公式トップ</a>・<a href={konUrl("rkon", "question")} {...ext} className="underline">よくあるご質問</a>・<a href={konUrl("rkon", "member")} {...ext} className="underline">入会条件・資格</a>（{KON_CHECKED}確認）。</p>
+          </div>
+        </section>
+
+        <section className="mb-12" id="members">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">R婚の会員層と、カップルになった方の年齢（公式トップの記載）</h2>
+          <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <p>R婚の対象は「中高年の男女」ですが、公式トップの会員紹介では、年齢層を「20代〜40代の方々を中心に全世代の方がご活動されています」と案内しています。男女比は約5:5、学歴は男女とも約6割が大学卒業以上という記載です。年代別の人数は公表されていません。</p>
+            <p>一方、「カップルになられた方」として掲載されている3組は、女性が35〜41歳、男性が42〜46歳で、いずれも男性が5〜7歳年上です。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[580px] text-sm border border-gray-100 rounded-lg overflow-hidden">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">カップル</th><th className="px-4 py-3">女性</th><th className="px-4 py-3">男性</th><th className="px-4 py-3">交際成立まで（女性／男性）</th></tr></thead>
+                <tbody>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">1組目</td><td className="px-4 py-3">39歳・会社員</td><td className="px-4 py-3">44歳・会社員</td><td className="px-4 py-3">5ヶ月／3ヶ月</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">2組目</td><td className="px-4 py-3">41歳・会社員</td><td className="px-4 py-3">46歳・公務員</td><td className="px-4 py-3">2ヶ月／3ヶ月</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">3組目</td><td className="px-4 py-3">35歳・会社員</td><td className="px-4 py-3">42歳・自営業</td><td className="px-4 py-3">4ヶ月／6ヶ月</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>掲載例は3組のみで、選ばれた基準や時期の記載はなく、<strong>50代以上の方の掲載例はありません</strong>。50代・60代で活動を検討している方は、無料会員のうちに、ご自身の年代の会員がどの程度いるか、条件に合うお相手を実際に提案してもらえるかを確認されることをおすすめします。お見合いを申し込むまでは費用がかかりません。</p>
+            <p>費用の目安として、掲載例の「交際成立まで」の期間（2〜6ヶ月）を料金プランに当てはめると、3ヶ月以内であれば3ヶ月プラン1回の54,780円、4〜6ヶ月を1つのプランでまかなう場合は6ヶ月プラン1回の98,780円です（当サイト算出・税込）。6ヶ月間を1ヶ月プランの更新で続けた場合は130,680円、3ヶ月プラン2回の場合は109,560円となります。交際が始まった後も成婚まで会員を続ける場合は、その期間の会費が加わります。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("rkon", "")} {...ext} className="underline">公式トップ</a>・<a href={konUrl("rkon", "question")} {...ext} className="underline">よくあるご質問</a>（2026年12月23日確認）。</p>
           </div>
         </section>
 

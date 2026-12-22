@@ -15,7 +15,7 @@ const JNFS_URL = "https://www.ipss.go.jp/ps-doukou/j/doukou16/doukou16_gaiyo.asp
 export const metadata = {
   title: "ピュア婚の評判・口コミ・料金｜恋愛経験が少ない男女専門の婚活サービスを公式で確認【2026年12月】",
   description:
-    "ピュア婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、入会資格「恋愛経験が少ないこと」の扱い、解約条件を2026年12月3日に公式サイトで確認しました。",
+    "ピュア婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、入会資格「恋愛経験が少ないこと」の扱い、解約条件を2026年12月23日に公式サイトで確認しました。",
 };
 
 const overview = {
@@ -23,7 +23,7 @@ const overview = {
   タイプ: "仲人型のオンライン婚活サービス（担当の婚活アドバイザーがお相手を提案）",
   対象: B.target,
   加盟連盟: "公式サイトに連盟加盟の記載なし（自社会員の中から紹介）",
-  会員数: "ピュア婚単独の会員数は非公表（トップの「活動会員数118,792人」は姉妹ブランド4サイトで同じ値）",
+  会員数: "ピュア婚単独の会員数は非公表（トップの「活動会員数118,792人」は姉妹ブランド4サイトで同じ値。2026年12月3日確認時点）",
   初期費用: "0円（入会金・登録料なし）",
   月会費: "1ヶ月21,780円／3ヶ月54,780円／6ヶ月98,780円（税込・自動更新）",
   お見合い料: "0円（お茶代は男性負担）",
@@ -50,7 +50,15 @@ const faqs = [
   },
   {
     q: "ピュア婚の解約方法を教えてください",
-    a: "氏名・登録電話番号・登録メールアドレス・現在の会員プランを記載して、サポート窓口のメールアドレス（support@purekon.jp）に連絡します。会費は自動更新のため、次回更新日の7日前までに連絡する必要があります。中途退会の場合は、契約残額からその20%（2万円以下）を差し引いて精算すると利用規約に定められています。",
+    a: "氏名・登録電話番号・登録メールアドレス・現在の会員プランを記載して、サポート窓口のメールアドレス（support@purekon.jp）に連絡します。会費は自動更新のため、次回更新日の7日前までに連絡する必要があります。公式の例では、1月1日に6ヶ月プランへ入会した場合、次回更新日は7月1日、解約の申請締切日は6月23日です。中途退会の場合は、契約残額からその20%（2万円以下）を差し引いて精算すると利用規約に定められています。",
+  },
+  {
+    q: "交際が始まるまでに、費用はどのくらいかかりますか？",
+    a: "公式トップに掲載されているカップル3組の「交際成立まで」の期間は3〜5ヶ月です。3ヶ月以内であれば3ヶ月プラン1回の54,780円、4〜5ヶ月を1つのプランでまかなう場合は6ヶ月プラン1回の98,780円が目安になります（税込・当サイト算出）。お見合いのお茶代と、交際開始後も会員を続ける場合の会費は別にかかります。交際の成立は保証されていません（利用規約第9条・2026年12月23日確認）。",
+  },
+  {
+    q: "写真を載せずに活動できますか？",
+    a: "よくあるご質問には、写真を掲載していない会員にはお相手を紹介していないと記載されています。顔写真1枚と全身写真1枚を掲載できるため、登録前に用意しておくと活動を始めやすくなります（2026年12月23日確認）。",
   },
 ];
 
@@ -70,7 +78,7 @@ export default function PurekonReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           ピュア婚の評判・口コミ｜恋愛経験が少ない男女専門の婚活サービスの料金と注意点
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {KON_CHECKED}（料金・入会資格・利用規約・会社情報は{KON_CHECKED}に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月23日（料金・入会資格・利用規約・会社情報は2026年12月23日に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -119,6 +127,41 @@ export default function PurekonReview() {
             <p>国立社会保障・人口問題研究所の第16回出生動向基本調査（2021年）では、25〜29歳の未婚女性のうち、異性の恋人との交際経験がある人は71.2%でした。言い換えると、同じ年代の未婚女性の約3割は交際経験がないことになります。恋愛経験の少なさは、婚活をする人の中で珍しいことではありません。</p>
             <p>20代の未婚女性の結婚意思や、独身でいる理由の調査結果は<Link href="/knowledge/20s/" className="text-[#A08447] underline">20代女性の婚活</Link>のページに、お見合い結婚と恋愛結婚の割合は<Link href="/knowledge/miai-renai/" className="text-[#A08447] underline">お見合い結婚と恋愛結婚の割合</Link>のページに掲載しています。</p>
             <p className="text-xs text-[#2C2C2C]/50">出典：<a href={JNFS_URL} {...ext} className="underline">国立社会保障・人口問題研究所「第16回出生動向基本調査」</a>（当サイトの20代のページに掲載している値・2026年12月1日確認）。</p>
+          </div>
+        </section>
+
+        <section className="mb-12" id="omiai">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">初めてのお見合いまでに準備すること（写真・日程・服装）</h2>
+          <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <p>交際やお見合いの経験が少ない方が迷いやすい点について、公式サイトと利用規約の案内を、進む順に整理しました。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm border border-gray-100 rounded-lg overflow-hidden">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">段階</th><th className="px-4 py-3">公式サイト・利用規約の案内</th></tr></thead>
+                <tbody>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">写真</td><td className="px-4 py-3">顔写真1枚・全身写真1枚を掲載できます。写真を掲載していない会員には、お相手が紹介されません</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">お相手の提案</td><td className="px-4 py-3">同時に提案されるのは3名までで、7日以内にお見合いを希望するかどうかを回答します。お見合いの申込みを受けた場合の返事は最長30日です（利用規約第9条）</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">日程と会場</td><td className="px-4 py-3">申込みを受けた側が候補日時を3つ挙げ、申し込んだ側がその中から選びます。会場は、婚活アドバイザーが選んだホテルラウンジやカフェなどから決めます。お見合いの成立後に担当仲人へ伝えると、オンラインでのお見合いも選べます</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">服装（男性）</td><td className="px-4 py-3">避ける例として、昔買ったスーツ、しわのあるスーツ、登山用のバックパックや手ぶら、スーツに白い靴下、スニーカーやくたびれた靴、ジーンズや襟のない服、寝癖や無精ひげの7つを挙げています</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">服装（女性）</td><td className="px-4 py-3">髪型とメイクは自然な印象を基本とし、服装は「結婚式の二次会」のような、カジュアルになりすぎないものを案内しています</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">当日</td><td className="px-4 py-3">お茶代は男性が女性の分も含めて支払います（高くても2,000円前後）。その場での連絡先の交換は禁止されています</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">お見合いの後</td><td className="px-4 py-3">翌々日中に、交際を希望するかどうかを電子メールで回答します（利用規約第10条）。双方が希望すると、担当者からお相手の連絡先が届きます</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">仮交際</td><td className="px-4 py-3">期間は最長180日です。複数の方と並行して仮交際やお見合いを進めることもできます（利用規約第10条）</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 className="font-medium text-[#2C2C2C]">カップルになった方の掲載例（公式トップ）</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[580px] text-sm border border-gray-100 rounded-lg overflow-hidden">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">カップル</th><th className="px-4 py-3">女性</th><th className="px-4 py-3">男性</th><th className="px-4 py-3">交際成立まで（女性／男性）</th></tr></thead>
+                <tbody>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">1組目</td><td className="px-4 py-3">23歳・会社員</td><td className="px-4 py-3">27歳・プログラマー</td><td className="px-4 py-3">3ヶ月／4ヶ月</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">2組目</td><td className="px-4 py-3">28歳・事務職</td><td className="px-4 py-3">30歳・SE</td><td className="px-4 py-3">3ヶ月／3ヶ月</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">3組目</td><td className="px-4 py-3">33歳・イラストレーター</td><td className="px-4 py-3">35歳・会社員</td><td className="px-4 py-3">4ヶ月／5ヶ月</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>3組とも年齢差は2〜4歳で、交際成立までの期間は3〜5ヶ月です。それぞれの交際経験の有無は記載されていません。会員全体の年齢層は20代〜40代が中心、男女比は約5:5と案内されています。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("purekon", "question")} {...ext} className="underline">よくあるご質問</a>・<a href={konUrl("purekon", "service")} {...ext} className="underline">サービスについて</a>・<a href={konUrl("purekon", "userpolicy")} {...ext} className="underline">利用規約 第9条・第10条</a>・<a href={`${B.site}web_meetings`} {...ext} className="underline">オンラインお見合い導入のお知らせ</a>・<a href={konUrl("purekon", "")} {...ext} className="underline">公式トップ</a>（2026年12月23日確認）。</p>
           </div>
         </section>
 

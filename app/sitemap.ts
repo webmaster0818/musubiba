@@ -437,6 +437,7 @@ const STATIC_ROUTES = [
 
 // 2026-12-22 12:00成長: ヒーローマリッジ（IBJ口コミ50件の再集計・公式の成婚インタビュー64本の活動データ集計・公式FAQの成立率・FAQ4問）
 UPDATED["/review/hero-marriage"] = "2026-12-22";
+for (const p of ["/review/rkon", "/review/inakakon", "/review/purekon"]) UPDATED[p] = "2026-12-23";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。

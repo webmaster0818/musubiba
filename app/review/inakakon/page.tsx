@@ -15,7 +15,7 @@ const extNofollow = { target: "_blank", rel: "nofollow noopener noreferrer" } as
 export const metadata = {
   title: "田舎婚の評判・口コミ・料金｜地方在住の男性と移住希望の女性の婚活サービスを公式で確認【2026年12月】",
   description:
-    "田舎婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、入会資格、自治体の移住婚支援との違い、解約条件を2026年12月3日に公式サイトで確認しました。",
+    "田舎婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、入会資格、自治体の移住婚支援との違い、解約条件を2026年12月23日に公式サイトで確認しました。",
 };
 
 const overview = {
@@ -23,7 +23,7 @@ const overview = {
   タイプ: "仲人型のオンライン婚活サービス（担当の婚活アドバイザーがお相手を提案）",
   対象: B.target,
   加盟連盟: "公式サイトに連盟加盟の記載なし（自社会員の中から紹介）",
-  会員数: "田舎婚単独の会員数は非公表（トップの「活動会員数118,792人」は姉妹ブランド4サイトで同じ値）",
+  会員数: "田舎婚単独の会員数は非公表（トップの「活動会員数118,792人」は姉妹ブランド4サイトで同じ値。2026年12月3日確認時点）",
   初期費用: "0円（入会金・登録料なし）",
   月会費: "1ヶ月21,780円／3ヶ月54,780円／6ヶ月98,780円（税込・自動更新）",
   お見合い料: "0円（お茶代は男性負担）",
@@ -50,7 +50,11 @@ const faqs = [
   },
   {
     q: "田舎婚の解約方法を教えてください",
-    a: "氏名・登録電話番号・登録メールアドレス・現在の会員プランを記載して、サポート窓口のメールアドレス（support@inakakon.jp）に連絡します。会費は自動更新のため、次回更新日の7日前までに連絡する必要があります。中途退会の場合は、契約残額からその20%（2万円以下）を差し引いて精算すると利用規約に定められています。",
+    a: "氏名・登録電話番号・登録メールアドレス・現在の会員プランを記載して、サポート窓口のメールアドレス（support@inakakon.jp）に連絡します。会費は自動更新のため、次回更新日の7日前までに連絡する必要があります。公式の例では、1月1日に3ヶ月プランへ入会した場合、次回更新日は4月1日、解約の申請締切日は3月24日です。中途退会の場合は、契約残額からその20%（2万円以下）を差し引いて精算すると利用規約に定められています。",
+  },
+  {
+    q: "農業や漁業に従事していても利用できますか？",
+    a: "公式トップでは、農業や漁業などの第一次産業に従事していて多忙な男性を対象に挙げており、カップルの掲載例にも37歳の専業農家の男性が含まれています（2026年12月23日確認）。男性の入会資格は「法的に婚姻が可能な独身状態の方かつ定職に就いている方」です。自営の場合の収入証明書類の扱いは、無料登録の際にご確認ください。",
   },
 ];
 
@@ -70,7 +74,7 @@ export default function InakakonReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           田舎婚の評判・口コミ｜地方在住の男性と移住を希望する女性の婚活サービスの料金と注意点
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {KON_CHECKED}（料金・入会資格・利用規約・会社情報は{KON_CHECKED}に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月23日（料金・入会資格・利用規約・会社情報は2026年12月23日に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -110,6 +114,41 @@ export default function InakakonReview() {
             <blockquote className="border-l-4 border-[#E5DCCF] bg-[#FAFAF8] px-4 py-3 text-[#2C2C2C]/70">「{B.eligibility}」</blockquote>
             <p>入会資格の記載には性別による区別がなく、トップページの「男性」「女性」の説明と表現が異なります。また、「地方」「田舎」に当たる地域の範囲は定義されていません。ご自身の居住地や移住希望先が対象になるかは、無料登録の際に確認されることをおすすめします。</p>
             <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("inakakon", "")} {...ext} className="underline">公式トップ</a>・<a href={konUrl("inakakon", "question")} {...ext} className="underline">よくあるご質問</a>（{KON_CHECKED}確認）。</p>
+          </div>
+        </section>
+
+        <section className="mb-12" id="rules">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">遠方のお相手とお見合いする前に確認したい期限とルール（利用規約）</h2>
+          <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <p>田舎婚は、地方と都市部のように離れた地域に住む方同士のお見合いが前提になります。移動の予定を組む前に確認しておきたい決まりを、利用規約から整理しました。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[580px] text-sm border border-gray-100 rounded-lg overflow-hidden">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">場面</th><th className="px-4 py-3">利用規約の定め</th><th className="px-4 py-3">遠方のお相手の場合の注意点</th></tr></thead>
+                <tbody>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">お相手の提案</td><td className="px-4 py-3">同時に提案されるのは3名まで。7日以内に回答しない場合、提案が取り消されることがある（第9条）</td><td className="px-4 py-3">農繁期など連絡が取りにくい時期は、提案の停止を申し出ることもできます</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">お見合いの申込みへの返事</td><td className="px-4 py-3">最長30日。過ぎると自動的に見送り（第9条）</td><td className="px-4 py-3">返事を待つ間に、交通手段と費用を調べておくと日程を決めやすくなります</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">日程の確定後</td><td className="px-4 py-3">原則として再調整・キャンセルはできない。やむを得ない事情の場合は、お見合い予定日の7日前の24時までに連絡（第10条）</td><td className="px-4 py-3">交通の予約は、日程の確定後に取る方が安全です</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">合理的な理由のないキャンセル</td><td className="px-4 py-3">1件につき5,500円（税込）。当日の遅刻や場所の間違いでお見合いができなかった場合も、キャンセルとみなされる（第10条）</td><td className="px-4 py-3">長距離の移動では、列車や飛行機の遅れを見込んだ到着時刻にしておくことをおすすめします</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">悪天候・災害</td><td className="px-4 py-3">会社の判断で中止になる場合があり、このときキャンセル手数料はかからない（第10条）</td><td className="px-4 py-3">雪や台風の時期は、担当の婚活アドバイザーに早めに相談してください</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">お見合い後の回答</td><td className="px-4 py-3">お見合いの翌々日中に電子メールで回答（第10条）</td><td className="px-4 py-3">回答期限が短いため、会話の内容や確認したい点をお見合いの当日に書き留めておくと判断しやすくなります</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">仮交際の期間</td><td className="px-4 py-3">最長180日。その間に、終了・延長・成婚退会のいずれかを担当仲人に連絡（第10条）</td><td className="px-4 py-3">会う回数が限られるため、移住の時期や仕事の話は早い段階で確認しておくと判断しやすくなります</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>注意点の欄は当サイトの見解です。移動の負担を減らしたい場合は、オンラインでのお見合いも選べます。お見合いの成立後に届く担当仲人からの連絡に、オンラインを希望する旨を返信すると、当日までの準備は運営会社が行うと案内されています。</p>
+            <h3 className="font-medium text-[#2C2C2C]">カップルになった方の掲載例（公式トップ）</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[580px] text-sm border border-gray-100 rounded-lg overflow-hidden">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">カップル</th><th className="px-4 py-3">女性</th><th className="px-4 py-3">男性</th><th className="px-4 py-3">交際成立まで（女性／男性）</th></tr></thead>
+                <tbody>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">1組目</td><td className="px-4 py-3">29歳・会社員</td><td className="px-4 py-3">37歳・専業農家</td><td className="px-4 py-3">3ヶ月／4ヶ月</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">2組目</td><td className="px-4 py-3">30歳・会社員</td><td className="px-4 py-3">34歳・美容師</td><td className="px-4 py-3">6ヶ月／6ヶ月</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">3組目</td><td className="px-4 py-3">38歳・会社員</td><td className="px-4 py-3">40歳・自営業</td><td className="px-4 py-3">3ヶ月／6ヶ月</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>3組のうち1組は、男性が専業農家です。住んでいる地域や、結婚後にどちらが移住したかの記載はありません。会員全体については、男女比が約5:5、年齢層は20代〜40代が中心と案内されています。移住を希望する方の人数や、地域別の会員数は公表されていません。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("inakakon", "userpolicy")} {...ext} className="underline">利用規約 第9条・第10条</a>・<a href={`${B.site}web_meetings`} {...ext} className="underline">オンラインお見合い導入のお知らせ</a>・<a href={konUrl("inakakon", "")} {...ext} className="underline">公式トップ</a>（2026年12月23日確認）。</p>
           </div>
         </section>
 
