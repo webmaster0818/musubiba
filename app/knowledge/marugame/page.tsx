@@ -34,10 +34,10 @@ const EMS_VENUE_URL = "https://www.ems-kagawa.jp/matching/tokubetsu.php";
 const EMS_ACCESS_URL = "https://www.ems-kagawa.jp/matching/info.php";
 const EMS_EVENT_URL = "https://www.ems-kagawa.jp/event/";
 const EMS_MEMBERS_URL = "https://www.ems-kagawa.jp/archive/?p=3525";
-const PREF_SHIMACHI_URL = "https://www.pref.kagawa.lg.jp/kosodate/shoshika/en-musu/shimachishiensaku.html";
-const PREF_NENPOU_URL = "https://www.pref.kagawa.lg.jp/hokenhukushi/tiikihoken/tokei/nenpou.html";
-const PREF_NENPOU_R5_PDF = "https://www.pref.kagawa.lg.jp/documents/11287/r5hokentoukeinenpou.pdf";
-const PREF_R7_PDF = "https://www.pref.kagawa.lg.jp/documents/61850/080603.pdf";
+const PREF_SHIMACHI_URL = "https://www.pref.kagawa.lg.jp/kosodate-kyoiku/shoshika-kekkon/1022078/1004500.html";
+const PREF_NENPOU_URL = "https://www.pref.kagawa.lg.jp/kenko/fukushi/1002490/1002491/1002493.html";
+const PREF_NENPOU_R5_PDF = "https://www.pref.kagawa.lg.jp/_res/projects/default_project/_page_/001/002/493/r5hokentoukeinenpou.pdf";
+const PREF_R7_PDF = "https://www.pref.kagawa.lg.jp/_res/projects/default_project/_page_/001/023/783/080603.pdf";
 const CENSUS_URL = "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032142476&fileKind=0";
 
 // 香川県「令和5年度 保健統計年報」第3表 人口動態総覧（保健所・市町別）から転記。率は人口千対

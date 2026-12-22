@@ -23,6 +23,9 @@ export default function AreaPage() {
           個人経営の仲人型相談所については、掲載しているGoogleマップのリンクから雰囲気や口コミをご確認ください。
           相談所選びの基本は、<Link href="/knowledge/how-to-choose/" className="underline">選び方ガイド</Link>にまとめています。
         </p>
+        <p className="leading-relaxed text-[#555] mt-3">
+          上の一覧にあるIBJメンバーズ 神戸店は、2026年12月末で営業を終了し、2027年1月より大阪店へ統合されます（<a href="https://www.loungemembers.com/newstopics/ejLFhZ6O" target="_blank" rel="noopener noreferrer" className="underline">公式サイトのお知らせ</a>・2026年12月22日確認）。
+        </p>
       </div>
     </main>
   );

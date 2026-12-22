@@ -347,6 +347,11 @@ for (const r of ["/knowledge/okayama", "/knowledge/kurashiki"]) UPDATED[r] = "20
 for (const r of ["/review/pitto", "/review/bellroad"]) UPDATED[r] = "2026-12-19";
 // 2026-12-22 0:00受け皿強化: IBJメンバーズ（神戸店の統合・会員数・公表値・みん評の集計）
 for (const r of ["/review/ibj-members", "/compare/ibj-vs-musbell"]) UPDATED[r] = "2026-12-22";
+// 2026-12-22 朝③: 停止告知（熊本の12/22更新・富山の年末年始・香川県サイトのリニューアルに伴うURL差し替え）と、IBJメンバーズ神戸店の営業終了の注記
+for (const r of [
+  "/knowledge/kumamoto", "/knowledge/toyama", "/knowledge/asahi-toyama", "/knowledge/kurobe", "/knowledge/nyuzen", "/knowledge/takaoka",
+  "/knowledge/takamatsu", "/knowledge/marugame", "/knowledge/income-male-400", "/knowledge/income-male-600", "/knowledge/20s-dansei", "/area/kobe",
+]) UPDATED[r] = "2026-12-22";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",

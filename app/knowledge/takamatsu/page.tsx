@@ -24,10 +24,10 @@ const ACCESS_URL = "https://www.ems-kagawa.jp/matching/info.php";
 const VENUE_URL = "https://www.ems-kagawa.jp/matching/tokubetsu.php";
 const CAMPAIGN_URL = "https://www.ems-kagawa.jp/archive/?p=3477";
 const MEMBERS_URL = "https://www.ems-kagawa.jp/archive/?p=3525";
-const PREF_URL = "https://www.pref.kagawa.lg.jp/kosodate/shoshika/en-musu/index.html";
-const PREF_CAMPAIGN_URL = "https://www.pref.kagawa.lg.jp/kosodate/shoshika/en-musu/10th-campaign.html";
-const PREF_10TH_URL = "https://www.pref.kagawa.lg.jp/kosodate/shoshika/en-musu/10anniversary.html";
-const PREF_SHIMACHI_URL = "https://www.pref.kagawa.lg.jp/kosodate/shoshika/en-musu/shimachishiensaku.html";
+const PREF_URL = "https://www.pref.kagawa.lg.jp/kosodate-kyoiku/shoshika-kekkon/1022078/1027149/index.html";
+const PREF_CAMPAIGN_URL = "https://www.pref.kagawa.lg.jp/kosodate-kyoiku/shoshika-kekkon/1022078/1027149/1026151.html";
+const PREF_10TH_URL = "https://www.pref.kagawa.lg.jp/kosodate-kyoiku/shoshika-kekkon/1022078/1027149/1026153.html";
+const PREF_SHIMACHI_URL = "https://www.pref.kagawa.lg.jp/kosodate-kyoiku/shoshika-kekkon/1022078/1004500.html";
 const CITY_PDF_URL = "https://www.city.takamatsu.kagawa.jp/link/hatachinotobirapdf.files/14kekkon.pdf";
 
 const stats = { members: 814, m: 514, f: 300, eventUsers: 3241, couples: 2719, seikonMatching: 248, seikonEvent: 22 };

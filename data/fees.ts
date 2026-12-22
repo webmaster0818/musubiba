@@ -125,6 +125,10 @@
  *   リングベル（https://ringbell-marriage.com/price ・3プラン）の料金を公式で照合し、FEES・PLAN_FEES・各レビューの料金表の値はすべて一致（金額の変更なし）。
  *   5社の FEE_CHECKED を 2026-12-21 に更新。フィオーレ（https://www.total-marriage.com/pricing/ ）も6プランと12/28 18:00までのキャンペーンが一致したが、
  *   レビューの確認日表記が中途解約の条件・店舗数を含むため FEE_CHECKED は 12-16 のまま。
+ * 2026-12-22: マーズカフェ（https://marzcafe.com/price/ ・3コース）・ツヴァイ（https://www.zwei.com/price/ ・2プランと割引4種、headless で取得）・
+ *   オーネット（https://onet.co.jp/service/entry/ ・ /service/entry/prestige/ ）・マリッジプロ（https://prop-p.com/price/ ・5プランと中途解約の規定）・
+ *   ベルロード（https://online.bell-road.com/plan/ の料金表画像2枚）・P!っと縁結び（https://pi-enmusubi.pipjapan.co.jp/plan/ ・ /faq ・ /news ）を公式で照合し、
+ *   FEES・PLAN_FEES・各レビューの料金表の値はすべて一致（金額の変更なし）。6社の FEE_CHECKED を 2026-12-22 に更新。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -190,24 +194,24 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   // 2026-11-22: スマリッジは /compare/online/ で 2026-11-15 に公式料金を再照合済み（一致）。11/19 からサービス一時停止中で、
   // 11/22 時点は公式サイトがメンテナンス表示のため料金ページを確認できない。最後に確認できた 11-15 を記録する。
   smartread: { date: "2026-11-15" },
-  bellroad: { date: "2026-12-16" },
+  bellroad: { date: "2026-12-22" },
   "nagareyama-otakanomori": { date: "2026-12-21" },
-  "mars-cafe": { date: "2026-12-15" },
+  "mars-cafe": { date: "2026-12-22" },
   "code-for-marriage": { date: "2026-12-17" },
-  pitto: { date: "2026-12-16" },
+  pitto: { date: "2026-12-22" },
   wellsma: { date: "2026-12-16" },
   "niko-bridal": { date: "2026-12-21" },
   "en-konkatsu": { date: "2026-12-14" },
   "hero-marriage": { date: "2026-12-17" },
   musbell: { date: "2026-12-17" },
-  zwei: { date: "2026-12-15" },
-  onet: { date: "2026-12-15" },
+  zwei: { date: "2026-12-22" },
+  onet: { date: "2026-12-22" },
   sunmarie: { date: "2026-12-17" },
   "folli-partner": { date: "2026-12-17" },
   "ibj-members": { date: "2026-12-17" },
   "partner-agent": { date: "2026-12-16" },
   fiore: { date: "2026-12-16" },
-  "marriage-pro": { date: "2026-12-15" },
+  "marriage-pro": { date: "2026-12-22" },
   ringbell: { date: "2026-12-21" },
 };
 
