@@ -471,6 +471,7 @@ export default function KnowledgeKita() {
             <Link href="/knowledge/kitasenju/" className={pill}>北千住の結婚相談所</Link>
             <Link href="/knowledge/ueno/" className={pill}>上野の結婚相談所</Link>
             <Link href="/knowledge/nerima/" className={pill}>練馬区の結婚相談所</Link>
+            <Link href="/knowledge/itabashi/" className={pill}>板橋区の結婚相談所</Link>
             <Link href="/knowledge/nakano/" className={pill}>中野の結婚相談所</Link>
             <Link href="/knowledge/koto/" className={pill}>江東区の結婚相談所</Link>
             <Link href="/knowledge/kanto/" className={pill}>関東の公的な結婚支援</Link>

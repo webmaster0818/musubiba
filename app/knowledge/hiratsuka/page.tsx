@@ -412,6 +412,7 @@ export default function KnowledgeHiratsuka() {
         <section className={section}>
           <h2 className={h2}>関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/knowledge/chigasaki/" className={pill}>茅ヶ崎市の結婚相談所</Link>
             <Link href="/knowledge/odawara/" className={pill}>小田原市の婚活</Link>
             <Link href="/knowledge/yokosuka/" className={pill}>横須賀市の婚活</Link>
             <Link href="/knowledge/kawasaki/" className={pill}>川崎の婚活</Link>
