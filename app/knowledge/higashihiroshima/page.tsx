@@ -374,6 +374,7 @@ export default function KnowledgeHigashihiroshima() {
             <Link href="/knowledge/hirosaki/" className={pill}>弘前市の婚活支援</Link>
             <Link href="/knowledge/tajimi/" className={pill}>多治見市の婚活支援</Link>
             <Link href="/area/hiroshima/" className={pill}>広島の結婚相談所</Link>
+            <Link href="/knowledge/kure/" className={pill}>呉市の婚活と相談所の料金</Link>
             <Link href="/knowledge/kurashiki/" className={pill}>倉敷市の婚活（くら婚・同窓会補助金）</Link>
             <Link href="/knowledge/okayama/" className={pill}>岡山県の結婚支援（おかやま縁むすびネット）</Link>
             <Link href="/knowledge/yamaguchi/" className={pill}>やまぐち結婚応縁センター（山口県）</Link>

@@ -469,6 +469,7 @@ export default function KnowledgeIbjProfile() {
           <h2 className={h2Cls}>関連ページ</h2>
           <div className="flex flex-wrap gap-3">
             <Link href="/knowledge/kojinjouhou/" className={pill}>結婚相談所の個人情報の扱い</Link>
+            <Link href="/knowledge/chokin/" className={pill}>結婚相談所と貯金額の扱い</Link>
             <Link href="/knowledge/omiai-shashin-dansei/" className={pill}>男性のお見合い写真</Link>
             <Link href="/knowledge/konkatsu-shashin-josei/" className={pill}>女性の婚活写真の服装</Link>
             <Link href="/knowledge/omiai-moshikomi/" className={pill}>お見合いは女性から申し込める？</Link>

@@ -583,6 +583,7 @@ export default function Knowledge30sDeai() {
             <Link href="/review/onet/" className={pill}>オーネット</Link>
             <Link href="/review/partner-agent/" className={pill}>パートナーエージェント</Link>
             <Link href="/knowledge/20s-deai/" className={pill}>20代で出会いがない人の割合ときっかけ</Link>
+            <Link href="/knowledge/deai-tokyo/" className={pill}>東京で出会いがない人へ</Link>
           </div>
         </section>
 

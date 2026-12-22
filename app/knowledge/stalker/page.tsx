@@ -328,6 +328,7 @@ export default function KnowledgeStalker() {
             <Link href="/knowledge/renmei/" className={pill}>結婚相談所の連盟の違い</Link>
             <Link href="/knowledge/flow/" className={pill}>入会から成婚までの流れ</Link>
             <Link href="/knowledge/kaiyaku/" className={pill}>結婚相談所の解約・返金</Link>
+            <Link href="/knowledge/kekkon-sagi/" className={pill}>結婚相談所の結婚詐欺と相談先</Link>
             <Link href="/knowledge/miai-renai/" className={pill}>お見合い結婚と恋愛結婚の割合</Link>
             <Link href="/compare/" className={pill}>24社の料金比較</Link>
           </div>
