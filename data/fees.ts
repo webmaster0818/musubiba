@@ -202,7 +202,7 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   wellsma: { date: "2026-12-16" },
   "niko-bridal": { date: "2026-12-21" },
   "en-konkatsu": { date: "2026-12-14" },
-  "hero-marriage": { date: "2026-12-17" },
+  "hero-marriage": { date: "2026-12-22" },
   musbell: { date: "2026-12-17" },
   zwei: { date: "2026-12-22" },
   onet: { date: "2026-12-22" },
