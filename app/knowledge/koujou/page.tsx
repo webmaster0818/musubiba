@@ -406,6 +406,7 @@ export default function KnowledgeKoujou() {
             <Link href="/knowledge/keisatsu/" className={pill}>警察官の婚活と交替制勤務</Link>
             <Link href="/knowledge/mikon-danjohi/" className={pill}>未婚者の男女比</Link>
             <Link href="/knowledge/gakureki/" className={pill}>学歴別の未婚率</Link>
+            <Link href="/knowledge/truck-driver/" className={pill}>トラック運転手の結婚と統計</Link>
             <Link href="/knowledge/deai-nenrei/" className={pill}>結婚相手と出会う年齢</Link>
             <Link href="/compare/online/" className={pill}>オンライン対応の比較</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>

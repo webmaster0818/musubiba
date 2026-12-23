@@ -409,6 +409,7 @@ export default function KnowledgeKonkatsuUmakuikanaiJosei() {
             <Link href="/knowledge/20s/" className={pill}>20代女性の婚活</Link>
             <Link href="/knowledge/30sai/" className={pill}>30歳で結婚できないと感じたら</Link>
             <Link href="/knowledge/40s/" className={pill}>40代の婚活の現状</Link>
+            <Link href="/knowledge/konkatsu-umakuikanai-dansei/" className={pill}>婚活がうまくいかない30代男性へ</Link>
             <Link href="/knowledge/omiai-kekka/" className={pill}>お見合いの結果と返事の期限</Link>
             <Link href="/knowledge/how-to-choose/" className={pill}>結婚相談所の選び方</Link>
             <Link href="/compare/" className={pill}>結婚相談所の料金比較</Link>

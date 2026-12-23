@@ -401,6 +401,7 @@ export default function KnowledgeHachioji() {
             <Link href="/knowledge/kanto/" className={pill}>関東の公的な結婚支援</Link>
             <Link href="/area/tokyo/" className={pill}>東京の結婚相談所一覧</Link>
             <Link href="/knowledge/saikon/" className={pill}>再婚の婚活</Link>
+            <Link href="/knowledge/tama/" className={pill}>多摩市の結婚相談所</Link>
             <Link href="/knowledge/ibj-profile/" className={pill}>IBJのプロフィール</Link>
             <Link href="/knowledge/mikon-danjohi/" className={pill}>未婚者の男女比</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>

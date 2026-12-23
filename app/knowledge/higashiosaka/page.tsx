@@ -335,6 +335,7 @@ export default function KnowledgeHigashiosaka() {
             <Link href="/area/osaka/" className={pill}>大阪の結婚相談所</Link>
             <Link href="/knowledge/hirakata/" className={pill}>枚方市の婚活</Link>
             <Link href="/knowledge/kansai/" className={pill}>関西の公的な結婚支援</Link>
+            <Link href="/knowledge/tondabayashi/" className={pill}>富田林市の婚活</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
             <Link href="/knowledge/mikon-danjohi/" className={pill}>未婚者の男女比</Link>
             <Link href="/knowledge/deaiba/" className={pill}>出会いの場の比較</Link>
