@@ -471,6 +471,7 @@ export default function KnowledgeAomori() {
             <Link href="/knowledge/nakano/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">中野区の結婚相談所</Link>
             <Link href="/knowledge/tsubame/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">燕市の婚活支援</Link>
             <Link href="/knowledge/ichinoseki/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">一関市の婚活支援</Link>
+            <Link href="/knowledge/tohoku/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">東北6県の婚活支援の比較</Link>
           </div>
         </section>
 

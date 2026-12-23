@@ -635,6 +635,7 @@ export default function KnowledgeShinkenKousai() {
             <Link href="/knowledge/kousai-kikan/" className={pill}>結婚までの交際期間</Link>
             <Link href="/knowledge/konkatsu-line-hindo/" className={pill}>婚活のLINE頻度と連絡がないとき</Link>
             <Link href="/knowledge/konzen-kosho/" className={pill}>婚前交渉・宿泊のルール</Link>
+            <Link href="/knowledge/kakemochi/" className={pill}>結婚相談所の掛け持ち</Link>
             <Link href="/knowledge/kekkonsoudanjo-toha/" className={pill}>結婚相談所とは</Link>
             <Link href="/knowledge/flow/" className={pill}>入会から成婚までの流れ</Link>
             <Link href="/compare/" className={pill}>結婚相談所の料金比較</Link>
