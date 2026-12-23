@@ -158,7 +158,7 @@ export default function KnowledgeKochi() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>「こうち出会いサポートセンター」は、高知県が平成28年1月12日に開設した結婚支援の窓口です（委託先：一般社団法人高知県法人会連合会）。1対1の出会いを支援するマッチングサイト<strong>「高知で恋しよ!!マッチング」</strong>と、出会いイベントの「高知で恋しよ!!イベント」を運営しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>マッチングの入会登録料は<strong>2年コース{fee2y.toLocaleString()}円</strong>（1年あたり換算{perYear2y.toLocaleString()}円・当サイト算出）、<strong>20代・30代限定の半年コース{feeHalf.toLocaleString()}円</strong>です。対面のお引合せでは<strong>1人{hikiawase.toLocaleString()}円</strong>をマッチングサポーターに渡します。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式の実績は、令和8年10月末時点の累計で<strong>お引合せ成立{results.hikiawase.toLocaleString()}件・交際成立{results.kousai.toLocaleString()}組・成婚{results.seikon}組</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>入会登録料を助成する市町村は、センターの一覧で<strong>{joseiTowns.length}市町村</strong>です（当サイトが数えた値）。<strong>高知市は一覧に含まれていません</strong>。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>入会登録料を助成する市町村は、センターの一覧で<strong>{joseiTowns.length}市町村</strong>です（当サイトが数えた値）。<strong>高知市は一覧に含まれていません</strong>。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -307,7 +307,7 @@ export default function KnowledgeKochi() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/takamatsu/" className="text-[#A08447] underline">香川県「EN-MUSUかがわ」縁結びマッチング</Link></td><td className={td}>10,000円（令和9年3月31日までの新規登録は5,000円）＋お引合せ1回2,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/okayama/" className="text-[#A08447] underline">岡山県「おかやま縁むすびネット」</Link></td><td className={td}>10,000円（2027年3月31日まで無料）＋お引合せ1回2,000円（オンライン1,000円）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/tochigi/" className="text-[#A08447] underline">栃木県「とちぎ結婚支援センター」</Link></td><td className={td}>10,000円（1年あたり換算5,000円）</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

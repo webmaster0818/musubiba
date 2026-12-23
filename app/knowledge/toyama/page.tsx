@@ -139,7 +139,7 @@ export default function KnowledgeToyama() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>入会登録料は<strong>{fee.toLocaleString()}円（2年間有効）</strong>で、1年あたりに換算すると{perYear.toLocaleString()}円です（当サイト算出）。<strong>20代までの方は入会登録料が無料</strong>です。お引き合わせのたびに1人<strong>{omiaiFee.toLocaleString()}円</strong>がかかります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトのトップには、<strong>会員数{members}人・マッチング数{matchings.toLocaleString()}組・成婚数{marriages}組</strong>と表示されています（2026年11月22日閲覧）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>高岡市・氷見市・小矢部市</strong>に住む満30歳以上の方は、高岡地区広域圏事務組合から入会登録料の<strong>半額（上限5,000円）の助成</strong>を受けられます。<strong>魚津市</strong>は、民間の結婚相談所の初期費用と月会費3か月分（最大99,000円相当）の<strong>優待クーポン</strong>を先着10名に交付しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。センターは費用を大きく抑えられる一方、来所での登録が必要で、会場の開設日時が限られます。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。センターは費用を大きく抑えられる一方、来所での登録が必要で、会場の開設日時が限られます。</span></li>
           </ul>
         </div>
 
@@ -286,7 +286,7 @@ export default function KnowledgeToyama() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/niigata/" className="text-[#A08447] underline">新潟県「ハートマッチにいがた」</Link></td><td className={td}>20〜39歳は入会登録料無料、40歳以上11,000円（2年間）</td><td className={td}>お引合せごとに1人2,100円</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/nagano/" className="text-[#A08447] underline">長野県「NAGANO ai MATCH」</Link></td><td className={td}>システム登録料10,000円（2年間）</td><td className={td}>市町村などの公的結婚相談所に登録して使うマッチングシステム</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/gifu/" className="text-[#A08447] underline">岐阜県「おみサポ・ぎふ」</Link></td><td className={td}>登録・利用は無料</td><td className={td}>お見合いの交通費・飲食代は実費</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>同・魚津市のクーポンを利用（対象者のみ）</td><td className={td}>初期費用と月会費3か月分（最大99,000円相当）がクーポンの対象</td><td className={td}>対象は黒部結婚相談所。成婚料などクーポンの対象外の費用は各社の規定による</td></tr>
                 </tbody>
               </table>

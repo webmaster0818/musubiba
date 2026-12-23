@@ -193,7 +193,7 @@ export default function KnowledgeMiyama() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の令和8年度の実施計画書では、<strong>20代〜30代を対象に年3回</strong>の開催を予定しています。令和6年度の申込み人数は109人でした。大牟田市・柳川市・大川市・大木町との連携イベントもあります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、<strong>結婚新生活支援事業（最大60万円）</strong>と、要件に当てはまらない新婚世帯向けの<strong>新婚世帯家賃補助（最高24万円）</strong>があります。結婚新生活支援の申請期限は2027年（令和9年）2月26日です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>みやま市の婚姻件数は2025年が<strong>{last.miyama}件</strong>で、2019年の{first.miyama}件から<strong>約{miyamaDrop}%減少</strong>しました（福岡県全体は約{fukuokaDrop}%減・当サイト算出）。30〜34歳男性の未婚率は53.5%で、県（44.2%）より高い水準です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市が運営する会員制のお見合い仲介は、当サイトでは確認できませんでした。1対1の紹介を希望する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市が運営する会員制のお見合い仲介は、当サイトでは確認できませんでした。1対1の紹介を希望する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -380,7 +380,7 @@ export default function KnowledgeMiyama() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>みやま市の婚活イベント（縁活みやマッチング）</td><td className={td}>1回3,000〜3,500円（2026年2月号・7月号掲載の2回）</td><td className={td}>イベントでのトークタイムとマッチング（男女各10人）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>5市町連携イベント</td><td className={td}>1回2,000円（2026年11月14日の回）</td><td className={td}>イベントでのマッチング（男女各10人）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>八女・筑後結婚サポートセンター（筑後市）</td><td className={td}>登録料3,000円/2年。結婚後に2市1町へ移住する意思がある男性は別途登録管理料10,000円</td><td className={td}>センターに来所し、スタッフと相談しながら探す（男性は在住・在勤または移住の意思が条件）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

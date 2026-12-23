@@ -160,7 +160,7 @@ export default function KnowledgeKariya() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月29日時点で、<strong>刈谷市が運営する結婚相談・婚活イベントの案内は確認できませんでした</strong>。市の結婚関連の取組は、オリジナル婚姻届と市役所の記念撮影ブースです。令和2年度には婦人会の結婚相談事業に交付金（20万円）を出していましたが、その後は「休止・廃止」とされています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>刈谷市の2024年の婚姻件数は<strong>{kariya.marriage}件</strong>、婚姻率は人口千人当たり<strong>{kariya.rate}</strong>で、当サイトが県の統計表で並べたところ<strong>愛知県54市町村で最も高い</strong>値でした（県全体は{aichi.rate}）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和2年国勢調査では、刈谷市の25〜39歳の未婚者は男性{sumM.toLocaleString("ja-JP")}人・女性{sumF.toLocaleString("ja-JP")}人で、<strong>男性が女性の約{ratio}倍</strong>です（当サイト算出）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員登録してお相手を探す公的な窓口は、愛知県の<strong>あいち結婚サポートセンター（あいマリ・無料）</strong>です。担当者からの紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員登録してお相手を探す公的な窓口は、愛知県の<strong>あいち結婚サポートセンター（あいマリ・無料）</strong>です。担当者からの紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -312,7 +312,7 @@ export default function KnowledgeKariya() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>あいち結婚サポートセンター（あいマリ）</td><td className={td}>入会料・登録更新料・成婚料なし（書類の取得手数料や飲食代などは実費）</td><td className={td}>AIによる紹介と会員自身の検索、相談員によるオンラインの相談</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>安城市縁むすびプロジェクト（2026年度）</td><td className={td}>1回 無料〜2,000円</td><td className={td}>イベントでの交流（希望者はイベント後の個別相談）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

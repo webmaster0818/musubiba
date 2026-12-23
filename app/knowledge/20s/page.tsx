@@ -309,7 +309,7 @@ export default function Knowledge20s() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">民間の結婚相談所の費用の目安</h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed">
-            当サイトが24社の公式サイトを実査した結果、3項目（初期費用・月会費・成婚料）をすべて公表している22社で、1年で成婚退会した場合の総額は125,400円〜709,500円（中央値399,200円）でした。この値は年齢による割引を含まない通常料金にもとづきます。20代向けの割引は初期費用が中心のため、月会費と成婚料を含めた総額で比べることをおすすめします。詳しくは<Link href="/knowledge/cost/" className="text-[#A08447] underline">結婚相談所の料金比較</Link>をご覧ください。
+            当サイトが24社の公式サイトを実査した結果、3項目（初期費用・月会費・成婚料）をすべて公表している22社で、1年で成婚退会した場合の総額は125,400円〜807,400円（中央値399,200円）でした。この値は年齢による割引を含まない通常料金にもとづきます。20代向けの割引は初期費用が中心のため、月会費と成婚料を含めた総額で比べることをおすすめします。詳しくは<Link href="/knowledge/cost/" className="text-[#A08447] underline">結婚相談所の料金比較</Link>をご覧ください。
           </p>
         </section>
 

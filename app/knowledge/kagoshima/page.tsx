@@ -179,7 +179,7 @@ export default function KnowledgeKagoshima() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>鹿児島県は<strong>平成29年度</strong>に「かごしま出会いサポートセンター」を開設し、（一社）鹿児島県法人会連合会に運営を委託しています。会員制のマッチングシステムで1対1のお引き合わせ（お見合い）を支援する、県の少子化対策事業です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>入会登録料は<strong>10,000円（2年間有効）</strong>で、対面のお引き合わせ1回ごとに<strong>お一人1,500円〜2,000円</strong>（オンラインは無料）がかかります。対象は<strong>20歳以上</strong>の独身の方で、上限年齢の定めはなく、県外にお住まいの方も登録できます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の資料では、<strong>会員登録数は令和7年度900人</strong>、会員登録者の延べ成婚数は156組です。公式サイトの表示では、マッチング会員同士の成婚者数が<strong>{seikonTop.pair}組</strong>です（2026年10月31日現在）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>鹿屋市・いちき串木野市・志布志市・伊佐市・さつま町・湧水町・南さつま市・霧島市の<strong>8市町が登録料を助成</strong>しています（令和8年4月1日現在）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>鹿屋市・いちき串木野市・志布志市・伊佐市・さつま町・湧水町・南さつま市・霧島市の<strong>8市町が登録料を助成</strong>しています（令和8年4月1日現在）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -302,7 +302,7 @@ export default function KnowledgeKagoshima() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>鹿児島県「かごしま出会いサポートセンター」</td><td className={td}>10,000円＋対面のお引き合わせ1回ごとにお一人1,500円〜2,000円（オンラインは無料）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/oita/" className="text-[#A08447] underline">大分県「OITAえんむす部」</Link></td><td className={td}>10,000円（結婚おうえん団の従業員は9,000円）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/okinawa/" className="text-[#A08447] underline">沖縄県「おきなわ結マッチ」</Link></td><td className={td}>10,000円（出会い応援企業の従業員は5,000円）</td><td className={td}>2年（更新料10,000円）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

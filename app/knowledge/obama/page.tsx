@@ -197,7 +197,7 @@ export default function KnowledgeObama() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の「ふく恋」は、<strong>2026年12月1日〜2027年3月31日、嶺南在住の女性の新規登録料が無料</strong>です（通常10,000円・2年間）。市内には福井県結婚相談所の相談会場がなく、最寄りは若狭町・おおい町などの会場です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、<strong>早婚夫婦支援事業支援金（30万円・40万円）</strong>と<strong>結婚新生活支援事業補助金（上限30万円・60万円）</strong>があり、市のフローチャートでは併せて受けられる区分が示されています。夫婦とも29歳以下でいずれかが25歳以下なら<strong>最大100万円</strong>です（当サイト合算）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>小浜市の婚姻件数は2025年が<strong>{last.obama}件</strong>で、2019年の{first.obama}件から<strong>{obamaDrop}%減少</strong>しました（福井県全体は約{fukuiDrop}%減・当サイト算出）。35〜39歳男性の未婚率は36.6%で、県（33.8%）より高い水準です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者による紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者による紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -378,7 +378,7 @@ export default function KnowledgeObama() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>OBAMAで愛実行委員会のイベント</td><td className={td}>1回あたり男性4,000〜8,000円・女性2,000〜5,000円（2026年の実績）</td><td className={td}>パーティー・バスツアーなどで直接会って交流</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>ふく恋（県の結婚支援センター）</td><td className={td}>利用登録料10,000円（2年間）。2027年3月31日までは嶺南在住女性の新規登録が無料</td><td className={td}>マッチングシステムでの検索とAIの紹介</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>福井県結婚相談所</td><td className={td}>登録料1,000円、結婚成立時に1組4,000円</td><td className={td}>相談会場で登録票を見て相手を選ぶ（小浜市内に会場なし）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

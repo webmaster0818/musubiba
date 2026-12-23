@@ -175,7 +175,7 @@ export default function KnowledgeOogata() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>他団体主催の婚活イベントへの参加や<strong>マッチングアプリの登録に一律2,000円</strong>の助成があります。県の<Link href="/knowledge/akita/" className="underline">あきた結婚支援センター</Link>の入会登録料（10,000円・2年間）は、大潟村に住所がある方は村が負担する仕組みです。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚時は、夫婦ともに45歳未満なら<strong>結婚祝金20万円</strong>（所得要件なし）、夫婦ともに39歳以下で世帯所得500万円未満なら<strong>住居費・引越費用を最大60万円</strong>補助します。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>大潟村の婚姻件数は2025年が<strong>{last.ogata}件</strong>で、2019〜2025年は年{minOgata}〜{maxOgata}件です。村の実施計画書では、結婚支援事業を通じた成婚数は<strong>令和6年までの累計で7組</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトのデータベースに大潟村内の結婚相談所の収録はありません。民間の相談所を使う場合は来店型かオンライン型の比較が中心になり、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトのデータベースに大潟村内の結婚相談所の収録はありません。民間の相談所を使う場合は来店型かオンライン型の比較が中心になり、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -344,7 +344,7 @@ export default function KnowledgeOogata() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>大潟村ポルダー結婚支援センターのイベント</td><td className={td}>1回3,000円（2026年12月12日の回）</td><td className={td}>イベントでの交流（男女各15名）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>同センターのお引き合わせ・相談</td><td className={td}>費用の記載なし（当サイトでは確認できませんでした）</td><td className={td}>面談のうえ、少人数や1対1で引き合わせ</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>あきた結婚支援センター</td><td className={td}>入会登録料10,000円/2年。大潟村に住所がある方は村が負担</td><td className={td}>AI紹介と会員検索（県内の会員）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

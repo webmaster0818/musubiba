@@ -137,7 +137,7 @@ export default function KnowledgeNagasaki() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>「長崎県婚活サポートセンター あいたか」は、長崎県が事業主体となり、公益財団法人ながさき地域政策研究所に委託して運営している婚活支援の窓口です。センターは<strong>長崎県庁2階</strong>にあります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員制のデータマッチング「お見合いシステム」の会員登録料は<strong>2年間で10,000円</strong>です。対象は<strong>結婚を希望する20歳以上の独身の方</strong>で、長崎県外在住の方も利用できます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトの表示では、平成29年1月からの累計で<strong>お見合い件数{stats.omiai.toLocaleString()}組・カップル数{stats.couple.toLocaleString()}組</strong>、成婚数は<strong>{stats.seikon}組</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月1日から2027年3月15日までは、<strong>20代・30代の登録料が半額の5,000円</strong>になるキャンペーンが案内されています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月1日から2027年3月15日までは、<strong>20代・30代の登録料が半額の5,000円</strong>になるキャンペーンが案内されています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -276,7 +276,7 @@ export default function KnowledgeNagasaki() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/oita/" className="text-[#A08447] underline">大分県「OITAえんむす部」</Link></td><td className={td}>10,000円（結婚おうえん団の従業員は9,000円）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/mie/" className="text-[#A08447] underline">三重県「みえむすび」</Link></td><td className={td}>無料（地域サポーター同席は1回1,000円）</td><td className={td}>本登録から2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link></td><td className={td}>5,000円/年</td><td className={td}>1年（年ごとの登録手数料）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

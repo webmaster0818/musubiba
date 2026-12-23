@@ -117,7 +117,7 @@ export default function KnowledgeOita() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>大分県は<strong>2018年6月27日</strong>に「OITAえんむす部 出会いサポートセンター」を開設しました。会員登録制で1対1のお見合いを支援する、県の結婚応援プロジェクトです。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>入会登録料は<strong>10,000円（2年間有効）</strong>で、月会費・紹介料・成婚料はかかりません。対象は<strong>20歳以上・概ね40代まで</strong>の独身の方です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトの表示では、<strong>登録者は男性{members.m}名・女性{members.f}名（計{total.toLocaleString()}名）</strong>、交際数{members.kousai}組、これまでの成婚数<strong>{members.seikon}組</strong>です（2026年11月18日現在）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>中津市・豊後高田市・津久見市・由布市・玖珠町・九重町の<strong>6市町が登録料を補助</strong>しています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>中津市・豊後高田市・津久見市・由布市・玖珠町・九重町の<strong>6市町が登録料を補助</strong>しています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -232,7 +232,7 @@ export default function KnowledgeOita() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>大分県「OITAえんむす部」</td><td className={td}>10,000円（結婚おうえん団の従業員は9,000円）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/mie/" className="text-[#A08447] underline">三重県「みえむすび」</Link></td><td className={td}>無料（地域サポーター同席は1回1,000円）</td><td className={td}>本登録から2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link></td><td className={td}>5,000円/年</td><td className={td}>1年（年ごとの登録手数料）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

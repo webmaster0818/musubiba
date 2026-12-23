@@ -152,7 +152,7 @@ export default function KnowledgeMaebashi() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月27日時点で、前橋市公式サイトに<strong>登録制でお相手を紹介する市の結婚相談の案内は見当たりません</strong>でした。市は、前橋結婚応援パートナー支援事業として地域の若者団体と<strong>「縁活カフェ」</strong>を協働で開いているほか、市（共生社会推進課）が婚活イベントを開いています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが広報まえばし 令和8年1月号〜11月号と県のイベントサイトから数えた、2026年の前橋市内の公的な婚活イベントは<strong>{events2026.length}件</strong>（縁活プロジェクトチームの交流会{enkatsuCount}件、市の事業{cityCount}件ほか）です。縁活カフェの参加費は多くの回で<strong>男性3,500円・女性2,000円</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月27日時点で申込みを受け付けているのは、<strong>12月6日（日）の「料理を楽しむ縁活」</strong>（道の駅まえばし赤城、女性のみ募集中）です。12月13日のスポーツ婚活交流会は開催中止と掲載されています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>前橋市は、県が掲載している結婚新生活支援事業の実施市町村（令和8年4月現在）に含まれていません。担当者によるお相手の紹介や交際中の相談を求める場合は、民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は<strong>125,400円〜709,500円</strong>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>前橋市は、県が掲載している結婚新生活支援事業の実施市町村（令和8年4月現在）に含まれていません。担当者によるお相手の紹介や交際中の相談を求める場合は、民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は<strong>125,400円〜807,400円</strong>です。</span></li>
           </ul>
         </div>
 
@@ -287,7 +287,7 @@ export default function KnowledgeMaebashi() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>縁活カフェ（市と協働）</td><td className={td}>1回あたり男性3,500円・女性2,000円（7月の回は男性4,500円・女性2,500円）</td><td className={td}>カフェや体験を通じた少人数の交流。年8回、20〜30代が中心</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>市の婚活イベント（共生社会推進課）</td><td className={td}>男性2,000円・女性1,000円（7月の回）、全3回で男性5,500円・女性4,000円（自分磨き応援事業）</td><td className={td}>2026年は2事業。抽選制で、対象は25〜35歳または30〜40歳</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/gunma/" className="text-[#A08447] underline">群馬県「あいぷろ」</Link></td><td className={td}>登録不要。各イベントの参加費は個人負担</td><td className={td}>出会いイベントの情報発信。お見合いの仲介は行っていない</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
                 </tbody>
               </table>
             </div>

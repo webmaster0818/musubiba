@@ -206,7 +206,7 @@ export default function KnowledgeUbe() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>1対1のお見合いを仲介する県の<strong>やまぐち結婚応縁センター</strong>（入会金・更新料無料）は、<strong>宇部市内に窓口がありません</strong>。窓口は山口市・下関・萩・岩国の4か所で、入会手続きはオンラインでも行えます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターのイベント情報には、2026年に<strong>宇部市内を会場とする婚活イベントが27件</strong>（うち中止2件）掲載されていました（当サイト集計）。参加費は男性2,500〜6,500円、女性500〜3,500円です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>宇部市の婚姻件数は2025年が<strong>{last.ube}件</strong>で、2019年の{first.ube}件から<strong>約{ubeDrop}%減少</strong>しました（山口県全体は約{prefDrop}%減・当サイト算出）。年代別の未婚率は、山口県とほぼ同じ水準です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚新生活支援や結婚祝金は、当サイトでは宇部市の制度を確認できませんでした。担当者の紹介や交際中の助言を受けたい場合は民間の結婚相談所も選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚新生活支援や結婚祝金は、当サイトでは宇部市の制度を確認できませんでした。担当者の紹介や交際中の助言を受けたい場合は民間の結婚相談所も選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -369,7 +369,7 @@ export default function KnowledgeUbe() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>やまぐち結婚応縁センター（山口県）</td><td className={td}>入会金・更新料無料（お見合いの飲食費などは自己負担）</td><td className={td}>お相手検索・お見合い・交際をスタッフがフォロー（窓口は山口市・下関・萩・岩国。オンライン手続き可）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>やまぐちマッチングイベント（山口県）</td><td className={td}>1回2,000円（令和8年度夏期）</td><td className={td}>イベントでのトークとカップリング（各回男女各30名）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>宇部市内の民間主催の婚活イベント（センター掲載分）</td><td className={td}>男性2,500〜6,500円・女性500〜3,500円（2026年の掲載分）</td><td className={td}>イベントでの1対1トークやマッチング</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

@@ -130,7 +130,7 @@ export default function KnowledgeIwaki() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>いわき市の公式ページには「<strong>現在、いわき市主催による出会いの場の提供等、婚活イベントは実施しておりません</strong>」と記載されています。市は福島県と協力して結婚支援を行うとしており、県の「ふくしま結婚・子育て応援センター」を案内しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県のオンライン型紹介システム「<strong>はぴ福なび</strong>」は、県内在住の20歳以上の独身の方が登録でき、<strong>登録料10,000円（税込）で登録期間は2年間</strong>です。会員数は1,701人（2026年9月末）で、来所しなくても書類のアップロードと振込みで登録できます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>相談無料のボランティア「<strong>結婚世話やき人</strong>」の公開リスト84人のうち、<strong>いわき市在住の方は11人</strong>でした（当サイト集計）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の結婚新生活支援（令和8年度49市町村）や、はぴ福なびの登録料助成（13市町村）の一覧に<strong>いわき市は含まれていません</strong>（当サイトが2026年11月21日に確認）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の結婚新生活支援（令和8年度49市町村）や、はぴ福なびの登録料助成（13市町村）の一覧に<strong>いわき市は含まれていません</strong>（当サイトが2026年11月21日に確認）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -265,7 +265,7 @@ export default function KnowledgeIwaki() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>はぴ福なび（福島県）</td><td className={td}>登録料10,000円で2年間（いわき市の助成なし）</td><td className={td}>5,000円</td><td className={td}>あり（システムによる紹介）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>結婚世話やき人（福島県）</td><td className={td}>相談無料（公式ページの表記）</td><td className={td}>0円（相談無料の表記による）</td><td className={td}>あり（ボランティアによる紹介・確約なし）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>県主催の婚活イベント（例：大川荘 恋結び 2026）</td><td className={td}>参加料金3,000円/回</td><td className={td}>参加回数による</td><td className={td}>なし（イベント形式）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>初期費用・月会費・成婚料</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>初期費用・月会費・成婚料</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

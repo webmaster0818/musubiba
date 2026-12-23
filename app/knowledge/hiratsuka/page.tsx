@@ -8,12 +8,14 @@ import AuthorBox from "@/components/AuthorBox";
 //   同ページの神奈川県の会員データ（登録会員数10,289名・先月末時点／成婚者数1,989名・昨年実績／男性58.4%・女性41.6%）
 // ・近隣3市：IBJ の茅ヶ崎市（/area/kanagawa/chigasaki/ 「相談所数 11 件」）・秦野市（/hadano/ 「2 件」）・厚木市（/atsugi/ 「6 件」）。「近くにある結婚相談所」欄の店は含めない
 // ・料金：各相談所ページ（/area/kanagawa/<id>/）の料金プラン欄（全41プラン・税込）。1年総額 = 入会時初期費用 + 月会費×12 + 成婚料（お見合い料・オプションは含めない。/knowledge/cost/ と兄弟ページと同じ定義）
-//   代表プラン：年齢（20代）・婚歴（再婚）・居住地（茅ヶ崎割）・法人向けの条件がないプランのうち1年総額が最も低いもの。元の行は ibj_plans.csv・ibj_shop_summary.csv、集計は scripts/agg.py
+//   代表プラン：年齢（20代）・婚歴（再婚）・居住地（茅ヶ崎割）・モニター活動・法人向けの条件がないプランのうち1年総額が最も低いもの。元の行は ibj_plans.csv・ibj_shop_summary.csv、集計は scripts/agg.py
 //   公式サイトの値で置き換えた行：結婚相談所バディ（marriage-buddy.com/price/：入会金22,000＋登録料22,000＋活動サポート費60,500・月会費8,800・成婚料220,000のマイペースコース。IBJ未掲載）、
 //   ハピ婚エージェント（hapikon-agent.com：入会金55,000＋登録料33,000・月会費10,000・成婚料195,000。IBJの掲載は初期55,000・成婚料19,500）。
 //   Lien d’Amour 湘南はIBJの入会時初期費用0円の欄に別掲の登録料11,000円・活動サポート費16,500円を初期費用として加算（公式サイトの記載なし）
+//   湘南結婚相談室は公式サイトの料金表画像（shonan-marriage.com/結婚相談所について/ ・2026-12-23確認）のオンラインプラン（入会金55,000＋登録料33,000・月会費11,000・成婚料253,000）。IBJの掲載は条件つきのモニタープランのみのため差し替え
+//   シーブリーズ湘南（seabreeze-marriage.jp/plan/）・ホワイトアルバム湘南（wa-shonan.jp/plan/）は2026-12-23に公式とIBJを再確認。ホワイトアルバム湘南の公式は「初期費用合計88,000円」と表示（内訳3項目の合計は110,000円）
 //   第一ステージは公式（dai1stg-primopasso.jp/cont3/main.html）の金額とIBJの掲載額が一致
-// ・民間24社の1年総額（成婚料込み）：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額（成婚料込み）：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 // ・平塚市の公式サイト：「少子化対策」カテゴリ（/kodomo/index_00002.html）は「こども政策フレーム」「こどもまんなか応援サポーター宣言」の2件、「結婚・離婚」（/todokede/kekkon.html）は届出のリンク集
 // ・平塚市「こども・若者に関するアンケート調査 集計結果」（令和7年2月、https://www.city.hiratsuka.kanagawa.jp/common/200173313.pdf）：16〜29歳3,000人・回答593件。問7-4・問8の件数を転記、割合は当サイト算出
 // ・恋カナ！（神奈川県）：NEWS（2026.12.17 第13〜15回の募集開始）、婚活イベント一覧（令和8年度16回に平塚市内開催なし、令和7年度第7回が平塚市美術館 2025/11/1）、
@@ -28,6 +30,7 @@ const IBJ_CHIGASAKI_URL = "https://www.ibjapan.com/area/kanagawa/chigasaki/";
 const IBJ_HADANO_URL = "https://www.ibjapan.com/area/kanagawa/hadano/";
 const IBJ_ATSUGI_URL = "https://www.ibjapan.com/area/kanagawa/atsugi/";
 const ibj = (id: string) => `https://www.ibjapan.com/area/kanagawa/${id}/`;
+const SHONAN_PRICE_URL = "https://www.shonan-marriage.com/%E7%B5%90%E5%A9%9A%E7%9B%B8%E8%AB%87%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/";
 const BUDDY_PRICE_URL = "https://marriage-buddy.com/price/";
 const BUDDY_ACCESS_URL = "https://marriage-buddy.com/access/";
 const HAPIKON_URL = "https://hapikon-agent.com/";
@@ -60,7 +63,6 @@ const agencies = [
   { name: "GLADDEST", id: "58191", city: "茅ヶ崎市", access: "茅ケ崎駅 徒歩5分", plan: "GLADプラン（4回目以降のお見合い料1回3,200円）", init: 66000, month: 8800, fee: 220000 },
   { name: "愛幸良縁コンサルタント", id: "31200", city: "厚木市", access: "恩名（本厚木駅 徒歩15分以上）", plan: "特別会員（月会費1年分を前払い・お見合い料1回5,000円）", init: 112000, month: 0, fee: 280000 },
   { name: "ハピ婚エージェント", id: "91716", city: "秦野市", access: "秦野駅 徒歩9分", plan: "スタンダードプラン（公式サイトの金額）", init: 88000, month: 10000, fee: 195000 },
-  { name: "湘南結婚相談室", id: "38636", city: "茅ヶ崎市", access: "南湖近辺", plan: "モニタープラン（活動の様子の発信に協力）", init: 96800, month: 8800, fee: 220000 },
   { name: "Seaside Marriageサザンカンフォート", id: "28490", city: "茅ヶ崎市", access: "中海岸（茅ヶ崎駅 徒歩15分以上）", plan: "シーサイドコース", init: 77000, month: 11000, fee: 220000 },
   { name: "結婚相談所バディ", id: "86964", city: "平塚市", access: "八重咲町（公式サイトでは平塚駅 徒歩3分）", plan: "マイペースコース（公式サイトの金額・お見合い料1回5,500円）", init: 104500, month: 8800, fee: 220000 },
   { name: "結婚相談所Blue Moonstone", id: "39518", city: "秦野市", access: "渋沢近辺", plan: "スタンダードプラン", init: 66000, month: 12100, fee: 220000 },
@@ -68,6 +70,7 @@ const agencies = [
   { name: "結婚相談所ウィズハート", id: "12285", city: "茅ヶ崎市", access: "辻堂駅 徒歩13分", plan: "スタンダードプラン", init: 77000, month: 12000, fee: 220000 },
   { name: "婚活サロン リーフズ厚木", id: "60473", city: "厚木市", access: "本厚木駅 徒歩4分", plan: "プランA", init: 99000, month: 11000, fee: 220000 },
   { name: "結婚相談所シーブリーズ湘南", id: "76650", city: "茅ヶ崎市", access: "茅ヶ崎駅 徒歩10分", plan: "プレミアムプラン", init: 88000, month: 12100, fee: 220000 },
+  { name: "湘南結婚相談室", id: "38636", city: "茅ヶ崎市", access: "南湖近辺", plan: "オンラインプラン（公式サイトの金額・面談はすべてオンライン）", init: 88000, month: 11000, fee: 253000 },
   { name: "Everything 湘南", id: "07944", city: "茅ヶ崎市", access: "茅ヶ崎駅 徒歩2分", plan: "本気の伴走プラン", init: 88000, month: 14000, fee: 240000 },
   { name: "良縁ーおむすびー", id: "58130", city: "厚木市", access: "旭町近辺", plan: "おむすびプラン", init: 110000, month: 15000, fee: 230000 },
   { name: "結はふ（Yuwau）", id: "44895", city: "茅ヶ崎市", access: "松が丘近辺", plan: "後悔しないパートナー探し応援プラン", init: 150000, month: 15000, fee: 250000 },
@@ -79,7 +82,8 @@ const condPlans = [
   { name: "結婚相談所Blue Moonstone", plan: "20’sスタートプラン", init: 55000, month: 9900, fee: 187000 },
   { name: "結婚相談所ウィズハート", plan: "20代応援プラン", init: 66000, month: 9900, fee: 187000 },
   { name: "結婚相談所ホワイトアルバム湘南", plan: "再婚応援プラン", init: 66000, month: 9900, fee: 198000 },
-  { name: "結婚相談所シーブリーズ湘南", plan: "茅ヶ崎割・サザンプラン（茅ヶ崎市在住または勤務の方）", init: 88000, month: 9680, fee: 220000 },
+  { name: "結婚相談所シーブリーズ湘南", plan: "茅ヶ崎割・サザンプラン（茅ヶ崎市に出身・在住・勤務などの縁がある方）", init: 66000, month: 9680, fee: 220000 },
+  { name: "湘南結婚相談室", plan: "モニタープラン（活動の様子の発信に協力する方）", init: 96800, month: 8800, fee: 220000 },
 ];
 
 // 人口動態統計（確定数）中巻 総覧 第2表（14神奈川県）
@@ -119,7 +123,7 @@ const COST_MEDIAN = 399200;
 export const metadata: Metadata = {
   title: "平塚の婚活｜市内のIBJ加盟相談所は1件、近隣3市を含む20件の1年総額は中央値425,700円",
   description:
-    "平塚市で婚活をする方向けに、IBJに掲載された市内1件と近隣の茅ヶ崎・秦野・厚木の計20件の料金を集計しました（成婚料込みの1年総額は中央値425,700円）。市の婚活事業と新婚補助の有無、県「恋カナ！」の市内開催、婚姻件数と未婚率も公式情報で整理しています。",
+    "平塚市で婚活をする方向けに、IBJに掲載された市内1件と近隣の茅ヶ崎・秦野・厚木の計20件の料金を集計しました（成婚料込みの1年総額は中央値429,550円）。市の婚活事業と新婚補助の有無、県「恋カナ！」の市内開催、婚姻件数と未婚率も公式情報で整理しています。",
   alternates: { canonical: "/knowledge/hiratsuka/" },
 };
 
@@ -130,7 +134,7 @@ const faqs = [
   },
   {
     q: "平塚市周辺の結婚相談所の費用はどのくらいですか？",
-    a: "IBJに掲載された平塚市・茅ヶ崎市・秦野市・厚木市の20件について、入会時初期費用・月会費12か月分・成婚料を合計した1年総額は210,000円〜580,000円、中央値は425,700円です（当サイト算出・税込）。20件中11件は成婚料が220,000円です。20件中6件の代表プランには1回2,200〜5,500円のお見合い料がかかり、この金額は1年総額に含めていません。",
+    a: "IBJに掲載された平塚市・茅ヶ崎市・秦野市・厚木市の20件について、入会時初期費用・月会費12か月分・成婚料を合計した1年総額は210,000円〜580,000円、中央値は429,550円です（当サイト算出・税込）。20件中10件は成婚料が220,000円です。20件中6件の代表プランには1回2,200〜5,500円のお見合い料がかかり、この金額は1年総額に含めていません。",
   },
   {
     q: "平塚市が行っている婚活支援や新婚世帯への補助はありますか？",
@@ -161,7 +165,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-19",
-  dateModified: "2026-12-19",
+  dateModified: "2026-12-23",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/hiratsuka/",
 };
 
@@ -220,13 +224,13 @@ export default function KnowledgeHiratsuka() {
 
       <article className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
-          平塚の婚活：市内のIBJ加盟相談所は1件、近隣3市を含む20件の1年総額は中央値425,700円、市と県の結婚支援、婚姻件数と未婚率
+          平塚の婚活：市内のIBJ加盟相談所は1件、近隣3市を含む20件の1年総額は中央値429,550円、市と県の結婚支援、婚姻件数と未婚率
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月19日（相談所の料金、平塚市と神奈川県の事業は、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月23日（シーブリーズ湘南・湘南結婚相談室・ホワイトアルバム湘南の料金は12月23日、そのほかの相談所の料金、平塚市と神奈川県の事業は12月19日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
-            <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />平塚市内のIBJ加盟の相談所は1件で、近隣の茅ヶ崎市・秦野市・厚木市を合わせた20件の1年総額の中央値は425,700円でした
+            <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />平塚市内のIBJ加盟の相談所は1件で、近隣の茅ヶ崎市・秦野市・厚木市を合わせた20件の1年総額の中央値は429,550円でした
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの平塚市のページに掲載されている相談所は<strong>結婚相談所バディの1件</strong>です。近隣の茅ヶ崎市（11件）・厚木市（6件）・秦野市（2件）を合わせた20件の1年総額（入会時初期費用＋月会費12か月分＋成婚料）は<strong>{yen(wMin)}〜{yen(wMax)}（中央値{yen(wMed)}）</strong>です。</span></li>
@@ -261,7 +265,7 @@ export default function KnowledgeHiratsuka() {
               平塚市内でIBJに掲載されている相談所は1件のため、平塚市に近い茅ヶ崎市・秦野市・厚木市のIBJのページに掲載された相談所を加えた20件の料金を、各相談所のページから集計しました。各市のページの「近くにある結婚相談所」の欄に表示される他市の店は含めていません。IBJの「入会時初期費用」は入会金・登録料などを合わせた金額です。表の「1年総額」は入会時初期費用・月会費12か月分・成婚料の合計で、1年以内に成婚した場合の目安としています。お見合い料とオプションは含めていません。
             </p>
             <p>
-              プランが複数ある相談所は、20代・再婚・居住地などの条件がないプランのうち1年総額が最も低いものを代表としました。並びは金額の順で、サービスの評価ではありません。
+              プランが複数ある相談所は、20代・再婚・居住地・モニター活動などの条件がないプランのうち1年総額が最も低いものを代表としました。並びは金額の順で、サービスの評価ではありません。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[820px] text-sm border border-[#E5DCCF]">
@@ -274,16 +278,16 @@ export default function KnowledgeHiratsuka() {
               </table>
             </div>
             <p>
-              20件の中央値は、入会時初期費用82,750円、月会費10,500円、成婚料220,000円で、成婚料を除いた1年の活動費は中央値{yen(yMed)}でした。成婚料は{fee220}件が220,000円で、100,000円（第一ステージ）から280,000円（愛幸良縁コンサルタント）まで幅があります。市別の1年総額の中央値は、茅ヶ崎市（{cityCount("茅ヶ崎市")}件）{yen(cityMed("茅ヶ崎市"))}、厚木市（{cityCount("厚木市")}件）{yen(cityMed("厚木市"))}、秦野市（{cityCount("秦野市")}件）{yen(cityMed("秦野市"))}です。
+              20件の中央値は、入会時初期費用82,750円、月会費11,000円、成婚料220,000円で、成婚料を除いた1年の活動費は中央値{yen(yMed)}でした。成婚料は{fee220}件が220,000円で、100,000円（第一ステージ）から280,000円（愛幸良縁コンサルタント）まで幅があります。市別の1年総額の中央値は、茅ヶ崎市（{cityCount("茅ヶ崎市")}件）{yen(cityMed("茅ヶ崎市"))}、厚木市（{cityCount("厚木市")}件）{yen(cityMed("厚木市"))}、秦野市（{cityCount("秦野市")}件）{yen(cityMed("秦野市"))}です。
             </p>
             <p>
-              当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国24社の1年総額（成婚料込み）の中央値{yen(COST_MEDIAN)}</Link>と比べると、20件の中央値{yen(wMed)}は{yen(wMed - COST_MEDIAN)}高く、{yen(COST_MEDIAN)}を下回るのは20件中{under}件でした。下回る{under}件のうち5件（第一ステージ・Coco de aer・Enishell・GLADDEST・愛幸良縁コンサルタント）は、お見合い1回ごとに2,200〜5,000円のお見合い料がかかるプランです（GLADDESTは3回目まで無料）。お見合いの回数が多い場合は、表の金額より負担が大きくなります。
+              当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国22社の1年総額（成婚料込み）の中央値{yen(COST_MEDIAN)}</Link>と比べると、20件の中央値{yen(wMed)}は{yen(wMed - COST_MEDIAN)}高く、{yen(COST_MEDIAN)}を下回るのは20件中{under}件でした。下回る{under}件のうち5件（第一ステージ・Coco de aer・Enishell・GLADDEST・愛幸良縁コンサルタント）は、お見合い1回ごとに2,200〜5,000円のお見合い料がかかるプランです（GLADDESTは3回目まで無料）。お見合いの回数が多い場合は、表の金額より負担が大きくなります。
             </p>
             <p>
               平塚市内の結婚相談所バディは、公式サイトに2つのコースを掲載しています。アクティブコースは入会金22,000円・登録料22,000円・活動サポート費49,500円・月会費16,500円・成婚料220,000円で、お見合い料は無料、仮交際に入ると月会費が半額の8,250円になります（1年総額は511,500円・仮交際による減額は含まない）。マイペースコースは活動サポート費60,500円・月会費8,800円で、お見合い料が1回5,500円かかります（1年総額430,100円）。IBJのページに掲載されているのはアクティブコースのみで、入会時初期費用は110,000円と、公式サイトの3項目の合計93,500円より16,500円高く記載されています。差額の内訳は当サイトでは確認できませんでした。
             </p>
             <p>
-              代表プランから除いた、条件つきのプランは次のとおりです（IBJの掲載額）。このほか、GLADDESTには法人の福利厚生として利用する法人向けのプランがあります。
+              代表プランから除いた、条件つきのプランは次のとおりです（IBJの掲載額）。湘南結婚相談室は、IBJにはモニタープランのみが掲載されているため、代表プランには<a href={SHONAN_PRICE_URL} {...ext}>公式サイトの料金表</a>のオンラインプランを載せました。モニタープランの入会時初期費用96,800円は、公式サイトの入会金55,000円・登録料33,000円に当月の月会費8,800円を加えた額と一致します。このほか、GLADDESTには法人の福利厚生として利用する法人向けのプランがあります。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[680px] text-sm border border-[#E5DCCF]">

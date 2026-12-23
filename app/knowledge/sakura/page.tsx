@@ -173,7 +173,7 @@ export default function KnowledgeSakura() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>佐倉市は、<strong>結婚相談員による無料の結婚相談</strong>を毎月3回、ミレニアムセンター佐倉（宮前）で行っています。登録した方どうしをプロフィールカードで紹介し、相談室でお見合いをする仕組みで、予約は電話で受け付けています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市・商工会議所・JAなどでつくる<strong>佐倉市婚活支援協議会</strong>は、令和8年度に婚活イベントを年4回予定しています（登録無料・参加費は実費）。2026年12月2日時点の次回は<strong>2027年1月23日（土）</strong>で、申込は2026年12月14日から受け付けます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和6年の佐倉市の婚姻件数は<strong>{sakura.marriage}件</strong>、婚姻率は人口千人当たり<strong>{sakura.rate}</strong>で、千葉県全体（{chiba.rate}）を下回ります。令和2年国勢調査では、25〜49歳の未婚率が男女とも千葉県・全国より高くなっています（当サイト算出）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後の新生活には、市の<strong>結婚新生活支援事業（上限30万円、夫婦ともに29歳以下は60万円）</strong>があります。担当者による継続的な紹介や交際中の助言を重視する場合は民間の結婚相談所も選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後の新生活には、市の<strong>結婚新生活支援事業（上限30万円、夫婦ともに29歳以下は60万円）</strong>があります。担当者による継続的な紹介や交際中の助言を重視する場合は民間の結婚相談所も選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -367,7 +367,7 @@ export default function KnowledgeSakura() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>佐倉市の結婚相談</td><td className={td}>無料</td><td className={td}>結婚後に佐倉市に住む意向があり、相談日にミレニアムセンター佐倉へ来所できる独身の方</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>佐倉市婚活支援協議会のイベント</td><td className={td}>登録無料。参加費は1回2,500円〜6,000円（令和8年度の4回の例）</td><td className={td}>原則25〜50歳。定員超過時は市内在住の農業従事者・市内在住在勤の方などを優先して抽選</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の入会条件による。市内・近隣の店舗、またはオンライン型</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の入会条件による。市内・近隣の店舗、またはオンライン型</td></tr>
                 </tbody>
               </table>
             </div>

@@ -136,7 +136,7 @@ const faqs = [
   },
   {
     q: "島根県内の民間の結婚相談所は、このページで比較できますか？",
-    a: "当サイトの結婚相談所データベースは、現在島根県を収録していないため、このページでは県内の民間相談所の一覧や比較は掲載しておりません。民間の結婚相談所については、当サイトが公式サイトで料金を確認した22社の1年総額（125,400円〜709,500円）を目安として掲載しています。オンラインで活動できる結婚相談所や、近隣の広島県の結婚相談所も選択肢になります。",
+    a: "当サイトの結婚相談所データベースは、現在島根県を収録していないため、このページでは県内の民間相談所の一覧や比較は掲載しておりません。民間の結婚相談所については、当サイトが公式サイトで料金を確認した22社の1年総額（125,400円〜807,400円）を目安として掲載しています。オンラインで活動できる結婚相談所や、近隣の広島県の結婚相談所も選択肢になります。",
   },
 ];
 
@@ -209,7 +209,7 @@ export default function KnowledgeShimane() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>はぴこへの<strong>相談・申込みは無料</strong>です（お見合い時の飲食代などは自己負担）。しまコの入会登録料は<strong>{regFee.toLocaleString()}円（2年間有効）</strong>ですが、<strong>2027年3月31日までは男性{regFeeMale.toLocaleString()}円・女性無料</strong>に減額されています。利用できるのは、<strong>20歳以上の独身で、島根県内に在住・在勤、または島根県への移住を予定している方</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>成婚数はセンター設置後の累計で<strong>{totalMarriages}組</strong>（2026年3月31日現在）です。しまコ会員は<strong>{shimaco.members}名</strong>（2026年9月末時点）で、男性が{shimacoMaleRatio}％を占め、女性の約{shimacoMf}倍です（当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の婚姻件数は令和6年に<strong>1,982組</strong>で、令和元年から{koninDropRate}％減っています（当サイト算出）。令和2年国勢調査では、県内の25〜49歳の未婚者は男性が女性より約1万2千人多くなっています（当サイト算出）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。当サイトの相談所データベースは島根県を収録していないため、県内の民間相談所の一覧は掲載しておりません。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。当サイトの相談所データベースは島根県を収録していないため、県内の民間相談所の一覧は掲載しておりません。</span></li>
           </ul>
         </div>
 
@@ -421,7 +421,7 @@ export default function KnowledgeShimane() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/tottori/" className="text-[#A08447] underline">鳥取県「えんトリー」</Link></td><td className={td}>0円（2年間有効・更新も無料）</td><td className={td}>お見合い1回につき1人1,000円＋飲食代</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/okayama/" className="text-[#A08447] underline">岡山県「おかやま縁むすびネット」</Link></td><td className={td}>10,000円/2年（2027年3月31日まで無料）</td><td className={td}>お引合せ1回2,000円（オンライン1,000円）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/yamaguchi/" className="text-[#A08447] underline">山口県「やまぐち結婚応縁センター」</Link></td><td className={td}>入会金・更新料は無料</td><td className={td}>登録期間1年・更新2回まで</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

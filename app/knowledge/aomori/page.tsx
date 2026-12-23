@@ -211,7 +211,7 @@ export default function KnowledgeAomori() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>弘前圏域8市町村が連携する<strong>「ひろさき広域出愛サポートセンター」（弘前市）は登録無料</strong>で、会員は339名（令和8年10月末時点）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>AI（あい）であうの登録料は、<strong>10市町村が半額または全額を補助</strong>しています（青森市・弘前市は掲載なし）。県は、AI（あい）であうの新規入会者に<strong>結婚相談所の入会金・月会費に使える優待クーポン（1人上限10万円）</strong>を交付する計画を公表しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>青森県の婚姻件数は<strong>令和6年に3,313組</strong>（確定数）、令和7年は3,134組（概数）で、平成26年（5,481組）から約4割減っています。令和2年国勢調査から当サイトが算出すると、県内の25〜49歳の未婚者は<strong>男性が女性より21,873人多く</strong>なっています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者の継続的な支援を求める場合、当サイトが料金を確認した民間22社の1年総額は125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者の継続的な支援を求める場合、当サイトが料金を確認した民間22社の1年総額は125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -443,7 +443,7 @@ export default function KnowledgeAomori() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>ひろさき広域出愛サポートセンター（弘前圏域8市町村）</td><td className={td}>登録料・年会費無料（お見合いの際にサポーターへ500円）</td><td className={td}>2年（更新可）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/akita/" className="text-[#A08447] underline">秋田県「あきた結婚支援センター」</Link></td><td className={td}>登録料10,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/yamagata/" className="text-[#A08447] underline">山形県「Aiナビやまがた」</Link></td><td className={td}>5,000円/年</td><td className={td}>1年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

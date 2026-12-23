@@ -10,7 +10,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   元の行は ibj_plans.csv（全プラン）・ibj_shop_summary.csv（代表プラン）。集計は scripts/agg.py
 // ・公式料金との照合（official_check.csv）：enishi8.jp/plan/・enhug.com/menu/・bridal-stage.com/course/・bridalsupport-afy.com/plan・para-siempre.jp/plan・marinemarriaged.com/service（headless で描画して取得）
 //   不一致：A.F.Y 20代応援プランの初期費用（IBJ 55,000円／公式 66,000円）、MARINE MARRIAGED 35歳以下プランの成婚料（IBJ 220,000円／公式 200,000円）
-// ・民間24社の1年総額（成婚料込み）：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額（成婚料込み）：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 // ・半田市「結婚支援情報」（ページ番号1008366）：あいマリの半田市での出張登録会、知多半島で縁むすびプロジェクト（5市5町・事務局 美浜町・2026年度は5回）、出会い応援団
 // ・半田市「地域少子化対策重点推進交付金」（ページ番号1010017・令和8年6月18日更新）と実施計画書（R8事業・PDF）：半田市の負担金241,000円、年5回・定員200人（男女各20人×5回）、対象おおむね25〜39歳、引き合わせ成立数の目標130人以上、婚姻件数440件(R6年)
 // ・知多半島 de 縁むすび「ラポチタ」（https://rapochita.com/）：2026年12月7日のお知らせ「今年度のラポチタのイベントは、全5回すべて終了いたしました。」、第1〜10弾の日程・会場。handa.rapochita.com（第2弾・参加費2,500円）、agui.rapochita.com（第10弾・参加費1,000円）
@@ -213,7 +213,7 @@ export default function KnowledgeHanda() {
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />半田市内のIBJ加盟の相談所は6件で、1年で成婚した場合の総額の中央値は376,300円でした
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの半田市のページには<strong>6件</strong>の相談所が掲載されています。1年で成婚した場合の総額（入会時初期費用＋月会費12か月分＋成婚料）は<strong>{yen(wMin)}〜{yen(wMax)}（中央値{yen(wMed)}）</strong>で、当サイトが調べた全国24社の中央値399,200円を下回ります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの半田市のページには<strong>6件</strong>の相談所が掲載されています。1年で成婚した場合の総額（入会時初期費用＋月会費12か月分＋成婚料）は<strong>{yen(wMin)}〜{yen(wMax)}（中央値{yen(wMed)}）</strong>で、当サイトが調べた全国22社の中央値399,200円を下回ります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>ただし、低い順の3件は<strong>月会費5,500円＋お見合い1回ごとの料金</strong>のプランです。お見合い料がかからないプランで比べると、6件の中央値は<strong>417,500円</strong>になります。お見合いの回数の見込みでどちらが安いかが変わります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>半田市は知多半島の5市5町と合同で婚活イベント<strong>「ラポチタ」</strong>を開いています。2026年度の5回はすべて終了しました。県のあいマリ（無料）は停止の告知なく受付中です。市の結婚新生活支援の補助金は、市の公式サイトで確認できませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の半田市の婚姻件数は<strong>{num(last.city)}件</strong>で、2019年から{Math.abs(Number(pct(first.city, last.city)))}%減り、愛知県全体（{Math.abs(Number(pct(first.aichi, last.aichi)))}%減）より大きく減っています。25〜39歳の未婚者は男性が女性の{(men / women).toFixed(2)}倍です。</span></li>
@@ -255,7 +255,7 @@ export default function KnowledgeHanda() {
               </table>
             </div>
             <p>
-              6件の代表プランの中央値は、入会時初期費用76,000円、月会費7,150円、成婚料220,000円、1年の活動費（成婚料別）{yen(yMed)}でした。成婚料は220,000円が4件、200,000円（エンハグ）と198,000円（Para siempre）が各1件です。1年総額の中央値{yen(wMed)}は、当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国24社の1年総額（成婚料込み）の中央値{yen(COST_MEDIAN)}（125,400円〜807,400円）</Link>を22,900円下回り、{yen(COST_MEDIAN)}未満は6件中{under}件でした。
+              6件の代表プランの中央値は、入会時初期費用76,000円、月会費7,150円、成婚料220,000円、1年の活動費（成婚料別）{yen(yMed)}でした。成婚料は220,000円が4件、200,000円（エンハグ）と198,000円（Para siempre）が各1件です。1年総額の中央値{yen(wMed)}は、当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国22社の1年総額（成婚料込み）の中央値{yen(COST_MEDIAN)}（125,400円〜807,400円）</Link>を22,900円下回り、{yen(COST_MEDIAN)}未満は6件中{under}件でした。
             </p>
             <p>
               所在地は、名鉄河和線の知多半田駅（徒歩5分・8分）と青山駅（徒歩3分・14分）が各2件、住吉町駅（徒歩8分）が1件、JR武豊線の乙川駅（徒歩15分以上）が1件です。IBJの一覧で最寄り駅として記載されているのは、6件中5件が名鉄河和線の駅です。

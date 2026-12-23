@@ -199,7 +199,7 @@ export default function KnowledgeOkazaki() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>岡崎市は、家康公生誕月間の企画として<strong>街コン「恋結びin宵まいり」を2026年12月19日（土）に岡崎城二の丸能楽堂で開催</strong>します。第1部は28〜39歳、第2部は20〜29歳が対象で、申込期間は12月18日まで（先着順）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員登録してお相手を探す公的な窓口は、愛知県の<strong>あいち結婚サポートセンター（あいマリ）</strong>です。<strong>入会料・登録更新料・成婚料はかかりません</strong>。岡崎市独自の結婚相談窓口は、公式サイトでは確認できませんでした（2026年12月8日時点）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新婚世帯向けの<strong>「岡崎市結婚等新生活支援補助金」は、市の補助金等の一覧表で令和6年度まで記載があり、令和7年度・令和8年度には記載がありません</strong>。現在受付中であることは確認できませんでした（2026年12月8日時点）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>岡崎市の婚姻件数は2019年の<strong>{first.okazaki.toLocaleString("ja-JP")}件から2025年は{last.okazaki.toLocaleString("ja-JP")}件</strong>（約{okazakiDrop}%減）で、県全体（約{aichiDrop}%減）とほぼ同じ減り方です。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>岡崎市の婚姻件数は2019年の<strong>{first.okazaki.toLocaleString("ja-JP")}件から2025年は{last.okazaki.toLocaleString("ja-JP")}件</strong>（約{okazakiDrop}%減）で、県全体（約{aichiDrop}%減）とほぼ同じ減り方です。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -402,7 +402,7 @@ export default function KnowledgeOkazaki() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>あいマリ（愛知県）</td><td className={td}>入会料・登録更新料・成婚料なし（2年間）</td><td className={td}>AIによる紹介（月最大4人）と検索によるお見合い申込み（月4人まで、キャンペーン期間中は最大6名）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>恋結びin宵まいり（岡崎市）</td><td className={td}>1回 1,000円〜7,000円（部・性別により異なる）</td><td className={td}>グループでのゲームを通じた交流（1日限り）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

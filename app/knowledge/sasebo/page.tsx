@@ -149,7 +149,7 @@ export default function KnowledgeSasebo() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>させぼ市民活動交流プラザ（戸尾町5-1）内の<strong>させぼ婚活サポートプラザ</strong>で、長崎県のお見合いシステムの<strong>登録・閲覧</strong>ができます。開所は<strong>火曜日〜土曜日の10時〜17時</strong>（水曜日・土曜日は18時まで）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>お見合いシステムの登録料は2年間10,000円です。県・市町主催の婚活イベント等に参加・応募したことを申告すると<strong>5,000円</strong>になる「半額プラン2026」があり、2026年12月1日からは20代・30代限定の半額キャンペーンも始まります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>佐世保市の婚姻件数は令和元年の{first.marriage.toLocaleString()}件から令和5年の{last.marriage}件へ、{diff}件（{diffPct}%）減っています。<strong>結婚新生活支援</strong>は、令和3年度に実施を見送ったと市が回答しており、令和8年度の実施の案内は確認できませんでした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からお相手の紹介や交際の助言を受けたい場合は、民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からお相手の紹介や交際の助言を受けたい場合は、民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -292,7 +292,7 @@ export default function KnowledgeSasebo() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>サービス</th><th className={th}>費用</th><th className={th}>お相手の探し方</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>長崎県お見合いシステム（させぼ婚活サポートプラザで登録）</td><td className={td}>2年間10,000円（半額プラン2026・20代30代キャンペーンの対象なら5,000円）＋独身証明書の手数料（佐世保市本籍なら300円）</td><td className={td}>会員がシステムで検索・申込みし、サポーターが引き合わせ</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
                 </tbody>
               </table>
             </div>

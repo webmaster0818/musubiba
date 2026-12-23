@@ -184,7 +184,7 @@ export default function KnowledgeNarita() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>成田市には<strong>成田市結婚新生活支援補助金</strong>があり、上限は<strong>婚姻日に夫婦ともに29歳以下なら60万円、39歳以下なら30万円</strong>です。令和8年度は2027年3月31日（必着）まで申請でき、令和8年4月から<strong>夫婦そろっての対象講座の受講</strong>が要件に加わりました。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市が運営する結婚相談窓口や市主催の婚活イベントは、公式サイトでは確認できませんでした（2026年12月8日時点）。千葉県には会員登録制の県の結婚支援センターがなく、県は<strong>広域連携婚活のモデル事業</strong>や若者の仲間づくり事業<strong>「ちば部」</strong>を実施しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>成田市の婚姻件数は2019年の<strong>{first.narita}件から2025年は{last.narita}件</strong>（約{naritaDrop}%減）で、千葉県全体（約{chibaDrop}%減）の約2倍のペースで減っています。25〜34歳の未婚率は、男女とも千葉県・全国を上回っています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトのデータベースに所在地が成田市の結婚相談所の掲載はなく、周辺では印西市と佐倉市に各1件を掲載しています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトのデータベースに所在地が成田市の結婚相談所の掲載はなく、周辺では印西市と佐倉市に各1件を掲載しています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -346,7 +346,7 @@ export default function KnowledgeNarita() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>成田市の結婚支援</td><td className={td}>婚活向けの事業は確認できず（結婚後の新生活費用を最大60万円補助）</td><td className={td}>—</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>千葉県「ちば部」のイベント</td><td className={td}>イベントごとに異なる（例：3,000円＋システム利用料165円）</td><td className={td}>趣味をきっかけにした交流（婚活目的の事業ではない）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

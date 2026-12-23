@@ -336,7 +336,7 @@ export default function KnowledgeHokkaido() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>さっぽろ結婚支援センター（札幌市）</td><td className={td}>15,000円（2年間有効）。月会費・成婚料なし</td><td className={td}>あり（会員専用システム・AI紹介）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/oita/" className="text-[#A08447] underline">大分県「OITAえんむす部」</Link>（参考）</td><td className={td}>10,000円（2年間有効）</td><td className={td}>あり（県のマッチングシステム）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/mie/" className="text-[#A08447] underline">三重県「みえむすび」</Link>（参考）</td><td className={td}>無料（本登録から2年）</td><td className={td}>あり（県のマッチングシステム）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

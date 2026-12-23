@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     q: "TOKYO縁結びと民間の結婚相談所はどう違いますか？",
-    a: "TOKYO縁結びは完全オンラインのサービスで、店舗や専任の担当者はなく、AIによる紹介と会員自身の検索でお相手を探します。費用は2年間で11,000円です。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）で、担当者によるお相手の提案や交際中の相談を行うところが多くあります。東京都は2026年6月8日〜2027年1月31日に、TOKYO縁結びの会員が結婚相談所のサービスを無料で体験できる「お試し結婚相談」（定員888人）を実施しています。",
+    a: "TOKYO縁結びは完全オンラインのサービスで、店舗や専任の担当者はなく、AIによる紹介と会員自身の検索でお相手を探します。費用は2年間で11,000円です。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）で、担当者によるお相手の提案や交際中の相談を行うところが多くあります。東京都は2026年6月8日〜2027年1月31日に、TOKYO縁結びの会員が結婚相談所のサービスを無料で体験できる「お試し結婚相談」（定員888人）を実施しています。",
   },
 ];
 
@@ -127,7 +127,7 @@ export default function KnowledgeOta() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月25日に当サイトが確認した範囲では、<strong>大田区が運営する結婚相談・婚活イベント・結婚新生活支援の案内は見当たりません</strong>でした。区の結婚に関する取組として確認できたのは、2025年7月7日・2026年8月8日の婚姻届の記念企画です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>東京都のAIマッチングシステム<strong>「TOKYO縁結び」は登録料11,000円（2年間）</strong>で、月会費・お見合い料・成婚料はかかりません。都内在住・在勤・在学の18歳以上の独身の方が対象で、累計入会申込数は<strong>約42,000人</strong>（2026年11月15日時点）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和2年国勢調査から当サイトが算出した大田区の未婚率は、<strong>30〜34歳で男性49.5%・女性41.1%</strong>、35〜39歳で男性36.6%・女性27.8%で、いずれも全国を上回っています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者による紹介や交際中の相談を求める場合は、民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は<strong>125,400円〜709,500円</strong>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者による紹介や交際中の相談を求める場合は、民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は<strong>125,400円〜807,400円</strong>です。</span></li>
           </ul>
         </div>
 
@@ -249,7 +249,7 @@ export default function KnowledgeOta() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>TOKYO縁結び（東京都）</td><td className={td}>11,000円/2年（1年あたり5,500円・当サイト算出）。月会費・お見合い料・成婚料なし</td><td className={td}>AIによる紹介・会員自身の検索。専任担当なし</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>東京都×JMIC 交流イベント</td><td className={td}>1回1,000円（2026年12月20日の大井競馬場の回）</td><td className={td}>イベントでの交流。結婚相談所の相談員がサポート</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
                 </tbody>
               </table>
             </div>

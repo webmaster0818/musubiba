@@ -215,7 +215,7 @@ export default function KnowledgeShimanto() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の婚活イベントは、2026年に<strong>参加費1,000〜2,000円</strong>の回（夏の恋活inしまんと・ねこ友活など）が告知されています。令和8年度の実施計画書では、センター企画の小規模イベントを<strong>年10回</strong>行う計画です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の「こうち出会いサポートセンター」（2年コース10,000円）の登録料を助成する21市町村に、<strong>四万十市は含まれていません</strong>。同センターの公式サイトでは、四万十市内の拠点は表示されていません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>四万十市の婚姻件数は2025年が<strong>{last.shimanto}件</strong>で、2019年の{first.shimanto}件から<strong>約{shimantoDrop}%減少</strong>しました（高知県全体は約{kochiDrop}%減・当サイト算出）。年代別の未婚率は、男女ともすべての年代で高知県より低い水準です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトの相談所データベースには、四万十市内の結婚相談所の収録はありません。担当者による紹介と継続的な助言を求める場合は民間の結婚相談所も選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトの相談所データベースには、四万十市内の結婚相談所の収録はありません。担当者による紹介と継続的な助言を求める場合は民間の結婚相談所も選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -397,7 +397,7 @@ export default function KnowledgeShimanto() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>市制20周年記念「恋旅」（2026年2〜3月）</td><td className={td}>男性32,000円（研修用の食料費別）／女性30,000円（交通費・宿泊費・食事代込み）</td><td className={td}>3日間の交流イベント（男性は事前セミナー3回）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>出会いサポート事業（しまんとマリッジ）</td><td className={td}>市のページ・公式サイトでは記載を確認できませんでした</td><td className={td}>婚活サポーターによる少人数のお引き合わせ（期間2年）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>こうち出会いサポートセンター</td><td className={td}>2年コース10,000円／半年コース3,000円（20代・30代）＋対面お引き合わせ1回2,000円。四万十市の登録料助成はなし</td><td className={td}>マッチングサイトで県内の会員を検索し、お引き合わせを申し込む</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

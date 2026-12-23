@@ -154,7 +154,7 @@ export default function KnowledgeAsahi() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>旭市出会いコンシェルジュは、旭市が設置する旭市後継者対策協議会の通称で、事務局は旭市役所市民生活課にあります。<strong>会員登録料は無料</strong>で、費用はイベントの参加費のみです（2026年秋冬のイベントは1,000円〜3,000円）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>男性は旭市に在住・在勤・在住予定の方</strong>が登録でき、イベントへの参加は会員に限られます。<strong>女性は市外在住でも登録でき、登録しなくても申し込めます。</strong></span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが公式サイトの開催報告を集計したところ、2025年7月〜2026年9月に開かれた<strong>10回の参加者は合計{totalMen + totalWomen}名（男性{totalMen}名・女性{totalWomen}名）</strong>で、10回のうち8回は14〜17名の少人数でした。2026年12月18日のイベントが受付中です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。費用を抑えて地元で出会いの機会を持ちたい方は市のイベント、担当者による紹介や継続的なサポートを重視する方は民間、という比べ方が目安になります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。費用を抑えて地元で出会いの機会を持ちたい方は市のイベント、担当者による紹介や継続的なサポートを重視する方は民間、という比べ方が目安になります。</span></li>
           </ul>
         </div>
 
@@ -284,7 +284,7 @@ export default function KnowledgeAsahi() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>旭市出会いコンシェルジュ</td><td className={td}>登録料無料。イベントの参加費のみ（2026年11月・12月の例：1,000円〜3,000円）</td><td className={td}>原則5年（35歳未満は延長あり）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/matsumoto/" className="text-[#A08447] underline">松本市の結婚支援（長野県）</Link></td><td className={td}>相談・登録料・会費・成功報酬なし</td><td className={td}>5年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/tochigi/" className="text-[#A08447] underline">とちぎ結婚支援センター（栃木県）</Link></td><td className={td}>入会登録料10,000円</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

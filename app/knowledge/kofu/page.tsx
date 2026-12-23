@@ -182,7 +182,7 @@ export default function KnowledgeKofu() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>甲府市は、市内で新生活を始めた新婚世帯の住居費・引越費用を<strong>最大60万円</strong>（夫婦とも29歳以下。それ以外は最大30万円）補助しています。令和8年度の提出期限は<strong>令和9年2月26日</strong>で、申請の<strong>1か月以上前</strong>に申込フォームへの入力が必要です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>出会いの場は、甲府市が事業者との契約を担う<strong>県央ネットやまなし（12市町）</strong>の婚活イベントです。次回は<strong>2027年1月31日</strong>の「12市町特産品de婚活」（25〜45歳・男女各60名）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>甲府市の令和6年の婚姻件数は{last.kofu}件、婚姻率（人口千対）は{last.kofuRate}で、<strong>県内13市で最も高い値</strong>でした（当サイト算出の順位）。令和2年の{first.kofu}件からは{diff}件（{diffPct}%）減っています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市営の結婚相談所は確認できませんでした（2026年12月1日時点）。担当者から継続してお相手の紹介を受けたい場合は民間の結婚相談所が選択肢になり、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市営の結婚相談所は確認できませんでした（2026年12月1日時点）。担当者から継続してお相手の紹介を受けたい場合は民間の結婚相談所が選択肢になり、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -343,7 +343,7 @@ export default function KnowledgeKofu() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>県央ネットやまなし「12市町特産品de婚活」</td><td className={td}>参加費 男性3,000円・女性1,000円</td><td className={td}>1日のイベントで最大男女各60名と交流</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>やまなし縁結び応援センター（甲府市丸の内）</td><td className={td}>相談無料（予約制）</td><td className={td}>婚活の進め方の相談とイベント情報の提供</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/yamanashi/" className="text-[#A08447] underline">山梨県の20代向け初期費用支援</Link></td><td className={td}>民間結婚相談所の初期費用を最大10万円減額（月会費・成婚料は自己負担）</td><td className={td}>県に登録された18件の民間結婚相談所（令和8年11月12日時点）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
                 </tbody>
               </table>
             </div>

@@ -114,7 +114,7 @@ const faqs = [
   },
   {
     q: "自治体のAI婚活の費用はいくらですか？",
-    a: "当サイトが2026年12月13日に公式情報で確認できた範囲では、登録料は愛知県（あいマリ）と鳥取県（えんトリー・令和7年4月1日から無償化）の0円から、埼玉県（恋たま）の一般の方16,000円（2年間）までです。月会費や成婚料はかからないセンターがほとんどですが、鳥取県のお見合い費用（1人1,000円）のように、お見合いの際に費用がかかる場合があります。民間の結婚相談所は、当サイトが料金を確認した22社で1年で成婚退会した場合の総額が125,400円〜709,500円（中央値399,200円）です。",
+    a: "当サイトが2026年12月13日に公式情報で確認できた範囲では、登録料は愛知県（あいマリ）と鳥取県（えんトリー・令和7年4月1日から無償化）の0円から、埼玉県（恋たま）の一般の方16,000円（2年間）までです。月会費や成婚料はかからないセンターがほとんどですが、鳥取県のお見合い費用（1人1,000円）のように、お見合いの際に費用がかかる場合があります。民間の結婚相談所は、当サイトが料金を確認した22社で1年で成婚退会した場合の総額が125,400円〜807,400円（中央値399,200円）です。",
   },
   {
     q: "2026年12月に各県のマッチングシステムが止まっているのはなぜですか？",
@@ -192,7 +192,7 @@ export default function KnowledgeAiKonkatsuJichitai() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>こども家庭庁の資料によると、AIマッチングシステムを導入している都道府県は<strong>令和5年度末時点で32府県</strong>（令和2年度末は17）です。その後、東京都の「TOKYO縁結び」や愛知県の「あいマリ」も、公式サイトでAIを活用したマッチングとして案内されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが2026年12月13日に公式情報で確認できた登録料は、<strong>0円（愛知県・鳥取県）から{yen(maxFee)}（埼玉県の一般の方・2年間）</strong>まででした。月会費や成婚料はかからないセンターがほとんどです。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>2026年12月7日、新潟県の「ハートマッチにいがた」で不正アクセスがあり、会員データ6,529件が漏えいしました。</strong>これを受けて予防措置として停止したセンターを含め、当サイトが確認した{checkedCount}都府県のうち{stoppedCount}県で、12月13日時点でマッチングシステムが使えない状態でした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。AIマッチングによって成婚しやすくなるかどうかを示す全国的なデータは、確認できませんでした。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。AIマッチングによって成婚しやすくなるかどうかを示す全国的なデータは、確認できませんでした。</span></li>
           </ul>
         </div>
 
@@ -313,7 +313,7 @@ export default function KnowledgeAiKonkatsuJichitai() {
                   {perYear.map((r) => (
                     <tr key={r.pref} className="border-t border-[#E5DCCF]"><td className={td}>{r.pref}（{r.name}）</td><td className={td}>{r.feeNum === 0 ? "無料" : `${yen(r.feeNum)}／${r.years}年間`}</td><td className={td}>{yen(r.perYear)}</td></tr>
                   ))}
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円</td><td className={td}>中央値 399,200円</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円</td><td className={td}>中央値 399,200円</td></tr>
                 </tbody>
               </table>
             </div>

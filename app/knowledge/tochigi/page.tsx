@@ -141,7 +141,7 @@ export default function KnowledgeTochigi() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>「とちぎ結婚支援センター」は、県や市町、関係団体で構成する「とちぎ未来クラブ」が運営する結婚支援の総合窓口です。会員登録制のマッチングシステムでお相手を探し、<strong>結婚相談員の立ち会いのもとでお引き合わせ（お見合い）</strong>を行います。拠点は<strong>宇都宮・小山・那須塩原・足利</strong>の4か所です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>入会登録料は<strong>{fee.toLocaleString()}円（登録期間2年間）</strong>で、1年あたりに換算すると{perYear.toLocaleString()}円です（当サイト算出）。2026年7月16日〜2027年2月28日は、<strong>20代〜30代の女性の登録料が無料</strong>になるキャンペーンが実施されています（予定数に達した時点で終了）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録料を助成する市町は、県の一覧（令和8年4月23日現在）で<strong>{joseiTowns.length}市町</strong>です（当サイトが数えた値）。<strong>宇都宮市</strong>は入会登録時39歳以下の方に自己負担額の全額（上限10,000円）を補助しています。<strong>小山市</strong>は一覧に掲載されていませんが、市内の「とちぎ結婚支援センター小山」で<strong>{oyamaCouples}組</strong>の成婚カップルが誕生しています（令和8年6月30日現在）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。センターは費用を大きく抑えられる一方、登録できるのは原則として県内在住・通勤の方または栃木県への移住に関心がある方です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。センターは費用を大きく抑えられる一方、登録できるのは原則として県内在住・通勤の方または栃木県への移住に関心がある方です。</span></li>
           </ul>
         </div>
 
@@ -305,7 +305,7 @@ export default function KnowledgeTochigi() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>同・宇都宮市在住で40歳以上（市の補助を利用）</td><td className={td}>実質5,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/saga/" className="text-[#A08447] underline">佐賀県「さが出会いサポートセンター」</Link></td><td className={td}>5,000円</td><td className={td}>1年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/kumamoto/" className="text-[#A08447] underline">熊本県「Kumarry」（対象市町村）</Link></td><td className={td}>10,000円</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

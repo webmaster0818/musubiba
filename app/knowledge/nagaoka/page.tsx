@@ -221,7 +221,7 @@ export default function KnowledgeNagaoka() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>長岡市は、出会いイベントを開く団体に補助金を交付しています。補助金を活用した<strong>「ながおか大クリスマスパーティー」が2026年12月19日（土）にミライエ長岡</strong>で開かれます（<strong>25〜39歳・男女各50名（先着）・参加費2,000円</strong>・申込締切12月13日）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新潟県の1対1の婚活マッチングシステム「ハートマッチにいがた」は、市内の台町に<strong>長岡サポートセンター</strong>があります。長岡市は登録料の<strong>2分の1を補助</strong>しており、登録料11,000円の40歳以上の方は自己負担が5,500円になります（20〜39歳は登録料無料）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和8年度に始まった<strong>長岡市結婚新生活支援補助金（夫婦ともに29歳以下は上限60万円、39歳以下は上限30万円）</strong>は、<strong>予算額に達したため新規申請の受付を停止</strong>しています（2026年11月25日更新）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>長岡市の婚姻件数は2019年の<strong>{first.city.toLocaleString("ja-JP")}件から2025年は{last.city.toLocaleString("ja-JP")}件</strong>（約{cityDrop}%減）で、県全体（約{prefDrop}%減）とほぼ同じ割合で減っています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>長岡市の婚姻件数は2019年の<strong>{first.city.toLocaleString("ja-JP")}件から2025年は{last.city.toLocaleString("ja-JP")}件</strong>（約{cityDrop}%減）で、県全体（約{prefDrop}%減）とほぼ同じ割合で減っています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -408,7 +408,7 @@ export default function KnowledgeNagaoka() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>市の補助金を活用した婚活イベント（令和8年度の掲載4件）</td><td className={td}>1回あたり2,000円</td><td className={td}>イベントでの交流・マッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>ハートマッチにいがた（20〜39歳）</td><td className={td}>登録料無料＋お引合せ1回2,100円</td><td className={td}>会員がシステムで検索し、サポーター立会いでお引合せ</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>ハートマッチにいがた（40歳以上・長岡市の補助を利用）</td><td className={td}>2年登録11,000円のうち自己負担5,500円＋お引合せ1回2,100円</td><td className={td}>同上</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
                 </tbody>
               </table>
             </div>

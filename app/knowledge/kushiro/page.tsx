@@ -215,7 +215,7 @@ export default function KnowledgeKushiro() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月8日時点で、<strong>釧路市が運営する結婚相談所や市主催の婚活イベント、市の結婚新生活支援の案内は確認できませんでした</strong>。市の総合戦略（令和7〜11年度）は、講座等の開催や、道のセミナー・民間の事業への参加促進と支援を掲げています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>釧路市の<strong>阿寒湖温泉で2027年1月30日〜31日に「冬の婚活 in 阿寒」</strong>が開かれます（幕別町の農業青年との交流会・概ね35歳までの独身女性8名・<strong>女性5,000円・締切12月11日</strong>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>北海道の結婚サポートセンター「北海道コンカツ情報コンシェル」の<strong>無料オンライン相談</strong>と、<strong>道主催の無料オンライン婚活イベント</strong>（残り2回）が利用できます。結婚新生活支援は、釧路管内では<strong>厚岸町・浜中町・白糠町（最大60万円）</strong>が実施しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>釧路市の婚姻件数は2019年の<strong>{first.kushiro}件から2025年は{last.kushiro}件</strong>（約{kushiroDrop}%減）で、北海道全体（約{hokkaidoDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>釧路市の婚姻件数は2019年の<strong>{first.kushiro}件から2025年は{last.kushiro}件</strong>（約{kushiroDrop}%減）で、北海道全体（約{hokkaidoDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -407,7 +407,7 @@ export default function KnowledgeKushiro() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>北海道コンカツ情報コンシェル（個別オンライン相談会）</td><td className={td}>無料</td><td className={td}>紹介・マッチングは行わない（相談のみ）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>道主催のオンライン婚活イベント</td><td className={td}>無料（通信料は自己負担）</td><td className={td}>イベントでのマッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>冬の婚活 in 阿寒（女性のみ募集）</td><td className={td}>女性5,000円</td><td className={td}>交流会でのマッチング（相手は幕別町の農業者）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

@@ -177,7 +177,7 @@ export default function KnowledgeKitakyushu() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>北九州市の公式サイトでは、市が直接運営する1対1のお見合い事業（市営の結婚相談所）の案内を確認できませんでした（2026年11月26日時点）。市は、開設時に市が支援したNPO法人<strong>「北九州出会いサポートセンター・JUNOALL」</strong>を紹介しており、同センターの費用は<strong>無料</strong>と掲載されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市（こども若者成育課）は<strong>婚活応援イベント</strong>を開いており、2026年度は<strong>{fy2026}件</strong>（8月・11月・12月）、参加費は<strong>2,000円〜3,000円</strong>です。12月19日のクリスマス婚活舞踏会の申込みは<strong>12月7日に締め切られました</strong>（24〜39歳・抽選）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>福岡県の事業では、<strong>無料の個別相談</strong>、イベント情報の「あかい糸めーる」、小倉北区で月1回程度開かれる<strong>「福岡ふらっとカフェ」（参加費1,000円程度）</strong>を利用できます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚新生活支援事業（新婚世帯の住居費補助）は、市の公式サイトで案内を確認できませんでした。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚新生活支援事業（新婚世帯の住居費補助）は、市の公式サイトで案内を確認できませんでした。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -312,7 +312,7 @@ export default function KnowledgeKitakyushu() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>北九州出会いサポートセンター（JUNOALL）</td><td className={td}>無料（入会金・お見合い料・成婚料なし）</td><td className={td}>会員自身の検索・AI紹介</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>北九州市の婚活応援イベント</td><td className={td}>1回2,000円〜3,000円（2026年度）</td><td className={td}>イベントでのカップリング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>福岡ふらっとカフェ（北九州会場）</td><td className={td}>1回1,000円程度</td><td className={td}>テーマに沿った交流</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

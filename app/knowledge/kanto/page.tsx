@@ -268,7 +268,7 @@ export default function KnowledgeKanto() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員登録制の公的なマッチングは、<strong>TOKYO縁結び（11,000円/2年）・恋たま（16,000円/2年）・であイバ（11,000円/3年）・とちぎ結婚支援センター（10,000円/2年）</strong>です。いずれも原則としてその都県に住んでいるか勤めている方が対象です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>神奈川県・千葉県・群馬県では、県の会員登録制のマッチング事業は確認できませんでした</strong>（2026年12月4日時点）。県の婚活イベントや出会いイベントの情報発信が中心です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の関東1都6県の婚姻件数は<strong>194,511件で、全国の約39.8%</strong>です。うち東京都が79,510件で、関東の約40.9%を占めます（当サイト算出）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトのデータベースには関東の相談所を<strong>計645件</strong>（東京304件・神奈川143件・千葉105件・埼玉93件）掲載しています。担当者による支援を求める場合、当サイトが料金を確認した民間22社の1年総額は125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトのデータベースには関東の相談所を<strong>計645件</strong>（東京304件・神奈川143件・千葉105件・埼玉93件）掲載しています。担当者による支援を求める場合、当サイトが料金を確認した民間22社の1年総額は125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -380,12 +380,12 @@ export default function KnowledgeKanto() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>公的なマッチング（東京・埼玉・茨城・栃木）</td><td className={td}>登録料10,000円〜16,000円（有効期間2〜3年、1年あたり約3,667円〜8,000円・当サイト算出）</td><td className={td}>会員自身による検索・システムによる紹介。センターによっては相談員による交際の相談あり</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>県の婚活イベント（神奈川・千葉・群馬など）</td><td className={td}>イベントごとの参加費（例：神奈川県第6回1,500円、千葉県「ちばメタ婚」1,000円）</td><td className={td}>イベント当日の会話・マッチング</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              <Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。費用を抑えて始める場合は、住所地または勤務地の都県の公的なマッチングに登録し、担当者の支援が必要と感じた段階で民間の結婚相談所を検討する順序が目安になります。神奈川県・千葉県・群馬県にお住まいの方は県の会員登録制のマッチングがないため、勤務地が東京都や埼玉県であればそれぞれのセンターの対象になるかを確認するか、民間の結婚相談所や市町村の結婚相談を利用する方法があります。
+              <Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。費用を抑えて始める場合は、住所地または勤務地の都県の公的なマッチングに登録し、担当者の支援が必要と感じた段階で民間の結婚相談所を検討する順序が目安になります。神奈川県・千葉県・群馬県にお住まいの方は県の会員登録制のマッチングがないため、勤務地が東京都や埼玉県であればそれぞれのセンターの対象になるかを確認するか、民間の結婚相談所や市町村の結婚相談を利用する方法があります。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">※民間相談所の1年総額は、当サイトが公式サイトで初期費用・月会費・成婚料を確認した22社の計算値です（<Link href="/knowledge/cost/" className="underline">結婚相談所の料金</Link>）。最も低い額の相談所は2026年11月19日からサービスを一時停止しています。各社の料金は<Link href="/compare/" className="underline">料金比較</Link>で整理しています。公的な支援の料金は、本ページの各出典（2026年12月4日確認）によります。</p>
           </div>

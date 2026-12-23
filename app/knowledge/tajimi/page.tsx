@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-09 確認）。
 // ・マリッジサポートたじみ（多治見市結婚相談所）の相談日時（毎月第2・4日曜日10時〜12時・13時〜15時／毎月第3水曜日18時〜21時）、会場（日曜：産業文化センター（新町1-23）、水曜：多治見市役所駅北庁舎（音羽町1-233））、事前予約制（相談日2日前の正午までにフォーム、電話 0572-22-1376 も可、締切後は17時15分まで電話のみ）、1人1日1枠（30分）・新規登録は連続2枠、2か月前から予約開始、会員登録フォーム、来所1回は必須、令和8年3月から新規登録・更新時に独身証明書（または戸籍抄本）が必要、担当（企画部 企画政策課 人口対策戦略室）：
@@ -116,7 +117,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-09",
-  dateModified: "2026-12-09",
+  dateModified: "2026-12-23",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/tajimi/",
 };
 
@@ -156,7 +157,9 @@ export default function KnowledgeTajimi() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           多治見市で婚活をする方へ：市の結婚相談所「マリッジサポートたじみ」、結婚新生活支援金、市の婚活イベント、婚姻件数と未婚率
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月9日（多治見市の結婚相談所・婚活イベント・結婚新生活支援金のページ、岐阜県の結婚新生活支援の実施市町村一覧は、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月23日に県のシステム停止のお知らせを追加しました。ページの内容を確認した日は2026年12月9日（多治見市の結婚相談所・婚活イベント・結婚新生活支援金のページ、岐阜県の結婚新生活支援の実施市町村一覧は、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+
+        <CenterStopNotice center="gifu" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -166,7 +169,7 @@ export default function KnowledgeTajimi() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>多治見市の結婚相談所<strong>「マリッジサポートたじみ」は、毎月第2・4日曜日（産業文化センター）と第3水曜日の夜（駅北庁舎）の月3回</strong>開設しています。事前予約制で、相談日の2日前の正午までに予約します。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年1月1日から2027年3月31日までに入籍した世帯を対象に、<strong>多治見市結婚新生活支援金（夫婦ともに29歳以下は上限60万円、39歳以下は上限30万円）</strong>を受け付けています。指定講座の受講と自治会等への加入が条件に含まれる点が特徴です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市主催の婚活イベントは、<strong>2026年12月9日時点で募集中のものはありません</strong>。2026年度は5月に「モーニング婚活」（参加料1,000円）が開かれました。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>多治見市の婚姻件数は2019年の<strong>{first.tajimi}件から2025年は{last.tajimi}件</strong>（約{tajimiDrop}%減）で、県全体（約{gifuDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>多治見市の婚姻件数は2019年の<strong>{first.tajimi}件から2025年は{last.tajimi}件</strong>（約{tajimiDrop}%減）で、県全体（約{gifuDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -337,7 +340,7 @@ export default function KnowledgeTajimi() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>マリッジサポートたじみ（多治見市）</td><td className={td}>市のページに登録料の記載なし（2026年12月9日時点で確認できず）。独身証明書の手数料300円（本籍地により変動あり）</td><td className={td}>結婚相談員への相談と、おみサポ・ぎふの仕組みを利用したお相手探し（相談日は月3回・予約制）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>市主催の婚活イベント（多治見市）</td><td className={td}>2026年5月の「モーニング婚活」は1,000円</td><td className={td}>少人数の交流イベント（1日限り・抽選あり）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

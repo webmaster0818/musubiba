@@ -14,7 +14,7 @@ import AuthorBox from "@/components/AuthorBox";
 //     1年総額が最も低いもの。条件付きプランは別に集計。
 //   元の行：ibj_ward_rows.csv（相談所の特定）・ibj_plans.csv（全プラン）・ibj_plans_calc.csv（加算後）・ibj_shop_summary.csv（代表値）。scripts/agg.py で再計算可。
 //   公式料金表との照合：marrysure.com/course/（一致）・cano-tomorrow.com/price/（一致）・kk-bestpartner.jp/plan（IBJ の初期費用が月会費1か月分多い）
-// ・全国24社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・全国22社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 // ・福岡県出会い・結婚応援事業（ふく♥こい）：トップ（成婚組数722組〈2005年〜2026年11月30日〉、2026-12-10 事務局の年末年始休み12/29〜1/3）、
 //   「どんなサポートをしてくれるの？」、「個別相談」（無料・事務局は福岡市中央区天神・委託先 株式会社アソウ・ヒューマニーセンター）、
 //   「イベントQ&A」（メールマガジン・公式LINEの登録は無料、イベントは別に参加費）、「あかい糸めーる登録」（九州・山口地域、配信県を選択、熊本県は5月7日から新規受付停止）、
@@ -64,7 +64,7 @@ const wards = [
   { ward: "西区", n: 4, median: 388200, min: 344000, max: 440000, katsudo: 207000, under: 2 },
 ];
 
-// 1年総額が全国24社の中央値399,200円を下回る19件（区ごとにIBJの掲載順。料金の安い順ではありません）
+// 1年総額が全国22社の中央値399,200円を下回る19件（区ごとにIBJの掲載順。料金の安い順ではありません）
 // omiai: 数値＝1回あたりの円、0＝0円の掲載、null＝料金欄にお見合い料の行がない
 const under = [
   { id: "06729", ward: "中央区", name: "結婚相談所 ラナスマイル（Lana smile）", plan: "アクティブコース", ini: 77000, mo: 9900, omiai: null, seikon: 198000 },
@@ -91,7 +91,7 @@ const under = [
 export const metadata: Metadata = {
   title: "福岡の結婚相談所は安い所でいくら？福岡市74件の1年総額は288,200円から・中央値447,700円",
   description:
-    "福岡市内のIBJ加盟相談所74件の公表料金を集計し、1年総額の中央値447,700円、全国24社の中央値399,200円を下回る19件、お見合い料の扱いを掲載。無料のJUNOALL、県の出会いイベントの参加費も公式情報で整理しています。",
+    "福岡市内のIBJ加盟相談所74件の公表料金を集計し、1年総額の中央値447,700円、全国22社の中央値399,200円を下回る19件、お見合い料の扱いを掲載。無料のJUNOALL、県の出会いイベントの参加費も公式情報で整理しています。",
   alternates: { canonical: "/knowledge/fukuoka-yasui/" },
 };
 
@@ -184,7 +184,7 @@ export default function KnowledgeFukuokaYasui() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載された福岡市内の加盟相談所<strong>{total}件</strong>の料金を集計すると、初期費用＋月会費12か月分の<strong>活動費は中央値232,500円</strong>、成婚料を加えた<strong>1年総額は中央値447,700円</strong>（288,200円〜807,400円）でした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが料金を確認した全国24社の中央値399,200円を下回るのは<strong>{total}件中{underCount}件</strong>です。ただし、このうち{paidOmiai}件はお見合い1回ごとに料金がかかります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが料金を確認した全国22社の中央値399,200円を下回るのは<strong>{total}件中{underCount}件</strong>です。ただし、このうち{paidOmiai}件はお見合い1回ごとに料金がかかります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>博多駅前の<strong>ふくおか出会いサポートセンター（JUNOALL）は費用無料</strong>で、お見合い料・成婚報酬もかかりません。福岡県の出会いイベントの参加費は、福岡市内の開催分で<strong>3,500円〜5,300円</strong>でした。</span></li>
           </ul>
         </div>
@@ -201,7 +201,7 @@ export default function KnowledgeFukuokaYasui() {
                   <tr className={tr}><td className={td}><a href={PREF_EVENT_URL} {...ext}>県に登録した団体の出会いイベント</a></td><td className={td}>福岡市内開催の12件で3,500円〜5,300円</td><td className={td}>イベントごとの年齢条件あり</td><td className={td}>12月19日〜31日開催分を一覧に掲載</td></tr>
                   <tr className={tr}><td className={td}><a href={FLATCAFE_URL} {...ext}>福岡ふらっとカフェ</a>（福岡県）</td><td className={td}>1,000円程度</td><td className={td}>主に20〜30代程度の独身の方・各会場20名程度</td><td className={td}>福岡会場は12月25日（金）19時〜21時、天神</td></tr>
                   <tr className={tr}><td className={td}><a href={IBJ_CITY_URL} {...ext}>市内のIBJ加盟相談所</a>（民間・{total}件）</td><td className={td}>1年総額の中央値447,700円（288,200円〜807,400円）</td><td className={td}>各相談所の入会条件による</td><td className={td}>内訳は下の集計のとおり</td></tr>
-                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査24社）</td><td className={td}>1年総額の中央値399,200円（125,400円〜807,400円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
+                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年総額の中央値399,200円（125,400円〜807,400円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
                 </tbody>
               </table>
             </div>
@@ -238,7 +238,7 @@ export default function KnowledgeFukuokaYasui() {
             <p>
               成婚料は74件中44件が220,000円で、全体の6割近くを占めます。活動費が20万円未満の相談所は24件ありましたが、成婚料を加えると1年総額はおおむね30万円前後以上になります。安さを比べる際は、活動費と成婚料を分けて見ると、成婚しなかった場合と成婚した場合の両方の負担を把握しやすくなります。
             </p>
-            <h3 className="text-base font-medium text-[#2C2C2C] pt-2">1年総額の分布と全国24社との比較</h3>
+            <h3 className="text-base font-medium text-[#2C2C2C] pt-2">1年総額の分布と全国22社との比較</h3>
             <div className="overflow-x-auto">
               <table className={table}>
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>1年総額（成婚料込み）</th><th className={th}>相談所の件数</th><th className={th}>割合</th></tr></thead>
@@ -250,7 +250,7 @@ export default function KnowledgeFukuokaYasui() {
               </table>
             </div>
             <p>
-              福岡市内{total}件の中央値447,700円は、全国24社の中央値399,200円より48,500円高く、399,200円を下回る相談所は{underCount}件（約{((underCount / total) * 100).toFixed(0)}%）でした。大手の店舗では、オーネット福岡店のスタンダードプランが599,280円、ツヴァイ福岡店のIBJプランが574,200円、サンマリエ福岡天神サロンのベーシックが609,400円（いずれもIBJの掲載料金からの計算値）です。
+              福岡市内{total}件の中央値447,700円は、全国22社の中央値399,200円より48,500円高く、399,200円を下回る相談所は{underCount}件（約{((underCount / total) * 100).toFixed(0)}%）でした。大手の店舗では、オーネット福岡店のスタンダードプランが599,280円、ツヴァイ福岡店のIBJプランが574,200円、サンマリエ福岡天神サロンのベーシックが609,400円（いずれもIBJの掲載料金からの計算値）です。
             </p>
             <p className={src}>出典：<a href={IBJ_CITY_URL} {...ext}>IBJ「福岡県福岡市のおすすめ結婚相談所一覧」</a>と区別の各ページ・各相談所ページ（2026年12月19日確認）。件数はIBJの加盟相談所のみで、他の連盟や独立系の相談所は含みません。全国24社は当サイトの<Link href="/knowledge/cost/" className="underline">結婚相談所の料金</Link>の実査値です。</p>
           </div>
@@ -281,7 +281,7 @@ export default function KnowledgeFukuokaYasui() {
           <h2 className={h2}>1年総額が399,200円を下回る19件の料金</h2>
           <div className={body}>
             <p>
-              全国24社の中央値を下回った{underCount}件の料金を、区ごとにIBJの掲載順で示します。料金の安い順の並びではなく、当サイトが特定の相談所をおすすめするものでもありません。サポート内容やお見合いの申込み上限はプランごとに異なるため、各相談所のページでご確認ください。
+              全国22社の中央値を下回った{underCount}件の料金を、区ごとにIBJの掲載順で示します。料金の安い順の並びではなく、当サイトが特定の相談所をおすすめするものでもありません。サポート内容やお見合いの申込み上限はプランごとに異なるため、各相談所のページでご確認ください。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[880px] text-sm border border-[#E5DCCF]">

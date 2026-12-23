@@ -141,7 +141,7 @@ export default function KnowledgeShimonoseki() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>出会いの支援は、山口県の「やまぐち結婚応縁センター」の<strong>下関サポートセンター（海峡メッセ下関3階）</strong>が市内の窓口です。受付は<strong>第1・3・5週の金・日曜日、第2・4週の月・土曜日</strong>で、事前予約制です。市が運営する結婚相談所は、2026年11月29日時点で確認できませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後の支援として、下関市は<strong>結婚新生活支援補助金</strong>（夫婦とも39歳以下は最大30万円、29歳以下は<strong>最大60万円</strong>）を設けています。令和8年度は抽選制で、<strong>事前エントリーの締め切りは2026年12月22日</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>下関市の婚姻件数は令和2年の{first.marriage}組から令和6年の{last.marriage}組へ、{diff}組（{diffPct}%）減っています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からお相手の紹介や交際の助言を受けたい場合は、民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からお相手の紹介や交際の助言を受けたい場合は、民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -265,7 +265,7 @@ export default function KnowledgeShimonoseki() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>サービス</th><th className={th}>費用</th><th className={th}>お相手の探し方</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>やまぐち結婚応縁センター（下関サポートセンター）</td><td className={td}>入会金・更新料 無料（お見合い等の飲食代は実費）</td><td className={td}>会員がシステムで検索して申し込む（センターからの紹介はなし）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>（結婚後）下関市結婚新生活支援補助金</td><td className={td}>新居の費用等に最大30万円・29歳以下の夫婦は最大60万円（抽選）</td><td className={td}>出会いの支援ではなく、結婚後の住居費等の補助</td></tr>
                 </tbody>
               </table>

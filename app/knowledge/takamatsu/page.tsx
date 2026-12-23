@@ -115,7 +115,7 @@ export default function KnowledgeTakamatsu() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>香川県は、公益財団法人かがわ健康福祉機構に委託して「かがわ縁結び支援センター（EN-MUSUかがわ）」を運営しています。センターは<strong>高松市番町</strong>の香川県社会福祉総合センター1階にあり、2026年10月に開設10周年を迎えました。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>1対1の「縁結びマッチング」の入会登録料は<strong>2年間10,000円</strong>です。令和8年10月1日〜令和9年3月31日に登録期間が始まる新規会員は<strong>半額の5,000円</strong>（協力団体の従業員は無料）です。お引合せのたびに1人2,000円がかかります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトのお知らせでは、マッチング会員は<strong>{stats.members}名</strong>（男性{stats.m}名・女性{stats.f}名）、マッチングによる<strong>成婚報告は{stats.seikonMatching}組</strong>です（令和8年10月末現在）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の令和8年度の一覧では、高松市の登録料補助は掲載されていません。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の令和8年度の一覧では、高松市の登録料補助は掲載されていません。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -227,7 +227,7 @@ export default function KnowledgeTakamatsu() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>香川県「EN-MUSUかがわ」縁結びマッチング</td><td className={td}>10,000円（令和9年3月31日までの新規登録は5,000円）＋お引合せ1回2,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/okayama/" className="text-[#A08447] underline">岡山県「おかやま縁むすびネット」</Link></td><td className={td}>10,000円（2027年3月31日まで無料）＋お引合せ1回2,000円（オンライン1,000円）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/oita/" className="text-[#A08447] underline">大分県「OITAえんむす部」</Link></td><td className={td}>10,000円</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

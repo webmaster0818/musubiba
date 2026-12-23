@@ -148,7 +148,7 @@ export default function KnowledgeWakayama() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月27日時点で、和歌山県の公式サイトに、会員登録をしてお相手を検索・紹介する<strong>県の結婚支援センターやマッチングシステムの案内はありません</strong>。県は令和8年度から、交流イベントを開く<strong>「わかやま出会いのＷＡ～輪～」</strong>を新たに始めています（令和8年度は計5回を想定）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>和歌山市が実施していた、世話人がお相手を紹介する無料のお見合い事業<strong>「わかやまKoiむすび」は、2026年2月18日に休止</strong>し、新規登録の受付を停止しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の出会いイベントは、11月27日時点で申込受付中のものがなく、<strong>12月半ばに情報公開予定</strong>です。県のページでは、印南町の婚活交流イベント（12月13日開催・参加費2,000円・申込締切12月1日）が紹介されています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、和歌山市の結婚新生活支援事業で<strong>最大60万円</strong>の補助があり、県の一覧では<strong>{shinkonList.length}市町</strong>が新婚世帯の住居費などを支援しています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、和歌山市の結婚新生活支援事業で<strong>最大60万円</strong>の補助があり、県の一覧では<strong>{shinkonList.length}市町</strong>が新婚世帯の住居費などを支援しています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -323,7 +323,7 @@ export default function KnowledgeWakayama() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>県の出会いイベント（わかやま出会いのＷＡ～輪～）</td><td className={td}>イベントごとに異なる（次回は12月半ばに公開予定）</td><td className={td}>イベントでの交流</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>市町村の婚活イベント（例：印南町 12月13日）</td><td className={td}>参加費2,000円</td><td className={td}>イベントでの交流</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>和歌山市のわかやまKoiむすび</td><td className={td}>登録・紹介無料（2026年2月18日に休止）</td><td className={td}>世話人による紹介（休止中）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

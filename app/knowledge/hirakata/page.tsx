@@ -21,7 +21,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・婚姻件数・離婚件数：厚生労働省「人口動態統計（確定数）」中巻 総覧 第2表（27大阪府）e-Stat CSV（fileKind=1）
 //   2019=000031981483 / 2025=000040503619。元の行：vital_rows.csv（scripts/vital.py）。増減率・割合・順位は当サイト算出（府内33市中の順位）。
 // ・未婚率：総務省統計局「令和2年国勢調査 人口等基本集計」第4-3表（statInfId=000032142476・国籍総数）。未婚 ÷（総数 − 配偶関係不詳）で当サイト算出（census_rows.csv・census_calc.csv）
-// ・民間24社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 
 const IBJ_CITY_URL = "https://www.ibjapan.com/area/osaka/hirakata/";
 const ibjShopUrl = (id: string) => `https://www.ibjapan.com/area/osaka/${id}/`;
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "枚方市内の結婚相談所の料金はどのくらいですか？",
-    a: "IBJ公式サイトに掲載されている枚方市内の加盟相談所8件について、職業や年代などの条件がないプランのうち最も安いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）を当サイトで計算したところ、中央値は508,200円、範囲は349,800円〜655,600円でした。当サイトが料金を確認した全国24社の中央値399,200円を下回ったのは8件中1件です。各相談所の公式サイトの金額を優先して計算し直しても、中央値は508,200円で変わりませんでした。お見合い料やオプション費用は含んでいません（2026年12月20日確認）。",
+    a: "IBJ公式サイトに掲載されている枚方市内の加盟相談所8件について、職業や年代などの条件がないプランのうち最も安いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）を当サイトで計算したところ、中央値は508,200円、範囲は349,800円〜655,600円でした。当サイトが料金を確認した全国22社の中央値399,200円を下回ったのは8件中1件です。各相談所の公式サイトの金額を優先して計算し直しても、中央値は508,200円で変わりませんでした。お見合い料やオプション費用は含んでいません（2026年12月20日確認）。",
   },
   {
     q: "枚方市に新婚世帯向けの補助金はありますか？",
@@ -168,7 +168,7 @@ export default function KnowledgeHirakata() {
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full shrink-0" />枚方市の婚活は、市内の民間相談所と府の「なにわ縁結び」が主な選択肢です
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている枚方市内の加盟相談所は<strong>8件</strong>です。公表料金から成婚料込みの1年総額を計算すると<strong>中央値は508,200円</strong>（349,800円〜655,600円）で、全国24社の中央値399,200円より約10.9万円高く、下回るのは1件でした。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている枚方市内の加盟相談所は<strong>8件</strong>です。公表料金から成婚料込みの1年総額を計算すると<strong>中央値は508,200円</strong>（349,800円〜655,600円）で、全国22社の中央値399,200円より約10.9万円高く、下回るのは1件でした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>府の公的な婚活支援<strong>「なにわ縁結び」</strong>は<strong>登録料38,500円（2年間・29歳以下は27,500円）、月会費0円</strong>で利用できます。2026年12月20日時点で受付停止のお知らせはありません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後の住まいには、市の<strong>結婚等新生活支援事業（1世帯30万円まで）</strong>があります。令和8年度に婚姻届が受理された夫婦（ともに39歳以下・所得合計500万円未満など）が対象です。市主催の婚活イベントは公式サイトで確認できませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>枚方市の婚姻件数は2025年に1,234件で、2019年から約21.8%減りました。府全体（約12.4%減）より減り方が大きくなっています。</span></li>
@@ -184,14 +184,14 @@ export default function KnowledgeHirakata() {
                 <tbody>
                   <tr className={tr}><td className={td}><a href={IBJ_CITY_URL} {...ext}>市内のIBJ加盟相談所</a><br />（民間・8件）</td><td className={td}>1年総額の中央値 508,200円（349,800円〜655,600円）</td><td className={td}>各相談所の入会条件による</td><td className={td}>相談所ごとの料金は下の表のとおり</td></tr>
                   <tr className={tr}><td className={td}><a href={NANIWA_URL} {...ext}>なにわ縁結び</a><br />（大阪府・JBA）</td><td className={td}>登録料 38,500円（29歳以下 27,500円）・2年間。月会費0円。お見合い料1回6,600円、成婚料66,000円</td><td className={td}>20歳以上の独身で、府内に在住・在勤・在学または移住の意思がある方</td><td className={td}>受付中（停止のお知らせなし）</td></tr>
-                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査24社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
+                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
                   <tr className={tr}><td className={td}><a href={SHINSEIKATSU_URL} {...ext}>枚方市結婚等新生活支援事業</a></td><td className={td}>1世帯30万円まで（住居費・リフォーム費用・引越費用）</td><td className={td}>令和8年度に婚姻届が受理され、夫婦ともに39歳以下、所得合計500万円未満など</td><td className={td}>令和8年6月1日〜原則令和9年2月28日に受付中</td></tr>
                   <tr className={tr}><td className={td}><a href={PREF_ENJOY_URL} {...ext}>おおさか結婚縁ジョイパス</a><br />（大阪府）</td><td className={td}>協賛店で割引などの特典</td><td className={td}>府内在住の結婚後1年以内の世帯、1年以内に結婚を予定しているカップル</td><td className={td}>専用サイトで申込み</td></tr>
                   <tr className={tr}><td className={td}>市主催の婚活イベント</td><td className={td}>—</td><td className={td}>—</td><td className={td}>市の公式サイトで確認できませんでした</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月20日確認）。市内8件と24社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
+            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月20日確認）。市内8件と22社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
           </div>
         </section>
 
@@ -213,7 +213,7 @@ export default function KnowledgeHirakata() {
             </div>
             <p className={src}>※金額はIBJの掲載値です。「付近」はIBJの掲載が町名までの相談所です。がじゅまる木は、IBJに「保育士・看護師さん応援コース」（1年総額378,400円）と「シングルマザー応援コース」（同341,000円）も掲載していますが、職業・家族構成の条件があるため代表値から除いています。</p>
             <p>
-              8件の1年総額の中央値は{num(median)}円で、当サイトが料金を確認した全国24社の中央値399,200円より約10.9万円高い水準です。399,200円を下回る相談所は8件中{below}件でした。項目別の中央値は初期費用104,500円、月会費15,250円、成婚料210,000円です。成婚料は165,000円（2件）から330,000円（1件）まで幅があり、220,000円が3件で最も多くなっています。
+              8件の1年総額の中央値は{num(median)}円で、当サイトが料金を確認した全国22社の中央値399,200円より約10.9万円高い水準です。399,200円を下回る相談所は8件中{below}件でした。項目別の中央値は初期費用104,500円、月会費15,250円、成婚料210,000円です。成婚料は165,000円（2件）から330,000円（1件）まで幅があり、220,000円が3件で最も多くなっています。
             </p>
             <h3 className="text-base font-medium text-[#2C2C2C] pt-2">公式サイトとの照合で分かったこと</h3>
             <p>

@@ -170,7 +170,7 @@ export default function KnowledgeAkihabara() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>秋葉原は千代田区と台東区にまたがる地域です。本ページでは千代田区を中心に整理しています（台東区は<Link href="/knowledge/ueno/" className="underline">上野のページ</Link>で整理しています）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>千代田区は2026年10月1日から、<strong>東京都の「TOKYO縁結び」の登録料11,000円を全額助成</strong>しています。対象は区内在住・独身・20歳以上49歳未満（年度の4月1日時点）の方で、1人1回限りです。区外にお住まいで秋葉原に勤務している方は対象外です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>東京都の人口動態統計による千代田区の婚姻件数は<strong>令和6年に604件</strong>です。新婚世帯は、区内に5年以上住む親がいる場合に<strong>家賃助成（2人世帯は1年目月44,000円）</strong>を利用できます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトのデータベースでは、<strong>外神田・神田・台東区秋葉原を所在地とする相談所はなく</strong>、千代田区内の7件は有楽町・丸の内・紀尾井町・九段南にあります。民間22社の1年総額は125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトのデータベースでは、<strong>外神田・神田・台東区秋葉原を所在地とする相談所はなく</strong>、千代田区内の7件は有楽町・丸の内・紀尾井町・九段南にあります。民間22社の1年総額は125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -351,12 +351,12 @@ export default function KnowledgeAkihabara() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>TOKYO縁結び（東京都）</td><td className={td}>11,000円/2年（千代田区在住・20歳以上49歳未満の独身の方は区の助成で実質0円、1人1回限り）</td><td className={td}>AIによる紹介・会員自身の検索</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>お試し結婚相談（東京都）</td><td className={td}>無料（TOKYO縁結びの会員が対象・2027年3月31日まで・全888人）</td><td className={td}>結婚相談所の相談員による婚活相談・プロフィール作成・お見合い1回（Aコース）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              <Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。千代田区にお住まいの方は、区の助成を使ってTOKYO縁結びを始め、担当者の支援が必要と感じた段階でお試し結婚相談を利用する順序が、費用を抑える目安になります。お相手の提案や交際中の助言を継続して受けたい方は、民間の結婚相談所への入会を検討する方法があります。料金体系は各社で大きく異なるため、入会前に1年間の総額を確認することをおすすめします。
+              <Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。千代田区にお住まいの方は、区の助成を使ってTOKYO縁結びを始め、担当者の支援が必要と感じた段階でお試し結婚相談を利用する順序が、費用を抑える目安になります。お相手の提案や交際中の助言を継続して受けたい方は、民間の結婚相談所への入会を検討する方法があります。料金体系は各社で大きく異なるため、入会前に1年間の総額を確認することをおすすめします。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">※民間相談所の1年総額は、当サイトが公式サイトで初期費用・月会費・成婚料を確認した22社の計算値です（<Link href="/knowledge/cost/" className="underline">結婚相談所の料金</Link>）。各社の料金は<Link href="/compare/" className="underline">料金比較</Link>で整理しています。公的な支援の料金は、本ページの各出典（2026年12月4日確認）によります。</p>
           </div>

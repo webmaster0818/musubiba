@@ -27,7 +27,7 @@ import CenterStopNotice from "@/components/CenterStopNotice";
 //   e-Stat statInfId 2019=000031981488 / 2020=000032118511 / 2021=000032235752 / 2022=000040101505 / 2023=000040207098 / 2024=000040320360 / 2025=000040503624
 //   減少率 =（2019年 − 2025年）÷ 2019年。県内8市の比較は当サイト算出。元の行は marriages_shimane_cities.csv
 // ・未婚率：総務省統計局「令和2年国勢調査 人口等基本集計」第4-3表（statInfId=000032142476・国籍総数）。未婚 ÷（総数 − 配偶関係不詳）で当サイト算出。元の行は census_r2_4-3_rows.csv
-// ・民間24社の中央値：当サイト /knowledge/cost/
+// ・民間22社の中央値：当サイト /knowledge/cost/
 
 const ENM = "https://www.shimane-enmusubi.com";
 const ENM_STOP_URL = `${ENM}/archives/4651`;
@@ -315,7 +315,7 @@ export default function KnowledgeIzumo() {
               <li>こよりの料金表は税別で、契約期間は1年、更新する場合は更新手数料15,000円（税別）がかかります。入会前に1か月だけ利用できるお試しプランもあります。</li>
             </ul>
             <p>
-              IBJのページの料金は、公式料金表と一致しました（IBJでは入会金と登録料を合わせた「入会時初期費用」として表示されている場合があります）。3件の総額はいずれも、当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国の24社の中央値399,200円</Link>の前後に収まっています。
+              IBJのページの料金は、公式料金表と一致しました（IBJでは入会金と登録料を合わせた「入会時初期費用」として表示されている場合があります）。3件の総額はいずれも、当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国の22社の中央値399,200円</Link>の前後に収まっています。
             </p>
             <p className={note}>出典：<a href={IBJ_IZUMO_URL} {...ext}>IBJ「島根県出雲市の結婚相談所一覧」</a>・<a href={IBJ_SHIMANE_URL} {...ext}>IBJ「島根県の結婚相談所一覧」</a>と各相談所ページ、<a href="https://www.izumo-aile.jp/plan" {...ext}>aile</a>・<a href="https://www.bearie.info/plan" {...ext}>Bearie</a>・<a href="https://izumokon-coyori.com/price/" {...ext}>こより</a>の公式料金ページ（いずれも2026年12月18日確認）。こよりの金額は税別表示に1.1を掛けた税込額です。IBJに加盟していない相談所は、この3件に含まれていません。</p>
           </div>

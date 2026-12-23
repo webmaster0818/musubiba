@@ -163,7 +163,7 @@ export default function KnowledgeInabe() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市主催の<strong>「古民家カフェで逢いましょう」</strong>は2026年12月5日に開催されます（25歳〜33歳程度・男女各8名・参加費2,000円。申込みは11月23日で終了）。次回の予定は、2026年12月5日時点では掲載されていません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和8年度の<strong>結婚新生活支援事業補助金は1夫婦30万円が上限</strong>です。夫婦ともに婚姻日の年齢が40歳未満で、所得の合算が500万円未満であることなどが条件です（申請期限は令和9年3月31日必着。予算に達した時点で終了）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>いなべ市の婚姻件数は2025年が<strong>{last.inabe}件</strong>で、2019年の{first.inabe}件から<strong>約{inabeDrop}%減少</strong>しました（三重県全体は約{mieDrop}%減・当サイト算出）。30〜34歳男性の未婚率は52.1%で、県（47.1%）より高い水準です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の<Link href="/knowledge/mie/" className="underline">マッチングシステム「みえむすび」</Link>は登録無料で利用できます。担当者による紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の<Link href="/knowledge/mie/" className="underline">マッチングシステム「みえむすび」</Link>は登録無料で利用できます。担当者による紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -311,7 +311,7 @@ export default function KnowledgeInabe() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>いなべ市主催の婚活イベント</td><td className={td}>2026年12月5日の回は男女ともに2,000円</td><td className={td}>イベント当日に参加者全員と話し、マッチングを行う</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>三重県「みえむすび」</td><td className={td}>登録・システム利用は無料（地域サポーターの顔合わせ同席は1回1,000円）</td><td className={td}>スマートフォンなどで会員を検索・申込み、AIによる紹介機能もあり</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

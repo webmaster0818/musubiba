@@ -192,7 +192,7 @@ export default function KnowledgeMorioka() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月7日時点で、<strong>盛岡市が運営する結婚相談所の案内は確認できませんでした</strong>。市の「結婚支援」カテゴリに掲載されているのは、県の<strong>i-サポ</strong>（盛岡市菜園に「i-サポ盛岡」があり、入会登録料1万円・登録から2年間有効）の案内です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市は、いわて結婚支援センターの<strong>「盛岡であい応援プロジェクト」</strong>に補助しています（令和8年度470,000円・令和7年度1,272,000円）。令和7年度は、市内在住・在勤者向けの個別相談会6回、25〜39歳・40歳以上に分けたマッチングイベント4回などが開かれました。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県内30市町村が実施している<strong>i-サポ登録料の助成</strong>と<strong>結婚新生活支援事業</strong>は、いずれも盛岡市での実施を確認できませんでした。隣接する矢巾町・雫石町・岩手町・八幡平市は両方の実施市町村に含まれています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>盛岡市の婚姻件数は2019年の<strong>{first.morioka.toLocaleString("ja-JP")}件から2025年は{last.morioka.toLocaleString("ja-JP")}件</strong>（約{moriokaDrop}%減）で、県全体（約{iwateDrop}%減）より減り方は小さくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>盛岡市の婚姻件数は2019年の<strong>{first.morioka.toLocaleString("ja-JP")}件から2025年は{last.morioka.toLocaleString("ja-JP")}件</strong>（約{moriokaDrop}%減）で、県全体（約{iwateDrop}%減）より減り方は小さくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -360,7 +360,7 @@ export default function KnowledgeMorioka() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/iwate/" className="text-[#A08447] underline">i-サポ（i-サポ盛岡）</Link>・盛岡市民</td><td className={td}>入会登録料1万円（登録から2年間有効。市の助成は確認できず）</td><td className={td}>マッチングシステムによる検索と1対1のお見合い</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>盛岡であい応援プロジェクトの相談会・イベント</td><td className={td}>活動報告書に参加費の記載なし。各回の募集時にご確認ください</td><td className={td}>個別相談、イベントでのマッチング、紹介制度</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

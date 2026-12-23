@@ -171,7 +171,7 @@ export default function KnowledgeKurobe() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年度は、<strong>11月23日に市主催の交流会</strong>（概ね25〜35歳、男性1,500円・女性1,000円）が開催されました。市の計画書では、<strong>魚津市・滑川市との三市連携による婚活イベント年3回</strong>なども予定されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、新居や引越しの費用に<strong>最大30万円の結婚新生活支援補助金</strong>があります（夫婦ともに39歳以下・合計所得500万円未満など）。隣の入善町のような60万円の区分は、黒部市にはありません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>黒部市の婚姻件数は2025年が<strong>{last.kurobe}件</strong>で、2019年の{first.kurobe}件から<strong>約{kurobeDrop}%減少</strong>しました（富山県全体は約{toyamaDrop}%減・当サイト算出）。25〜39歳の未婚者は男性が女性の約{ratio}倍です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の<strong>とやまマリッジサポートセンター（adoor）</strong>は、市内のあおーよで出張登録会が開かれたことがあります。民間の結婚相談所の費用は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額で125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の<strong>とやまマリッジサポートセンター（adoor）</strong>は、市内のあおーよで出張登録会が開かれたことがあります。民間の結婚相談所の費用は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額で125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -354,7 +354,7 @@ export default function KnowledgeKurobe() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>黒部市 結婚支援希望者の登録・相談窓口</td><td className={td}>市のページに費用の記載なし（当サイトでは確認できず）</td><td className={td}>登録・結婚相談員への相談、市の婚活イベントへの参加</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>とやまマリッジサポートセンター（adoor）</td><td className={td}>入会時10,000円（2年間有効。20代までは無料）、お引き合わせ時2,000円／回</td><td className={td}>会員制のマッチングシステムで検索し、サポーター同席でお引き合わせ</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

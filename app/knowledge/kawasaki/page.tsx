@@ -24,7 +24,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   各相談所の代表値は「プラン名に年代・職業・家族構成などの条件が書かれていないプラン」のうち1年総額が最も低いもの（「IBJ限定」は条件に含めない）。全プランに条件がある1件（ベストパートナー武蔵小杉）は掲載1番目のプラン。
 //   元の行：ibj_plans.csv（全プラン）・ibj_shop_summary.csv（代表値）。公式料金表との照合：kawasaki-ikuta.com/price/・marriport.jp 料金案内・ligos-kekkon.com/service
 // ・大手の店舗：オーネット公式「店舗一覧」（全国39店舗・神奈川県は横浜店）、パートナーエージェント公式トップの店舗一覧（神奈川県は横浜店）、ツヴァイ川崎店は IBJ の掲載ページ（63499）
-// ・民間24社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 
 const CITY_FAQ_URL = "https://www.city.kawasaki.jp/templates/faq/450/0000155315.html";
 const KOIKANA = "https://www.pref.kanagawa.jp/osirase/0214/koikana";
@@ -200,12 +200,12 @@ export default function KnowledgeKawasaki() {
                   <tr className={tr}><td className={td}><a href={KOIKANA_OIWAI_URL} {...ext}>恋カナ！結婚祝い金</a><br />（神奈川県）</td><td className={td}>受け取る側：1組3万円（顔写真の掲載に協力すると8万円）</td><td className={td}>令和5年度以降の恋カナ！婚活イベントで出会い成婚した夫婦</td><td className={td}>婚姻届の提出日から6か月以内に申請</td></tr>
                   <tr className={tr}><td className={td}><a href={HL_REPORT_URL} {...ext}>かわさきハッピーライフ</a><br />（川崎市勤労者福祉共済）</td><td className={td}>会費は1人月500円で事業主負担</td><td className={td}>加入事業所の従業員</td><td className={td}>会員向けの恋活パーティー、結婚祝金15,000円、結婚相談所の会員特典</td></tr>
                   <tr className={tr}><td className={td}><a href={IBJ_CITY_URL} {...ext}>市内のIBJ加盟相談所</a><br />（民間・46件）</td><td className={td}>1年総額の中央値 445,000円（233,000円〜717,200円）</td><td className={td}>各相談所の入会条件による</td><td className={td}>区別の件数と料金は下の表のとおり</td></tr>
-                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査24社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
+                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
                   <tr className={tr}><td className={td}>市の結婚新生活支援（結婚助成金）</td><td className={td}>—</td><td className={td}>—</td><td className={td}>市は「現時点では実施しておりません」と回答</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月18日確認）。市内46件と24社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
+            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月18日確認）。市内46件と22社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
           </div>
         </section>
 
@@ -277,7 +277,7 @@ export default function KnowledgeKawasaki() {
               </table>
             </div>
             <p>
-              市内46件の中央値445,000円は、当サイトが料金を確認した全国24社の中央値399,200円より約4.6万円高く、399,200円を下回る相談所は46件中12件でした。項目別の中央値は、初期費用88,000円、月会費11,000円、成婚料220,000円です。成婚料は46件中30件が220,000円でした。区別に見ると、高津区の中央値が389,400円と最も低く、幸区が507,100円と最も高くなっています。ただし、区ごとの件数は4〜9件と少ないため、1件の料金で中央値が大きく動く点にご留意ください。
+              市内46件の中央値445,000円は、当サイトが料金を確認した全国22社の中央値399,200円より約4.6万円高く、399,200円を下回る相談所は46件中12件でした。項目別の中央値は、初期費用88,000円、月会費11,000円、成婚料220,000円です。成婚料は46件中30件が220,000円でした。区別に見ると、高津区の中央値が389,400円と最も低く、幸区が507,100円と最も高くなっています。ただし、区ごとの件数は4〜9件と少ないため、1件の料金で中央値が大きく動く点にご留意ください。
             </p>
             <p>
               46件のうち、20代限定、30代限定、シングルマザー・シングルファザー向け、保育士向け、医療関係者向けなど、条件付きのプランを用意している相談所は20件ありました。条件付きプランを含めて最も低い1年総額は、多摩区のマリポート川崎 婚活サロンのシングルマザー・シングルファザープラン（224,000円）です。該当する方は、条件付きプランの有無も確認すると費用を抑えられる場合があります。

@@ -23,7 +23,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・婚姻件数・出生数・離婚件数 2019〜2025年：厚生労働省「人口動態統計（確定数）」中巻 総覧 第2表（23愛知県）
 //   e-Stat statInfId 2019=000031981479 / 2020=000032118502 / 2021=000032235743 / 2022=000040101496 / 2023=000040207089 / 2024=000040320351 / 2025=000040503615（fileKind=1）。増減率・割合は当サイト算出（vital_rows.csv・scripts/vital.py）
 // ・未婚率：総務省統計局「令和2年国勢調査 人口等基本集計」第4-3表（statInfId=000032142476・国籍総数）。未婚 ÷（総数 − 配偶関係「不詳」）で当サイト算出（census_rows.csv・census_calc.csv）
-// ・民間24社の1年総額（成婚料込み）：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額（成婚料込み）：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 
 const IBJ_TOYOKAWA_URL = "https://www.ibjapan.com/area/aichi/toyokawa/";
 const IBJ_TOYOHASHI_URL = "https://www.ibjapan.com/area/aichi/toyohashi/";
@@ -99,7 +99,7 @@ const faqs = [
   },
   {
     q: "豊川市内の結婚相談所の料金はどのくらいですか？",
-    a: "IBJの豊川市のページに掲載されている3件について、条件のないプランのうち最も低いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）は、Blue hourが288,600円、ちまりあーじゅが376,000円、Lino 8 Marryが418,000円で、中央値は376,000円です（当サイト算出・税込）。当サイトが調べた全国24社の中央値399,200円を下回るのは3件中2件です。お見合い料・オプションは含みません。",
+    a: "IBJの豊川市のページに掲載されている3件について、条件のないプランのうち最も低いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）は、Blue hourが288,600円、ちまりあーじゅが376,000円、Lino 8 Marryが418,000円で、中央値は376,000円です（当サイト算出・税込）。当サイトが調べた全国22社の中央値399,200円を下回るのは3件中2件です。お見合い料・オプションは含みません。",
   },
   {
     q: "あいマリ（あいち結婚サポートセンター）は豊川市で登録できますか？",
@@ -193,7 +193,7 @@ export default function KnowledgeToyokawa() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>豊川市は令和8年度、登録制で相談員が伴走する<strong>「とよマリサポート窓口」（登録無料）</strong>を開いています。今後の対面相談日は<strong>2027年1月9日・2月13日・3月13日</strong>で、異性の紹介を行わない<strong>個別結婚相談会</strong>は12月26日と2月27日です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの豊川市のページには<strong>3件</strong>の相談所が掲載されています。条件のないプランで最も低いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）は<strong>{yen(wMin)}〜{yen(wMax)}（中央値{yen(wMed)}）</strong>で、全国24社の中央値399,200円を下回るのは3件中{under}件です。隣の豊橋市の7件の中央値は約43万円でした。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの豊川市のページには<strong>3件</strong>の相談所が掲載されています。条件のないプランで最も低いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）は<strong>{yen(wMin)}〜{yen(wMax)}（中央値{yen(wMed)}）</strong>で、全国22社の中央値399,200円を下回るのは3件中{under}件です。隣の豊橋市の7件の中央値は約43万円でした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の<strong>あいマリ（入会料・成婚料なし）</strong>は、2027年1月9日に豊川市のプリオで出張登録会を予定しています。2026年12月19日時点で、あいマリの公式サイトにシステム停止の告知はありません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の豊川市の婚姻件数は<strong>{num(last.city)}件</strong>で、2019年から{Math.abs(Number(pct(first.city, last.city)))}%減りました。25〜39歳の未婚者は男性が女性の約{(men / women).toFixed(2)}倍です（当サイト算出）。</span></li>
           </ul>
@@ -247,7 +247,7 @@ export default function KnowledgeToyokawa() {
               Lino 8 Marryは公式サイトの料金ページでも、登録料33,000円と入会金33,000円（合計66,000円）、月会費11,000円／16,000円、お見合い料無料、成婚料220,000円と記載されており、IBJの掲載額と一致しました。Blue hourのIBJのページには「オープン記念キャンペーン中」と記載されており、キャンペーンの内容は問い合わせとなっています。所在地は、Lino 8 Marryが番地まで公開しているほかは町名までの記載で、Blue hourとちまりあーじゅは出張面談とオンライン面談に対応しています。
             </p>
             <p>
-              当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国24社の1年総額（成婚料込み）は中央値{yen(COST_MEDIAN)}（125,400円〜807,400円）</Link>です。豊川市内3件の代表プランの中央値{yen(wMed)}はこれを{yen(COST_MEDIAN - wMed)}下回ります。比較のため、IBJの豊橋市のページに掲載された7件を同じ方法で集計すると、1年総額は303,600円〜583,000円、中央値は約43万円（性別で料金が異なる1件を男性・女性どちらで数えるかにより431,200円または430,000円）でした。
+              当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国22社の1年総額（成婚料込み）は中央値{yen(COST_MEDIAN)}（125,400円〜807,400円）</Link>です。豊川市内3件の代表プランの中央値{yen(wMed)}はこれを{yen(COST_MEDIAN - wMed)}下回ります。比較のため、IBJの豊橋市のページに掲載された7件を同じ方法で集計すると、1年総額は303,600円〜583,000円、中央値は約43万円（性別で料金が異なる1件を男性・女性どちらで数えるかにより431,200円または430,000円）でした。
             </p>
             <p>
               IBJの同じページによると、IBJの愛知県の登録会員は9,575名で、男女比は男性63.5%・女性36.5%です（先月末時点）。IBJの相談所ページには「掲載している料金情報は最新ではない可能性があります」と記載されているため、入会前の無料相談で初期費用の内訳とキャンペーンの適用条件を書面で確認するのが確実です。

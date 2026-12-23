@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-18 確認）。
 // ・縁むすび応援センターかかみがはら愛meets（各務原市結婚相談所）の所在地・開所日時・予約・持参品・費用不要・独身証明書（令和8年4月1日以降）：
@@ -22,7 +23,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・未婚者数：総務省統計局「令和2年国勢調査 人口等基本集計」第4-3表（statInfId=000032142476・国籍総数）。未婚率＝未婚÷（総数−配偶関係不詳）
 // ・IBJ の市別の相談所数と ANGEL の料金：IBJ 公式の市別ページ https://www.ibjapan.com/area/gifu/kakamigahara/ ほか・https://www.ibjapan.com/area/gifu/62067/
 //   ANGEL の1年総額＝110,000＋13,200×12＋110,000＝378,400円（お見合い料5,000円/回は別）
-// ・民間24社の1年総額：当サイト /knowledge/cost/ の実査値
+// ・民間22社の1年総額：当サイト /knowledge/cost/ の実査値
 
 const CITY = "https://www.city.kakamigahara.lg.jp";
 const SOUDAN_URL = `${CITY}/shisei/shisetsu/1005628/1005629.html`;
@@ -41,7 +42,6 @@ const HOJO_URL = `${CITY}/shisei/zaisei/1022117.html`;
 const KAITOU_URL = `${CITY}/shisei/message/1006142/1006145/1006205/1018791.html`;
 const IJU_URL = `${CITY}/shisei/koho/1007930/1007933.html`;
 const AKIYA_URL = `${CITY}/life/sumai/1001763/1021658.html`;
-const PREF_KEKKON_URL = "https://www.pref.gifu.lg.jp/page/8309.html";
 const PREF_SHINSEIKATSU_URL = "https://www.pref.gifu.lg.jp/page/221752.html";
 const IBJ_CITY_URL = "https://www.ibjapan.com/area/gifu/kakamigahara/";
 const IBJ_ANGEL_URL = "https://www.ibjapan.com/area/gifu/62067/";
@@ -105,11 +105,11 @@ const faqs = [
   },
   {
     q: "おみサポ・ぎふは今使えますか？",
-    a: "岐阜県の2026年12月15日更新のページでは、ぎふマリッジサポートセンターのホームページとマッチングシステムなど全てのシステムがメンテナンスのため停止中で、復旧時期の見込みは立っていないと案内されています。電話（058-201-0141）やメールでの相談は受け付けています。",
+    a: "岐阜県の2026年12月22日更新のページでは、ぎふマリッジサポートセンターのホームページとマッチングシステムなど全てのシステムがメンテナンスのため停止中で、復旧時期の見込みは立っていないと案内されています。電話（058-201-0141）やメールでの相談は受け付けています。",
   },
   {
     q: "これから申し込める各務原市の婚活イベントはありますか？",
-    a: "2026年12月18日時点で募集しているのは、相談所の会員限定イベント「であえーる」の2027年1月30日（土）の2回です。対象は概ね40〜59歳の回と概ね50〜69歳の回で、定員は各回男女各6名、参加費は無料、応募期限は2026年12月23日（水）です。20代〜40代前半を対象とした令和8年度の「空宙婚」は、10月11日の回で終了しています。",
+    a: "2026年12月23日時点で、市の公式サイトに、12月24日以降に申し込めるイベントの案内は確認できませんでした。直近で募集していたのは、相談所の会員限定イベント「であえーる」の2027年1月30日（土）の2回で、応募期限は12月23日（水）です。対象は概ね40〜59歳の回と概ね50〜69歳の回で、定員は各回男女各6名、参加費は無料です。20代〜40代前半を対象とした令和8年度の「空宙婚」は、10月11日の回で終了しています。",
   },
   {
     q: "各務原市に結婚新生活支援補助金はありますか？",
@@ -132,7 +132,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-18",
-  dateModified: "2026-12-18",
+  dateModified: "2026-12-23",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/kakamigahara/",
 };
 
@@ -177,7 +177,7 @@ export default function KnowledgeKakamigahara() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           各務原市の婚活の場と費用：市の結婚相談所「愛meets」、市の婚活イベント、民間の結婚相談所
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月18日（開所日時・イベント・料金・県のシステムの状況は、同日に各公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月23日（イベントの募集と県のシステムの状況は12月23日、開所日時・料金は12月18日に各公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-8">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -185,18 +185,13 @@ export default function KnowledgeKakamigahara() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>各務原市の結婚相談所「縁むすび応援センターかかみがはら愛meets（あいみーつ）」は、<strong>水曜・土曜の日中と金曜の夜に開所し、登録料・手数料は無料</strong>です。会員には、市が認定した「おせっかいさん」が担当制で無償のサポートを行う制度もあります。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市のイベントで現在募集中なのは、<strong>会員限定「であえーる」の2027年1月30日の2回（概ね40〜59歳、概ね50〜69歳）</strong>です。応募期限は2026年12月23日で、参加費は無料です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員限定イベント<strong>「であえーる」の2027年1月30日の2回（概ね40〜59歳、概ね50〜69歳）は、応募期限が2026年12月23日</strong>です。12月24日以降に申し込める市のイベントは、12月23日時点で確認できませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>お相手探しに使う<strong>岐阜県のマッチングシステム「おみサポ・ぎふ」は停止中</strong>で、復旧時期は示されていません。登録の前に、利用できる範囲を相談所へご確認ください。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間では、IBJの公式サイトで所在地が各務原市の加盟相談所は1件です。公表されている料金で1年間活動して成婚した場合は<strong>378,400円</strong>（お見合い料は別）となります。</span></li>
           </ul>
         </div>
 
-        <div className="border border-[#C9A36A] bg-[#FFF9EE] rounded-2xl p-5 sm:p-6 mb-10 text-sm text-[#2C2C2C]/85 leading-relaxed">
-          <p className="font-medium text-[#2C2C2C] mb-2">【重要】岐阜県の「おみサポ・ぎふ」はシステムとホームページを停止しています（2026年12月18日確認）</p>
-          <p className="mb-2">岐阜県の発表（2026年12月15日更新）によると、ぎふマリッジサポートセンターのホームページ、マッチングシステムなど全てのシステムが、メンテナンスのためサービスを停止しています。復旧時期の見込みは立っていないとされています。</p>
-          <p className="mb-2">電話とメールによる相談は受け付けています。電話は058-201-0141で、受付は月曜日〜日曜日の午前9時〜午後5時、水曜日・金曜日はオンラインで午後8時30分まで対応しています（祝日・お盆・年末年始などを除く）。</p>
-          <p className="text-xs text-[#2C2C2C]/60">出典：<a href={PREF_KEKKON_URL} {...ext}>岐阜県「結婚支援」（2026年12月15日更新）</a></p>
-        </div>
+        <CenterStopNotice center="gifu" />
 
         <section className={section}>
           <h2 className={h2}>各務原市で使える婚活の場と費用の一覧</h2>
@@ -206,15 +201,15 @@ export default function KnowledgeKakamigahara() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>婚活の場</th><th className={th}>費用</th><th className={th}>対象</th><th className={th}>2026年12月18日時点の状況</th></tr></thead>
                 <tbody>
                   <tr className={tr}><td className={td}><a href={SOUDAN_URL} {...ext}>かかみがはら愛meets</a><br />（市の結婚相談所）</td><td className={td}>登録料・手数料は無料</td><td className={td}>結婚・再婚を望む独身の方</td><td className={td}>開所日の相談を案内中。連携する県のシステムは停止中</td></tr>
-                  <tr className={tr}><td className={td}><a href={DEAERU_URL} {...ext}>であえーる</a><br />（市主催）</td><td className={td}>無料</td><td className={td}>市の結婚相談所の会員。回ごとに対象年齢あり</td><td className={td}>2027年1月30日の2回を募集中（12月23日まで）</td></tr>
+                  <tr className={tr}><td className={td}><a href={DEAERU_URL} {...ext}>であえーる</a><br />（市主催）</td><td className={td}>無料</td><td className={td}>市の結婚相談所の会員。回ごとに対象年齢あり</td><td className={td}>2027年1月30日の2回は12月23日が応募期限。次回の案内なし（12月23日確認）</td></tr>
                   <tr className={tr}><td className={td}><a href={EV_R8_URL} {...ext}>空宙婚（そらこん）</a><br />（市主催）</td><td className={td}>無料</td><td className={td}>市内在住・在勤、または市への観光や移住に関心のある独身の方</td><td className={td}>令和8年度の6回は終了</td></tr>
                   <tr className={tr}><td className={td}><a href={CAFE_URL} {...ext}>マリサポカフェ</a><br />（岐阜県主催）</td><td className={td}>無料</td><td className={td}>県内在住・在勤の独身の方</td><td className={td}>市役所での開催は2026年7月20日に終了</td></tr>
                   <tr className={tr}><td className={td}><a href={IBJ_ANGEL_URL} {...ext}>ANGEL</a><br />（民間・IBJ加盟）</td><td className={td}>初期費用110,000円、月会費13,200円、成婚料110,000円、お見合い料5,000円（税込）</td><td className={td}>相談所の入会条件による</td><td className={td}>IBJの公式サイトに掲載</td></tr>
-                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査24社）</td><td className={td}>1年の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
+                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
                 </tbody>
               </table>
             </div>
-            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月18日確認）。空宙婚の終了は<a href={SORACON_SITE_URL} {...ext}>専用ウェブサイト</a>の表示によります。24社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
+            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月18日確認）。空宙婚の終了は<a href={SORACON_SITE_URL} {...ext}>専用ウェブサイト</a>の表示によります。22社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
           </div>
         </section>
 
@@ -259,7 +254,7 @@ export default function KnowledgeKakamigahara() {
         <section className={section}>
           <h2 className={h2}>市主催の婚活イベント：募集中の回と終了した回</h2>
           <div className={body}>
-            <h3 className="text-base font-medium text-[#2C2C2C]">募集中：会員限定「であえーる」（2027年1月30日）</h3>
+            <h3 className="text-base font-medium text-[#2C2C2C]">応募期限は12月23日：会員限定「であえーる」（2027年1月30日）</h3>
             <div className="overflow-x-auto">
               <table className={table}>
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>午前の回</th><th className={th}>午後の回</th></tr></thead>
@@ -303,7 +298,7 @@ export default function KnowledgeKakamigahara() {
               IBJ（日本結婚相談所連盟を運営）の公式サイトで岐阜県の加盟相談所を市別に調べたところ、2026年12月18日時点で各務原市は1件、隣の岐阜市は19件でした。市内の1件は、各務おがせ町の「ANGEL」（名鉄各務原線 苧ヶ瀬駅から徒歩13分、営業時間11時〜19時、水曜・木曜定休）です。
             </p>
             <p>
-              ANGELの「ゴールド」プランは、初期費用110,000円、月会費13,200円、成婚料110,000円です。12か月活動して成婚した場合は、110,000円＋13,200円×12か月＋110,000円＝378,400円となり、当サイトが調べた24社の中央値399,200円をやや下回ります。お見合い料5,000円が別にかかるため、10回お見合いをすると50,000円が加わります。掲載ページには、料金が最新ではない可能性があると注記されているため、入会前の無料相談でご確認ください。
+              ANGELの「ゴールド」プランは、初期費用110,000円、月会費13,200円、成婚料110,000円です。12か月活動して成婚した場合は、110,000円＋13,200円×12か月＋110,000円＝378,400円となり、当サイトが調べた22社の中央値399,200円をやや下回ります。お見合い料5,000円が別にかかるため、10回お見合いをすると50,000円が加わります。掲載ページには、料金が最新ではない可能性があると注記されているため、入会前の無料相談でご確認ください。
             </p>
             <p>
               市内の選択肢は少ないため、岐阜市や<Link href="/area/nagoya/" className="text-[#A08447] underline">名古屋市内の相談所</Link>、自宅から利用できる<Link href="/compare/online/" className="text-[#A08447] underline">オンライン型の結婚相談所</Link>も含めて比べることをおすすめします。担当者による継続的な提案が必要な方は民間、費用を抑えて地元の支援を受けたい方は市の相談所が目安です。

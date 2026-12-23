@@ -197,7 +197,7 @@ export default function KnowledgeNobeoka() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>宮崎県の<strong>「みやざき結婚サポートセンター」の延岡センター</strong>が、エンシティホテル延岡1階にあります。入会登録料は10,000円＋税（税込{fee.toLocaleString("ja-JP")}円・2年間有効）で、成婚料はかかりません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>延岡市は、入会登録料（税抜）の<strong>2分の1・上限1人5,000円</strong>を補助しています。補助を受けた場合の自己負担は<strong>{net.toLocaleString("ja-JP")}円</strong>です（当サイト算出）。市内に事業所がある民間の結婚相談所も、要件を満たせば補助の対象です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターは2026年12月8日から<strong>マッチングシステムの利用を一時停止</strong>しています（再開時期は未定・12月13日時点）。延岡市主催の婚活イベントと、延岡市の結婚新生活支援事業は、公式サイトでは確認できませんでした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>延岡市の婚姻件数は2019年の<strong>{first.nobeoka}件から2025年は{last.nobeoka}件</strong>（約{nobeokaDrop}%減）で、県全体（約{miyazakiDrop}%減）より減り方は小さくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>延岡市の婚姻件数は2019年の<strong>{first.nobeoka}件から2025年は{last.nobeoka}件</strong>（約{nobeokaDrop}%減）で、県全体（約{miyazakiDrop}%減）より減り方は小さくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -374,7 +374,7 @@ export default function KnowledgeNobeoka() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>サービス</th><th className={th}>費用</th><th className={th}>お相手の探し方</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>みやざき結婚サポートセンター（延岡市の補助を受けた場合）</td><td className={td}>入会登録料の自己負担{net.toLocaleString("ja-JP")}円（2年間・当サイト算出）。お引合せごとに1人1,000円。成婚料なし</td><td className={td}>マッチングシステムで自分で検索・申込み（2026年12月8日から一時停止中）、センターがお引合せを調整</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）。延岡市内に事業所がある相談所は、要件を満たせば登録料の補助（上限5,000円）の対象</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）。延岡市内に事業所がある相談所は、要件を満たせば登録料の補助（上限5,000円）の対象</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

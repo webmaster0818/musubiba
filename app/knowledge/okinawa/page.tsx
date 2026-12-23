@@ -102,7 +102,7 @@ export default function KnowledgeOkinawa() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>沖縄県は、マッチングシステム「おきなわ結マッチ」を<strong>2025年10月1日に本公開</strong>しました（同年8月14日から試験運用）。窓口は沖縄えんまーるサポートセンターで、県の委託により株式会社プロアライアンスが運営しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録料は<strong>一般会員10,000円（税込）・2年間有効</strong>です。出会い応援企業の従業員は5,000円です。月会費はかからず、更新時に10,000円がかかります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターは<strong>対面窓口のないオンライン型</strong>で、相談は電話・メール・オンラインで受け付けています。県外在住でも、沖縄県への移住を考えている方は登録できます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が<strong>125,400円〜709,500円</strong>です。結マッチは費用を抑えられる一方、会員同士で活動を進める仕組みで、会員数・成婚数は公表されていません。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が<strong>125,400円〜807,400円</strong>です。結マッチは費用を抑えられる一方、会員同士で活動を進める仕組みで、会員数・成婚数は公表されていません。</span></li>
           </ul>
         </div>
 
@@ -212,7 +212,7 @@ export default function KnowledgeOkinawa() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>沖縄県「おきなわ結マッチ」</td><td className={td}>10,000円（出会い応援企業の従業員は5,000円）</td><td className={td}>2年（更新料10,000円）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/mie/" className="text-[#A08447] underline">三重県「みえむすび」</Link></td><td className={td}>無料（地域サポーター同席は1回1,000円）</td><td className={td}>本登録から2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link></td><td className={td}>5,000円/年</td><td className={td}>1年（年ごとの登録手数料）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

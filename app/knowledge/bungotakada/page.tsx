@@ -166,7 +166,7 @@ export default function KnowledgeBungotakada() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市主催の婚活イベントとして、<strong>2027年1月24日（日）に「モルック＆焚き火のつどい」</strong>（概ね25〜45歳の男女各6名・参加費3,000円）が予定されています。申込みの締切は2027年1月15日（金）です（2026年12月3日時点）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市が認定する<strong>「縁結びお世話人」</strong>が独身者の引き合わせを行い、親御さんなども参加できる<strong>婚活サロン</strong>を毎月開いています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、市に定住する夫婦に<strong>新婚生活応援金10万円</strong>があります。再婚して18歳未満の子を育てる世帯には<strong>ステップファミリー応援金20万円</strong>、県外から妻の実家のある市へ転入する夫には<strong>愛ターンお婿さん奨励金10万円</strong>があります。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>豊後高田市の婚姻件数は2025年が<strong>{last.city}件</strong>で、2019年（{first.city}件）とほぼ同じ水準です。同じ期間に大分県全体は<strong>約{oitaDrop}%減少</strong>しました（当サイト算出）。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>豊後高田市の婚姻件数は2025年が<strong>{last.city}件</strong>で、2019年（{first.city}件）とほぼ同じ水準です。同じ期間に大分県全体は<strong>約{oitaDrop}%減少</strong>しました（当サイト算出）。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -369,7 +369,7 @@ export default function KnowledgeBungotakada() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>豊後高田市の婚活イベント</td><td className={td}>1回ごとの参加費（2027年1月24日の回は3,000円）</td><td className={td}>市が企画するイベントで直接出会う</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>縁結びお世話人</td><td className={td}>市の案内に利用者の費用の記載なし</td><td className={td}>市が認定したお世話人が独身者を引き合わせる</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>OITAえんむす部（大分県）</td><td className={td}>入会登録料10,000円（2年間有効）。豊後高田市民は市が10,000円を助成（1回限り）</td><td className={td}>会員制のシステムで検索・AI紹介を受け、支援員の同席でお見合い</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

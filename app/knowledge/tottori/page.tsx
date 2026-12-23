@@ -168,7 +168,7 @@ export default function KnowledgeTottori() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和7年（2025年）4月1日から、<strong>新規登録料・更新料が無料</strong>になりました（従来は2年間で1万円）。かかるのは<strong>お見合い1回につき1人{omiaiFee.toLocaleString()}円</strong>（同席者の交通費）と飲食代です。登録できるのは、<strong>20歳以上の独身で、鳥取県内に在住・在勤、または鳥取県への移住を希望する方</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトの表示では、2026年10月末時点で<strong>会員{members}名（男性{male}名・女性{female}名）、成婚数{marriages}組</strong>です。男性が会員の{maleRatio}％を占め、女性の約{mfRatio}倍です（当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターは<strong>鳥取・米子・倉吉の3か所</strong>で、来所は予約制です。島根県の「しまコ」との<strong>山陰連携</strong>を希望すると、島根県の連携希望会員ともお見合いができます。市町村の支援では、<strong>若桜町</strong>が結婚相談所の登録料などの2分の1（上限1万円）を補助しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。えんトリーは費用を大きく抑えられる一方、登録と申込みにセンターへの来所が必要で、開所日も限られます。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。えんトリーは費用を大きく抑えられる一方、登録と申込みにセンターへの来所が必要で、開所日も限られます。</span></li>
           </ul>
         </div>
 
@@ -327,7 +327,7 @@ export default function KnowledgeTottori() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/okayama/" className="text-[#A08447] underline">岡山県「おかやま縁むすびネット」</Link></td><td className={td}>10,000円/2年（2027年3月31日まで無料）</td><td className={td}>お引合せ1回2,000円（オンライン1,000円）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/kochi/" className="text-[#A08447] underline">高知県「こうち出会いサポートセンター」</Link></td><td className={td}>2年コース10,000円。20代・30代限定の半年コース3,000円</td><td className={td}>市町村による登録料の補助あり</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/tokushima/" className="text-[#A08447] underline">徳島県「マリッサとくしま」</Link></td><td className={td}>10,000円/2年</td><td className={td}>成婚料なし</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>同・若桜町の補助を利用（町内在住の方のみ）</td><td className={td}>登録料・利用料の2分の1（上限1万円）が補助の対象</td><td className={td}>1年度に1回・通算3回まで。事前申請が必要</td></tr>
                 </tbody>
               </table>

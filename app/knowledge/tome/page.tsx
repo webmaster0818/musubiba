@@ -123,7 +123,7 @@ export default function KnowledgeTome() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登米市は令和7年度から市単独の婚活イベントを開いています。次回は<strong>「とめ婚2027～Winter～」（2027年1月23日、参加費3,500円、申込締切1月6日）</strong>です。対象は25〜45歳の独身男女で、<strong>男性は登米市在住者に限られ、女性は居住地の制限がありません</strong>。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>栗原市・一関市・平泉町と合同の<strong>「お見合いトラベルin一関・平泉」（2026年12月12〜13日、参加費11,000円、申込締切12月2日）</strong>も募集中です（2026年11月26日時点）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市内で新生活を始める新婚世帯には、住居費・引越費用を<strong>最大40万円</strong>（夫婦双方が29歳以下の場合。それ以外の39歳以下の世帯は30万円）補助しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県のみやマリ！の入会登録料は11,000円（2年間有効、20代は5,500円）です。<strong>登米市はみやマリ！の登録料助成実施市町村一覧に掲載されていません</strong>。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県のみやマリ！の入会登録料は11,000円（2年間有効、20代は5,500円）です。<strong>登米市はみやマリ！の登録料助成実施市町村一覧に掲載されていません</strong>。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -281,7 +281,7 @@ export default function KnowledgeTome() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>とめ婚（市主催の婚活イベント）</td><td className={td}>1回3,500円（とめ婚2027～Winter～の場合）</td><td className={td}>イベントでの交流・マッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>4市町合同婚活イベント</td><td className={td}>11,000円（お見合いトラベルの場合。宿泊費などは別）</td><td className={td}>イベントでの交流・マッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>みやマリ！（登米市の助成なし）</td><td className={td}>11,000円（2年間有効。1年あたり{perYear}円・当サイト算出）。20代は5,500円</td><td className={td}>AIを活用したマッチング・婚活イベント</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

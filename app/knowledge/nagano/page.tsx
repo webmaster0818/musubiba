@@ -111,7 +111,7 @@ export default function KnowledgeNagano() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>「ながの結婚マッチングシステム（NAGANO ai MATCH）」は、<strong>システムを利用している公的結婚相談所に登録している方</strong>が使える仕組みです。県の結婚・子育て応援サイトには相談所が73件掲載され、うち<strong>61件がシステム利用団体</strong>です（当サイトが2026年11月18日に数えた値）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>システム登録料は<strong>10,000円（2年間）</strong>です。新規登録の女性先着200名は、令和9年3月31日まで<strong>1年間無料</strong>のキャンペーンがあります。相談所の登録料等は別にかかる場合があります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の資料によると、令和7年度の実績は<strong>新規登録者585人・お見合い814組・成婚41組</strong>で、いずれも前年度を上回りました。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が<strong>125,400円〜709,500円</strong>です。公的な仕組みは費用を抑えられる一方、申込みは1回3人までなどの上限があります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が<strong>125,400円〜807,400円</strong>です。公的な仕組みは費用を抑えられる一方、申込みは1回3人までなどの上限があります。</span></li>
           </ul>
         </div>
 
@@ -211,7 +211,7 @@ export default function KnowledgeNagano() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>長野県「NAGANO ai MATCH」</td><td className={td}>システム登録料10,000円（新規女性先着200名は1年間無料）＋相談所の登録料等（多くは無料）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/mie/" className="text-[#A08447] underline">三重県「みえむすび」</Link></td><td className={td}>無料（地域サポーター同席は1回1,000円）</td><td className={td}>本登録から2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/ishikawa/" className="text-[#A08447] underline">いしかわ結婚支援センター（縁結びマッチング）</Link></td><td className={td}>10,000円</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

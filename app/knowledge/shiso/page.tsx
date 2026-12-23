@@ -202,7 +202,7 @@ export default function KnowledgeShiso() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の<Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター</Link>の<strong>はばタン会員登録手数料（5,000円）は、市内在住の20〜39歳の未婚の方なら全額助成</strong>の対象です。令和8年度に登録料を補助している県内9市町の一つです。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、新居の家賃・購入費・リフォーム費や引越費用に<strong>最大60万円</strong>（夫婦両名が29歳以下の場合。39歳以下は最大30万円）の結婚新生活支援事業補助金があります。結婚祝い金の案内は、市の公式サイトでは確認できませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>宍粟市の婚姻件数は2025年が<strong>{last.shiso}件</strong>で、2019年の{first.shiso}件から<strong>約{shisoDrop}%減少</strong>しました（兵庫県全体は約{hyogoDrop}%減・当サイト算出）。30〜34歳男性の未婚率は49.5%で、県（44.5%）より高い水準です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者による紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者による紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -369,7 +369,7 @@ export default function KnowledgeShiso() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>宍粟市出会いサポートセンター</td><td className={td}>会員登録無料（イベント・セミナーの参加費は回ごとに確認が必要）</td><td className={td}>相談員による結婚相談、婚活イベント・婚活セミナー</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link></td><td className={td}>登録手数料5,000円/年。市内在住の20〜39歳の未婚の方は、市の助成で登録手数料の全額が戻る</td><td className={td}>スマートフォンで会員を検索・AIによる紹介、お見合いはカフェやオンライン</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

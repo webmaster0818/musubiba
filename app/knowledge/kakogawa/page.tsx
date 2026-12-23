@@ -212,7 +212,7 @@ export default function KnowledgeKakogawa() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>加古川市には、市が運営する1対1のお見合い事業（市営の結婚相談所）の案内はありません（2026年11月24日時点）。代わりに、兵庫県の<strong>「ひょうご出会いサポートセンター」</strong>のはばタン会員の<strong>登録料・更新料5,000円を市が補助</strong>しています。対象は市内在住の<strong>20〜39歳</strong>の独身の方です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターは、スマートフォンで会員を検索してお見合いを申し込む仕組みで、令和7年度のはばタン会員は3,351人です。補助を使えば、20〜39歳の加古川市民は実質0円で利用できます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターのイベント情報に掲載された加古川市内の婚活イベント・登録会は、当サイトの集計で<strong>2025年度{fy2025}件、2026年度{fy2026}件</strong>です。2026年度の4件のうち、12月5日の市立日岡山体育館のイベントは、掲載上の受付期間（11月27日まで）と開催日を過ぎています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、新居の住居費や引越費用に使える<strong>結婚新生活支援補助金（最大60万円）</strong>があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、新居の住居費や引越費用に使える<strong>結婚新生活支援補助金（最大60万円）</strong>があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -354,7 +354,7 @@ export default function KnowledgeKakogawa() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link>・加古川市民で20〜39歳</td><td className={td}>5,000円/年を市が補助（実質0円）</td><td className={td}>会員自身の検索・AIによる紹介</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>同・40歳以上の加古川市民</td><td className={td}>5,000円/年（自己負担）</td><td className={td}>同上</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>市内の婚活イベント（市立体育館など）</td><td className={td}>1回あたり無料〜4,000円（2025〜2026年度の掲載分）</td><td className={td}>イベントでのマッチング</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

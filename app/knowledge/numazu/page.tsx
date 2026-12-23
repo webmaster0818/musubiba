@@ -187,7 +187,7 @@ export default function KnowledgeNumazu() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>沼津市社会福祉協議会</strong>が、サンウェルぬまづで登録料・相談料無料の結婚相談を行っています（毎月第1・第4水曜日、第2日曜日）。登録するとお相手の申込カードを閲覧でき、相談員を通じて紹介を受けられます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>沼津市は「沼津の出逢い応援課」のサイトで<strong>出会い交流イベント</strong>を案内しています。2026年度は8月（スポーツ・無料）、9月（バスツアー・2,000円）、12月（焚き火カフェ・1,000円）の開催が掲載されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、夫婦ともに39歳以下などの条件で<strong>結婚新生活支援補助金（上限30万円、夫婦ともに29歳以下は上限60万円）</strong>を申請できます。県の「しずおかマリッジ」は、39歳以下の沼津市民であれば<strong>半額（1年5,000円）</strong>で利用できます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の沼津市の婚姻件数は<strong>{last.numazu}件</strong>で、2016年から約{Math.round(Number(numazuChange))}%減少しています。担当者からの紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の沼津市の婚姻件数は<strong>{last.numazu}件</strong>で、2016年から約{Math.round(Number(numazuChange))}%減少しています。担当者からの紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -395,7 +395,7 @@ export default function KnowledgeNumazu() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>沼津市社会福祉協議会の結婚相談</td><td className={td}>登録料・相談料なし</td><td className={td}>登録者の申込カードを閲覧し、相談員を通じて紹介</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>沼津市の出会い交流イベント（2026年度）</td><td className={td}>1回 無料〜2,000円</td><td className={td}>イベントでの交流と連絡先交換カード</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>しずおかマリッジ</td><td className={td}>1年10,000円・2年16,000円（39歳以下の沼津市民は1年5,000円・2年8,000円）</td><td className={td}>会員自身の検索とビッグデータ分析による紹介、相談員への相談</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

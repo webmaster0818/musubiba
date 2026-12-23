@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-28 確認）。
 // ・大垣市結婚相談所の対象（西濃地域の市町に在住・在勤で独身の方／結婚後に大垣市に住む意向のある独身の方）、場所（スイトピアセンター学習館1階「ハートリンクおおがき」内）、相談日時（毎週月・木・日曜9時30分〜16時、12〜13時を除く、来所は15時30分まで、スイトピアセンター休館日は休み）、本人来所での登録、登録に必要な物（顔写真付き身分証・上半身または全身の写真データ1枚・発行日から3か月以内の独身証明書）、記入書類、登録料不要、電話予約の推奨・来所閲覧の予約制、おみサポ・ぎふのマッチングシステムの利用、電話0584-47-8282、担当（市民活動部男女共同参画推進室）：大垣市「大垣市結婚相談所」（2026年3月27日更新）
@@ -94,7 +95,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-28",
-  dateModified: "2026-11-28",
+  dateModified: "2026-12-23",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/ogaki/",
 };
 
@@ -126,7 +127,9 @@ export default function KnowledgeOgaki() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           大垣市で婚活する方へ：大垣市結婚相談所の登録条件と開設日、婚活パーティー「水都おおがき♡縁むすび」、県のお見合い会と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月28日（大垣市結婚相談所、かがやき婚活事業、大垣市統計書、岐阜県のお見合い会と結婚新生活支援の実施状況は、同日に大垣市・岐阜県・ぎふマリッジサポートセンターの公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月23日に県のシステム停止のお知らせを追加しました。ページの内容を確認した日は2026年11月28日（大垣市結婚相談所、かがやき婚活事業、大垣市統計書、岐阜県のお見合い会と結婚新生活支援の実施状況は、同日に大垣市・岐阜県・ぎふマリッジサポートセンターの公式サイトで確認）</p>
+
+        <CenterStopNotice center="gifu" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -136,7 +139,7 @@ export default function KnowledgeOgaki() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>大垣市結婚相談所</strong>は、スイトピアセンター学習館1階「ハートリンクおおがき」内で、<strong>毎週月・木・日曜日の9時30分〜16時</strong>に開いています。<strong>登録料は不要</strong>で、西濃地域の市町に在住・在勤の独身の方、または結婚後に大垣市に住む意向のある独身の方が登録できます。お相手探しには岐阜県の「おみサポ・ぎふ」のマッチングシステムを利用しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市は平成22年度から婚活パーティー<strong>「水都おおがき♡縁むすび」</strong>を開いており、令和8年度は全6回です。第5回（2026年12月5日・25〜37歳・男性5,000円・女性3,000円）の申込みは締め切られ、次は<strong>第6回（2027年2月11日）</strong>で、申込期間は2027年1月1日〜1月25日です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>岐阜県主催の<strong>参加費無料のお見合い会</strong>は、2027年1月23日に大垣市のソフトピアジャパンセンターで開かれます（22〜32歳・締切1月8日）。新居の家賃などを補助する<strong>結婚新生活支援</strong>は、県の令和8年度実施市町村一覧に<strong>大垣市の掲載がありません</strong>。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>継続してお相手の紹介や交際中の助言を受けたい場合は、民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>継続してお相手の紹介や交際中の助言を受けたい場合は、民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）です。</span></li>
           </ul>
         </div>
 
@@ -273,7 +276,7 @@ export default function KnowledgeOgaki() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>大垣市結婚相談所（おみサポ・ぎふのマッチングシステムを利用）</td><td className={td}>登録料不要</td><td className={td}>あり（おみサポ・ぎふの仕組みによるお見合い）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>大垣市の婚活パーティー「水都おおがき♡縁むすび」</td><td className={td}>回ごとに設定（第5回は男性5,000円・女性3,000円）</td><td className={td}>なし（パーティー形式）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>岐阜県主催のお見合い会</td><td className={td}>無料</td><td className={td}>なし（イベント形式。1対1の個別トークあり）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

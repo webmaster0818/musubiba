@@ -175,7 +175,7 @@ export default function KnowledgeAsahiToyama() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>町が主催するお見合い事業や令和8年度の婚活イベントの案内は、町公式サイトとadoorの市町村イベント一覧のいずれでも<strong>確認できませんでした</strong>（2026年12月4日時点）。隣の入善町は町独自のお見合いサポートを行っており、制度の内容が異なります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、夫婦ともに39歳以下・所得合計500万円未満などの要件で引越費用に<strong>30万円</strong>の結婚新生活支援事業があります。このほか<strong>新婚世帯の家賃補助（月最大10,000円〜20,000円・最大36か月）</strong>と、<strong>住宅取得促進補助金の新婚加算50万円</strong>があります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>朝日町の婚姻件数は2025年が<strong>{last.asahi}件</strong>で、2019年の{first.asahi}件から<strong>約{asahiDrop}%減少</strong>しました（富山県全体は約{toyamaDrop}%減・当サイト算出）。30〜34歳男性の未婚率は62.6%で、富山県（49.8%）より高い水準です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者による紹介や交際中の助言を重視する場合は民間の結婚相談所も選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。当サイトの相談所データベースは富山県を収録していません。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者による紹介や交際中の助言を重視する場合は民間の結婚相談所も選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。当サイトの相談所データベースは富山県を収録していません。</span></li>
           </ul>
         </div>
 
@@ -334,7 +334,7 @@ export default function KnowledgeAsahiToyama() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>とやまマリッジサポートセンター（adoor）・20代</td><td className={td}>入会登録料無料、お引き合わせ1回2,000円</td><td className={td}>会員制のマッチングシステムで検索し、サポーター同席でお引き合わせ</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>同・30歳以上（町の補助を利用）</td><td className={td}>入会登録料10,000円−町の補助5,000円＝自己負担5,000円（2年間有効・当サイト算出）、お引き合わせ1回2,000円</td><td className={td}>同上</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

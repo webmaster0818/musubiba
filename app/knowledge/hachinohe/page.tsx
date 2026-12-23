@@ -137,7 +137,7 @@ export default function KnowledgeHachinohe() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>八戸市は登録料の<strong>2分の1（上限5,000円）を助成</strong>しています。<strong>登録料を振り込む前</strong>に市の若者活躍応援課へ申請する必要があります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和8年11月1日現在の登録者は806人（男性537人・女性269人）、成婚退会は159人です。面談はオンラインでも受けられます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>八戸市内では、<strong>2026年12月に婚活イベント2件</strong>がセンターのイベント一覧に掲載されています（八戸圏域の婚活パーティーを含む）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。費用を抑えたい方は県のシステム、担当者の継続的なサポートを重視する方は民間、という比べ方が目安になります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。費用を抑えたい方は県のシステム、担当者の継続的なサポートを重視する方は民間、という比べ方が目安になります。</span></li>
           </ul>
         </div>
 
@@ -277,7 +277,7 @@ export default function KnowledgeHachinohe() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/akita/" className="text-[#A08447] underline">秋田県「あきた結婚支援センター」</Link></td><td className={td}>登録料10,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/yamagata/" className="text-[#A08447] underline">山形県「Aiナビやまがた」</Link></td><td className={td}>5,000円/年</td><td className={td}>1年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/iwaki/" className="text-[#A08447] underline">福島県「はぴ福なび」</Link></td><td className={td}>登録料10,000円</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

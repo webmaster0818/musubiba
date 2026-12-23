@@ -245,7 +245,7 @@ export default function KnowledgeAkita() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>あきた結婚支援センター</td><td className={td}>10,000円（2年間有効）</td><td className={td}>10,000円（助成の条件を満たせば実質0円）</td><td className={td}>AI紹介4名＋検索3名</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター</Link></td><td className={td}>5,000円/年</td><td className={td}>10,000円</td><td className={td}>AI紹介4人＋検索5名</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/deaiba/" className="text-[#A08447] underline">いばらき出会いサポートセンター（であイバ）</Link></td><td className={td}>11,000円（3年間有効。条件に当たらない方は22,000円）</td><td className={td}>11,000円</td><td className={td}>—</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>—</td><td className={td}>各社で異なる</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>—</td><td className={td}>各社で異なる</td></tr>
                 </tbody>
               </table>
             </div>

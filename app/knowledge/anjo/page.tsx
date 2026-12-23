@@ -9,7 +9,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   代表プラン：年齢条件（BonBon Dragee「Under35プラン」）・期間限定（ID1「2ヶ月だけの婚活」）を除いたプランのうち、1年総額（成婚料込み）が最も低いもの
 //   元の行は ibj_plans.csv（全プラン）・ibj_shop_summary.csv（代表プラン）。集計は scripts/agg.py
 // ・公式料金との照合：sunfelice.com/service（3プラン＋パパママ応援プラン 初期66,000円・月11,000円・成婚料165,000円。画像内の表を撮影して確認）・eyes-story.jp/plan（2ヶ月体験プランを含む）・ryouen-merci.com・y-en.com/service-price（更新料10,000円）・id1-kekkon.com/service-price（婚活スタートアップの月会費7,700円＝IBJ掲載8,300円と差）・anjo-yuinohana10111929.com/service-price・c-attend.jp/system.html。BonBon Dragee は IBJ ページに公式サイトの記載がなく未照合
-// ・民間24社の1年総額（成婚料込み）：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額（成婚料込み）：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 // ・安城市「出会い・結婚」（ページID 28306・2026年9月3日更新）：結婚新生活支援補助金・縁むすびプロジェクト・ライフデザインセミナー・地域少子化対策重点推進交付金の活用
 // ・安城市「安城市縁むすびプロジェクト」（ページID 28592・2026年9月4日更新）、同プロジェクトのチラシ（PDF）、報道機関配付資料（2026年6月26日・PDF）、事務局サイト crie-anj.com（2026年の3回とも「募集終了」）
 // ・安城市「安城市結婚新生活支援補助金」（ページID 28308・2026年9月3日更新）：要件・対象費用・上限額・申請期間
@@ -197,7 +197,7 @@ export default function KnowledgeAnjo() {
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />安城市内のIBJ加盟の相談所は8件で、1年で成婚した場合の総額の中央値は395,000円でした
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの安城市のページには<strong>8件</strong>の相談所が掲載されています。1年で成婚した場合の総額（入会時初期費用＋月会費12か月分＋成婚料）は<strong>{yen(wMin)}〜{yen(wMax)}（中央値{yen(wMed)}）</strong>で、当サイトが調べた全国24社の中央値399,200円とほぼ同じ水準です。代表プランの月会費は8件とも11,000円以下でした。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの安城市のページには<strong>8件</strong>の相談所が掲載されています。1年で成婚した場合の総額（入会時初期費用＋月会費12か月分＋成婚料）は<strong>{yen(wMin)}〜{yen(wMax)}（中央値{yen(wMed)}）</strong>で、当サイトが調べた全国22社の中央値399,200円とほぼ同じ水準です。代表プランの月会費は8件とも11,000円以下でした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>安城市は市主催の婚活イベント<strong>「縁むすびプロジェクト」</strong>を2024年度から続けています。2026年の3回は募集を終えており、参加者向けの個別相談は2027年2月28日までです。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後の住まいの費用には、市の<strong>結婚新生活支援補助金（夫婦ともに29歳以下は上限60万円、39歳以下は上限30万円）</strong>があります。申請は2027年3月15日までです。県のあいマリ（無料）も停止の告知なく受付中です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の安城市の婚姻件数は<strong>{num(last.city)}件</strong>で、2019年から{Math.abs(Number(pct(first.city, last.city)))}%減りました。25〜39歳の未婚者は男性が女性の{(men / women).toFixed(2)}倍で、全国（1.29倍）より男性の多さが目立ちます。</span></li>
@@ -239,7 +239,7 @@ export default function KnowledgeAnjo() {
               </table>
             </div>
             <p>
-              8件の代表プランの中央値は、入会時初期費用67,500円、月会費10,500円、成婚料210,000円、1年の活動費（成婚料別）{yen(yMed)}でした。成婚料は220,000円が{fee220}件で、残りの4件は88,000円〜200,000円です。1年総額の中央値{yen(wMed)}は、当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国24社の1年総額（成婚料込み）の中央値{yen(COST_MEDIAN)}（125,400円〜807,400円）</Link>を4,200円下回り、{yen(COST_MEDIAN)}未満は8件中{under}件でした。
+              8件の代表プランの中央値は、入会時初期費用67,500円、月会費10,500円、成婚料210,000円、1年の活動費（成婚料別）{yen(yMed)}でした。成婚料は220,000円が{fee220}件で、残りの4件は88,000円〜200,000円です。1年総額の中央値{yen(wMed)}は、当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国22社の1年総額（成婚料込み）の中央値{yen(COST_MEDIAN)}（125,400円〜807,400円）</Link>を4,200円下回り、{yen(COST_MEDIAN)}未満は8件中{under}件でした。
             </p>
             <p>
               最も低いアイズストーリーのオンラインストーリープランは、IBJのページに「相談・戦略・分析・活動サポートは付きません」と明記された、ご自身でお相手を探して申し込む形式です。同じ相談所でカウンセラーが面談する標準のストーリープランは1年総額517,000円です。2番目のサンフェリーチェのマイスタイルプランも、面談が3か月に1回の自分で進める形式です。担当者の伴走を前提にしたプランで比べると、1年総額はおおむね35万円〜52万円の範囲に入ります。

@@ -148,7 +148,7 @@ export default function KnowledgeJoetsu() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>上越市は、新潟県の1対1の婚活マッチングシステム「ハートマッチにいがた」の<strong>登録料の2分の1</strong>を助成しています（通常11,000円なら<strong>5,500円</strong>）。<strong>登録・更新の前に市へ申請</strong>する必要があり、申請期限は令和9年3月5日です。20代・30代は令和8年4月から登録料が無料です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市内の窓口は、直江津学びの交流館内の<strong>上越サポートセンター</strong>（毎月3回程度）です。2026年12月の予約枠は<strong>5日・19日・26日（土曜日）</strong>に表示されています。市が運営する結婚相談所や結婚相談員は、2026年11月28日時点で確認できませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>上越市の婚姻件数は令和2年の{first.marriage}件から令和6年の{last.marriage}件へ、{diff}件（{diffPct}%）減っています。<strong>結婚新生活支援</strong>は、新潟県の令和8年度実施市町村一覧に<strong>上越市の掲載がありません</strong>。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からお相手の紹介や交際の助言を受けたい場合は、民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からお相手の紹介や交際の助言を受けたい場合は、民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -296,7 +296,7 @@ export default function KnowledgeJoetsu() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>ハートマッチにいがた（20〜39歳）</td><td className={td}>登録料無料＋お引合せ1回2,100円</td><td className={td}>会員がシステムで検索し、サポーター立会いでお引合せ</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>ハートマッチにいがた（40歳以上・上越市の補助を利用）</td><td className={td}>2年登録11,000円のうち自己負担5,500円＋お引合せ1回2,100円</td><td className={td}>同上</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
                 </tbody>
               </table>
             </div>

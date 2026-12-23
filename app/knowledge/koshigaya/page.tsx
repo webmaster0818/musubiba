@@ -23,7 +23,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   2019=000031981467 / 2020=000032118490 / 2021=000032235731 / 2022=000040101484 / 2023=000040207077 / 2024=000040320339 / 2025=000040503603
 //   元の行：vital_rows.csv（scripts/vital.py）。増減率・割合・順位は当サイト算出。
 // ・未婚率：総務省統計局「令和2年国勢調査 人口等基本集計」第4-3表（statInfId=000032142476・国籍総数）。未婚 ÷（総数 − 配偶関係不詳）で当サイト算出（census_rows.csv・census_calc.csv）
-// ・民間24社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 
 const IBJ_CITY_URL = "https://www.ibjapan.com/area/saitama/koshigaya/";
 const ibjShopUrl = (id: string) => `https://www.ibjapan.com/area/saitama/${id}/`;
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "越谷市内の結婚相談所の料金はどのくらいですか？",
-    a: "IBJ公式サイトに掲載されている越谷市内の加盟相談所8件について、年代などの条件がないプランのうち最も安いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）を当サイトで計算したところ、中央値は451,000円、範囲は368,500円〜560,000円でした。当サイトが料金を確認した全国24社の中央値399,200円を下回ったのは8件中1件です。お見合い料やオプション費用は含んでいません（2026年12月20日確認）。",
+    a: "IBJ公式サイトに掲載されている越谷市内の加盟相談所8件について、年代などの条件がないプランのうち最も安いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）を当サイトで計算したところ、中央値は451,000円、範囲は368,500円〜560,000円でした。当サイトが料金を確認した全国22社の中央値399,200円を下回ったのは8件中1件です。お見合い料やオプション費用は含んでいません（2026年12月20日確認）。",
   },
   {
     q: "越谷市在住だと恋たまの登録料は安くなりますか？",
@@ -187,7 +187,7 @@ export default function KnowledgeKoshigaya() {
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full shrink-0" />越谷市の婚活は、市内の民間相談所と県の恋たまが主な選択肢です
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている越谷市内の加盟相談所は<strong>8件</strong>です。各相談所の公表料金から成婚料込みの1年総額を計算すると、<strong>中央値は451,000円</strong>（368,500円〜560,000円）で、全国24社の中央値399,200円を下回るのは1件でした。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている越谷市内の加盟相談所は<strong>8件</strong>です。各相談所の公表料金から成婚料込みの1年総額を計算すると、<strong>中央値は451,000円</strong>（368,500円〜560,000円）で、全国22社の中央値399,200円を下回るのは1件でした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>埼玉県の公的な結婚支援センター<strong>「恋たま」</strong>は、越谷市が市町村会員のため<strong>利用登録料11,000円（2年間・一般16,000円）</strong>で使えます。2026年12月20日時点で事業の停止のお知らせはありません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の出会いの事業は、近隣6市町による<strong>婚活バスツアー</strong>（直近の確認できた回は2025年11月15日）です。2026年度の開催と、市の新婚世帯向け補助は公式サイトで確認できませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>越谷市の婚姻件数は2025年に1,354件で、2019年から約23.4%減りました。県全体（約15.9%減）より減り方が大きくなっています。</span></li>
@@ -205,12 +205,12 @@ export default function KnowledgeKoshigaya() {
                   <tr className={tr}><td className={td}><a href={KOITAMA_URL} {...ext}>SAITAMA出会いサポートセンター（恋たま）</a><br />（埼玉県の公的な結婚支援センター）</td><td className={td}>利用登録料 11,000円（2年間・越谷市が市町村会員のため）。月会費・紹介料・成婚料なし</td><td className={td}>20歳以上の独身で、県内に在住・在勤または移住を考えている方</td><td className={td}>受付中。20代の登録料無料キャンペーンは「募集定員間近」</td></tr>
                   <tr className={tr}><td className={td}><a href={PREF_EVENT_URL} {...ext}>埼玉県 若者の出会い交流イベント</a></td><td className={td}>県のページに参加費の記載なし</td><td className={td}>県内に在住・在勤・移住を考えている20〜35歳の未婚の方（恋たま登録者は対象外）</td><td className={td}>第3回（2027年1月23日・大宮）を先着順で募集中</td></tr>
                   <tr className={tr}><td className={td}>埼玉県東南部6市町の婚活バスツアー<br />（越谷市・草加市・八潮市・三郷市・吉川市・松伏町）</td><td className={td}>2025年度は4,000円</td><td className={td}>2025年度は6市町に在住・在勤の24〜42歳の独身の方</td><td className={td}>2026年度の案内は市の公式サイトで確認できませんでした</td></tr>
-                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査24社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
+                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
                   <tr className={tr}><td className={td}>市の新婚世帯向け補助（結婚新生活支援事業）</td><td className={td}>—</td><td className={td}>—</td><td className={td}>県の交付金活用事業の一覧（令和7・8年度）に掲載なし。市の公式サイトでも確認できませんでした</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月20日確認）。市内8件と24社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
+            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月20日確認）。市内8件と22社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
           </div>
         </section>
 
@@ -232,7 +232,7 @@ export default function KnowledgeKoshigaya() {
             </div>
             <p className={src}>※「付近」はIBJの掲載が町名までの相談所です。結婚相談室 恵は、IBJに39歳までの入会者向けの「30代割プラン」（1年総額500,000円）と29歳までの入会者向けの「20代割プラン」（同446,000円）も掲載していますが、年齢の条件があるため代表値から除いています。</p>
             <p>
-              8件の1年総額の中央値は{num(median)}円で、当サイトが料金を確認した全国24社の中央値399,200円より約5.2万円高い水準です。399,200円を下回る相談所は8件中{below}件でした。項目別の中央値は初期費用79,750円、月会費12,000円、成婚料220,000円です。成婚料は8件中5件が220,000円で、残りは200,000円（unity）、250,000円（恵）、253,000円（ベルMe）でした。
+              8件の1年総額の中央値は{num(median)}円で、当サイトが料金を確認した全国22社の中央値399,200円より約5.2万円高い水準です。399,200円を下回る相談所は8件中{below}件でした。項目別の中央値は初期費用79,750円、月会費12,000円、成婚料220,000円です。成婚料は8件中5件が220,000円で、残りは200,000円（unity）、250,000円（恵）、253,000円（ベルMe）でした。
             </p>
             <p>
               最も総額が低いFiloのライトプランは、月会費5,500円と低く抑えられている一方、お見合い1回ごとに5,000円のお見合い料がかかります。月に4回お見合いをすると1年で240,000円が加わる計算になるため、お見合いの回数を多く見込む方は、お見合い料0円のプランと合わせて比べることをおすすめします。なお、Filoの公式サイトの料金表は入会金・登録料・活動サポート費などの内訳がIBJの掲載と異なり、当サイトでは初期費用の金額が一致することを確認できませんでした。

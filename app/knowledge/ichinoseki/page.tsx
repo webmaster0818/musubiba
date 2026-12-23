@@ -418,7 +418,7 @@ export default function KnowledgeIchinoseki() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>i-サポ（一関市の全額助成を利用）</td><td className={td}>登録料1万円（2年間有効）を市が負担（市のページの記載。令和8年度の取扱いは要確認）</td><td className={td}>AIを活用したマッチング・1対1のお見合い</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>4市町合同婚活イベント</td><td className={td}>11,000円（お見合いトラベルの場合。宿泊費などは別）</td><td className={td}>イベントでの交流・カップリング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>みやマリ！（宮城県在勤などの場合）</td><td className={td}>11,000円（2年間有効）から市の助成5,000円を除き6,000円（当サイト算出）</td><td className={td}>AIによる紹介・検索サービス</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

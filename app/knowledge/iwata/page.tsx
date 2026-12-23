@@ -193,7 +193,7 @@ export default function KnowledgeIwata() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>磐田市は自分磨きセミナーとセットの<strong>恋活イベント</strong>を開いています。2026年度は<strong>4回で参加者は延べ{evM + evF}人（男性{evM}人・女性{evF}人）、マッチングは計{evMatch}組</strong>でした（当サイト集計）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、<strong>結婚新生活支援事業助成金（上限30万円、夫婦の年齢の高い方が29歳以下は60万円）</strong>を2027年2月末日まで先着順で申請できます（2026年12月9日時点）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>磐田市社会福祉協議会の<strong>「磐田市結婚相談所」は2025年2月28日に閉所</strong>しました。相談員による結婚相談は、県と市町が運営する<strong>しずおかマリッジ</strong>が受け皿です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の磐田市の婚姻件数は<strong>{last.iwata}件</strong>で、2019年から約{iwataDrop}%減りました（県全体は約{prefDrop}%減）。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の磐田市の婚姻件数は<strong>{last.iwata}件</strong>で、2019年から約{iwataDrop}%減りました（県全体は約{prefDrop}%減）。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -376,7 +376,7 @@ export default function KnowledgeIwata() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>磐田市恋活イベント</td><td className={td}>市の実施報告には記載なし（各回の募集案内で確認）</td><td className={td}>自分磨きセミナーの後、別日の体験型イベントで交流しマッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>しずおかマリッジ（静岡県と市町）</td><td className={td}>登録料が必要（金額は2026年12月9日時点で公式サイトがメンテナンス中のため未確認）</td><td className={td}>マッチングシステムでの検索と相談員による結婚相談、婚活イベント</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

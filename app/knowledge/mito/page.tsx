@@ -141,7 +141,7 @@ export default function KnowledgeMito() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>出会いの場は、水戸市を含む<strong>県央地域9市町村の合同婚活イベント</strong>です。令和8年度第2回「さとやま謎恋旅」（12月6日）の応募は11月15日で締め切られています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>茨城県の「いばらき出会いサポートセンター（であイバ）」の<strong>水戸センター</strong>は水戸市三の丸の県三の丸庁舎3階にあります。水戸市は<strong>入会登録料助成の設置市町村に入っていません</strong>（R8.4.1現在）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>水戸市の窓口で受け付けた婚姻届は、令和2年の{first.marriage.toLocaleString()}件から令和6年の{last.marriage.toLocaleString()}件へ{diff}件（{diffPct}%）減っています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からお相手の紹介や交際の助言を継続して受けたい場合は、民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からお相手の紹介や交際の助言を継続して受けたい場合は、民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -300,7 +300,7 @@ export default function KnowledgeMito() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>県央9市町村の婚活イベント（令和8年度第2回）</td><td className={td}>参加費 男性2,000円・女性1,000円</td><td className={td}>1日のイベントで男女各20名と交流し、アプリでマッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>マリッジサポーターの結婚相談会（県央エリア）</td><td className={td}>行事予定表・センターのページに料金の記載なし（2026年11月29日確認）</td><td className={td}>ボランティアのサポーターが相談に応じ、お相手の紹介・お見合いまでを支援</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/deaiba/" className="text-[#A08447] underline">であイバ</Link>（水戸市在住の方）</td><td className={td}>入会登録料11,000円で3年間（水戸市の助成なし）</td><td className={td}>会員がスマートフォン等でAI紹介・検索を利用</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
                 </tbody>
               </table>
             </div>

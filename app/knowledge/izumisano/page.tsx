@@ -180,7 +180,7 @@ export default function KnowledgeIzumisano() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>泉佐野市は、市公式の婚活マッチングサイト<strong>「さの恋」</strong>を2024年8月1日から運営しています。<strong>今年度（2027年3月31日まで）は無料</strong>で、登録時に市役所で面談と写真撮影を行い、<strong>マッチング後のお見合いの日程と場所は市の職員が調整</strong>します。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新婚世帯には<strong>泉佐野市結婚新生活支援補助金（夫婦ともに29歳以下は上限60万円、30〜39歳は上限30万円）</strong>があります。申請は2027年3月31日までオンラインのみで受け付け、予算額（1,500万円）に達した時点で終了します。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市主催の婚活イベントは令和7年度に婚活バスツアーを2回開催しており、令和8年度は第一弾が終了し、第二弾が今年度中に予定されています（日程は2026年12月13日時点で未公表）。大阪府の<strong>「なにわ縁結び」</strong>は登録料38,500円（29歳以下27,500円）・月会費0円の有料サービスです。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>泉佐野市の婚姻件数は2019年の<strong>{first.izumisano}件から2025年は{last.izumisano}件</strong>（約{izumisanoDrop}%減）で、府全体（約{osakaDrop}%減）とほぼ同じ減り方です。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>泉佐野市の婚姻件数は2019年の<strong>{first.izumisano}件から2025年は{last.izumisano}件</strong>（約{izumisanoDrop}%減）で、府全体（約{osakaDrop}%減）とほぼ同じ減り方です。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -392,7 +392,7 @@ export default function KnowledgeIzumisano() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>さの恋（泉佐野市）</td><td className={td}>今年度（2027年3月31日まで）無料</td><td className={td}>AIによる推薦（1週間につき最大4名）・サイト上での申込み。お見合いの調整は市の職員</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>なにわ縁結び（大阪府・JBA）</td><td className={td}>1年で成婚退会した場合 104,500円（29歳以下は93,500円）＋お見合い料6,600円×回数（当サイト算出）</td><td className={td}>条件検索・AIマッチング、結婚カウンセラーによるオンラインでのサポート</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

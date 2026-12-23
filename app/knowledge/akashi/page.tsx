@@ -368,7 +368,7 @@ export default function KnowledgeAkashi() {
               <li><a href="https://kekkon-akashi.jp/plan/" {...ext}>ベルノースの公式料金</a>には、期間の異なる4つのコースが載っています。1年間のセレクトコースは初期費用155,100円・月額17,490円・成婚料242,000円で、総額は606,980円です。このほかに、お見合い料11,000円がかかります。上の表のIBJサイト限定コースは、公式料金表には載っていません。</li>
             </ul>
             <p>
-              申込みの経路によって選べるコースが変わる場合があるため、無料相談では、希望するコースの名称、お見合い料の有無、途中で退会した場合の返金条件を書面で確認するのが確実です。当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国の24社の中央値は399,200円</Link>で、市内8件の中央値{yen(median)}はこれを上回ります。
+              申込みの経路によって選べるコースが変わる場合があるため、無料相談では、希望するコースの名称、お見合い料の有無、途中で退会した場合の返金条件を書面で確認するのが確実です。当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国の22社の中央値は399,200円</Link>で、市内8件の中央値{yen(median)}はこれを上回ります。
             </p>
             <p className={note}>出典：<a href={IBJ_AKASHI_URL} {...ext}>IBJ「兵庫県明石市の結婚相談所一覧」</a>と各相談所ページ、<a href="https://gon-marriage.com/plan/" {...ext}>ゴンちゃんの結婚相談所</a>・<a href="https://alami-marriage.com/plan/" {...ext}>Alami</a>・<a href="https://yoikon-hyougo.com/price/" {...ext}>Yoi婚 兵庫</a>の公式料金ページ（いずれも2026年12月18日確認・税込）。IBJのページには、掲載の料金が最新でない可能性があると注記されています。IBJに加盟していない相談所は、この8件に含まれていません。</p>
           </div>

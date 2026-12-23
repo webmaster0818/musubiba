@@ -103,7 +103,7 @@ export default function KnowledgeNiigata() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新潟県は平成28年10月に「にいがた出会いサポートセンター」を設置し、1対1のマッチングシステム「ハートマッチにいがた」を運営しています。メインのセンターは<strong>新潟市中央区万代</strong>にあります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>入会登録料は<strong>20〜39歳が無料</strong>（新規・更新とも）、<strong>40歳以上は11,000円</strong>で、登録期間は2年間です。お引合せのたびに1人2,100円がかかります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新潟市は、市民の登録料に対して<strong>5,000円を補助</strong>しています（令和8年4月〜令和9年3月の支払い分）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトの表示では、<strong>会員同士の成婚は291組（582名）</strong>です（2026年11月8日現在）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトの表示では、<strong>会員同士の成婚は291組（582名）</strong>です（2026年11月8日現在）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -202,7 +202,7 @@ export default function KnowledgeNiigata() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>新潟県「ハートマッチにいがた」</td><td className={td}>20〜39歳 無料／40歳以上 11,000円＋お引合せ1回2,100円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/akita/" className="text-[#A08447] underline">あきた結婚支援センター</Link></td><td className={td}>10,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/ishikawa/" className="text-[#A08447] underline">いしかわ結婚支援センター（縁結びマッチング）</Link></td><td className={td}>10,000円</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

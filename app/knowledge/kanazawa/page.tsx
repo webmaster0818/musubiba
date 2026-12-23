@@ -194,7 +194,7 @@ export default function KnowledgeKanazawa() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月6日時点で、<strong>金沢市が運営する結婚相談所の案内は確認できませんでした</strong>。市（子育て支援課）は大規模婚活イベント<strong>「恋フェス in KANAZAWA」</strong>を開いており、令和8年度予算では<strong>720万円・5月と11月（予定）・男女各50名</strong>と記載されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>直近の「恋フェス2026」（2026年11月14日）は、<strong>20代・30代の独身の方が対象で参加費1,000円</strong>でした。次回の募集は2026年12月6日時点で掲載されていません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新婚世帯に住居費などを補助する<strong>結婚新生活支援事業は、令和8年度の県の実施市町一覧（15市町）に金沢市は含まれていません</strong>。近隣では野々市市・かほく市・津幡町・内灘町が実施しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>金沢市の婚姻件数は2019年の<strong>{first.city.toLocaleString("ja-JP")}件から2024年は{last.city.toLocaleString("ja-JP")}件</strong>（約{cityDrop}%減）です。県のイベントサイトには民間団体による金沢市内の婚活イベントが2025年に50件（中止を除く）掲載されています。担当者による紹介を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>金沢市の婚姻件数は2019年の<strong>{first.city.toLocaleString("ja-JP")}件から2024年は{last.city.toLocaleString("ja-JP")}件</strong>（約{cityDrop}%減）です。県のイベントサイトには民間団体による金沢市内の婚活イベントが2025年に50件（中止を除く）掲載されています。担当者による紹介を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -377,7 +377,7 @@ export default function KnowledgeKanazawa() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>金沢市主催の恋フェス</td><td className={td}>1回 1,000円（2025年11月・2026年11月の回）</td><td className={td}>20代・30代が対象。定員男女各50名</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>いしかわ縁結びイベント（金沢市内・12月6日時点で受付中だった5件）</td><td className={td}>男性2,000円〜11,000円・女性1,000円〜5,000円</td><td className={td}>あいきゅん会員登録（無料）のうえ申込み</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/ishikawa/" className="text-[#A08447] underline">いしかわ結婚支援センター いしかわ縁結びマッチング</Link></td><td className={td}>利用登録料10,000円／2年（令和9年3月31日までの新規登録は20歳代無料・30歳代5,000円）＋お見合い1回につき交通費1,000円</td><td className={td}>センターは金沢市鞍月東。婚カフェいしかわの対面相談（予約優先）、オンライン相談も可</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>店舗型（所在地は各社の公式サイトで確認）、またはオンライン型</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>店舗型（所在地は各社の公式サイトで確認）、またはオンライン型</td></tr>
                 </tbody>
               </table>
             </div>

@@ -215,7 +215,7 @@ export default function KnowledgeKawagoe() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>川越市が行っていた<strong>結婚相談は2026年3月31日で終了</strong>しました。市は現在、埼玉県の公的な結婚支援センター<strong>「SAITAMA出会いサポートセンター（恋たま）」</strong>の市町村会員として、恋たまの利用を案内しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>恋たまの利用登録料（2年間有効）は通常16,000円のところ、<strong>2026年4月1日から川越市在住の方は11,000円</strong>です。月会費・紹介料・成婚料はかかりません。20〜29歳の方は<strong>2027年1月31日まで登録料が無料</strong>のキャンペーンの対象です（予算上限で終了）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>恋たまの常設センターは大宮・本庄・坂戸の3か所ですが、<strong>2027年1月22日（金）に川越市役所 本庁舎で出張登録会</strong>が開かれます（申込みは2026年12月1日から・定員に達し次第締切）。市独自の結婚新生活支援補助金と市主催の婚活イベントは、公式サイトでは確認できませんでした（2026年12月8日時点）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>川越市の婚姻件数は2019年の<strong>{first.kawagoe.toLocaleString("ja-JP")}件から2025年は{last.kawagoe.toLocaleString("ja-JP")}件</strong>（約{kawagoeDrop}%減）で、県全体（約{saitamaDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>川越市の婚姻件数は2019年の<strong>{first.kawagoe.toLocaleString("ja-JP")}件から2025年は{last.kawagoe.toLocaleString("ja-JP")}件</strong>（約{kawagoeDrop}%減）で、県全体（約{saitamaDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -401,7 +401,7 @@ export default function KnowledgeKawagoe() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>恋たま（川越市在住の方）</td><td className={td}>利用登録料11,000円（2年間）。月会費・紹介料・成婚料なし</td><td className={td}>AIによる自動マッチング・スマートフォンでの検索とお見合い申込み</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>恋たま（20〜29歳・キャンペーン期間中）</td><td className={td}>利用登録料 無料（2年間）。登録は2027年1月31日まで・予算上限で終了</td><td className={td}>同上</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

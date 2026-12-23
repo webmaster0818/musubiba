@@ -145,7 +145,7 @@ export default function KnowledgeMiyazaki() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>「みやざき結婚サポートセンター」は、宮崎県が<strong>宮崎・都城・延岡の3か所</strong>に設置している会員制の結婚支援センターです。マッチングシステム「Hana michi」でお相手を探し、センターが1対1のお引合せを調整します。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>入会登録料は<strong>10,000円＋税（税込{fee.toLocaleString()}円）で2年間有効</strong>です。お引合せのたびに縁結びサポーターの交通費・お茶代として1人1,000円がかかり、成婚料などそれ以外の費用はかかりません。対象は<strong>18歳以上</strong>の独身の方で、独身証明書が必要です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトに掲載されている成婚数は<strong>{marriages.total}組</strong>（会員同士{marriages.members}組・会員と非会員{marriages.mixed}組、2026年10月31日更新）です。会員数は公式サイトに記載がありません。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>都城市</strong>は、市の職員が仲介する1対1のお見合い事業<strong>「ONIAI」を登録料・紹介料無料</strong>で運営しています（20〜49歳）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>都城市</strong>は、市の職員が仲介する1対1のお見合い事業<strong>「ONIAI」を登録料・紹介料無料</strong>で運営しています（20〜49歳）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -312,7 +312,7 @@ export default function KnowledgeMiyazaki() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/kagoshima/" className="text-[#A08447] underline">鹿児島県「かごしま出会いサポートセンター」</Link></td><td className={td}>入会登録料10,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/kumamoto/" className="text-[#A08447] underline">熊本県「Kumarry」</Link></td><td className={td}>入会登録料10,000円（共同実施15市町村に住む方）、それ以外の方は20,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/oita/" className="text-[#A08447] underline">大分県「OITAえんむす部」</Link></td><td className={td}>入会登録料10,000円</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

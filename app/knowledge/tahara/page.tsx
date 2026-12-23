@@ -179,7 +179,7 @@ export default function KnowledgeTahara() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年度は同センターが<strong>婚活イベントを4回</strong>（参加費500円〜2,800円）と親向けの相談会を開いています。12月12日の「恋がはじまるX&apos;mas」は応募期間が11月29日で終了しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、新居の購入費・家賃・引越費用などに<strong>最大60万円</strong>（夫婦ともに29歳以下。39歳以下は最大30万円）の結婚新生活支援事業補助金があります（申請は令和9年3月12日まで）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>田原市の婚姻件数は2024年が<strong>{last.tahara}件</strong>で、2019年の{first.tahara}件から<strong>約{taharaDrop}%減少</strong>しました（愛知県全体は約{aichiDrop}%減・当サイト算出）。30〜34歳男性の未婚率は53.4%で、県（45.4%）より高い水準です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の<strong>あいち結婚サポートセンター（あいマリ・無料）</strong>も利用できます。担当者による紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の<strong>あいち結婚サポートセンター（あいマリ・無料）</strong>も利用できます。担当者による紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -397,7 +397,7 @@ export default function KnowledgeTahara() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>田原市結婚支援センター</td><td className={td}>登録無料（イベントは実費。2026年度は1回500円〜2,800円）</td><td className={td}>お見合いシステムでの検索、カウンセラーによる相談・紹介、市主催のイベント</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>あいち結婚サポートセンター（あいマリ）</td><td className={td}>入会料・登録更新料・成婚料なし（飲食代などは実費）</td><td className={td}>AIによる紹介と会員自身の検索、相談員によるオンラインの相談</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

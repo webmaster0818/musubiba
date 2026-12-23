@@ -186,7 +186,7 @@ export default function KnowledgeEhime() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>えひめ結婚支援センター（愛称「ひめring」）は、愛媛県が<strong>一般社団法人愛媛県法人会連合会に委託して運営</strong>する公的センターです。婚活イベント「de愛イベント」と、1対1のお見合い事業「愛結び」の2本立てで活動できます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>愛結びの入会登録料は<strong>{fee.toLocaleString("ja-JP")}円（2年間有効）</strong>で、お引合せ（お見合い）のたびに<strong>1人{hikiawase.toLocaleString("ja-JP")}円</strong>がかかります（オンラインは1,000円）。イベントのみ参加するセンター会員の登録は無料と大洲市の案内に記載されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の公表では、令和7年12月末時点で<strong>センター会員6,619人・愛結び会員1,412人</strong>、成婚数はイベント経由672組・愛結び経由987組です。20歳以上の独身の方なら<strong>県外在住でも登録できます</strong>。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>愛媛県の婚姻件数は2019年の{pref.y2019.toLocaleString("ja-JP")}件から2024年は{pref.y2024.toLocaleString("ja-JP")}件（約{prefDrop}%減・当サイト算出）です。担当者による紹介を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>愛媛県の婚姻件数は2019年の{pref.y2019.toLocaleString("ja-JP")}件から2024年は{pref.y2024.toLocaleString("ja-JP")}件（約{prefDrop}%減・当サイト算出）です。担当者による紹介を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -379,7 +379,7 @@ export default function KnowledgeEhime() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/kochi/" className="text-[#A08447] underline">こうち出会いサポートセンター（高知県）</Link></td><td className={td}>10,000円（2年コース）。20代・30代限定の半年コース3,000円</td><td className={td}>対面1人2,000円</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/tokushima/" className="text-[#A08447] underline">マリッサとくしま（徳島県）</Link></td><td className={td}>10,000円（2年間）</td><td className={td}>2,000円（オンラインは無料）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/takamatsu/" className="text-[#A08447] underline">EN-MUSUかがわ（香川県）</Link></td><td className={td}>10,000円（2年間）。令和9年3月31日までの新規登録は5,000円</td><td className={td}>1人2,000円</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td} colSpan={2}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td} colSpan={2}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td></tr>
                 </tbody>
               </table>
             </div>

@@ -135,7 +135,7 @@ export default function KnowledgeGunma() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の結婚・子育て応援ポータルサイト「ぐんまスマイルライフ」には、<strong>会員登録制のお見合い（マッチング）事業の案内はありません</strong>（2026年11月21日確認）。県の出会い支援は、協賛団体や市町村が主催するイベントを紹介する<strong>「ぐんま赤い糸プロジェクト（あいぷろ）」</strong>が中心です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>あいぷろの協賛団体は<strong>{sponsorTotal}団体</strong>（令和8年8月現在）で、うち{maebashiTakasaki}団体が前橋市・高崎市にあります（当サイトが数えた値）。イベントの参加費用は個人負担です。結婚相談所など、見合い・結婚のあっせんを主とする企業は協賛団体に登録できません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録制でお見合いを仲介する公的な窓口として、<strong>館林市の婚活応援相談（利用料無料）</strong>と<strong>桐生市社会福祉協議会の結婚相談（相談無料・登録期間3年）</strong>があります。伊勢崎市社会福祉協議会の結婚相談所は<strong>令和8年4月から休止</strong>しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。公的な窓口は費用を抑えられる一方、対象地域や相談日が限られます。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。公的な窓口は費用を抑えられる一方、対象地域や相談日が限られます。</span></li>
           </ul>
         </div>
 
@@ -241,7 +241,7 @@ export default function KnowledgeGunma() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>桐生市社会福祉協議会 結婚相談</td><td className={td}>相談無料</td><td className={td}>登録期間3年。男性は桐生市・みどり市在住または桐生市在勤</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/nagano/" className="text-[#A08447] underline">長野県「NAGANO ai MATCH」</Link></td><td className={td}>システム登録料10,000円（2年間）</td><td className={td}>市町村などの公的結婚相談所に登録して使うマッチングシステム</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/niigata/" className="text-[#A08447] underline">新潟県「ハートマッチにいがた」</Link></td><td className={td}>20〜39歳は入会登録料無料、40歳以上11,000円（2年間）。お引合せごとに1人2,100円</td><td className={td}>にいがた出会いサポートセンターのマッチングシステム。登録期間2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

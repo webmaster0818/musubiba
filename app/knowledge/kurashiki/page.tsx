@@ -149,7 +149,7 @@ export default function KnowledgeKurashiki() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>倉敷市は令和8年度、高梁川流域圏の独身の方を対象に婚活イベントを主催しています。2026年11月26日時点で申し込める回は、<strong>くら婚Light（参加費500円）</strong>が12月12日と2027年1月31日、<strong>Winter Party 2027（無料・定員200名）</strong>が1月24日、<strong>くら婚 第4回（参加費1,000円）</strong>が2月6日です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>23〜35歳の同窓生の交流を促すため、市内で開く同窓会に<strong>参加者1人につき1,000円（上限5万円）</strong>を補助しています。令和8年度の申請期限は<strong>2027年3月12日</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>倉敷市の婚姻数は令和6年に<strong>{marriages.city[last].toLocaleString()}件</strong>で、岡山県全体の<strong>{share}%</strong>を占めます。平成29年からの減少率は{cityDropPct}%で、県全体（{prefDropPct}%）より小さくなっています（当サイト算出）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市営の結婚相談所と結婚新生活支援事業の案内は、市の公式サイトで確認できませんでした。1対1のお見合いは県の「おかやま縁むすびネット」（倉敷センターあり）が受け皿です。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市営の結婚相談所と結婚新生活支援事業の案内は、市の公式サイトで確認できませんでした。1対1のお見合いは県の「おかやま縁むすびネット」（倉敷センターあり）が受け皿です。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -283,7 +283,7 @@ export default function KnowledgeKurashiki() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>倉敷市主催の婚活イベント</td><td className={td}>1回500円〜2,000円（Winter Party 2027は無料）</td><td className={td}>少人数のグループでの会話と1対1の会話</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/okayama/" className="text-[#A08447] underline">おかやま縁むすびネット</Link>（岡山県）</td><td className={td}>入会登録料10,000円（2年間有効）。2026年11月26日時点で無料キャンペーン実施中。別にお引合せの費用がかかる</td><td className={td}>会員の検索と申込み、結びすとの立ち会い</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

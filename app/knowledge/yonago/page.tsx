@@ -194,7 +194,7 @@ export default function KnowledgeYonago() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月7日時点で、<strong>米子市が運営する結婚相談所の案内は確認できませんでした</strong>。市は2026年度から「<strong>米子でつながる応援プロジェクト</strong>」として、20代〜30代の独身男女向けに<strong>計20名程度・参加費1,000円</strong>の趣味やテーマ型の交流イベントを開いています（年6回予定。次回は2027年1月23日）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>若者が自主的に市内で交流会を開く場合は、<strong>参加者1人あたり500円分のQUOカードPay</strong>を幹事に支給する「つながりづくり応援ギフト」があります（事前申請制・予算上限あり）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>1対1のお引合せは、鳥取県の<strong>えんトリー米子センター</strong>（米子市加茂町・登録無料）で受けられます。米子市内では、えんトリーの交流会が2026年に4回（12月13日の予定分を含む）開かれています。<strong>結婚新生活支援事業</strong>は、県の実施市町村一覧に米子市の掲載がなく、市の公式サイトでも案内を確認できませんでした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>米子市の婚姻件数は2019年の<strong>{first.yonago}件から2025年は{last.yonago}件</strong>（約{yonagoDrop}%減）で、県全体（約{tottoriDrop}%減）より減り方は小さく、2025年は<strong>県内の市町村で最多</strong>でした。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>米子市の婚姻件数は2019年の<strong>{first.yonago}件から2025年は{last.yonago}件</strong>（約{yonagoDrop}%減）で、県全体（約{tottoriDrop}%減）より減り方は小さく、2025年は<strong>県内の市町村で最多</strong>でした。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -397,7 +397,7 @@ export default function KnowledgeYonago() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>えんトリーの交流会（米子市内・2026年の掲載分）</td><td className={td}>1回1,000円〜5,500円（男女で異なる）</td><td className={td}>交流会での連絡先交換</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>圏域の合同イベント（2026年度）</td><td className={td}>男女各6,000円</td><td className={td}>イベントでのマッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/tottori/" className="text-[#A08447] underline">えんトリー（鳥取県）</Link></td><td className={td}>登録・更新は無料。お見合い1回1人1,000円＋飲食代</td><td className={td}>会員自身の検索・ボランティアの仲人による紹介</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

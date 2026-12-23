@@ -142,7 +142,7 @@ export default function KnowledgeTokushima() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>徳島県は、県の委託により「とくしまマリッジサポートセンター（マリッサとくしま）」を運営しています。センターは<strong>JR徳島駅から徒歩3分のアミコ東館7階</strong>にあります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>1対1の「マッチング」の入会登録料は<strong>2年間10,000円</strong>で、<strong>成婚料はかかりません</strong>。お引合せのたびに1人2,000円がかかり、オンラインでのお引合せは無料です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトのお知らせでは、マッチング会員は<strong>{stats.members}名</strong>（男性{stats.m}名・女性{stats.f}名）、<strong>成婚者数は{stats.seikon}組</strong>です（10月末の報告）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>阿波市・勝浦町・東みよし町など<strong>{subsidies.length}市町村</strong>が登録料の全額または半額などを補助しています（当サイトが数えた値）。徳島市は市町村の一覧に掲載されていません。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>阿波市・勝浦町・東みよし町など<strong>{subsidies.length}市町村</strong>が登録料の全額または半額などを補助しています（当サイトが数えた値）。徳島市は市町村の一覧に掲載されていません。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -269,7 +269,7 @@ export default function KnowledgeTokushima() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/takamatsu/" className="text-[#A08447] underline">香川県「EN-MUSUかがわ」縁結びマッチング</Link></td><td className={td}>10,000円（令和9年3月31日までの新規登録は5,000円）＋お引合せ1回2,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/okayama/" className="text-[#A08447] underline">岡山県「おかやま縁むすびネット」</Link></td><td className={td}>10,000円（2027年3月31日まで無料）＋お引合せ1回2,000円（オンライン1,000円）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/oita/" className="text-[#A08447] underline">大分県「OITAえんむす部」</Link></td><td className={td}>10,000円</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

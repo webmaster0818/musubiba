@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "初期費用支援を使えば、結婚相談所の費用はかからなくなりますか？",
-    a: "支援の対象は入会料・登録料などの初期費用で、月会費と成婚料は対象外です。県の要件では、登録できる相談所は料金体系に成婚料と月会費を設定している事業者に限られているため、入会後は各社の月会費と、成婚した場合の成婚料がかかります。当サイトが料金を確認した民間の結婚相談所22社では、1年で成婚退会した場合の総額は125,400円〜709,500円です。",
+    a: "支援の対象は入会料・登録料などの初期費用で、月会費と成婚料は対象外です。県の要件では、登録できる相談所は料金体系に成婚料と月会費を設定している事業者に限られているため、入会後は各社の月会費と、成婚した場合の成婚料がかかります。当サイトが料金を確認した民間の結婚相談所22社では、1年で成婚退会した場合の総額は125,400円〜807,400円です。",
   },
   {
     q: "30歳以上の場合、山梨県の公的な支援は何がありますか？",
@@ -124,7 +124,7 @@ export default function KnowledgeYamanashi() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県内に在住または在勤する<strong>20歳以上29歳以下</strong>の未婚の方が、県に登録された民間結婚相談所に新規入会すると、入会料・登録料などの初期費用が<strong>最大10万円</strong>割り引かれます。対象は<strong>令和8年7月1日〜令和9年2月28日</strong>の入会です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>対象の結婚相談所は<strong>{agencyCount}件</strong>です（令和8年11月12日時点）。割り引かれるのは初期費用だけで、月会費と成婚料は各社の料金どおりかかります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県が設置していた会員登録制の「やまなし出会いサポートセンター」は事業を終了しています。現在は、県の委託で株式会社山梨中央銀行が運営する<strong>「やまなし縁結び応援センター」が無料で相談</strong>を受けています（予約制）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>都留市・南アルプス市・北杜市・上野原市・中央市・富士河口湖町の<strong>6市町に結婚相談窓口</strong>があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>都留市・南アルプス市・北杜市・上野原市・中央市・富士河口湖町の<strong>6市町に結婚相談窓口</strong>があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -232,7 +232,7 @@ export default function KnowledgeYamanashi() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>山梨県「やまなし縁結び応援センター」</td><td className={td}>相談無料</td><td className={td}>相談とイベント情報の提供。お見合いの仲介は行っていない</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>山梨県の20代向け初期費用支援</td><td className={td}>民間結婚相談所の初期費用を最大10万円減額（月会費・成婚料は自己負担）</td><td className={td}>県内在住・在勤の20〜29歳。令和9年2月28日までの入会</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/nagano/" className="text-[#A08447] underline">長野県「NAGANO ai MATCH」</Link></td><td className={td}>システム登録料10,000円（2年間）</td><td className={td}>市町村などの公的結婚相談所に登録して使うマッチングシステム</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

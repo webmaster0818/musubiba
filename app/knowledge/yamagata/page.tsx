@@ -140,7 +140,7 @@ export default function KnowledgeYamagata() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>「やまがたハッピーサポートセンター」は、山形県・県内<strong>全35市町村</strong>・経済団体等が2015年4月に設立した公的な結婚支援団体です。AIのおすすめ機能があるマッチングシステム<strong>「Aiナビやまがた」</strong>を運営し、山形・庄内・最上・置賜の4か所に拠点があります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>料金は<strong>2026年9月15日に改定</strong>され、<strong>1年会員5,000円（継続更新時3,000円）・2年会員7,000円</strong>です（改定前は2年10,000円）。対象は山形県での結婚を希望する<strong>18歳以上の独身の方</strong>で、県外在住の方も登録できます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員登録者数は<strong>{members}人</strong>、成婚組数（報告任意・累計）は<strong>{marriages}組</strong>です（令和8年10月末現在）。センターはお相手の紹介を行わず、会員が自分で検索・申込みをする仕組みです。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが数えたところ、<strong>{municipalityCount}市町村のうち{hscSubsidyCount}市町</strong>がセンターの登録料の補助・助成を、<strong>{agencySubsidyCount}市町</strong>が民間の結婚相談所の費用の補助を掲載しています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが数えたところ、<strong>{municipalityCount}市町村のうち{hscSubsidyCount}市町</strong>がセンターの登録料の補助・助成を、<strong>{agencySubsidyCount}市町</strong>が民間の結婚相談所の費用の補助を掲載しています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -268,7 +268,7 @@ export default function KnowledgeYamagata() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>山形県「Aiナビやまがた」</td><td className={td}>1年会員5,000円（継続更新時3,000円）、2年会員7,000円。成婚料なし</td><td className={td}>1年または2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/nagano/" className="text-[#A08447] underline">長野県「NAGANO ai MATCH」</Link></td><td className={td}>システム登録料10,000円（相談所の登録料等が別にかかる場合あり）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/saga/" className="text-[#A08447] underline">佐賀県「さが出会いサポートセンター」</Link></td><td className={td}>5,000円/年</td><td className={td}>1年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

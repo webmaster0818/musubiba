@@ -166,7 +166,7 @@ export default function KnowledgeUeda() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>上田市は、社会福祉協議会・JA・商工団体などと「上田市結婚支援ネットワーク実行委員会」をつくり、<strong>年齢別の婚活イベント</strong>と<strong>メタバース（仮想空間）での交流</strong>を開いています。令和7年度以降の交流会の参加費は<strong>男性2,000円〜3,000円・女性1,000円〜2,000円</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月23日時点では、<strong>11月29日（日）に39歳以下向けのイベント</strong>（東御市会場・申込みは締切済み）と、毎週水曜日のメタバース交流の予定が掲載されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>個別の結婚相談は、<strong>上田市社会福祉協議会（上田・丸子の2か所）が登録・相談無料</strong>で受け付けています。県の「NAGANO ai MATCH」への登録もここでできます（システム登録料10,000円・2年間）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、夫婦ともに39歳以下などの条件で住居費・引越費用などを<strong>最大30万円（夫婦ともに29歳以下は最大60万円）</strong>補助する制度があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、夫婦ともに39歳以下などの条件で住居費・引越費用などを<strong>最大30万円（夫婦ともに29歳以下は最大60万円）</strong>補助する制度があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -335,7 +335,7 @@ export default function KnowledgeUeda() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>上田市社会福祉協議会の結婚相談</td><td className={td}>登録・相談・お見合い・成婚とも無料（登録期間2年）</td><td className={td}>相談員による相談。上田・丸子の2か所</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/nagano/" className="text-[#A08447] underline">長野県「NAGANO ai MATCH」</Link></td><td className={td}>システム登録料10,000円（2年間。新規女性先着200名は1年間無料）</td><td className={td}>県内の登録者を自分で検索して申し込む</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>上田市・定住自立圏の婚活イベント</td><td className={td}>1回あたり男性2,000円〜3,000円・女性1,000円〜2,000円（令和7年度以降）</td><td className={td}>年齢別・抽選制。年に数回</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
                 </tbody>
               </table>
             </div>

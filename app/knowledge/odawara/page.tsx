@@ -225,7 +225,7 @@ export default function KnowledgeOdawara() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月8日時点で、<strong>小田原市主催の婚活イベント、市の結婚相談、小田原市の結婚新生活支援補助金は、公式サイトでは確認できませんでした</strong>。県がまとめた市町村の結婚支援の一覧にも、小田原市は掲載されていません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>神奈川県の<strong>恋カナ！プロジェクトの婚活イベント</strong>は小田原市内でも開かれており、<strong>2026年7月18日に小田原市観光交流センターで参加費1,500円</strong>（25〜39歳の県内在住の独身者・男女各15名）の回がありました。県のイベントを通じて成婚した夫婦には<strong>結婚祝い金（最大8万円）</strong>があります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県西地域では<strong>南足柄市（上限70万円）・中井町・山北町・湯河原町（上限60万円）</strong>などが新婚世帯への補助を行っています。いずれも各市町に住むことが条件で、南足柄市は婚姻等を機に市へ移住した世帯が対象です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>小田原市の婚姻件数は2019年の<strong>{first.odawara}件から2025年は{last.odawara}件</strong>（約{odawaraDrop}%減）で、県全体（約{kanagawaDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>小田原市の婚姻件数は2019年の<strong>{first.odawara}件から2025年は{last.odawara}件</strong>（約{odawaraDrop}%減）で、県全体（約{kanagawaDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -390,7 +390,7 @@ export default function KnowledgeOdawara() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>恋カナ！婚活イベント（県西地域の3回）</td><td className={td}>1回あたり1,500円〜3,000円</td><td className={td}>イベントでのマッチング（定員は男女各15〜21名）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>恋カナ！結婚祝い金</td><td className={td}>成婚後に3万円または8万円を受け取れる（費用負担なし）</td><td className={td}>県のイベントを通じて成婚した場合に限る</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

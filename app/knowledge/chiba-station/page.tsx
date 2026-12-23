@@ -207,7 +207,7 @@ export default function KnowledgeChibaStation() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトのデータベース（2026年9月2日取得）では、千葉市中央区に所在地がある相談所は<strong>{totalAgencies}件</strong>で、うち<strong>新町5件・新千葉3件</strong>です。個別ページがある11件は、下の一覧から詳細をご覧いただけます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>千葉市が運営する結婚相談・婚活イベントは確認できませんでした（2026年12月3日時点）</strong>。市の結婚関連の補助は、高経年住宅団地へ転居する新婚世帯を対象とした<strong>団地住替え支援事業（最大30万円、夫婦とも29歳以下は60万円）</strong>で、中央区の対象は東千葉地区のみです。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>千葉市保健統計によると、令和6年の中央区の婚姻件数は<strong>{chuo.kon.toLocaleString("ja-JP")}件</strong>、婚姻率は人口千人当たり<strong>{chuo.rate}</strong>で、市内6区で最も高い値です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和2年国勢調査から当サイトが算出した中央区の未婚率は、25〜49歳のすべての年齢階級で男女とも千葉市全体・全国を上回ります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した民間22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和2年国勢調査から当サイトが算出した中央区の未婚率は、25〜49歳のすべての年齢階級で男女とも千葉市全体・全国を上回ります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した民間22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -410,7 +410,7 @@ export default function KnowledgeChibaStation() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>千葉市の結婚相談・婚活イベント</td><td className={td}>―</td><td className={td}>確認できませんでした（2026年12月3日時点）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>千葉市 団地住替え支援事業（新婚世帯）</td><td className={td}>補助 最大30万円（夫婦とも29歳以下は60万円）</td><td className={td}>結婚後に市内の高経年住宅団地へ転居する39歳以下の夫婦。中央区は東千葉地区のみ</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の入会条件による。担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の入会条件による。担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
                 </tbody>
               </table>
             </div>

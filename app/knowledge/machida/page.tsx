@@ -191,7 +191,7 @@ export default function KnowledgeMachida() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>町田市の公式サイトでは、<strong>市が主催する婚活イベントや市独自の結婚相談窓口は確認できませんでした</strong>（2026年12月8日時点）。市の結婚関連の取り組みとして確認できたのは、学生とつくった<strong>町田市オリジナル婚姻届</strong>の配布です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>都内在住・在勤・在学の方が対象の東京都のAIマッチングシステム<strong>「TOKYO縁結び」は登録料11,000円（2年間）</strong>で、月会費・お見合い料・成婚料はかかりません。会員は結婚相談所を無料で体験できる<strong>「お試し結婚相談」</strong>（定員888人・先着順）も利用できます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新婚世帯の住居費などを補助する<strong>結婚新生活支援補助金は、町田市では確認できませんでした</strong>。東京都福祉局の令和8年度の一覧で同事業が掲載されているのは、多摩地域では立川市（最大30万円）のみです。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>町田市の婚姻件数は2019年の<strong>{first.machida.toLocaleString("ja-JP")}件から2025年は{last.machida.toLocaleString("ja-JP")}件</strong>（約{machidaDrop}%減）で、2025年は都内26市で八王子市に次ぐ2番目の件数です。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>町田市の婚姻件数は2019年の<strong>{first.machida.toLocaleString("ja-JP")}件から2025年は{last.machida.toLocaleString("ja-JP")}件</strong>（約{machidaDrop}%減）で、2025年は都内26市で八王子市に次ぐ2番目の件数です。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -373,7 +373,7 @@ export default function KnowledgeMachida() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>TOKYO縁結び（東京都）</td><td className={td}>登録料11,000円（2年間・1年あたり5,500円は当サイト算出）。月会費・お見合い料・成婚料なし</td><td className={td}>AIによる紹介・会員自身の検索。専任担当なし</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>お試し結婚相談（東京都・JMIC）</td><td className={td}>無料（TOKYO縁結びの会員・1人1回）</td><td className={td}>結婚相談所での婚活相談・プロフィール作成・無料お見合い1回（Aコース）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
                 </tbody>
               </table>
             </div>

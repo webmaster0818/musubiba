@@ -126,7 +126,7 @@ export default function KnowledgeSaga() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>さが出会いサポートセンターは、佐賀県の委託を受けて株式会社佐賀広告センターが設置・運営する、会員制で1対1の出会いを支援する窓口です。拠点は<strong>モラージュ佐賀 北館2階</strong>で、鳥栖市・唐津市にサテライト会場があります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員登録料は<strong>年5,000円（登録日から1年間有効）</strong>で、月会費・紹介料・成婚料はかかりません。期限前に更新すると2年目以降は4,000円です。対象は<strong>18歳以上</strong>で結婚を希望する独身の方です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトの表示では、<strong>登録者は男性{members.m}名・女性{members.f}名（計{total}名）</strong>、交際数{members.kousai}組、これまでの成婚数<strong>{members.seikon}組</strong>です（2026年9月末現在）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>唐津市・伊万里市・鹿島市・嬉野市・有田町の<strong>5市町が登録料を補助</strong>しています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>唐津市・伊万里市・鹿島市・嬉野市・有田町の<strong>5市町が登録料を補助</strong>しています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -244,7 +244,7 @@ export default function KnowledgeSaga() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>佐賀県「さが出会いサポートセンター」</td><td className={td}>5,000円/年（期限前の更新は4,000円。2年間続けた場合は9,000円で当サイト算出）</td><td className={td}>1年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/oita/" className="text-[#A08447] underline">大分県「OITAえんむす部」</Link></td><td className={td}>10,000円（結婚おうえん団の従業員は9,000円）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link></td><td className={td}>5,000円/年</td><td className={td}>1年（年ごとの登録手数料）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

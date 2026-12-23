@@ -24,7 +24,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   2019=000031981467 / 2020=000032118490 / 2021=000032235731 / 2022=000040101484 / 2023=000040207077 / 2024=000040320339 / 2025=000040503603
 //   元の行：vital_rows.csv。増減率・割合・順位（県内40市）は当サイト算出。
 // ・未婚率：総務省統計局「令和2年国勢調査 人口等基本集計」第4-3表（statInfId=000032142476・国籍総数）。未婚 ÷（総数 − 配偶関係不詳）で当サイト算出（census_rows.csv・census_calc.csv）
-// ・民間24社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 
 const IBJ_CITY_URL = "https://www.ibjapan.com/area/saitama/tokorozawa/";
 const ibjShopUrl = (id: string) => `https://www.ibjapan.com/area/saitama/${id}/`;
@@ -95,7 +95,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "所沢市内の結婚相談所の料金はどのくらいですか？",
-    a: "IBJ公式サイトに掲載されている所沢市内の加盟相談所6件について、年代などの条件がないプランのうち最も安いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）を当サイトで計算したところ、中央値は418,000円、範囲は380,600円〜440,000円でした。当サイトが料金を確認した全国24社の中央値399,200円を下回ったのは6件中2件で、2件ともお見合い1回ごとにお見合い料がかかるプランです（2026年12月20日確認）。",
+    a: "IBJ公式サイトに掲載されている所沢市内の加盟相談所6件について、年代などの条件がないプランのうち最も安いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）を当サイトで計算したところ、中央値は418,000円、範囲は380,600円〜440,000円でした。当サイトが料金を確認した全国22社の中央値399,200円を下回ったのは6件中2件で、2件ともお見合い1回ごとにお見合い料がかかるプランです（2026年12月20日確認）。",
   },
   {
     q: "お見合い料がかかるプランと、かからないプランのどちらが安くなりますか？",
@@ -195,7 +195,7 @@ export default function KnowledgeTokorozawa() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている所沢市内の加盟相談所は<strong>6件</strong>です。公表料金から成婚料込みの1年総額を計算すると、<strong>中央値は418,000円</strong>（380,600円〜440,000円）でした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>全国24社の中央値399,200円を下回る2件は、どちらも<strong>お見合い1回ごとに3,500〜5,000円</strong>がかかるプランです。年6〜11回のお見合いで、お見合い料0円のプランと総額が逆転します。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>全国22社の中央値399,200円を下回る2件は、どちらも<strong>お見合い1回ごとに3,500〜5,000円</strong>がかかるプランです。年6〜11回のお見合いで、お見合い料0円のプランと総額が逆転します。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>埼玉県の公的な結婚支援センター<strong>「恋たま」</strong>は、所沢市が市町村会員のため<strong>利用登録料11,000円（2年間・一般16,000円）</strong>です。<strong>2027年1月24日に市内で出張登録会</strong>が予定されており、2026年12月20日時点で事業停止のお知らせはありません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市主催の婚活イベントと新婚世帯向けの補助は、市の公式サイトで確認できませんでした。所沢市の婚姻件数は2025年に1,267件で、2019年から約19.6%減っています。</span></li>
           </ul>
@@ -211,12 +211,12 @@ export default function KnowledgeTokorozawa() {
                   <tr className={tr}><td className={td}><a href={IBJ_CITY_URL} {...ext}>市内のIBJ加盟相談所</a><br />（民間・6件）</td><td className={td}>1年総額の中央値 418,000円（380,600円〜440,000円）</td><td className={td}>各相談所の入会条件による</td><td className={td}>所沢駅周辺3件・新所沢駅1件・小手指駅1件・東所沢付近1件</td></tr>
                   <tr className={tr}><td className={td}><a href={KOITAMA_URL} {...ext}>SAITAMA出会いサポートセンター（恋たま）</a><br />（埼玉県の公的な結婚支援センター）</td><td className={td}>利用登録料 11,000円（2年間・所沢市が市町村会員のため）。月会費・紹介料・成婚料なし</td><td className={td}>20歳以上の独身で、県内に在住・在勤または移住を考えている方</td><td className={td}>受付中。2027年1月24日に所沢市内で出張登録会</td></tr>
                   <tr className={tr}><td className={td}><a href={PREF_EVENT_URL} {...ext}>埼玉県 若者の出会い交流イベント</a></td><td className={td}>県のページに参加費の記載なし</td><td className={td}>県内に在住・在勤・移住を考えている20〜35歳の未婚の方（恋たま登録者は対象外）</td><td className={td}>所沢市での第1回（2026年9月13日）は実施済み。第3回（2027年1月23日・大宮）を先着順で募集中</td></tr>
-                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査24社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
+                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
                   <tr className={tr}><td className={td}>市の婚活事業・新婚世帯向け補助</td><td className={td}>—</td><td className={td}>—</td><td className={td}>市の公式サイト・県の交付金活用事業の一覧（令和7・8年度）で確認できませんでした</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月20日確認）。市内6件と24社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
+            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月20日確認）。市内6件と22社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
           </div>
         </section>
 
@@ -238,7 +238,7 @@ export default function KnowledgeTokorozawa() {
             </div>
             <p className={src}>※ハートフルブライドは、IBJに33歳までの方向けの「Under33 PLAN」（1年総額359,600円）も掲載していますが、年齢の条件があるため代表値から除いています。同社の公式サイトには「当社ではお見合い毎の費用は頂いておりません」と記載されています。</p>
             <p>
-              6件の1年総額の中央値は{num(median)}円で、当サイトが料金を確認した全国24社の中央値399,200円より18,800円高い水準です。399,200円を下回る相談所は6件中{below}件でした。項目別の中央値は初期費用62,500円、月会費11,000円、成婚料220,000円です。月会費は6件中4件が11,000円、成婚料は4件が220,000円、2件が231,000円で、市内の相談所の料金は比較的近い範囲に集まっています。
+              6件の1年総額の中央値は{num(median)}円で、当サイトが料金を確認した全国22社の中央値399,200円より18,800円高い水準です。399,200円を下回る相談所は6件中{below}件でした。項目別の中央値は初期費用62,500円、月会費11,000円、成婚料220,000円です。月会費は6件中4件が11,000円、成婚料は4件が220,000円、2件が231,000円で、市内の相談所の料金は比較的近い範囲に集まっています。
             </p>
             <h3 className="text-base font-medium text-[#2C2C2C] pt-2">お見合い料がかかるプランは、回数によって総額が逆転します</h3>
             <p>

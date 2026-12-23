@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-20 確認）。
 // ・おみサポ・ぎふの仕組み（平成26年10月にネットワーク開始、平成27年8月にセンター開設、市町村等の結婚相談所のネットワーク化）：ぎふマリッジサポートセンター「おみサポ・ぎふとは」
@@ -103,7 +104,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-20",
-  dateModified: "2026-11-20",
+  dateModified: "2026-12-23",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/gifu/",
 };
 
@@ -136,7 +137,9 @@ export default function KnowledgeGifu() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           岐阜県の結婚相談所選び：県の「おみサポ・ぎふ」の料金・入会条件・実績と、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月20日（料金・入会条件・会員数・利用規約・実績値は同日にぎふマリッジサポートセンター公式サイト、岐阜県公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月23日に県のシステム停止のお知らせを追加しました。ページの内容を確認した日は2026年11月20日（料金・入会条件・会員数・利用規約・実績値は同日にぎふマリッジサポートセンター公式サイト、岐阜県公式サイトで確認）</p>
+
+        <CenterStopNotice center="gifu" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -146,7 +149,7 @@ export default function KnowledgeGifu() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>「おみサポ・ぎふ」は、岐阜県が運営する「ぎふ広域結婚相談事業支援ネットワーク」を使ったお見合いサポート事業です。<strong>市町村等が運営する結婚相談所に登録</strong>して利用し、県の「ぎふマリッジサポートセンター」（岐阜市・OKBふれあい会館）が相談所間の調整を行います。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトでは<strong>登録・利用は無料</strong>と案内されています。市町村の相談所に登録せずセンターに直接登録する「おためし会員」も無料で、入会金・お見合い料・成婚料はかかりません。対象は<strong>18歳以上</strong>の独身の方で、独身証明書が必要です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録会員は<strong>男性{members.m.toLocaleString()}名・女性{members.f}名（計{total.toLocaleString()}名）</strong>です（2026年3月末日現在）。県の公表資料では、成婚報告数は<strong>令和5年度38組・令和6年度32組・令和7年度15組（令和8年1月末時点）</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録自体が無料のため、公式サイトに市町村による登録料補助の案内はありません。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録自体が無料のため、公式サイトに市町村による登録料補助の案内はありません。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -271,7 +274,7 @@ export default function KnowledgeGifu() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/mie/" className="text-[#A08447] underline">三重県「みえむすび」</Link></td><td className={td}>登録料・成婚料は無料</td><td className={td}>本登録から2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/nagano/" className="text-[#A08447] underline">長野県「NAGANO ai MATCH」</Link></td><td className={td}>システム登録料10,000円（相談所の登録料等が別にかかる場合あり）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/saga/" className="text-[#A08447] underline">佐賀県「さが出会いサポートセンター」</Link></td><td className={td}>5,000円/年</td><td className={td}>1年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

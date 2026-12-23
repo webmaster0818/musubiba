@@ -246,7 +246,7 @@ export default function KnowledgeBunkyo() {
               SUTO結婚相談所は20代・30代・40代の専用プランだけを掲載しているため、30代専用プランを代表としました。20代専用プランで計算した場合の13件の中央値は452,000円、SUTO結婚相談所を除いた12件の中央値は472,500円です。ウェルマリッジの30日間トライアルプランは短期のプランのため、集計から除いています。
             </p>
             <p>
-              当サイトが公式サイトで料金を確かめた<Link href="/knowledge/cost/" className="underline">民間24社の1年総額（成婚料込み・中央値{yen(COST_MEDIAN)}、125,400円〜807,400円）</Link>と比べると、文京区内13件の中央値は{yen(wMed - COST_MEDIAN)}高く、{yen(COST_MEDIAN)}を下回るのは{under.map((a) => a.name).join("・")}の{under.length}件です。同じ方法で集計した<Link href="/knowledge/koto/" className="underline">江東区内18件の中央値は462,000円</Link>、<Link href="/knowledge/katsushika/" className="underline">葛飾区内8件の中央値は499,000円</Link>でした。
+              当サイトが公式サイトで料金を確かめた<Link href="/knowledge/cost/" className="underline">民間22社の1年総額（成婚料込み・中央値{yen(COST_MEDIAN)}、125,400円〜807,400円）</Link>と比べると、文京区内13件の中央値は{yen(wMed - COST_MEDIAN)}高く、{yen(COST_MEDIAN)}を下回るのは{under.map((a) => a.name).join("・")}の{under.length}件です。同じ方法で集計した<Link href="/knowledge/koto/" className="underline">江東区内18件の中央値は462,000円</Link>、<Link href="/knowledge/katsushika/" className="underline">葛飾区内8件の中央値は499,000円</Link>でした。
             </p>
             <p className={note}>出典：<a href={IBJ_LIST_URL} {...ext}>IBJ「東京都文京区のおすすめ結婚相談所一覧」</a>と各相談所ページ（2026年12月21日確認）。1年総額・中央値は当サイトが算出したものです。IBJの加盟店に限った集計で、他の連盟だけに加盟する区内の相談所は含みません。</p>
           </div>

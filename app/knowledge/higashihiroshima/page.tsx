@@ -8,10 +8,10 @@ import AuthorBox from "@/components/AuthorBox";
 //   東広島市「結婚支援」 https://www.city.higashihiroshima.lg.jp/soshiki/kodomomirai/1/kekkonshien/index.html
 // ・市の「結婚・離婚」ページに載っているのは、婚姻届・オリジナル婚姻届などの手続きとひとり親家庭への支援で、婚活支援事業は掲載なし：
 //   東広島市「結婚・離婚」 https://www.city.higashihiroshima.lg.jp/scene/4/index.html
-// ・こいのわは県が活動を支援するプロジェクトであること、県内の出会いイベントの掲載、「こいのわカフェ」と「こいのわボランティア」、「現在メンテナンスを実施しております」の告知（掲載日 2026年7月23日）：
-//   広島県「「こいのわ（こいのわ出会いサポートセンター）」について」 https://www.pref.hiroshima.lg.jp/soshiki/248/kekkonhonnekoinowa.html
-// ・こいのわの問い合わせ先（電話 082-511-1216・info@hirosapo.jp）、同じメンテナンスの告知（掲載日 2021年4月1日）、担当は子供未来応援課（082-513-3171）：
-//   広島県「結婚したい男女を応援する「こいのわ出会いサポートセンター」」 https://www.pref.hiroshima.lg.jp/soshiki/248/hirosapo.html
+// ・こいのわの会員登録の一時停止、会員数19,070名・成婚1,097件（2026年9月末）、「こいのわカフェ」「こいのわボランティア」、問い合わせ先（2026-12-23 再確認・掲載日 2026年12月18日）：
+//   広島県「こいのわ（こいのわ出会いサポートセンター）」 https://www.pref.hiroshima.lg.jp/site/koinowadeai/ （旧URL 2件 soshiki/248/kekkonhonnekoinowa.html・hirosapo.html は 2026-12-23 に404）
+// ・募集中のイベント（尾道市 2027-01-17 締切12-23・三原市 2027-01-24 締切01-10）：同 koinowaivent0.html（掲載日 2026年12月21日）
+// ・竹原市の結婚新生活支援は令和7年度で新規受付終了：竹原市 1775.html（2026-06-29 更新・2026-12-23 確認）
 // ・こいのわ公式サイトは2026-12-09 に「メンテナンスのお知らせ」のみを表示。事務局は公益財団法人ひろしまこども夢財団：https://www.hirosapo.jp/
 // ・地域少子化対策重点推進交付金：令和8年度の市町事業に東広島市の記載なし。結婚新生活支援事業は竹原市・三原市・江田島市・神石高原町が掲載されている。
 //   東広島市は令和3年度（475千円・ライフデザインセミナー／子育て支援カフェ）、平成28〜30年度（こども未来プロジェクト推進事業）に活用（掲載日 2026年6月19日）：
@@ -51,8 +51,9 @@ const KONIN_URL = `${CITY}/soshiki/seikatsukankyo/4/6/3383.html`;
 const KATSUDO_PDF = `${CITY}/material/files/group/16/R6houkokusassi.pdf`;
 const KOSEKI_URL = `${CITY}/soshiki/seikatsukankyo/4/6/3113.html`;
 const SHOHI_URL = `${CITY}/soshiki/seikatsukankyo/14/11/sodan/31918.html`;
-const PREF_KOINOWA_URL = "https://www.pref.hiroshima.lg.jp/soshiki/248/kekkonhonnekoinowa.html";
-const PREF_HIROSAPO_URL = "https://www.pref.hiroshima.lg.jp/soshiki/248/hirosapo.html";
+const PREF_KOINOWA_URL = "https://www.pref.hiroshima.lg.jp/site/koinowadeai/";
+const PREF_EVENT_URL = "https://www.pref.hiroshima.lg.jp/site/koinowadeai/koinowaivent0.html";
+const TAKEHARA_SHIN_URL = "https://www.city.takehara.lg.jp/soshikikarasagasu/kenkofukushika/hojokin_joseikin/1775.html";
 const PREF_KOUFU_URL = "https://www.pref.hiroshima.lg.jp/soshiki/248/syoushikakouhukin.html";
 const HIROSAPO_TOP_URL = "https://www.hirosapo.jp/";
 const VITAL_2025_URL = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040503626";
@@ -103,14 +104,14 @@ const dbAgencies = [
 export const metadata: Metadata = {
   title: "東広島市の婚活｜2025年の婚姻は735件で県内の市で3番目、若年夫婦も対象の住宅改修補助は上限30万円",
   description:
-    "東広島市の婚活に関する公的な情報を整理しています。市が案内する県の「こいのわ出会いサポートセンター」（2026年12月9日時点でメンテナンス中）、若年夫婦も対象の住宅改修補助（上限30万円）、2019〜2025年の婚姻件数と未婚率をまとめています。",
+    "東広島市の婚活に関する公的な情報を整理しています。市が案内する県の「こいのわ出会いサポートセンター」（2026年12月23日時点で会員登録を一時停止中）、若年夫婦も対象の住宅改修補助（上限30万円）、2019〜2025年の婚姻件数と未婚率をまとめています。",
   alternates: { canonical: "/knowledge/higashihiroshima/" },
 };
 
 const faqs = [
   {
     q: "東広島市に公的な結婚相談所はありますか？",
-    a: "2026年12月9日時点で、東広島市が独自に運営する結婚相談窓口は、市の公式サイトでは確認できませんでした。市の「結婚支援」のページ（こども家庭課）に掲載されているのは、広島県が活動を支援する「こいのわ出会いサポートセンター」へのリンクのみです。ただし、こいのわの公式サイトは同日時点でメンテナンス中と表示されており、会員登録の方法や料金は確認できませんでした。問い合わせ先は、こいのわ出会いサポートセンター（電話 082-511-1216）です。",
+    a: "2026年12月9日時点で、東広島市が独自に運営する結婚相談窓口は、市の公式サイトでは確認できませんでした。市の「結婚支援」のページ（こども家庭課）に掲載されているのは、広島県が活動を支援する「こいのわ出会いサポートセンター」へのリンクのみです。ただし、こいのわは2026年12月23日時点で、メンテナンスのため会員登録を一時停止しています。問い合わせ先は、こいのわ出会いサポートセンター（電話 082-511-1216）です。",
   },
   {
     q: "東広島市主催の婚活イベントはありますか？",
@@ -118,7 +119,7 @@ const faqs = [
   },
   {
     q: "東広島市に結婚新生活支援（新婚世帯への住居費補助）はありますか？",
-    a: "2026年12月9日時点で、東広島市の公式サイトに結婚新生活支援事業の案内は確認できませんでした。広島県が公表している地域少子化対策重点推進交付金の活用事業の一覧でも、令和8年度に結婚新生活支援事業を実施する市町として掲載されているのは竹原市・三原市・江田島市・神石高原町で、東広島市は含まれていません。新婚世帯も対象になりうる市の制度としては、人口減少地域で親世帯と同居するためのリフォームや中古住宅のリフォームに、費用の3分の1（上限30万円）を補助する「人口減少地域移住等住宅改修支援事業補助金」があります。",
+    a: "2026年12月9日時点で、東広島市の公式サイトに結婚新生活支援事業の案内は確認できませんでした。広島県が公表している地域少子化対策重点推進交付金の活用事業の一覧でも、令和8年度に結婚新生活支援事業を実施する市町として掲載されているのは竹原市・三原市・江田島市・神石高原町で、東広島市は含まれていません（このうち竹原市は、令和7年度で新規の受付を終了しています）。新婚世帯も対象になりうる市の制度としては、人口減少地域で親世帯と同居するためのリフォームや中古住宅のリフォームに、費用の3分の1（上限30万円）を補助する「人口減少地域移住等住宅改修支援事業補助金」があります。",
   },
   {
     q: "人口減少地域移住等住宅改修支援事業補助金は、どのような世帯が対象ですか？",
@@ -149,7 +150,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-09",
-  dateModified: "2026-12-09",
+  dateModified: "2026-12-23",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/higashihiroshima/",
 };
 
@@ -189,17 +190,17 @@ export default function KnowledgeHigashihiroshima() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           東広島市で婚活をする方へ：市の結婚支援の案内先（こいのわ）、新婚世帯も対象になりうる住宅改修補助、婚姻件数の推移と未婚率
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月9日（東広島市の結婚支援・移住定住支援・住宅改修補助・提携融資・戸籍証明のページ、広島県のこいのわと地域少子化対策重点推進交付金のページ、こいのわ公式サイトは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月23日（こいのわの会員登録の停止と竹原市の新規受付の終了は12月23日に広島県・竹原市の公式ページで確認。東広島市の結婚支援・移住定住支援・住宅改修補助・提携融資・戸籍証明のページ、広島県の地域少子化対策重点推進交付金のページは、12月9日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />東広島市の結婚支援は、県の「こいのわ」への案内が中心です
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>東広島市の「結婚支援」のページに掲載されているのは、<strong>広島県が活動を支援する「こいのわ出会いサポートセンター」へのリンクのみ</strong>です。こいのわの公式サイトは、<strong>2026年12月9日時点でメンテナンス中</strong>と表示されています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>東広島市の「結婚支援」のページに掲載されているのは、<strong>広島県が活動を支援する「こいのわ出会いサポートセンター」へのリンクのみ</strong>です。こいのわは、<strong>メンテナンスのため会員登録を一時停止</strong>しています（県のページの2026年12月18日掲載分）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市主催の婚活イベント、市独自の結婚相談窓口、<strong>結婚新生活支援事業</strong>の案内は、市の公式サイトでは確認できませんでした（2026年12月9日時点）。県の交付金活用事業の一覧でも、令和8年度に結婚新生活支援事業を行う市町に東広島市は含まれていません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>人口減少地域で親世帯と同居する場合などのリフォームに、<strong>費用の3分の1（上限30万円）を補助する制度</strong>があり、年齢の合計が満80歳以下の夫婦または婚姻予定の方も対象です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>東広島市の婚姻件数は2019年の<strong>{first.city}件から2025年は{last.city}件</strong>（約{cityDrop}%減）で、県全体（約{prefDrop}%減）よりやや小さい減り方です。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>東広島市の婚姻件数は2019年の<strong>{first.city}件から2025年は{last.city}件</strong>（約{cityDrop}%減）で、県全体（約{prefDrop}%減）よりやや小さい減り方です。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -213,7 +214,7 @@ export default function KnowledgeHigashihiroshima() {
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>名称・運営</th><th className={th}>内容</th><th className={th}>費用・補助額</th><th className={th}>主な条件・状況</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={PREF_KOINOWA_URL} {...ext}>こいのわ出会いサポートセンター</a><br />広島県が活動を支援（事務局 公益財団法人ひろしまこども夢財団）</td><td className={td}>県内の出会いイベントの掲載、ボランティアが参加者をサポートする「こいのわカフェ」の開催</td><td className={td}>確認できず（公式サイトがメンテナンス中）</td><td className={td}>2026年12月9日時点で公式サイトはメンテナンス中。東広島市の「結婚支援」のページの案内先</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={PREF_KOINOWA_URL} {...ext}>こいのわ出会いサポートセンター</a><br />広島県が活動を支援（事務局 公益財団法人ひろしまこども夢財団）</td><td className={td}>県内の出会いイベントの掲載、ボランティアが参加者をサポートする「こいのわカフェ」の案内</td><td className={td}>会員登録の料金は県のページに記載なし。イベントの参加費は回ごとに異なる</td><td className={td}>会員登録を一時停止中（2026年12月23日確認）。東広島市の「結婚支援」のページの案内先</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KAISHU_URL} {...ext}>人口減少地域移住等住宅改修支援事業補助金</a><br />東広島市（住宅課）</td><td className={td}>人口減少地域で親世帯と同居するためのリフォーム、移住のために取得した中古住宅のリフォームの費用を補助</td><td className={td}>補助対象経費の3分の1（上限30万円）</td><td className={td}>子育て世帯、または年齢の合計が満80歳以下の夫婦・婚姻予定の方。対象地域内の住宅に限る</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={YUSHI_URL} {...ext}>東広島市提携融資制度</a><br />東広島市・中国労働金庫</td><td className={td}>冠婚葬祭費などの資金を低利で融資</td><td className={td}>年2.02%（保証料込み・固定）。教育費・住宅費以外は200万円以内・7年以内</td><td className={td}>市内に勤務または居住する勤労者。金利は令和8年4月1日〜令和9年3月31日の適用分</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KONIN_URL} {...ext}>東広島市オリジナル婚姻届</a><br />東広島市（市民課）</td><td className={td}>酒蔵の杉玉、なまこ壁、市の木の松、市の花のつつじなどを取り入れた婚姻届</td><td className={td}>無料（市民課・支所・出張所で配布、A3に拡大印刷して利用も可）</td><td className={td}>全国どの市区町村の窓口でも届出に利用できる</td></tr>
@@ -226,23 +227,26 @@ export default function KnowledgeHigashihiroshima() {
             <p>
               なお、市の「市民協働のまちづくり 活動応援補助金」の令和6年度の活動集には、市民活動団体「恋まち東広島」の活動が掲載されています。市内の店舗や施設で婚活イベントを3回開き、12組がマッチング（男女各12名で3組、男女各8名で4組、男女各12名で5組）したこと、マッチング後も交際や結婚に向けた相談に応じる伴走型の支援を行っていることが記載されています。市が主催する事業ではなく、現在の活動状況も当サイトでは確認できていません。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={KEKKON_URL} {...ext}>東広島市「結婚支援」</a>・<a href={SCENE_URL} {...ext}>「結婚・離婚」</a>・<a href={KAISHU_URL} {...ext}>「人口減少地域移住等住宅改修支援事業補助金」（2026年3月31日更新）</a>・<a href={YUSHI_URL} {...ext}>「低利で安心な勤労者のための東広島市提携融資制度」（2026年4月1日更新）</a>・<a href={KONIN_URL} {...ext}>「東広島市オリジナル婚姻届があります」（2024年11月15日更新）</a>・<a href={KATSUDO_PDF} {...ext}>「市民協働のまちづくり 活動応援補助金 活動集（R6）」（PDF）</a>・<a href={PREF_KOINOWA_URL} {...ext}>広島県「「こいのわ（こいのわ出会いサポートセンター）」について」（掲載日 2026年7月23日）</a>（いずれも2026年12月9日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={KEKKON_URL} {...ext}>東広島市「結婚支援」</a>・<a href={SCENE_URL} {...ext}>「結婚・離婚」</a>・<a href={KAISHU_URL} {...ext}>「人口減少地域移住等住宅改修支援事業補助金」（2026年3月31日更新）</a>・<a href={YUSHI_URL} {...ext}>「低利で安心な勤労者のための東広島市提携融資制度」（2026年4月1日更新）</a>・<a href={KONIN_URL} {...ext}>「東広島市オリジナル婚姻届があります」（2024年11月15日更新）</a>・<a href={KATSUDO_PDF} {...ext}>「市民協働のまちづくり 活動応援補助金 活動集（R6）」（PDF）</a>・<a href={PREF_KOINOWA_URL} {...ext}>広島県「こいのわ（こいのわ出会いサポートセンター）」（掲載日 2026年12月18日）</a>（こいのわは2026年12月23日、ほかは12月9日確認）。</p>
           </div>
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">県の「こいのわ出会いサポートセンター」の状況（2026年12月9日時点）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">県の「こいのわ出会いサポートセンター」の状況（2026年12月23日時点）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              「こいのわ（こいのわ出会いサポートセンター）」は、結婚を希望する男女を応援するプロジェクトで、広島県はその活動を支援しています。県の案内によると、こいのわは県内各地の出会いイベントを掲載しているほか、地域・企業・団体と連携した取組を行っています。こいのわが主催する「こいのわカフェ」では、「こいのわボランティア」がイベント前の心構えの助言、会話のきっかけづくり、カップルになった方への声かけなどを担当しています。
+              「こいのわ（こいのわ出会いサポートセンター）」は、結婚を希望する男女を応援するプロジェクトで、広島県はその活動を支援しています。県の案内によると、こいのわは県内各地の出会いイベントを掲載しているほか、地域・企業・団体と連携した取組を行っています。地域のレストランやカフェなどが主催する「こいのわカフェ」では、「こいのわボランティア」が会話の盛り上げやイベント後のカップルのフォローを担当しています。2026年9月末時点の会員数は19,070名、会員から寄せられた成婚の報告は1,097件です。
             </p>
             <p>
-              2026年12月9日時点で、こいのわの公式サイト（hirosapo.jp）には「メンテナンスのお知らせ」のみが表示されており、県の2つの案内ページにも「現在メンテナンスを実施しております」と記載されています。このため、当サイトでは会員登録の方法、料金、掲載中のイベントを確認できませんでした。会員登録などの問い合わせ先は、こいのわ出会いサポートセンター（電話 082-511-1216、メール info@hirosapo.jp）です。県の担当は健康福祉局 子供未来応援課 プラン推進グループ（電話 082-513-3171）です。
+              広島県のページには、2026年12月23日時点で「現在メンテナンス中のため会員登録を一時停止しております」と記載されています。こいのわの公式サイト（hirosapo.jp）は「メンテナンスのお知らせ」のみを表示しており、再開の時期はどちらにも記載がありません。問い合わせ先は、こいのわ出会いサポートセンター（電話 082-511-1216、メール info@hirosapo.jp）です。
+            </p>
+            <p>
+              2026年12月21日掲載の県のイベント一覧では、三原市で2027年1月24日に開かれる「新春の恋活イベント」（20〜35歳、男女とも2,500円）が、1月10日を締切として参加者を募集しています。県のページには「イベントに参加するためには、会員登録が必要です」と記載されているため、未登録の方が申し込めるかどうかは、申込み前に主催者へご確認ください。
             </p>
             <p>
               広島県の地域少子化対策重点推進交付金の活用事業によると、県は令和8年度、「出会い・結婚支援こいのわ事業」としてボランティアの育成等（交付決定額4,085千円）、結婚に関するポジティブなイメージの浸透に向けたワークショップの開催等（3,000千円）、出会い・結婚支援センターの運営支援（7,526千円）を実施しています。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={PREF_KOINOWA_URL} {...ext}>広島県「「こいのわ（こいのわ出会いサポートセンター）」について」（掲載日 2026年7月23日）</a>・<a href={PREF_HIROSAPO_URL} {...ext}>広島県「結婚したい男女を応援する「こいのわ出会いサポートセンター」」（掲載日 2021年4月1日）</a>・<a href={HIROSAPO_TOP_URL} {...ext}>こいのわ出会いサポートセンター 公式サイト</a>・<a href={PREF_KOUFU_URL} {...ext}>広島県「広島県地域少子化対策重点推進交付金について」（掲載日 2026年6月19日）</a>（いずれも2026年12月9日確認）。メンテナンス終了後の内容は、公式サイトでご確認ください。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={PREF_KOINOWA_URL} {...ext}>広島県「こいのわ（こいのわ出会いサポートセンター）」（掲載日 2026年12月18日）</a>・<a href={PREF_EVENT_URL} {...ext}>広島県「【イベント参加者募集中！】こいのわ出会いサポートセンター」（掲載日 2026年12月21日）</a>・<a href={HIROSAPO_TOP_URL} {...ext}>こいのわ出会いサポートセンター 公式サイト</a>・<a href={PREF_KOUFU_URL} {...ext}>広島県「広島県地域少子化対策重点推進交付金について」（掲載日 2026年6月19日）</a>（いずれも2026年12月23日確認）。メンテナンス終了後の内容は、公式サイトでご確認ください。</p>
           </div>
         </section>
 
@@ -253,7 +257,7 @@ export default function KnowledgeHigashihiroshima() {
               結婚に伴う住居費や引越費用を補助する結婚新生活支援事業について、当サイトでは2026年12月9日時点で、東広島市の公式サイトに案内を確認できませんでした。市が住まい・仕事・子育ての支援をまとめた「令和8年度の移住・定住に関する市の支援制度」の一覧（2026年4月23日更新）にも掲載はありません。
             </p>
             <p>
-              広島県が公表している地域少子化対策重点推進交付金の活用事業の一覧では、令和8年度に結婚新生活支援事業を実施する市町として竹原市・三原市・江田島市・神石高原町が掲載されており、東広島市は含まれていません。東広島市がこの交付金を活用したのは、令和3年度（交付決定額475千円・ライフデザインセミナー、子育て支援カフェ）と、平成28〜30年度（こども未来プロジェクト推進事業）です。
+              広島県が公表している地域少子化対策重点推進交付金の活用事業の一覧では、令和8年度に結婚新生活支援事業を実施する市町として竹原市・三原市・江田島市・神石高原町が掲載されており、東広島市は含まれていません。このうち<a href={TAKEHARA_SHIN_URL} {...ext}>竹原市は、令和7年度で新規の受付を終了</a>しており、令和8年度の対象は、令和7年度に補助の決定を受けて上限額に達していない世帯のみです（2026年12月23日確認）。東広島市がこの交付金を活用したのは、令和3年度（交付決定額475千円・ライフデザインセミナー、子育て支援カフェ）と、平成28〜30年度（こども未来プロジェクト推進事業）です。
             </p>
             <p>
               新婚世帯も対象になりうる市の制度として、住宅課の「人口減少地域移住等住宅改修支援事業補助金」があります。内容は次のとおりです。
@@ -343,13 +347,13 @@ export default function KnowledgeHigashihiroshima() {
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>サービス</th><th className={th}>費用</th><th className={th}>お相手の探し方</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>こいのわ出会いサポートセンター（広島県が支援）</td><td className={td}>2026年12月9日時点で公式サイトがメンテナンス中のため確認できず</td><td className={td}>県内の出会いイベントへの参加、ボランティアがサポートする「こいのわカフェ」</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>こいのわ出会いサポートセンター（広島県が支援）</td><td className={td}>会員登録の料金は県のページに記載なし。会員登録は一時停止中（2026年12月23日確認）</td><td className={td}>県内の出会いイベントへの参加、ボランティアがサポートする「こいのわカフェ」</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              2026年12月9日時点で、東広島市には市独自の結婚相談窓口や、民間の結婚相談所の入会費用を助成する制度は確認できませんでした。県のこいのわもメンテナンス中で利用条件を確認できないため、こいのわの再開を待つか、民間の結婚相談所を全額自己負担で利用する前提で比較するのが目安です。担当者による継続的なお相手の提案や交際中の助言を重視する場合は、民間の結婚相談所が選択肢になります。
+              2026年12月9日時点で、東広島市には市独自の結婚相談窓口や、民間の結婚相談所の入会費用を助成する制度は確認できませんでした。県のこいのわも会員登録を停止しているため、こいのわの再開を待つか、民間の結婚相談所を全額自己負担で利用する前提で比較するのが目安です。担当者による継続的なお相手の提案や交際中の助言を重視する場合は、民間の結婚相談所が選択肢になります。
             </p>
             <p>
               当サイトのデータベースに掲載している、所在地が東広島市の結婚相談所は次の{dbAgencies.length}か所です。

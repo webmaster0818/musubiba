@@ -152,7 +152,7 @@ export default function KnowledgeKumamoto() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>熊本県の公的な1対1の結婚支援は、県ではなく市町村が運営しています。中心となる<strong>くまもと出会いサポートセンター“Kumarry（クマリー）”</strong>は、熊本市と近隣14市町村が2025年1月27日に共同で開設したセンターで、拠点は<strong>熊本市中央区中央街の東洋銀座ビル4階</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>入会登録料は、共同実施の15市町村に住む方は<strong>2年間で10,000円</strong>、それ以外の方は2年間で20,000円です。成婚料はかかりません。対象は<strong>18歳以上</strong>で、熊本連携中枢都市圏の24市町村に在住・在勤・在学、または将来移住を考えている独身の方です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトの表示では、<strong>会員数は{stats.members.toLocaleString()}名</strong>（2026年11月15日時点）、開設から2026年11月15日までの累計で、お見合い成立{stats.omiai.toLocaleString()}組、真剣交際成立{stats.shinken}組、<strong>成婚{stats.seikon}組</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>八代市・氷川町・芦北町の<strong>Lynk</strong>と、荒尾・玉名地域の<strong>KOIBANA</strong>は、地域内の方の登録料を無料としています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>八代市・氷川町・芦北町の<strong>Lynk</strong>と、荒尾・玉名地域の<strong>KOIBANA</strong>は、地域内の方の登録料を無料としています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -280,7 +280,7 @@ export default function KnowledgeKumamoto() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/kagoshima/" className="text-[#A08447] underline">鹿児島県「かごしま出会いサポートセンター」</Link></td><td className={td}>10,000円。お引き合わせごとに1,500円〜2,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/nagasaki/" className="text-[#A08447] underline">長崎県「あいたか」</Link></td><td className={td}>10,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/saga/" className="text-[#A08447] underline">佐賀県「さが出会いサポートセンター」</Link></td><td className={td}>5,000円/年（期限前の更新は4,000円）</td><td className={td}>1年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

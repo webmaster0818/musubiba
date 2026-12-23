@@ -166,7 +166,7 @@ export default function KnowledgeMarugame() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月1日時点で、<strong>丸亀市が運営する結婚相談所や市主催の婚活イベントの案内は確認できませんでした</strong>。市の「結婚・離婚」のページが案内しているのは、県の結婚支援センターの丸亀市の出張窓口と、県の新婚カップル向け優待「comete」です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>香川県のかがわ縁結び支援センター（EN-MUSUかがわ）は、<strong>丸亀市市民交流活動センター マルタス</strong>（大手町二丁目）で、2025年6月から<strong>毎週土曜日</strong>に特設会場を開いています（予約可能時間10時〜16時）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和5年の丸亀市の婚姻件数は<strong>{marugame.marriage}件</strong>、婚姻率は人口千人当たり<strong>{marugame.rate}</strong>で、香川県全体（{kagawa.rate}）を上回り、<strong>県内17市町で4番目</strong>の高さです（当サイトが県の統計表で並べ替え）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の結婚新生活支援事業補助金（上限60万円）は、<strong>令和8年4月1日以降に婚姻届を提出した世帯は対象外</strong>です。担当者からの紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の結婚新生活支援事業補助金（上限60万円）は、<strong>令和8年4月1日以降に婚姻届を提出した世帯は対象外</strong>です。担当者からの紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -304,7 +304,7 @@ export default function KnowledgeMarugame() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>サービス</th><th className={th}>費用</th><th className={th}>丸亀市からの利用</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/takamatsu/" className="text-[#A08447] underline">かがわ縁結び支援センター 縁結びマッチング</Link></td><td className={td}>入会登録料10,000円／2年（令和9年3月31日までに登録期間が始まる新規会員は5,000円）＋お引合せ1回2,000円</td><td className={td}>マルタスの特設会場（毎週土曜日）で来所予約</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>市内・近隣の店舗、またはオンライン型</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>市内・近隣の店舗、またはオンライン型</td></tr>
                 </tbody>
               </table>
             </div>

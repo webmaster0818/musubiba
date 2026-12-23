@@ -146,7 +146,7 @@ export default function KnowledgeKitami() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>北見市は、子ども未来部<strong>青少年課</strong>の結婚支援事業として、若者が集い交流する出会いの場を設けています。市の公式ページには、<strong>2026年3月8日</strong>（男性7名・女性7名）と<strong>2026年8月29日</strong>（男性5名・女性4名）の「出会いのつどい」の開催結果が掲載されています。北海道の取りまとめでは、対象は<strong>概ね20〜39歳の市内在住者</strong>（予定）とされています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市が運営する1対1の紹介・お見合いの窓口は、2026年11月27日時点で確認できませんでした。北海道の結婚サポートセンターも<strong>お相手の紹介・マッチングは行っていません</strong>。道主催のオンライン婚活イベントは<strong>参加費無料</strong>で、2026年12月11日の回（30〜45歳）の申込みは12月6日に締め切られました。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新居の家賃や引越費用を補助する<strong>結婚新生活支援</strong>は、北海道の令和8年度実施市町村一覧に<strong>北見市の掲載がありません</strong>（オホーツク管内では美幌町・小清水町など6町村）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>継続してお相手の紹介を受けたい場合は民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>継続してお相手の紹介を受けたい場合は民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -273,7 +273,7 @@ export default function KnowledgeKitami() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>北海道コンカツ情報コンシェルの個別オンライン相談会</td><td className={td}>無料</td><td className={td}>なし（相談のみ）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>北海道主催のオンライン婚活イベント</td><td className={td}>無料（通信費は自己負担）</td><td className={td}>なし（イベント形式）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>オホーツク管内の町・JAの農業青年との交流会（女性）</td><td className={td}>無料（2026年11〜12月の掲載分）</td><td className={td}>なし（交流会形式）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

@@ -140,7 +140,7 @@ export default function KnowledgeObihiro() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>帯広市・帯広市農業委員会・市内2農協で組織する<strong>帯広市農業者結婚推進協議会</strong>が、帯広市の独身農業男性と独身女性の交流会を開いています。直近の回は<strong>2026年12月5日</strong>で、概ね25〜45歳の女性が対象、<strong>参加費2,000円</strong>・定員6名でした（申込みは11月27日に締め切られました）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>北海道の結婚サポートセンター「<strong>北海道コンカツ情報コンシェル</strong>」は、無料のオンライン相談とイベントの開催が中心で、<strong>お相手の紹介・マッチングは行っていません</strong>。道主催のオンライン婚活イベントは参加費無料です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>北海道の取りまとめ（令和7年5月時点）では、十勝管内の<strong>16市町村</strong>が結婚支援事業を計画しており、そのうち<strong>{farmCount}市町村は主な対象者を農業従事者</strong>としています（当サイト集計）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>十勝管内で1対1の紹介を受けられる窓口として、帯広信用金庫の「<strong>おびしんキューピット</strong>」（十勝管内在住の20〜50歳、入会預り金10,000円は退会時に全額返却）があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>十勝管内で1対1の紹介を受けられる窓口として、帯広信用金庫の「<strong>おびしんキューピット</strong>」（十勝管内在住の20〜50歳、入会預り金10,000円は退会時に全額返却）があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -254,7 +254,7 @@ export default function KnowledgeObihiro() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>帯広市農業青年交流会</td><td className={td}>女性1,000円〜2,000円（2026年度の各回）</td><td className={td}>なし（交流会形式）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>おびしんキューピット（帯広信用金庫）</td><td className={td}>入会預り金10,000円（退会時に全額返却）</td><td className={td}>あり</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/saga/" className="text-[#A08447] underline">佐賀県「さが出会いサポートセンター」</Link>（参考）</td><td className={td}>5,000円/年</td><td className={td}>あり（県のマッチングシステム）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

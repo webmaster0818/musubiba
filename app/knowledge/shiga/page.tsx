@@ -148,7 +148,7 @@ export default function KnowledgeShiga() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>「しが・めぐりあいサポートセンター『しが結』」は、滋賀県が2022年10月に開設した<strong>オンライン型の結婚支援センター</strong>です。AIを活用したマッチングシステムでお相手の紹介・検索を行い、相談員に交際や結婚の相談ができます。県庁内に窓口はありません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>利用登録料は<strong>{fee.toLocaleString()}円（2年間有効）</strong>で、<strong>月会費・成婚料はかかりません</strong>。1年あたりに換算すると{perYear.toLocaleString()}円です（当サイト算出）。<strong>令和8年7月31日時点</strong>のアクティブ会員数は{stats.active.toLocaleString()}名、これまでの成婚退会は{stats.seikon}組です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和8年度は、<strong>甲賀市が登録料の全額（15,000円）</strong>、<strong>草津市が半額（7,500円）</strong>、日野町が上限5,000円を補助しています。甲賀市・東近江市・米原市・高島市には、<strong>無料で登録できる市の結婚相談</strong>もあります。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。しが結は費用を大きく抑えられる一方、登録できるのは県内在住・在勤または滋賀県に興味や移住希望がある、概ね50歳までの独身の方です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。しが結は費用を大きく抑えられる一方、登録できるのは県内在住・在勤または滋賀県に興味や移住希望がある、概ね50歳までの独身の方です。</span></li>
           </ul>
         </div>
 
@@ -274,7 +274,7 @@ export default function KnowledgeShiga() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/tochigi/" className="text-[#A08447] underline">栃木県「とちぎ結婚支援センター」</Link></td><td className={td}>入会登録料10,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/nagano/" className="text-[#A08447] underline">長野県「NAGANO ai MATCH」</Link></td><td className={td}>システム登録料10,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/niigata/" className="text-[#A08447] underline">新潟県「ハートマッチにいがた」</Link></td><td className={td}>20〜39歳は入会登録料無料、40歳以上11,000円。お引合せごとに1人2,100円</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

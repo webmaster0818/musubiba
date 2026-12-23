@@ -136,7 +136,7 @@ export default function KnowledgeChikugo() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>筑後市・八女市・広川町は、筑後市北部交流センター「チクロス」内で<strong>「八女・筑後結婚サポートセンター」</strong>を運営しています。<strong>登録料は2年で3,000円</strong>で、お見合い料・成婚料はかかりません。会員登録数は<strong>235名</strong>（2025年12月31日時点）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>女性は住所を問わず登録できます。男性は2市1町に住んでいるか勤めている方、または結婚後に移住する意思のある方（登録管理料10,000円が別途必要）が対象です。お相手のプロフィールはセンター内でのみ閲覧でき、インターネットでの検索はできません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の婚活情報サイト「恋活筑後」に掲載された筑後市内の婚活イベントは、当サイトの集計で<strong>2025年度{fy2025}件、2026年度{fy2026}件</strong>です。参加費は無料〜5,000円でした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、市内の賃貸住宅に住む新婚世帯向けの<strong>結婚新生活家賃支援（最大41万円）</strong>があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、市内の賃貸住宅に住む新婚世帯向けの<strong>結婚新生活家賃支援（最大41万円）</strong>があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -299,7 +299,7 @@ export default function KnowledgeChikugo() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>八女・筑後結婚サポートセンター（女性、2市1町に在住・在勤の男性）</td><td className={td}>3,000円/2年（お見合い料・成婚料なし）</td><td className={td}>センターに来所し、スタッフと相談しながら探す</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>同・結婚後に移住する意思がある男性</td><td className={td}>13,000円/2年（登録料＋登録管理料）</td><td className={td}>同上</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>筑後市内の婚活イベント（恋活筑後掲載分）・センターの婚活パーティー</td><td className={td}>1回あたり無料〜5,000円（2025〜2026年度の掲載分）</td><td className={td}>イベントでのマッチング</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

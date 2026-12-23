@@ -183,7 +183,7 @@ export default function KnowledgeMishima() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>三島市と三島市社会福祉協議会による<strong>お相手紹介型の結婚相談は確認できませんでした</strong>（2026年12月4日時点）。市は「ハッピーマリッジ事業」として、20〜39歳を対象とした縁結びイベントを開いています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年度に開催報告が掲載された市のイベントは<strong>6回で、参加者は延べ{evM + evF}人（男性{evM}人・女性{evF}人）、マッチングは計{evMatch}組</strong>です（当サイト集計）。参加費は1回500円〜2,000円で、12月19日には3,000円のバスツアーが予定されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>39歳以下の三島市民は<strong>しずおかマリッジに半額（1年5,000円）</strong>で入会できます。結婚後は<strong>結婚新生活支援補助金（上限30万円、夫婦ともに29歳以下は60万円）</strong>を令和9年2月26日まで申請できます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の三島市の婚姻件数は<strong>{last.city}件</strong>です。25〜49歳の未婚者は<strong>男性が女性より{(sumM - sumF).toLocaleString("ja-JP")}人多く</strong>、男性は市外の方とも出会える仕組みの併用が目安です。当サイトのデータベースで住所が三島市の結婚相談所は1件で、<Link href="/knowledge/cost/" className="underline">料金を確認した民間22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の三島市の婚姻件数は<strong>{last.city}件</strong>です。25〜49歳の未婚者は<strong>男性が女性より{(sumM - sumF).toLocaleString("ja-JP")}人多く</strong>、男性は市外の方とも出会える仕組みの併用が目安です。当サイトのデータベースで住所が三島市の結婚相談所は1件で、<Link href="/knowledge/cost/" className="underline">料金を確認した民間22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -368,7 +368,7 @@ export default function KnowledgeMishima() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>三島市の縁結びイベント（2026年度）</td><td className={td}>1回 500円〜3,000円</td><td className={td}>体験・パーティーでの交流と1対1トーク、マッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>しずおかマリッジ</td><td className={td}>1年10,000円・2年16,000円（39歳以下の三島市民は1年5,000円・2年8,000円）</td><td className={td}>マッチングシステムでの検索と相談員への相談、婚活イベント</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

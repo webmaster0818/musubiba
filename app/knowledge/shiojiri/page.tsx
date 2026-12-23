@@ -120,7 +120,7 @@ export default function KnowledgeShiojiri() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>塩尻市は<strong>令和6年10月から</strong>、市役所1階の地域づくり課で、長野県の結婚マッチングシステム<Link href="/knowledge/nagano/" className="underline">NAGANO ai MATCH</Link>の登録・利用に関する相談と支援を行っています。相談は平日の予約制です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の窓口としての登録料・お見合い料・成婚料は<strong>ありません</strong>。別途、NAGANO ai MATCHの<strong>システム登録料（2年間で10,000円）</strong>がかかります。対象は18歳以上の独身で、市内在住・在勤または移住予定の方です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>昭和43年から続いた塩尻市友愛クラブ連合会の結婚相談会は、相談員の高齢化や登録者の減少を理由に<strong>令和6年9月に休会し、令和7年3月31日に解散</strong>しました。松本市のような相談員がお相手を紹介する市独自の結婚相談は、当サイトの確認では見つかりませんでした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、新婚世帯の住居費・引越費用などに<strong>最大70万円</strong>の補助があります（令和8年度）。塩尻市の婚姻件数は<strong>令和6年に{marriages}件</strong>です。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、新婚世帯の住居費・引越費用などに<strong>最大70万円</strong>の補助があります（令和8年度）。塩尻市の婚姻件数は<strong>令和6年に{marriages}件</strong>です。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -269,7 +269,7 @@ export default function KnowledgeShiojiri() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>塩尻市の窓口＋<Link href="/knowledge/nagano/" className="text-[#A08447] underline">NAGANO ai MATCH</Link></td><td className={td}>ご自身でシステムを検索し、お見合いを申し込む（長野県全域）</td><td className={td}>市の登録料等なし＋システム登録料10,000円（新規女性先着200名は令和9年3月31日まで1年間無料のキャンペーンあり）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/matsumoto/" className="text-[#A08447] underline">松本市の結婚支援</Link>（市外在住者も利用可）</td><td className={td}>相談員がお相手を探して紹介する</td><td className={td}>相談・登録料・会費・成功報酬なし（イベント参加費は別途）</td><td className={td}>5年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

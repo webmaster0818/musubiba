@@ -171,7 +171,7 @@ export default function KnowledgeFujinomiya() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>富士宮市社会福祉協議会</strong>が、総合福祉会館で登録料無料の結婚相談を行っています（毎月第2水曜日・第3土曜日・第4日曜日）。<strong>住所地を問わず</strong>独身の方が登録でき、相談員を通じた1対1のお見合いのほか、複数対複数のパーティーも開かれています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市は「出会い交流応援事業」として、2026年度に<strong>定員24人（男女各12人）の婚活イベントを4回</strong>計画しています。2026年8月16日・10月10日の回は終了し、次回は<strong>2026年12月20日（日）・参加費500円</strong>です（女性の追加募集の締切は12月15日）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、<strong>結婚新生活支援補助金（夫婦とも34歳以下は上限60万円、それ以外は上限30万円）</strong>を申請できます。国の基準では上限60万円は29歳以下ですが、富士宮市は30〜34歳への拡大分を市の財源で実施しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の富士宮市の婚姻件数は<strong>{last.city}件</strong>で、2016年から約{cityChange}%減少しました（当サイト算出）。担当者からの紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の富士宮市の婚姻件数は<strong>{last.city}件</strong>で、2016年から約{cityChange}%減少しました（当サイト算出）。担当者からの紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -369,7 +369,7 @@ export default function KnowledgeFujinomiya() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>富士宮市社会福祉協議会の結婚相談</td><td className={td}>登録料無料</td><td className={td}>相談員を通じた1対1のお見合い、複数対複数のパーティー</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>富士宮市の婚活イベント</td><td className={td}>2026年12月20日の回は500円</td><td className={td}>セミナーと個別トーク・フリートークでの交流</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>しずおかマリッジ</td><td className={td}>1年10,000円・2年16,000円（富士宮市の登録優待はなし）</td><td className={td}>会員自身によるお相手の検索と相談員への相談</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

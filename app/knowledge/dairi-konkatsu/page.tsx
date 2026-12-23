@@ -205,7 +205,7 @@ export default function KnowledgeDairiKonkatsu() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>良縁親の会の代理お見合いは<strong>1人14,000円（関東の特別開催は16,000円）</strong>で、入会金・成婚料はかかりません（2026年12月の開催案内）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが確認した主催者は、いずれも<strong>子ども本人の同意を前提</strong>としています。良縁親の会は「同意のない参加はできません」と明記しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>自治体の親向けセミナーは無料〜500円の例があり、香川県・横浜市・浜松市で開催を確認しました。いずれも単発の開催です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>子ども本人が結婚相談所で活動する場合、<Link href="/knowledge/cost/" className={a}>当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>子ども本人が結婚相談所で活動する場合、<Link href="/knowledge/cost/" className={a}>当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -323,7 +323,7 @@ export default function KnowledgeDairiKonkatsu() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">子ども本人が結婚相談所で活動する場合の費用</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              代理お見合い会は1回ごとの参加費で利用できますが、相手との連絡やお見合いの調整は当事者同士で行います。結婚相談所では、本人が入会して担当者の支援を受けながら活動します。当サイトが料金を確認した22社では、1年で成婚退会した場合の総額が125,400円〜709,500円（中央値399,200円）でした。各社の内訳は<Link href="/knowledge/cost/" className={a}>結婚相談所の費用</Link>のページに掲載しています。相談所の選び方は<Link href="/knowledge/how-to-choose/" className={a}>結婚相談所の選び方</Link>、入会から成婚までの手順は<Link href="/knowledge/flow/" className={a}>入会から成婚までの流れ</Link>でご確認いただけます。
+              代理お見合い会は1回ごとの参加費で利用できますが、相手との連絡やお見合いの調整は当事者同士で行います。結婚相談所では、本人が入会して担当者の支援を受けながら活動します。当サイトが料金を確認した22社では、1年で成婚退会した場合の総額が125,400円〜807,400円（中央値399,200円）でした。各社の内訳は<Link href="/knowledge/cost/" className={a}>結婚相談所の費用</Link>のページに掲載しています。相談所の選び方は<Link href="/knowledge/how-to-choose/" className={a}>結婚相談所の選び方</Link>、入会から成婚までの手順は<Link href="/knowledge/flow/" className={a}>入会から成婚までの流れ</Link>でご確認いただけます。
             </p>
           </div>
         </section>

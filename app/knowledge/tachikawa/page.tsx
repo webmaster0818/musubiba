@@ -199,7 +199,7 @@ export default function KnowledgeTachikawa() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>立川市は<strong>結婚新生活支援事業（夫婦ともに39歳以下・1世帯あたり最大30万円）</strong>を実施しています。申請期間は2027年3月31日までで、<strong>令和8年度予算13,500,000円のうち残額は8,867,000円（2026年12月1日現在）</strong>と市のページで公表されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>お相手探しについては、市の公式サイトで東京都のAIマッチングシステム<strong>「TOKYO縁結び」（登録料11,000円・2年間有効、月会費・成婚料なし）</strong>が紹介されています。完全オンラインのサービスで、立川市内に窓口はありません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>立川市が主催する婚活イベントや市独自の結婚相談窓口は、市の「結婚支援」カテゴリでは確認できませんでした（2026年12月8日時点）。東京都の交流イベントは、2026年11月7日に国分寺市の会場で、12月5日に「八王子de縁結び」が開かれています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>立川市の婚姻件数は2019年の<strong>{first.tachikawa}件から2025年は{last.tachikawa}件</strong>（約{tachikawaDrop}%減）で、東京都全体（約{tokyoDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>立川市の婚姻件数は2019年の<strong>{first.tachikawa}件から2025年は{last.tachikawa}件</strong>（約{tachikawaDrop}%減）で、東京都全体（約{tokyoDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -386,7 +386,7 @@ export default function KnowledgeTachikawa() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>TOKYO縁結び（東京都）</td><td className={td}>登録料11,000円（2年間）。月会費・お見合い料・成婚料なし</td><td className={td}>AIによる紹介（月最大4名）・検索での申込み（月6名まで）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>お試し結婚相談（東京都）</td><td className={td}>無料（TOKYO縁結びの会員が対象・期間中1回）</td><td className={td}>JMIC加盟の結婚相談所での無料お見合い（1回、Aコース）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

@@ -195,7 +195,7 @@ export default function KnowledgeHyogoDeai() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>ひょうご出会いサポートセンター（はばタン会員）</td><td className={td}>5,000円/年</td><td className={td}>15,000円</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/deaiba/" className="text-[#A08447] underline">いばらき出会いサポートセンター（であイバ）</Link></td><td className={td}>11,000円（3年間有効。条件に当たらない方は22,000円）</td><td className={td}>11,000円</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円</td><td className={td}>—</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円</td><td className={td}>—</td></tr>
                 </tbody>
               </table>
             </div>

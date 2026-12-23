@@ -26,7 +26,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   元の行：ibj_plans.csv（全プラン）・ibj_shop_summary.csv（代表値）。公式料金表との照合：enviamarriage.com/service・wedding-aisle.jp/plan・konkatsu-ane.com/price/・マリアージュ.com /price/・domarri.com
 //   比較用：IBJ 川崎市46件・横浜市97件（各市の一覧ページの相談所数、2026-12-19）
 // ・大手の店舗：オーネット公式「店舗一覧」（全国39店舗・神奈川県は横浜店）と町田店のページ
-// ・民間24社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 
 const D = "2026年12月19日";
 const CITY = "https://www.city.sagamihara.kanagawa.jp";
@@ -217,11 +217,11 @@ export default function KnowledgeSagamihara() {
                   <tr className={tr}><td className={td}><a href={SHINSEIKATSU_URL} {...ext}>結婚新生活・移住定住支援事業</a><br />（相模原市）</td><td className={td}>引越費用を最大15万円補助</td><td className={td}>2026年1月1日〜2027年3月31日に婚姻等をした39歳以下の夫婦等（所得などの条件あり）</td><td className={td}>2026年6月1日から申込順で受付中（予算到達で終了の場合あり）</td></tr>
                   <tr className={tr}><td className={td}><a href={KOIKANA_EVENT_URL} {...ext}>恋カナ！婚活イベント</a><br />（神奈川県主催）</td><td className={td}>回により異なる</td><td className={td}>神奈川県在住の独身の方（年齢は回により異なる）</td><td className={td}>令和8年度の相模原市内開催は第7回（10月24日・終了）。県内他市町の回は申込可</td></tr>
                   <tr className={tr}><td className={td}><a href={IBJ_CITY_URL} {...ext}>市内のIBJ加盟相談所</a><br />（民間・10件）</td><td className={td}>1年総額の中央値 429,000円（345,400円〜730,000円）</td><td className={td}>各相談所の入会条件による</td><td className={td}>相談所ごとの料金は下の表のとおり</td></tr>
-                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査24社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
+                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
                 </tbody>
               </table>
             </div>
-            <p className={src}>出典：表内の各公式ページ（いずれも{D}確認）。市内10件と24社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
+            <p className={src}>出典：表内の各公式ページ（いずれも{D}確認）。市内10件と22社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
           </div>
         </section>
 
@@ -301,7 +301,7 @@ export default function KnowledgeSagamihara() {
               </table>
             </div>
             <p>
-              10件の1年総額の中央値は429,000円で、当サイトが料金を確認した全国24社の中央値399,200円より約3万円高く、399,200円を下回る相談所は3件でした。項目別の中央値は、初期費用78,500円、月会費11,000円、成婚料220,000円です。成婚料は10件中5件が220,000円で、165,000円〜200,000円の相談所も4件ありました。区別の中央値は南区（5件）が429,000円、中央区（3件）が528,000円で、緑区は2件（345,400円と730,000円）です。
+              10件の1年総額の中央値は429,000円で、当サイトが料金を確認した全国22社の中央値399,200円より約3万円高く、399,200円を下回る相談所は3件でした。項目別の中央値は、初期費用78,500円、月会費11,000円、成婚料220,000円です。成婚料は10件中5件が220,000円で、165,000円〜200,000円の相談所も4件ありました。区別の中央値は南区（5件）が429,000円、中央区（3件）が528,000円で、緑区は2件（345,400円と730,000円）です。
             </p>
             <p>
               年代などの条件付きのプランを用意している相談所は4件あります。20代向けのプランは縁viaマリッジ、結婚相談所ルミナスシード（29歳以下）、Do Marriの3件で、条件付きプランを含めて最も低い1年総額は縁viaマリッジの20代向け応援プラン（336,000円）です。Tufiloには、相模原市在住の方を対象とした先着3名限定の「特別ご優待｜相模原応援プラン」（1年総額420,000円）が掲載されています。

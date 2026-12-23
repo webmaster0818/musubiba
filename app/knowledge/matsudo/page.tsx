@@ -24,7 +24,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   2019=000031981468 / 2020=000032118491 / 2021=000032235732 / 2022=000040101485 / 2023=000040207078 / 2024=000040320340 / 2025=000040503604
 //   元の行：vital_rows.csv（scripts/vital.py）。増減率・順位は当サイト算出。
 // ・未婚率：総務省統計局「令和2年国勢調査 人口等基本集計」第4-3表（statInfId=000032142476・国籍総数）。未婚 ÷（総数 − 配偶関係不詳）で当サイト算出（census_rows.csv・census_calc.csv）
-// ・民間24社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 
 const IBJ_CITY_URL = "https://www.ibjapan.com/area/chiba/matsudo/";
 const ibjShopUrl = (id: string) => `https://www.ibjapan.com/area/chiba/${id}/`;
@@ -87,7 +87,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "松戸市内の結婚相談所の料金はどのくらいですか？",
-    a: "IBJ公式サイトに掲載されている松戸市内の加盟相談所12件について、年代の条件がないプランのうち最も安いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）を当サイトで計算したところ、中央値は423,500円、範囲は223,200円〜622,600円でした。当サイトが料金を確認した全国24社の中央値399,200円を下回ったのは12件中6件です。お見合い料・オプション費用・更新料は含んでいません（2026年12月21日確認）。",
+    a: "IBJ公式サイトに掲載されている松戸市内の加盟相談所12件について、年代の条件がないプランのうち最も安いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）を当サイトで計算したところ、中央値は423,500円、範囲は223,200円〜622,600円でした。当サイトが料金を確認した全国22社の中央値399,200円を下回ったのは12件中6件です。お見合い料・オプション費用・更新料は含んでいません（2026年12月21日確認）。",
   },
   {
     q: "松戸市が主催する婚活イベントや結婚相談はありますか？",
@@ -180,7 +180,7 @@ export default function KnowledgeMatsudo() {
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full shrink-0" />松戸市の婚活は、市内の民間相談所が中心で、市の支援は結婚後の住まいの補助です
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている松戸市内の加盟相談所は<strong>12件</strong>です。各相談所の公表料金から成婚料込みの1年総額を計算すると、<strong>中央値は423,500円</strong>（223,200円〜622,600円）で、全国24社の中央値399,200円を下回るのは12件中6件でした。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている松戸市内の加盟相談所は<strong>12件</strong>です。各相談所の公表料金から成婚料込みの1年総額を計算すると、<strong>中央値は423,500円</strong>（223,200円〜622,600円）で、全国22社の中央値399,200円を下回るのは12件中6件でした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市主催の婚活イベントやお相手紹介は公式サイトで確認できませんでしたが、市は新婚世帯に<strong>最大60万円</strong>の結婚新生活住宅支援を行っています（令和8年11月30日現在で予算の約18％を受付済み）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>千葉県の婚活イベント<strong>「ちば縁むすび」</strong>の参画市町に松戸市は含まれていませんが、柏市・船橋市などに勤める方や、一部の回の女性参加者は対象になります。都内に通勤・通学する方は<strong>TOKYO縁結び</strong>も利用できます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>松戸市の婚姻件数は2025年に2,096件で、2019年から約12.4%減りました。2024年から2025年にかけては、県全体や柏市・市川市・船橋市が増えるなかで減少しています。</span></li>
@@ -198,12 +198,12 @@ export default function KnowledgeMatsudo() {
                   <tr className={tr}><td className={td}><a href={PREF_ENMUSUBI_URL} {...ext}>千葉県「ちば縁むすび」</a><br />（県と17市町の婚活イベント）</td><td className={td}>各回3,000円</td><td className={td}>松戸市は参画市町に含まれない。参画市町に在勤の方、一部の回の女性は対象</td><td className={td}>2027年2月の4回を募集中（締切は回ごと）</td></tr>
                   <tr className={tr}><td className={td}><a href={TOKYO_AI_URL} {...ext}>TOKYO縁結び</a><br />（東京都のAIマッチング）</td><td className={td}>登録料 11,000円（2年間）</td><td className={td}>東京都内に在勤・在学の方</td><td className={td}>受付中（お知らせに停止の告知なし）</td></tr>
                   <tr className={tr}><td className={td}><a href={NEWLIFE_URL} {...ext}>松戸市 結婚新生活住宅支援</a></td><td className={td}>補助 最大60万円（夫婦ともに39歳以下は最大30万円）</td><td className={td}>婚姻を機に市内に住む新婚世帯（所得などの要件あり）</td><td className={td}>受付中（令和9年3月31日必着・予算の約18％を受付済み）</td></tr>
-                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査24社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
+                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
                   <tr className={tr}><td className={td}>松戸市主催の婚活イベント・結婚相談</td><td className={td}>—</td><td className={td}>—</td><td className={td}>市の公式サイトで確認できませんでした</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月21日確認）。市内12件と24社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
+            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月21日確認）。市内12件と22社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
           </div>
         </section>
 
@@ -225,7 +225,7 @@ export default function KnowledgeMatsudo() {
             </div>
             <p className={src}>※「付近」はIBJの掲載が町名までの相談所です。ブライダルオフィス SAKURAの「20代応援コース」（1年総額385,000円）とフラット結婚相談所の「20代応援プラン」（同440,000円）は、年代の条件があるため代表値から除いています。</p>
             <p>
-              12件の1年総額の中央値は{num(median)}円で、当サイトが料金を確認した全国24社の中央値399,200円より約2.4万円高い水準です。ただし、399,200円を下回る相談所も12件中{below}件あり、市内の相談所の料金は低い層と高い層に分かれています。項目別の中央値は初期費用70,950円、月会費11,000円、成婚料220,000円です。成婚料は100,000円（わんにゃふるマリッジ）から275,000円（SAKURA・コネクション）まで幅があり、220,000円の相談所は12件中4件でした。
+              12件の1年総額の中央値は{num(median)}円で、当サイトが料金を確認した全国22社の中央値399,200円より約2.4万円高い水準です。ただし、399,200円を下回る相談所も12件中{below}件あり、市内の相談所の料金は低い層と高い層に分かれています。項目別の中央値は初期費用70,950円、月会費11,000円、成婚料220,000円です。成婚料は100,000円（わんにゃふるマリッジ）から275,000円（SAKURA・コネクション）まで幅があり、220,000円の相談所は12件中4件でした。
             </p>
             <h3 className="text-base font-medium text-[#2C2C2C] pt-2">お見合い料がかかるプランは、回数によって順位が変わります</h3>
             <p>

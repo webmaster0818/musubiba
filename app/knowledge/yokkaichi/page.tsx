@@ -166,7 +166,7 @@ export default function KnowledgeYokkaichi() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>四日市市は2023年9月から<strong>「四日市マリッジサポート事業」</strong>を行っています。市内在住・在勤の独身の方を対象に、出会いイベント（2026年度は参加費1,000円の回あり）、婚活セミナー、LINEでの婚活相談を提供しています。お相手を紹介する市営の結婚相談所は確認できませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>婚姻届を出した夫婦（夫婦ともに39歳以下など）には、市独自の<strong>結婚祝金10万円</strong>が交付されます。件数は令和5年度783件、令和6年度1,029件と公表されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2024年の四日市市の婚姻件数は<strong>{yokkaichi.marriage.toLocaleString("ja-JP")}件</strong>、婚姻率は人口千人当たり<strong>{yokkaichi.rate}</strong>で、当サイトが県の統計表で並べたところ<strong>三重県29市町で2番目</strong>に高い値でした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からの紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からの紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -328,7 +328,7 @@ export default function KnowledgeYokkaichi() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>四日市マリッジサポート事業（2026年度）</td><td className={td}>出会いイベント1回1,000円、セミナー・LINE相談は無料</td><td className={td}>イベントでの交流（お相手の紹介はなし）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/mie/" className="text-[#A08447] underline">三重県「みえむすび」</Link></td><td className={td}>登録料・成婚料なし</td><td className={td}>会員自身による検索とAIのおすすめ</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

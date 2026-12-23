@@ -119,7 +119,7 @@ export default function KnowledgeNakatsu() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>中津市は、大分県の<strong>「OITAえんむす部 出会いサポートセンター」</strong>の入会登録料・更新料（通常10,000円）のうち<strong>7,000円を助成</strong>しています。中津市民の自己負担は<strong>3,000円</strong>で、助成は<strong>1人1回限り</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターの登録は2年間有効のため、助成を使った場合の負担は<strong>1年あたり{perYear}円</strong>です（当サイト算出）。市の助成要件に年齢の条件はありません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市は、市内の企業・団体が開く婚活イベントを<strong>共催</strong>し、会場費や広告費を負担しています（1団体あたり上限20万円）。令和7年度の実績は、定員に対する参加者の割合が<strong>{eventPlan.rate}%</strong>、カップル成立は<strong>{eventPlan.couplesR7}組</strong>です。市の主催・共催イベントで出会って結婚し、市内に住む方には<strong>5万円相当の商品券</strong>が贈られます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和8年度の結婚新生活支援事業（新婚世帯への住居費補助）の案内は、市の公式サイトで確認できませんでした。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和8年度の結婚新生活支援事業（新婚世帯への住居費補助）の案内は、市の公式サイトで確認できませんでした。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -229,7 +229,7 @@ export default function KnowledgeNakatsu() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/oita/" className="text-[#A08447] underline">OITAえんむす部</Link>・中津市の助成を使う場合（1回目）</td><td className={td}>3,000円（2年間有効。1年あたり{perYear}円・当サイト算出）</td><td className={td}>会員自身の検索・AIによる紹介</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>同・助成を受けた後の更新</td><td className={td}>10,000円（自己負担）</td><td className={td}>同上</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>市が共催する婚活イベント</td><td className={td}>イベントごとに異なる（情報メールの登録は無料）</td><td className={td}>イベントでのマッチング</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

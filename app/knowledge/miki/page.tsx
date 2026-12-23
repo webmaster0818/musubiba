@@ -323,7 +323,7 @@ export default function KnowledgeMiki() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>みきで愛（出会い）サポートセンター（相談・紹介）</td><td className={td}>無料（飲食費などは自己負担）</td><td className={td}>出会いサポーター（ボランティア）が紹介</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>市内の婚活イベント</td><td className={td}>1回ごとの参加費（2026年4〜12月の回は500円〜7,500円）</td><td className={td}>イベントでのマッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link></td><td className={td}>5,000円/年（三木市の補助なし）</td><td className={td}>会員自身の検索・AIによる紹介</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

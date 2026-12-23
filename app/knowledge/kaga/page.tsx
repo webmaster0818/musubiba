@@ -183,7 +183,7 @@ export default function KnowledgeKaga() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月2日時点で、<strong>加賀市が運営する結婚相談所の案内は確認できませんでした</strong>。県の一覧では、加賀市（企画課）の事業として出会いのイベントを開く「結婚相談総合サポート事業」と「結婚新生活支援事業」が掲載されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の<strong>令和8年度「新婚生活支援事業」</strong>は、令和8年3月1日〜令和9年3月31日に婚姻届が受理された39歳以下の夫婦が対象で、上限は<strong>夫婦ともに29歳以下なら60万円、それ以外は30万円</strong>です（予算の範囲内）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市内の婚活イベントは<strong>加賀商工会議所とJA加賀青壮年部の主催</strong>が中心で、2026年9月5日の「浴衣恋活Party」では参加者26名のうち<strong>4組のカップル</strong>が成立したと報告されています。2026年12月2日時点で受付中の加賀市内のイベントは掲載されていません。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>加賀市の婚姻件数は2019年の<strong>{first.kaga}件から2024年は{last.kaga}件</strong>（約{kagaDrop}%減）で、県全体（約{prefDrop}%減）より減り方が大きくなっています。担当者による紹介を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>加賀市の婚姻件数は2019年の<strong>{first.kaga}件から2024年は{last.kaga}件</strong>（約{kagaDrop}%減）で、県全体（約{prefDrop}%減）より減り方が大きくなっています。担当者による紹介を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -340,7 +340,7 @@ export default function KnowledgeKaga() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>加賀市内の婚活イベント（2025年以降の掲載分）</td><td className={td}>1回 2,000円〜7,000円（参加費の掲載がある3件。男女・イベントで異なる）</td><td className={td}>年に数回。抽選で参加者を決定</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/ishikawa/" className="text-[#A08447] underline">いしかわ結婚支援センター いしかわ縁結びマッチング</Link></td><td className={td}>利用登録料10,000円／2年（令和9年3月31日までの新規登録は20歳代無料・30歳代5,000円）＋お見合い1回につき交通費1,000円</td><td className={td}>マイページで登録。対面の相談は金沢市の本部か小松市の出張相談（要予約）、オンライン相談も可</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>近隣市の店舗、またはオンライン型</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>近隣市の店舗、またはオンライン型</td></tr>
                 </tbody>
               </table>
             </div>

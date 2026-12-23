@@ -146,7 +146,7 @@ export default function KnowledgeTsukuba() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>つくば市は、センターが公表している<strong>入会登録料助成の設置市町村（23市町村）に入っていません</strong>（R8.4.1現在）。近隣ではつくばみらい市（8,000円）・龍ケ崎市（11,000円）などが助成しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>女性は<strong>2027年1月31日まで入会登録料が無料</strong>のキャンペーン中です。2026年11月1日現在の会員は3,646人で、<strong>男性が約61%</strong>を占めます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>つくば市は、マリッジサポーターが相談に応じる<strong>無料の「つくば市結婚相談会」を2026年12月22日</strong>に市役所で開きます（予約制）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。費用を抑えたい方は県のセンター、担当者の継続的なサポートを重視する方は民間、という比べ方が目安になります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。費用を抑えたい方は県のセンター、担当者の継続的なサポートを重視する方は民間、という比べ方が目安になります。</span></li>
           </ul>
         </div>
 
@@ -320,7 +320,7 @@ export default function KnowledgeTsukuba() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>茨城県「であイバ」（つくば市在住の方）</td><td className={td}>入会登録料11,000円（1年あたり約3,700円）。女性は2027年1月31日までの面談完了で無料</td><td className={td}>3年間</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>茨城県「であイバ」（つくばみらい市民で市の助成を利用）</td><td className={td}>11,000円から市の助成8,000円を差し引いた額（助成の条件は市に確認）</td><td className={td}>3年間</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/tochigi/" className="text-[#A08447] underline">栃木県「とちぎ結婚支援センター」</Link></td><td className={td}>入会登録料10,000円</td><td className={td}>2年間</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

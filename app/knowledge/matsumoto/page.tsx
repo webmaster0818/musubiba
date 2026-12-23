@@ -148,7 +148,7 @@ export default function KnowledgeMatsumoto() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>松本市は、若者参画課が<strong>市の結婚支援（結婚相談・お相手の紹介・イベント・セミナー）</strong>を行っています。窓口は<strong>なんなんひろば2階の結婚相談室</strong>で、相談日は月・水・木曜日と第2土曜日・第4日曜日（祝日を除く）、面談は予約制です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>相談・登録料・会費・成功報酬は<strong>かかりません</strong>。登録は18歳以上で配偶者のない方が対象で、<strong>有効期間は5年</strong>です。松本市外にお住まいの方も相談・登録できます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録者は<strong>{total}名（男性{tot.m}名・女性{tot.f}名、令和8年3月31日時点）</strong>で、年代別では30代が{thirties}名と最も多くなっています。市の結婚支援で出会って成婚した組数は<strong>令和7年度{latest.kumi}組</strong>、令和2〜7年度の合計{kumiTotal}組です（合計は当サイト算出）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録者は希望すれば、長野県全体でお相手を探す<Link href="/knowledge/nagano/" className="underline">NAGANO ai MATCH</Link>も利用できます（登録料は通常2年間で1万円）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録者は希望すれば、長野県全体でお相手を探す<Link href="/knowledge/nagano/" className="underline">NAGANO ai MATCH</Link>も利用できます（登録料は通常2年間で1万円）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -302,7 +302,7 @@ export default function KnowledgeMatsumoto() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>松本市の結婚支援</td><td className={td}>相談・登録料・会費・成功報酬なし（イベント参加費は別途）</td><td className={td}>5年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/nagano/" className="text-[#A08447] underline">長野県「NAGANO ai MATCH」</Link>（松本市で登録した方が希望する場合）</td><td className={td}>システム登録料10,000円（令和8年5月1日〜令和9年3月31日は新規女性先着200名が1年間無料）</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

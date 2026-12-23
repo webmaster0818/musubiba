@@ -103,7 +103,7 @@ export default function KnowledgeMie() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>三重県は<strong>2025年12月</strong>に、ご自身でお相手を探すマッチングシステム「みえむすび」を導入しました。運営はみえ出逢いサポートセンター（県の委託で株式会社デルタスタジオが運営）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>登録料・成婚料はかかりません</strong>。登録有効期間は本登録完了日から<strong>2年</strong>です。地域サポーターの顔合わせ同席を希望する場合のみ、1回1,000円がかかります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトの表示では、<strong>みえむすび申込者数は1,452名</strong>（令和8年10月末日時点）、センターを利用した成婚数は<strong>43組</strong>（平成26年度からの累計・イベント等による成婚を含む）です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が<strong>125,400円〜709,500円</strong>です。費用の差は大きい一方、みえむすびは申込み数などに上限があり、活動はご自身で進める仕組みです。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が<strong>125,400円〜807,400円</strong>です。費用の差は大きい一方、みえむすびは申込み数などに上限があり、活動はご自身で進める仕組みです。</span></li>
           </ul>
         </div>
 
@@ -213,7 +213,7 @@ export default function KnowledgeMie() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>三重県「みえむすび」</td><td className={td}>無料（地域サポーター同席は1回1,000円）</td><td className={td}>本登録から2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link></td><td className={td}>5,000円/年</td><td className={td}>1年（年ごとの登録手数料）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/deaiba/" className="text-[#A08447] underline">いばらき出会いサポートセンター（であイバ）</Link></td><td className={td}>11,000円（条件に当たらない方は22,000円）</td><td className={td}>3年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

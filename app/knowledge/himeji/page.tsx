@@ -267,7 +267,7 @@ export default function KnowledgeHimeji() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月6日時点で、<strong>姫路市が運営する結婚相談所の案内は確認できませんでした</strong>。代わりに市は、<strong>市内の結婚相談所7か所の入会費用を最大30,000円割り引く優待クーポン</strong>を、市内在住の<strong>20〜39歳</strong>の独身の方に交付しています（申請は2027年2月18日まで）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の<strong>ひょうご出会いサポートセンター</strong>のはばタン会員の登録料・更新料5,000円には、<strong>ひめじポイント5,000ポイント</strong>が給付されます。20〜39歳の独身男性には、マッチングアプリ「タップル」の3か月プランを自己負担なしで使える優待クーポンもあります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市内では、市主催の「ひめ恋」（2026年11月23日・男女各50名）や県主催の「ホテル de 婚活 2026 in 姫路」など、<strong>2025年4月以降に当サイトで確認できた婚活イベント・登録会は11回</strong>です。2026年12月6日時点で受付中の姫路市内のイベントは掲載されていません。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>姫路市の婚姻件数は2019年の<strong>{first.himeji.toLocaleString("ja-JP")}件から2025年は{last.himeji.toLocaleString("ja-JP")}件</strong>（約{himejiDrop}%減）で、県全体（約{hyogoDrop}%減）より減り方は小さくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>姫路市の婚姻件数は2019年の<strong>{first.himeji.toLocaleString("ja-JP")}件から2025年は{last.himeji.toLocaleString("ja-JP")}件</strong>（約{himejiDrop}%減）で、県全体（約{hyogoDrop}%減）より減り方は小さくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -487,7 +487,7 @@ export default function KnowledgeHimeji() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>同・40歳以上の姫路市民</td><td className={td}>5,000円/年（自己負担）</td><td className={td}>同上</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>市内の婚活イベント（2025年4月以降の掲載分）</td><td className={td}>1回あたり無料〜8,000円（宿泊付きのバス旅を含む）</td><td className={td}>イベントでのマッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>市内の結婚相談所（優待クーポン対象の7か所）・20〜39歳</td><td className={td}>入会に係る費用から最大30,000円を割引。月会費・成婚料などは各相談所の規定による</td><td className={td}>各相談所の規定による</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

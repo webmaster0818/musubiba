@@ -137,7 +137,7 @@ export default function KnowledgeTomakomai() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>苫小牧市（政策推進課）は<strong>2026年10月25日（日）</strong>に、苫小牧市民文化ホール ART CUBESで市主催の婚活パーティーを開催しました。対象は<strong>25〜39歳以下の就業している独身者</strong>で、市内在住の方または将来苫小牧市に住む意思のある方、<strong>参加費は1,000円</strong>、定員は男女各20名でした。当日は<strong>男女35名が参加し、8組のカップル</strong>が成立しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>この回は<strong>受付を終了し、開催済み</strong>です。2026年11月28日時点で、次回の日程は市の公式ページで確認できませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>パーティー以外に、苫小牧市は<strong>マッチングアプリの利用料を一律1万円助成</strong>しています（市内在住の18〜39歳の独身者、令和8年4月1日以降の基本料金の合計が1万円に達した場合）。北海道主催のオンライン婚活イベントは<strong>参加費無料</strong>で、2026年12月11日の回（30〜45歳）の申込みは12月6日に締め切られました。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>継続してお相手の紹介を受けたい場合は民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>継続してお相手の紹介を受けたい場合は民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -276,12 +276,12 @@ export default function KnowledgeTomakomai() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>苫小牧市主催の婚活パーティー</td><td className={td}>1,000円（2026年10月25日の回）</td><td className={td}>なし（パーティー形式）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>苫小牧市若者出会い創出サポート助成金</td><td className={td}>アプリの基本料金が合計1万円に達した場合に1万円を助成（年度内1回まで）</td><td className={td}>なし（アプリ利用の助成）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>北海道主催のオンライン婚活イベント</td><td className={td}>無料（通信費は自己負担）</td><td className={td}>なし（イベント形式）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              苫小牧市と北海道の公的な支援は費用を低く抑えられる一方で、市主催のパーティーは市の公式ページに掲載されている開催結果が1回分で、対象年齢も25〜39歳に限られます。40歳以上の方や、担当者からお相手の紹介を継続して受けたい方は、民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）です（<Link href="/knowledge/cost/" className="text-[#A08447] underline">結婚相談所の料金</Link>）。苫小牧市から利用する場合は、自宅から活動できるオンライン型の結婚相談所や、札幌市の結婚相談所と比べて検討するのが目安です。
+              苫小牧市と北海道の公的な支援は費用を低く抑えられる一方で、市主催のパーティーは市の公式ページに掲載されている開催結果が1回分で、対象年齢も25〜39歳に限られます。40歳以上の方や、担当者からお相手の紹介を継続して受けたい方は、民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）です（<Link href="/knowledge/cost/" className="text-[#A08447] underline">結婚相談所の料金</Link>）。苫小牧市から利用する場合は、自宅から活動できるオンライン型の結婚相談所や、札幌市の結婚相談所と比べて検討するのが目安です。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">※民間相談所の1年総額は、当サイトが公式サイトで初期費用・月会費・成婚料を確認した22社の計算値です。公的な支援の費用は、各公式サイトで2026年11月28日に確認した内容です。</p>
           </div>

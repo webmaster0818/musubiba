@@ -189,7 +189,7 @@ export default function KnowledgeToyooka() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の<strong>「omiai事業」</strong>（旧：縁むすびさん事業）は、事務局が希望条件に合うお相手を紹介する1対1のお見合いで、<strong>費用は無料</strong>（喫茶代のみ自己負担）です。相談窓口はアイティ4階で、平日に加えて第2・第4日曜日も予約制で開いています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>豊岡市社会福祉協議会の結婚相談所<strong>「Hapimari」</strong>も、登録料・紹介料は無料です。市の集計では、2016〜2025年度の10年間に市の結婚支援事業等で<strong>178組</strong>が成婚し、うちomiai事業とHapimariが各51組、婚活イベント「はーとピー」が68組です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年度は、但馬全域の合同イベント（5月）や北但1市2町の合同イベント（10月・カップル11組）を含め、<strong>市内で7件</strong>の婚活イベントが開かれました。<strong>12月12日には京丹後市と合同の40〜50歳向けイベント</strong>が受付中です（2026年11月23日時点）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>兵庫県の「ひょうご出会いサポートセンター」は年5,000円で、豊岡市は登録料の補助対象に入っていません。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>兵庫県の「ひょうご出会いサポートセンター」は年5,000円で、豊岡市は登録料の補助対象に入っていません。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -374,7 +374,7 @@ export default function KnowledgeToyooka() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>豊岡市社会福祉協議会 Hapimari</td><td className={td}>無料（お見合いの飲食代のみ）</td><td className={td}>担当の結婚相談員が紹介</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>豊岡市 はーとピー</td><td className={td}>1回ごとの参加費（2026年10月・12月の回は2,000円）</td><td className={td}>イベントでのマッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link></td><td className={td}>5,000円/年（豊岡市の補助なし）</td><td className={td}>会員自身の検索・AIによる紹介</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

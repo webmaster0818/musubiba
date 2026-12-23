@@ -174,7 +174,7 @@ export default function KnowledgeImari() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>伊万里市は、<strong>市役所1階の暮らしづくり課 男女協働・婚活応援係</strong>で婚活登録を受け付け、結婚支援相談員による<strong>無料のアドバイス</strong>を行っています。毎月<strong>第1・第3土曜日</strong>にも予約制で相談を受け付けており、2026年4月からは<strong>オンライン登録</strong>も始まっています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>平成22年度からの成婚者数は<strong>379人</strong>（うち登録者同士67組）、令和8年3月31日現在の実登録者数は<strong>315人（男性202人・女性113人）</strong>です（市の公表値）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和8年度は7月から翌年1月までに<strong>6回の婚活・恋活イベント</strong>が案内されています。2026年12月2日時点で申込みを受け付けているのは、<strong>2027年1月23日のスイーツビュッフェ（20歳代・30歳代、締切1月11日）</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の結婚新生活支援事業補助金は<strong>最大60万円</strong>で、令和9年2月28日までに婚姻届を提出した夫婦が対象です。夫婦ともに市内在住の場合は<strong>市の婚活登録をしていたことが要件</strong>です。担当者からの紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の結婚新生活支援事業補助金は<strong>最大60万円</strong>で、令和9年2月28日までに婚姻届を提出した夫婦が対象です。夫婦ともに市内在住の場合は<strong>市の婚活登録をしていたことが要件</strong>です。担当者からの紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -351,7 +351,7 @@ export default function KnowledgeImari() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>伊万里市の婚活登録・婚活相談</td><td className={td}>相談員のアドバイスは無料。イベントの参加費は令和8年度で2,000円〜4,000円</td><td className={td}>市役所1階の窓口、第1・第3土曜日の相談（予約制）、オンライン登録</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/saga/" className="text-[#A08447] underline">さが出会いサポートセンター</Link></td><td className={td}>会員登録料5,000円／1年。伊万里市の婚活推進事業の登録者は、上限5,000円の補助あり（令和8年4月1日〜令和9年3月31日の登録分）</td><td className={td}>センター（モラージュ佐賀）または唐津・鳥栖のサテライト会場へ来所予約。伊万里市内のサテライト会場はなし</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>近隣市の店舗、またはオンライン型</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>近隣市の店舗、またはオンライン型</td></tr>
                 </tbody>
               </table>
             </div>

@@ -182,7 +182,7 @@ export default function KnowledgeKisarazu() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>木更津市社会福祉協議会</strong>が、お相手探しを手伝う<strong>結婚相談</strong>を行っています。<strong>毎週火曜日の午前10時〜午後4時</strong>、木更津市民総合福祉会館で<strong>女性相談員2名</strong>が対応し、来所または電話で相談できます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は<strong>木更津市結婚新生活支援補助金</strong>を利用でき、上限は<strong>夫婦ともに29歳以下なら60万円、39歳以下なら30万円</strong>です。令和8年度の申請期間は2027年3月31日までですが、<strong>予算の上限に達した時点で受付を終了</strong>します。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>木更津市の婚姻件数は2019年の<strong>{first.kisarazu}件から2025年は{last.kisarazu}件</strong>（約{kisarazuDrop}%減）で、千葉県全体（約{chibaDrop}%減）より減り方が小さく、2025年は前年をわずかに上回りました。25〜34歳の未婚率は、男女とも千葉県・全国を下回っています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトのデータベースには、所在地が木更津市の結婚相談所を3件掲載しています（うち個別ページは2件）。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトのデータベースには、所在地が木更津市の結婚相談所を3件掲載しています（うち個別ページは2件）。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -363,7 +363,7 @@ export default function KnowledgeKisarazu() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>木更津市社会福祉協議会の結婚相談</td><td className={td}>社会福祉協議会のページに記載なし（市のページでは無料の相談窓口として案内）</td><td className={td}>女性相談員2名によるお相手探しの手伝い</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>千葉県「ちば部」のイベント</td><td className={td}>イベントごとに異なる（例：3,000円＋システム利用料165円）</td><td className={td}>趣味をきっかけにした交流（婚活目的の事業ではない）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

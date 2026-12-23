@@ -75,7 +75,7 @@ const faqs = [
   },
   {
     q: "世田谷区の公的な婚活支援と民間の結婚相談所はどう違いますか？",
-    a: "せた婚は1回3,000円のイベント、TOKYO縁結びは2年間11,000円のオンラインのマッチングで、どちらも専任の担当者がお相手を継続して提案する仕組みではありません。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）で、担当者によるお相手の提案や交際中の相談を行うところが多くあります。東京都は2027年1月31日まで、TOKYO縁結びの会員が結婚相談所のサービスを無料で体験できる「お試し結婚相談」を実施しています。",
+    a: "せた婚は1回3,000円のイベント、TOKYO縁結びは2年間11,000円のオンラインのマッチングで、どちらも専任の担当者がお相手を継続して提案する仕組みではありません。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）で、担当者によるお相手の提案や交際中の相談を行うところが多くあります。東京都は2027年1月31日まで、TOKYO縁結びの会員が結婚相談所のサービスを無料で体験できる「お試し結婚相談」を実施しています。",
   },
 ];
 
@@ -134,7 +134,7 @@ export default function KnowledgeSetagaya() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>世田谷区は婚活イベント<strong>「せたがや婚活イベント（せた婚）」を2026年12月5日に開催</strong>します。参加料は各回3,000円、定員は各回先着32名（男女各16名）で、申込期間は11月28日までです。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和8年度から、夫婦のいずれかが39歳以下の若者夫婦世帯などが区内で住宅を取得した場合に<strong>現金30万円とせたがやPay10万ポイント</strong>、区内の民間賃貸住宅に住み替えた場合にせたがやPay10万ポイントの応援金が交付されます（区内の居住期間などの条件があります）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和2年国勢調査から当サイトが算出した世田谷区の男性の未婚率は、<strong>40〜44歳で21.5%</strong>と特別区部（28.3%）・全国（29.1%）を下回ります。一方、25〜49歳の未婚者数は<strong>女性54,362人・男性46,966人</strong>で、すべての年齢階級で女性が男性を上回っています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>継続的にお相手の紹介を受ける公的な仕組みとしては、東京都の<strong>「TOKYO縁結び」（登録料11,000円・2年間）</strong>があります。担当者による支援を求める場合、当サイトが料金を確認した民間22社の1年総額は125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>継続的にお相手の紹介を受ける公的な仕組みとしては、東京都の<strong>「TOKYO縁結び」（登録料11,000円・2年間）</strong>があります。担当者による支援を求める場合、当サイトが料金を確認した民間22社の1年総額は125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -281,7 +281,7 @@ export default function KnowledgeSetagaya() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>せた婚（世田谷区）</td><td className={td}>1回3,000円（2026年12月5日の回）</td><td className={td}>1日限りのイベントでの個別トーク・フリータイム・マッチング発表</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>TOKYO縁結び（東京都）</td><td className={td}>11,000円/2年（1年あたり5,500円・当サイト算出）。月会費・お見合い料・成婚料なし</td><td className={td}>AIによる紹介・会員自身の検索。専任担当なし</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
                 </tbody>
               </table>
             </div>

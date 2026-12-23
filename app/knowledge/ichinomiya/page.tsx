@@ -177,7 +177,7 @@ export default function KnowledgeIchinomiya() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>一宮市の婚活支援事業のページには、市が運営する1対1のお見合い事業（市営の結婚相談所）の案内はありません（2026年11月27日時点）。市は青少年課が担当する婚活イベント<strong>「いち婚」</strong>と、婚活の基本を学ぶ<strong>ユースプラスセミナー</strong>を実施しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年度のいち婚は<strong>全3回・参加費1,500円〜4,500円</strong>で、男性は一宮市内に在住・在勤・在学の方、女性は住所を問わず独身の方が対象です。2026年11月27日時点で、1月16日の第2弾と2月13日の第3弾が受付中です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員登録してお相手の紹介を受けたい場合は、愛知県の<strong>あいち結婚サポートセンター（あいマリ）</strong>が利用できます。入会金・月会費・成婚料は<strong>無料</strong>で、対象は18歳から概ね49歳までの独身の方です。2026年10月31日時点の会員数は4,836名です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>一宮市の婚姻件数は<strong>令和6年に{marriages.toLocaleString("ja-JP")}件</strong>です。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>一宮市の婚姻件数は<strong>令和6年に{marriages.toLocaleString("ja-JP")}件</strong>です。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -337,7 +337,7 @@ export default function KnowledgeIchinomiya() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>一宮市「いち婚」</td><td className={td}>1回 1,500円〜4,500円（2026年度の3回）</td><td className={td}>イベントでの交流</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>一宮市 ユースプラスセミナー</td><td className={td}>無料</td><td className={td}>お相手の紹介はなし（婚活の進め方を学ぶ講座）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>あいち結婚サポートセンター（あいマリ）</td><td className={td}>入会金・月会費・成婚料なし（書類の取得手数料・飲食代などは実費）</td><td className={td}>AIによる紹介・会員自身の検索、相談員によるオンラインの相談</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

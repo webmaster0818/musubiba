@@ -213,7 +213,7 @@ export default function KnowledgeHakodate() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月7日時点で、<strong>函館市が運営する結婚相談所や市主催の婚活イベントの案内は確認できませんでした</strong>。市は令和7年度に若者の出会いや結婚に関する意識調査を行い、<strong>令和8年度は「出会いの場のサポートに係る検討」</strong>を進めるとしています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>函館市から利用できる公的な支援は、北海道の結婚サポートセンター「北海道コンカツ情報コンシェル」の<strong>無料のオンライン相談</strong>と、<strong>道主催の無料オンライン婚活イベント</strong>（残り3回）です。道のセンターはお相手の紹介を行っていません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>北斗市・出会いのまち♡ほくと実行委員会が、<strong>2027年1月24日に函館市若松町のホテルで居住地不問の婚活イベント（男女各50名・5,000円）</strong>を開きます。結婚新生活支援は、道の一覧で渡島管内が「該当市町村なし」です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>函館市の婚姻件数は2019年の<strong>{first.hakodate.toLocaleString("ja-JP")}件から2025年は{last.hakodate.toLocaleString("ja-JP")}件</strong>（約{hakodateDrop}%減）で、北海道全体（約{hokkaidoDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>函館市の婚姻件数は2019年の<strong>{first.hakodate.toLocaleString("ja-JP")}件から2025年は{last.hakodate.toLocaleString("ja-JP")}件</strong>（約{hakodateDrop}%減）で、北海道全体（約{hokkaidoDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -391,7 +391,7 @@ export default function KnowledgeHakodate() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>北海道コンカツ情報コンシェル（個別オンライン相談会）</td><td className={td}>無料</td><td className={td}>紹介・マッチングは行わない（相談のみ）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>道主催のオンライン婚活イベント</td><td className={td}>無料（通信料は自己負担）</td><td className={td}>イベントでのマッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>北斗市・出会いのまち♡ほくと実行委員会のイベント（函館市・北斗市で開催）</td><td className={td}>1回5,000円</td><td className={td}>イベントでのマッチング</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

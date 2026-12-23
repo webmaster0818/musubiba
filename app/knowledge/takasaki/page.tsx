@@ -131,7 +131,7 @@ export default function KnowledgeTakasaki() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月24日時点で、高崎市公式サイトと広報高崎の相談ガイドに<strong>市の結婚相談窓口（登録制のお見合い）の案内は見当たりません</strong>でした。市は、婚活イベントを開く企業・団体に<strong>最大10万円を補助する「たかさき縁結び応援団補助金」</strong>で出会いの場づくりを支援しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和7年度に補助を受けた婚活イベントは<strong>6件</strong>で、参加費は<strong>男性2,500円〜8,000円・女性1,500円〜5,000円</strong>（勤労青少年ホームの回は1人1,000円）でした。多くは20〜45歳の独身の方が対象です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月24日時点で申込みを受け付けているのは、<strong>12月20日（日）の「お見合い大作戦PART49」</strong>（吉井町・男性2,500円・女性1,500円、女性のみ募集中）です。群馬県の「あいぷろ」には、ほかに民間主催の高崎市内のイベントも掲載されています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者によるお相手の紹介や交際中の相談を求める場合は、民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は<strong>125,400円〜709,500円</strong>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者によるお相手の紹介や交際中の相談を求める場合は、民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は<strong>125,400円〜807,400円</strong>です。</span></li>
           </ul>
         </div>
 
@@ -255,7 +255,7 @@ export default function KnowledgeTakasaki() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>高崎市内の婚活イベント（市の補助事業・公的機関の回）</td><td className={td}>1回あたり男性2,500円〜8,000円・女性1,500円〜5,000円（令和7年度。勤労青少年ホームの回は1人1,000円）</td><td className={td}>体験＋昼食＋自由交流の形式が中心。年に数回、主に20〜45歳</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/gunma/" className="text-[#A08447] underline">群馬県「あいぷろ」</Link></td><td className={td}>登録不要。各イベントの参加費は個人負担</td><td className={td}>出会いイベントの情報発信。お見合いの仲介は行っていない</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>担当者によるお相手の提案や交際中の相談を行うところが多い</td></tr>
                 </tbody>
               </table>
             </div>

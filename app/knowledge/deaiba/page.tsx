@@ -128,7 +128,7 @@ export default function KnowledgeDeaiba() {
               </table>
             </div>
             <p>
-              民間の結婚相談所では、当サイトが公式サイトで料金を確認した24社のうち3項目を公表している22社の1年総額が125,400円〜709,500円でした（<Link href="/knowledge/cost/" className="text-[#A08447] underline">結婚相談所の料金</Link>）。であイバは3年間の費用が入会登録料のみです。活動はお相手探しから日程調整、交際後のセンターへの相談まで、ご自身のスマートフォン等で行う仕組みと案内されています（公式「新システムの特徴」）。担当者の関わり方は相談所ごとに異なるため、費用と支援の内容の両方を比べて選ぶことをおすすめします。
+              民間の結婚相談所では、当サイトが公式サイトで料金を確認した24社のうち3項目を公表している22社の1年総額が125,400円〜807,400円でした（<Link href="/knowledge/cost/" className="text-[#A08447] underline">結婚相談所の料金</Link>）。であイバは3年間の費用が入会登録料のみです。活動はお相手探しから日程調整、交際後のセンターへの相談まで、ご自身のスマートフォン等で行う仕組みと案内されています（公式「新システムの特徴」）。担当者の関わり方は相談所ごとに異なるため、費用と支援の内容の両方を比べて選ぶことをおすすめします。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={FAQ_URL} target="_blank" rel="noopener noreferrer" className="underline">いばらき出会いサポートセンター「よくあるご質問」</a>・<a href={SERVICE_URL} target="_blank" rel="noopener noreferrer" className="underline">「事業内容」</a>・<a href={SYSTEM_URL} target="_blank" rel="noopener noreferrer" className="underline">「新システムの特徴」</a>（いずれも2026年11月16日確認）。</p>
           </div>

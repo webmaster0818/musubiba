@@ -9,7 +9,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   代表プラン：年齢・属性・期間限定・SNS掲載協力などの条件がないプランのうち1年の活動費（成婚料別）が最も低いもの（並びは1年総額の順）。全プランが年齢・属性別の相談所は30代が入れるプラン（珊瑚礁はスタンダード=30〜39歳、良縁みなみ会は20代・30代コース）
 //   元の行は ibj_plans.csv（全プラン）・ibj_shop_summary.csv（代表プラン）。集計は scripts/agg.py
 // ・公式料金との照合：firstpath.jp（マイペース婚活プラン 月4,980円・入会金29,800円・成婚料49,800円 ほか）・konkatsu-enmusubi-lab.com/plan（プランの対象年齢と料金）・sakura-mariage.jp/price・hiromi-polaris.com/yourpolaris/service/（活動サポート費110,000円＋婚活開始コンサル・サポート費55,000円、IBJの初期費用181,500円と16,500円の差）。noam-marriage.com は名前解決できず未照合
-// ・民間24社の1年総額（成婚料込み）：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額（成婚料込み）：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 // ・練馬区「結婚・離婚」（ページ番号372-099-286、更新日2014年7月14日）：婚姻届・年金・引越しの手続きのみ
 // ・令和8年度 地域少子化対策重点推進交付金の練馬区実施事業は「ねりま子育て応援アプリの運用」：東京都福祉局「令和8年度 区市町村実施事業」（2026年12月15日更新）
 // ・TOKYO八結び イベントカレンダーで会場が練馬区の催しは、共栄商店会の盆踊り大会（橋戸新田公園、7月24・25日）と上泉えびす通り商店会の納涼盆踊り大会（大泉つつじ公園、7月25・26日）の2件：TOKYOふたりSTORY /hachimusubicalendar/
@@ -203,7 +203,7 @@ export default function KnowledgeNerima() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの練馬区のページには<strong>15件</strong>の相談所が掲載されています。1年で成婚した場合の総額（入会時初期費用＋月会費12か月分＋成婚料）は<strong>{yen(wMin)}〜{yen(wMax)}（中央値{yen(wMed)}）</strong>です。成婚料を除いた1年の活動費は中央値{yen(yMed)}で、成婚料は15件中{fee220}件が220,000円です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが調べた全国24社の1年総額の中央値399,200円を下回るのは<strong>15件中{under}件</strong>です。最も低い{yen(wMin)}は、自分でお相手を検索して申し込む形式のプランです。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが調べた全国22社の1年総額の中央値399,200円を下回るのは<strong>15件中{under}件</strong>です。最も低い{yen(wMin)}は、自分でお相手を検索して申し込む形式のプランです。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>練馬区が主催する婚活イベントや結婚相談は、区の公式サイトで確認できませんでした。公的な支援は、東京都の<strong>TOKYO縁結び（登録料11,000円で2年間）</strong>と、会員が無料で相談所を体験できる<strong>お試し結婚相談（2027年3月31日まで）</strong>が中心です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の練馬区の婚姻件数は<strong>{num(last.ward)}件</strong>で23区中3番目に多く、2023年から{pct(y2023.ward, last.ward)}%増えました。25〜39歳の未婚者は女性が男性をわずかに上回ります。</span></li>
           </ul>
@@ -253,7 +253,7 @@ export default function KnowledgeNerima() {
               最寄り駅の記載があるのは7件で、練馬駅が2件（徒歩1分・2分）、豊島園駅・桜台駅・中村橋駅・小竹向原駅が各1件です。練馬駅の2件（さくらマリアージュ東京・10pigeons）は、IBJのページ上で同じビルの同じ階の住所が記載されています。残りの8件は町名までの記載で、桜台近辺が2件あります。10pigeonsはオンラインと出張での対応を掲げているため、面談の場所は予約時に確認する必要があります。
             </p>
             <p>
-              当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国24社の1年総額（成婚料込み）は中央値{yen(COST_MEDIAN)}（125,400円〜807,400円）</Link>です。練馬区内15件の1年総額の中央値{yen(wMed)}はこれを約{Math.round((wMed - COST_MEDIAN) / 10000)}万円上回り、{yen(COST_MEDIAN)}未満は15件中{under}件（First Path・NOAM・珊瑚礁）でした。
+              当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国22社の1年総額（成婚料込み）は中央値{yen(COST_MEDIAN)}（125,400円〜807,400円）</Link>です。練馬区内15件の1年総額の中央値{yen(wMed)}はこれを約{Math.round((wMed - COST_MEDIAN) / 10000)}万円上回り、{yen(COST_MEDIAN)}未満は15件中{under}件（First Path・NOAM・珊瑚礁）でした。
             </p>
             <p>年齢・属性・期間などの条件がつく主なプランは次のとおりです（IBJの掲載額。40歳以上・51歳以上向けのプランは省略）。</p>
             <div className="overflow-x-auto">

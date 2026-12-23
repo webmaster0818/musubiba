@@ -138,7 +138,7 @@ export default function KnowledgeFukui() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>「ふく恋（ふくい婚活サポートセンター）」は、<strong>県と県内全市町で構成する「ふくい結婚応援協議会」</strong>が運営する公的な結婚支援センターです。スマートフォンでお相手を検索できるほか、AIが希望条件や価値観診断の結果をもとにお相手の紹介状を配信します。拠点は<strong>福井市中央のセンターと、若狭町の嶺南サテライト</strong>の2か所です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>利用登録料は<strong>{fee.toLocaleString()}円（登録から2年間有効）</strong>で、1年あたりに換算すると{perYear.toLocaleString()}円です（当サイト算出）。2026年8月1日〜2027年3月31日は、<strong>新たに登録する独身女性の登録料が5,000円</strong>になるキャンペーンが実施されています。「ふくい結婚応援企業」に勤務する方は男女とも5,000円です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録料の助成は、<strong>池田町が全額、勝山市・敦賀市・越前市・鯖江市が半額</strong>です（当サイトが2026年11月22日に確認した範囲）。このほか、福井県婦人福祉協議会が運営する<strong>福井県結婚相談所（登録料1,000円・成婚時4,000円）</strong>が県内{venues}か所の会場で相談に応じています（会場数は当サイトが数えた値）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。公的な窓口は費用を大きく抑えられる一方、ふく恋に登録できるのは原則として県内在住・在勤で定住予定の方、または福井県への移住を予定している方です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。公的な窓口は費用を大きく抑えられる一方、ふく恋に登録できるのは原則として県内在住・在勤で定住予定の方、または福井県への移住を予定している方です。</span></li>
           </ul>
         </div>
 
@@ -283,7 +283,7 @@ export default function KnowledgeFukui() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/gifu/" className="text-[#A08447] underline">岐阜県「おみサポ・ぎふ」</Link></td><td className={td}>登録・利用無料</td><td className={td}>—</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/nagano/" className="text-[#A08447] underline">長野県「NAGANO ai MATCH」</Link></td><td className={td}>システム登録料10,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/niigata/" className="text-[#A08447] underline">新潟県「ハートマッチにいがた」</Link></td><td className={td}>20〜39歳は入会登録料無料、40歳以上11,000円。お引合せごとに1人2,100円</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

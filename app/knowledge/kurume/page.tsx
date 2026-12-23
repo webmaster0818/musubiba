@@ -231,7 +231,7 @@ export default function KnowledgeKurume() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>久留米市は<strong>「ほとめき♡ときめき婚活イベント」</strong>を開いています。令和8年度は<strong>2027年2月13日（土）に石橋文化会館</strong>で、18〜39歳の独身の方を対象に<strong>男女各25名・参加料金2,000円</strong>で開催予定です（申込期間は2026年12月24日〜2027年1月22日）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市内の久留米リサーチセンタービル7階に、1対1のお見合いを調整する<strong>「ちくご出会いサポートセンターJUNOALL」</strong>があります。JUNOALLのセンター一覧では<strong>費用は「無料」</strong>と記載されています（20歳以上の独身の方が対象・完全予約制）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新婚世帯には<strong>久留米市結婚新生活支援補助金（夫婦ともに29歳以下は最大60万円、39歳以下は最大30万円）</strong>があります。令和8年度の締切は2027年2月26日で、予算の上限に達した時点で受付を終了します。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>久留米市の婚姻件数は2019年の<strong>{first.kurume.toLocaleString("ja-JP")}件から2025年は{last.kurume.toLocaleString("ja-JP")}件</strong>（約{kurumeDrop}%減）で、県全体（約{fukuokaDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>久留米市の婚姻件数は2019年の<strong>{first.kurume.toLocaleString("ja-JP")}件から2025年は{last.kurume.toLocaleString("ja-JP")}件</strong>（約{kurumeDrop}%減）で、県全体（約{fukuokaDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -457,7 +457,7 @@ export default function KnowledgeKurume() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/chikugo/" className="text-[#A08447] underline">八女・筑後結婚サポートセンター</Link>（女性、または2市1町に在住・在勤・移住予定の男性）</td><td className={td}>登録料3,000円（2年間有効）。お見合い料・成婚料なし</td><td className={td}>センター内でのプロフィール閲覧</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>久留米市の婚活イベント（令和7年度以降の3回）</td><td className={td}>1回あたり1,500円〜2,000円</td><td className={td}>イベントでのマッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>福岡ふらっとカフェ（久留米会場）</td><td className={td}>1回あたり1,000円程度</td><td className={td}>交流の場（マッチングの仕組みの記載なし）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

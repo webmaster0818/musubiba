@@ -197,7 +197,7 @@ export default function KnowledgeFujieda() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>藤枝市は<strong>25〜35歳の独身の方を主な対象とする恋活イベント</strong>を年間を通して開いています。2026年度は4回の予定で、3回が実施済み、<strong>4回目は2027年1月30日（土）の「恋活×利き茶体験 in ふじえだ」</strong>（男女各15名・抽選・参加費1,000円）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は<strong>新婚生活サポート補助金</strong>を利用できます。国の基準（上限60万円・30万円）に市が独自に上乗せしており、婚姻を機に<strong>夫婦で市外から転入した29歳以下の世帯は最大80万円</strong>です。申請期間は市のページでは2027年2月26日までです。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市が案内する県の結婚支援センター<strong>「しずおかマリッジ」は、2026年12月8日からシステムを停止</strong>しており、新規の入会申込は一時停止中です（復旧まで1〜2か月程度の見込み）。藤枝市はしずおかマリッジの登録料の優待制度を導入していません。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の藤枝市の婚姻件数は<strong>{last.fujieda}件</strong>で、2019年から約{fujiedaDrop}%減りました（県全体は約{prefDrop}%減）。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の藤枝市の婚姻件数は<strong>{last.fujieda}件</strong>で、2019年から約{fujiedaDrop}%減りました（県全体は約{prefDrop}%減）。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -424,7 +424,7 @@ export default function KnowledgeFujieda() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>藤枝市の恋活イベント</td><td className={td}>1回500円〜1,000円（2026年度の市の案内による）</td><td className={td}>体験型イベントでの個別トーク・フリータイムの後、マッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>しずおかマリッジ（静岡県と市町）</td><td className={td}>登録料 1年10,000円・2年16,000円（藤枝市の優待なし）。2026年12月13日時点で新規入会申込は一時停止中</td><td className={td}>マッチングシステムでの検索と相談員による結婚相談、婚活イベント</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>
               </table>
             </div>

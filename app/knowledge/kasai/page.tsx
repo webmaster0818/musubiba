@@ -141,7 +141,7 @@ export default function KnowledgeKasai() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>加西市・丹波市・多可町の2市1町による<strong>合同恋活イベント</strong>が、<strong>2027年3月7日（日）</strong>に多可町で初めて開かれます。概ね20〜39歳の独身男女が対象で、<strong>男女各12名・参加費無料</strong>、申込みは2027年1月1日〜2月14日です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後の住まいについては、<strong>新婚世帯向け家賃補助（月額上限12,000円・最長36か月・所得制限なし）</strong>と、<strong>結婚新生活支援（上限30万円、夫婦とも29歳以下は60万円）</strong>が用意されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市が運営する1対1の結婚相談窓口と、ひょうご出会いサポートセンターの<strong>登録料補助</strong>は、2026年11月28日時点で確認できませんでした。継続的な紹介を受ける公的な手段は、県のセンター（はばタン会員 年5,000円）が中心です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の統計書では、加西市に本籍を置く方の婚姻数は平成27年の626から令和6年の513に、合計特殊出生率は1.35から1.05に下がっています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の統計書では、加西市に本籍を置く方の婚姻数は平成27年の626から令和6年の513に、合計特殊出生率は1.35から1.05に下がっています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -259,7 +259,7 @@ export default function KnowledgeKasai() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>加西市・丹波市・多可町合同恋活イベント</td><td className={td}>無料</td><td className={td}>イベントでのマッチング（2027年3月に初開催）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link></td><td className={td}>5,000円/年（加西市の補助なし）</td><td className={td}>会員自身の検索・お見合いの申込み</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

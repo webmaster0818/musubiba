@@ -25,7 +25,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   2019=000031981485 / 2020=000032118508 / 2021=000032235749 / 2022=000040101502 / 2023=000040207095 / 2024=000040320357 / 2025=000040503621
 //   元の行：vital_rows.csv（scripts/vital.py）。増減率・割合・順位は当サイト算出。
 // ・未婚率：総務省統計局「令和2年国勢調査 人口等基本集計」第4-3表（statInfId=000032142476・国籍総数）。未婚 ÷（総数 − 配偶関係不詳）で当サイト算出（census_rows.csv・census_calc.csv）
-// ・民間24社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 
 const IBJ_CITY_URL = "https://www.ibjapan.com/area/nara/kashihara/";
 const IBJ_PREF_URL = "https://www.ibjapan.com/area/nara/";
@@ -97,7 +97,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "橿原市内の結婚相談所の料金はどのくらいですか？",
-    a: "IBJ公式サイトに掲載されている橿原市内の加盟相談所4件について、年代などの条件がないプランのうち最も安いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）を当サイトで計算したところ、中央値は477,400円、範囲は420,000円〜510,400円でした。当サイトが料金を確認した全国24社の中央値399,200円を下回る相談所はありませんでした。お見合い料やオプション費用は含んでいません（2026年12月20日確認）。",
+    a: "IBJ公式サイトに掲載されている橿原市内の加盟相談所4件について、年代などの条件がないプランのうち最も安いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）を当サイトで計算したところ、中央値は477,400円、範囲は420,000円〜510,400円でした。当サイトが料金を確認した全国22社の中央値399,200円を下回る相談所はありませんでした。お見合い料やオプション費用は含んでいません（2026年12月20日確認）。",
   },
   {
     q: "橿原市の「かしはら婚活ルーム」はまだ利用できますか？",
@@ -195,7 +195,7 @@ export default function KnowledgeKashihara() {
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full shrink-0" />橿原市の公的な結婚相談の窓口は2027年3月で終了し、民間の相談所と出会いのイベントが中心になります
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている橿原市内の加盟相談所は<strong>4件</strong>で、奈良県内では奈良市（18件）に次いで多い市です。各相談所の公表料金から成婚料込みの1年総額を計算すると、<strong>中央値は477,400円</strong>（420,000円〜510,400円）で、全国24社の中央値399,200円を下回る相談所はありませんでした。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている橿原市内の加盟相談所は<strong>4件</strong>で、奈良県内では奈良市（18件）に次いで多い市です。各相談所の公表料金から成婚料込みの1年総額を計算すると、<strong>中央値は477,400円</strong>（420,000円〜510,400円）で、全国22社の中央値399,200円を下回る相談所はありませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の無料の結婚相談の場<strong>「かしはら婚活ルーム」と、無料でお見合いを仲介する「かしはら縁結び制度」は、2027年3月31日で終了</strong>します（2026年12月17日告知）。縁結び制度の新規登録は12月末で終了します。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市主催の婚活イベントは2025年7月〜2026年11月に<strong>5回</strong>開かれ、カップルは<strong>合計{couples}組</strong>成立しました。奈良県の「なら結婚応援団」は会員登録制のマッチングを行っておらず、イベントの情報発信が中心です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>橿原市の婚姻件数は2025年に519件で、2019年より約10.7%減りましたが、県全体（約25.5%減）より減り方は小さく、県内の市では奈良市に次いで2番目に多い件数です。</span></li>
@@ -214,11 +214,11 @@ export default function KnowledgeKashihara() {
                   <tr className={tr}><td className={td}>かしはら縁結び制度<br />（市・お見合いの仲介）</td><td className={td}>無料</td><td className={td}>市内在住、または結婚後に市内に住むことに関心がある20歳以上50歳未満の独身の方</td><td className={td}>新規登録は12月末で終了。制度は2027年3月31日で終了</td></tr>
                   <tr className={tr}><td className={td}><a href={EVENT_R8_URL} {...ext}>市主催の婚活イベント</a><br />（かしはら結婚サポーター）</td><td className={td}>確認できた回は1人1,000円</td><td className={td}>回ごとに年齢を設定（20〜49歳の範囲）</td><td className={td}>直近は2026年11月29日。次回の案内は確認できませんでした</td></tr>
                   <tr className={tr}><td className={td}><a href={NARADEAI_URL} {...ext}>なら結婚応援団</a><br />（奈良県・イベント情報の発信）</td><td className={td}>イベントごとに主催者が設定</td><td className={td}>イベントごとの年齢範囲の独身の方。県外在住の方も参加可</td><td className={td}>募集中13件を掲載。橿原市内の会場はなし</td></tr>
-                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査24社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
+                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
                 </tbody>
               </table>
             </div>
-            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月20日確認）。市内4件と24社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
+            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月20日確認）。市内4件と22社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
           </div>
         </section>
 
@@ -240,7 +240,7 @@ export default function KnowledgeKashihara() {
             </div>
             <p className={src}>※「付近」はIBJの掲載が町名までの相談所です。さくら咲ク結婚相談所の「U29プラン」（1年総額376,200円）と、HaRiS mariage の「20代幸せスタートプラン」（同418,000円）は、年齢の条件があるため代表値から除いています。</p>
             <p>
-              4件の1年総額の中央値は{num(median)}円で、当サイトが料金を確認した全国24社の中央値399,200円より約7.8万円高い水準です。399,200円を下回る相談所は4件中{below}件でした。項目別の中央値は初期費用132,000円、月会費12,100円、成婚料199,000円です。最も総額が低いRose rougeは、初期費用100,000円・月会費10,000円と4件の中で最も低く設定されています。
+              4件の1年総額の中央値は{num(median)}円で、当サイトが料金を確認した全国22社の中央値399,200円より約7.8万円高い水準です。399,200円を下回る相談所は4件中{below}件でした。項目別の中央値は初期費用132,000円、月会費12,100円、成婚料199,000円です。最も総額が低いRose rougeは、初期費用100,000円・月会費10,000円と4件の中で最も低く設定されています。
             </p>
             <p>
               成婚料は4件とも異なり、Ring the Bell の154,000円が最も低く、HaRiS mariage の220,000円が最も高くなっています。Ring the Bell は初期費用と月会費が4件の中で最も高い一方で成婚料が低いため、活動期間が1年より長くなるほど、ほかの相談所との総額の差は広がります。どの費用に重きを置いた料金体系かを、活動期間の見込みと合わせて比べることをおすすめします。

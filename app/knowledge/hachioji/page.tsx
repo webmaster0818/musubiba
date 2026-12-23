@@ -262,7 +262,7 @@ export default function KnowledgeHachioji() {
               IBJの相談所ページの料金には「最新ではない可能性があります」との注記があるため、当サイトでは、公式サイトの記載がない縁結い処 寿々良を除く7件の公式料金ページと照合しました。Re-marriage東京・フラワーマリアージュ天使・Grand Flow・LaLa縁結び・Atelier de Mariage（料金表の画像）の5件は、上の表と同じ金額です。桜結び八王子は、上部の料金表（登録費・入会金・プロフィール作成費の合計80,000円）が一致しましたが、同じページの下部に金額の異なる「スタンダードプラン」の記載もあります。Hanabusa Pairingは、公式の料金表の会員登録費・入会金・サポート費の合計がIBJの初期費用と一致する一方、同じ表に「登録料」の行が別にあり、当サイトでは扱いを確定できませんでした。入会前の無料相談で、初期費用の内訳とお見合い料の有無を書面で確認するのが確実です。
             </p>
             <p>
-              当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国の24社の1年総額は中央値399,200円（125,400円〜807,400円）</Link>で、市内8件の中央値{yen(median)}はこれを上回ります。
+              当サイトが公式料金を確認した<Link href="/knowledge/cost/" className="underline">全国の22社の1年総額は中央値399,200円（125,400円〜807,400円）</Link>で、市内8件の中央値{yen(median)}はこれを上回ります。
             </p>
             <p className={note}>出典：<a href={IBJ_HACHIOJI_URL} {...ext}>IBJ「東京都八王子市のおすすめ結婚相談所一覧」</a>と各相談所ページ、{agencies.filter((a) => a.official).map((a, i) => (<span key={a.id}>{i > 0 ? "・" : ""}<a href={a.official} {...ext}>{a.name}</a></span>))}の公式料金ページ（いずれも2026年12月18日確認・税込）。8件はIBJの加盟店に限った集計で、他の連盟だけに加盟する相談所は含みません。</p>
           </div>

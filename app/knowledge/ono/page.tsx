@@ -156,7 +156,7 @@ export default function KnowledgeOno() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトでは、2026年11月27日時点で、小野市の公式サイトに<strong>市が運営する結婚相談・市主催の婚活イベント・県センターの登録料補助</strong>の案内を確認できませんでした。三木市の「みきで愛（出会い）サポートセンター」のような市の結婚相談窓口は、小野市では案内されていません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>小野市民が利用できる公的な結婚相談は、兵庫県の<strong>「ひょうご出会いサポートセンター」</strong>です。はばタン会員の登録手数料は<strong>年5,000円</strong>で、登録料を補助する令和8年度の9市町に小野市は含まれていません。本籍が小野市の方は、独身証明書（300円）と合わせて初年度<strong>5,300円</strong>が目安です（当サイト計算）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後の住居費などを補助する<strong>結婚新生活支援事業</strong>は、県が公表している令和7年度の実施市町（26市町）に小野市が含まれていません。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の統計書によると、小野市の婚姻件数は<strong>平成14年度の291件から令和6年度の117件</strong>へ、約4割の水準まで減っています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の統計書によると、小野市の婚姻件数は<strong>平成14年度の291件から令和6年度の117件</strong>へ、約4割の水準まで減っています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -290,7 +290,7 @@ export default function KnowledgeOno() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link>・小野市民</td><td className={td}>5,000円/年（小野市の補助なし）。本籍が小野市の方は独身証明書300円を加えて初年度5,300円が目安</td><td className={td}>会員自身の検索・AIによる紹介</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>近隣（三木市内）の婚活イベント</td><td className={td}>1回ごとの参加費（2026年12月の受付中3件は500円〜6,500円）</td><td className={td}>イベントでのマッチング</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

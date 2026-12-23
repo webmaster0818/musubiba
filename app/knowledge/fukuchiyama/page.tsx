@@ -156,7 +156,7 @@ export default function KnowledgeFukuchiyama() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>京都府は平成27年10月10日に「きょうと婚活応援センター」（京都市中京区）を開設しました。<strong>府内在住・在勤の20歳以上の独身の方</strong>が対象で、福知山市の方も入会できます。面談はオンラインでも受けられます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>月会費・成婚料はかかりません。AIマッチングシステム「きょう婚ナビ」を使う場合のみ<strong>利用実費3,000円（1回限り）</strong>で、20代の方は令和9年3月31日までのキャンペーンで無料です。会員期間は2年間です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>福知山市内では、<strong>福知山商工会議所青年部の「ふくちde愛」（2025年7月・2026年7月）</strong>と、<strong>府の会員登録会（2026年8月30日）</strong>が開かれています（いずれも終了）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。費用を抑えたい方は府のセンター、担当者の継続的なサポートを重視する方は民間、という比べ方が目安になります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。費用を抑えたい方は府のセンター、担当者の継続的なサポートを重視する方は民間、という比べ方が目安になります。</span></li>
           </ul>
         </div>
 
@@ -283,7 +283,7 @@ export default function KnowledgeFukuchiyama() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>京都府「きょうと婚活応援センター」</td><td className={td}>きょう婚ナビ利用実費3,000円（1回限り。20代は令和9年3月31日まで無料）。イベント会員は登録無料</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link></td><td className={td}>5,000円/年</td><td className={td}>1年（年ごとの登録手数料）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/mie/" className="text-[#A08447] underline">三重県「みえむすび」</Link></td><td className={td}>無料（地域サポーター同席は1回1,000円）</td><td className={td}>本登録から2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

@@ -14,7 +14,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・令和8年度 地域少子化対策重点推進交付金：こども家庭庁「活用状況【東京都】」（令和8年6月25日現在。結婚新生活支援は立川市のみ・墨田区の掲載なし）、東京都福祉局（2026年12月15日更新・墨田区の掲載なし）
 // ・向島百花園の交流イベント：東京都 報道発表 2024年6月20日。新春のベイエリアde縁結び：江東区（ページ番号40505）
 // ・TOKYO縁結び・お試し結婚相談：TOKYOふたりSTORY 各ページ。お知らせ一覧に停止の告知なし
-// ・民間24社の1年総額（成婚料込み）：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額（成婚料込み）：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 // ・婚姻件数・出生数 2019〜2025年：厚生労働省「人口動態統計（確定数）」中巻 総覧 第2表（13東京都）「13107墨田区」行
 //   e-Stat statInfId 2019=000031981469 / 2020=000032118492 / 2021=000032235733 / 2022=000040101486 / 2023=000040207079 / 2024=000040320341 / 2025=000040503605（fileKind=1）
 //   増減率・23区中の順位は当サイト算出（vital_rows.csv・scripts/vital.py）
@@ -254,7 +254,7 @@ export default function KnowledgeSumida() {
               8件の1年総額は{yen(wMin)}〜{yen(wMax)}で、中央値は{yen(wMed)}でした。項目ごとの中央値は、入会時初期費用{yen(median(agencies.map((a) => a.init)))}、月会費{yen(median(agencies.map((a) => a.month)))}、成婚料{yen(median(agencies.map((a) => a.fee)))}、成婚料を除いた1年の活動費{yen(yMed)}（{yen(yMin)}〜{yen(yMax)}）でした。入会時初期費用は8件とも100,000円未満で、33,000円〜99,000円に収まっています。
             </p>
             <p>
-              当サイトが公式サイトで料金を確かめた<Link href="/knowledge/cost/" className="underline">24社の1年総額（成婚料込み・中央値{yen(COST_MEDIAN)}、125,400円〜807,400円）</Link>と比べると、墨田区内の8件の中央値は{yen(wMed - COST_MEDIAN)}高い水準です。{yen(COST_MEDIAN)}未満は8件中{under.length}件（{under.map((a) => a.name).join("・")}）でした。IBJの掲載額をもとに集計した近隣の区の中央値は、<Link href="/knowledge/koto/" className="underline">江東区</Link>が462,000円（18件）、<Link href="/knowledge/katsushika/" className="underline">葛飾区</Link>が499,000円（8件）で、墨田区は3区のなかで最も低くなっています。墨田区の8件をIBJの掲載額だけで集計した場合も、中央値は414,500円で変わりません。
+              当サイトが公式サイトで料金を確かめた<Link href="/knowledge/cost/" className="underline">22社の1年総額（成婚料込み・中央値{yen(COST_MEDIAN)}、125,400円〜807,400円）</Link>と比べると、墨田区内の8件の中央値は{yen(wMed - COST_MEDIAN)}高い水準です。{yen(COST_MEDIAN)}未満は8件中{under.length}件（{under.map((a) => a.name).join("・")}）でした。IBJの掲載額をもとに集計した近隣の区の中央値は、<Link href="/knowledge/koto/" className="underline">江東区</Link>が462,000円（18件）、<Link href="/knowledge/katsushika/" className="underline">葛飾区</Link>が499,000円（8件）で、墨田区は3区のなかで最も低くなっています。墨田区の8件をIBJの掲載額だけで集計した場合も、中央値は414,500円で変わりません。
             </p>
             <p>集計対象外としたＥ-東京ライフケアセンター（両国駅 徒歩8分・千歳）の料金は次のとおりです。</p>
             <div className="overflow-x-auto">

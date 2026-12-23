@@ -286,7 +286,7 @@ export default function KnowledgeMiaiRenai() {
               <table className="w-full min-w-[480px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>当サイトの実査値</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>1年で成婚退会した場合の総額</td><td className={td}>125,400円〜709,500円（中央値399,200円）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>1年で成婚退会した場合の総額</td><td className={td}>125,400円〜807,400円（中央値399,200円）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象</td><td className={td}>当サイトが公式サイトで初期費用・月会費・成婚料を確認した22社</td></tr>
                 </tbody>
               </table>

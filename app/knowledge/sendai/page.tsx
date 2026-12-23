@@ -125,7 +125,7 @@ const faqs = [
   },
   {
     q: "仙台で民間の結婚相談所を探すにはどうすればよいですか？",
-    a: "当サイトでは、仙台・宮城の民間の結婚相談所を別のページ（仙台・宮城の結婚相談所一覧）で整理しています。本ページは公的な支援を中心にまとめています。当サイトが公式サイトで料金を確認した22社の、1年で成婚退会した場合の総額は125,400円〜709,500円（中央値399,200円）で、みやマリ！の登録料（2年で11,000円）とは費用の水準が大きく異なります。担当者による継続的な紹介や交際中の助言を重視するかどうかで比較するのが目安です。",
+    a: "当サイトでは、仙台・宮城の民間の結婚相談所を別のページ（仙台・宮城の結婚相談所一覧）で整理しています。本ページは公的な支援を中心にまとめています。当サイトが公式サイトで料金を確認した22社の、1年で成婚退会した場合の総額は125,400円〜807,400円（中央値399,200円）で、みやマリ！の登録料（2年で11,000円）とは費用の水準が大きく異なります。担当者による継続的な紹介や交際中の助言を重視するかどうかで比較するのが目安です。",
   },
 ];
 
@@ -194,7 +194,7 @@ export default function KnowledgeSendai() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>1対1のお見合いを公的な仕組みで探す場合は、仙台市青葉区にある宮城県の<strong>みやぎ結婚支援センター「みやマリ！」</strong>が窓口です。入会登録料は<strong>11,000円で2年間有効（20歳代は5,500円）</strong>、月会費・成婚料はかかりません。会員数は<strong>{mm.members.toLocaleString("ja-JP")}名</strong>、2021年11月のマッチング開始からの成婚退会は<strong>{mm.marriages}組</strong>と掲載されています（2026年10月31日現在）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月6日時点で、<strong>仙台市が運営する結婚相談所の案内や、みやマリ！の登録料に対する仙台市の助成は確認できませんでした</strong>。市の出会いイベント「杜の都の縁結び」は、2026年12月12日の回が定員に達し受付を終了しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>仙台市の<strong>令和8年度結婚新生活支援事業</strong>は、令和8年中に婚姻した39歳以下の夫婦に住居費・引越費用などを補助し、上限は<strong>夫婦ともに29歳以下なら60万円、それ以外は30万円</strong>です。申請受付は<strong>令和8年12月31日まで</strong>（12月婚姻の世帯は令和9年1月31日まで）です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>仙台市の婚姻件数は2019年の<strong>{sendai.m2019.toLocaleString("ja-JP")}件から2024年は{sendai.m2024.toLocaleString("ja-JP")}件</strong>（約{sendaiDrop}%減）です。民間の結婚相談所を探している方は<Link href="/area/sendai/" className="underline">仙台・宮城の結婚相談所一覧</Link>をご覧ください。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>仙台市の婚姻件数は2019年の<strong>{sendai.m2019.toLocaleString("ja-JP")}件から2024年は{sendai.m2024.toLocaleString("ja-JP")}件</strong>（約{sendaiDrop}%減）です。民間の結婚相談所を探している方は<Link href="/area/sendai/" className="underline">仙台・宮城の結婚相談所一覧</Link>をご覧ください。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -394,7 +394,7 @@ export default function KnowledgeSendai() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>仙台市の出会いイベント（杜の都の縁結び）</td><td className={td}>1回2,000円（ナイトミュージアム恋活の場合）</td><td className={td}>年1回程度の大規模イベントでの交流・マッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>みやマリ！主催・県主催のイベント</td><td className={td}>1回500円（2026年12月の仙台会場の3件）</td><td className={td}>少人数のパーティー・体験型イベント</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>みやマリ！の会員登録（仙台市の助成なし）</td><td className={td}>11,000円（2年間有効。1年あたり5,500円・当サイト算出）。20歳代は5,500円</td><td className={td}>AI紹介・検索によるお見合いと交際サポート</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

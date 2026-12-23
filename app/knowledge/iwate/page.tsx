@@ -186,7 +186,7 @@ export default function KnowledgeIwate() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>「“いきいき岩手”結婚サポートセンター（i-サポ）」は、<strong>盛岡・宮古・奥州</strong>の3センターで会員登録制の1対1の出会いを提供しています。釜石・久慈・二戸・一関では、スタッフが出張する<strong>「おでかけi-サポ」</strong>が月2回開催されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録料は<strong>通常{fee.toLocaleString()}円（会員有効期間2年間）</strong>で、<strong>登録後の追加費用はありません</strong>。1年あたりに換算すると{perYear.toLocaleString()}円です（当サイト算出）。県内<strong>30市町村</strong>が登録料の全額または半額を助成しています（令和7年10月1日現在）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員数は<strong>840人</strong>、会員同士の成婚数は<strong>12組</strong>です（令和8年8月末時点・岩手県人口問題対策本部の資料）。令和7年度1月末の会員は男性{latest.men}人・女性{latest.women}人で、女性1人に対して男性は約{menPerWoman}人です（当サイト算出）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>岩手県の婚姻件数は<strong>令和7年に{pref.y2025.toLocaleString()}組</strong>で、令和元年（{pref.y2019.toLocaleString()}組）から{pct(pref.y2025, pref.y2019)}です（人口動態統計の確定数から当サイト算出）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>岩手県の婚姻件数は<strong>令和7年に{pref.y2025.toLocaleString()}組</strong>で、令和元年（{pref.y2019.toLocaleString()}組）から{pct(pref.y2025, pref.y2019)}です（人口動態統計の確定数から当サイト算出）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
 
@@ -388,7 +388,7 @@ export default function KnowledgeIwate() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/akita/" className="text-[#A08447] underline">秋田県「あきた結婚支援センター」</Link></td><td className={td}>10,000円</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/aomori/" className="text-[#A08447] underline">青森県「AI（あい）であう」</Link></td><td className={td}>10,000円（県内在住。弘前市と県外は12,000円）</td><td className={td}>2年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/yamagata/" className="text-[#A08447] underline">山形県「Aiナビやまがた」</Link></td><td className={td}>5,000円/年</td><td className={td}>1年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>
             </div>

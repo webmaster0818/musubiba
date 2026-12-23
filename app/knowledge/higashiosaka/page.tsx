@@ -23,7 +23,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・婚姻件数・離婚件数：厚生労働省「人口動態統計（確定数）」中巻 総覧 第2表（27大阪府）e-Stat CSV（fileKind=1）
 //   2019=000031981483 / 2025=000040503619。元の行：vital_rows.csv（scripts/vital.py）。増減率・割合・順位は当サイト算出（府内33市中の順位）。
 // ・未婚率：総務省統計局「令和2年国勢調査 人口等基本集計」第4-3表（statInfId=000032142476・国籍総数）。未婚 ÷（総数 − 配偶関係不詳）で当サイト算出（census_rows.csv・census_calc.csv）
-// ・民間24社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
+// ・民間22社の1年総額：当サイト /knowledge/cost/ の実査値（中央値399,200円・125,400〜807,400円）
 
 const IBJ_CITY_URL = "https://www.ibjapan.com/area/osaka/higashiosaka/";
 const ibjShopUrl = (id: string) => `https://www.ibjapan.com/area/osaka/${id}/`;
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "東大阪市内の結婚相談所の料金はどのくらいですか？",
-    a: "IBJ公式サイトに掲載されている東大阪市内の加盟相談所7件について、年代などの条件がないプランのうち最も安いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）を当サイトで計算したところ、中央値は369,600円、範囲は325,600円〜488,000円でした。当サイトが料金を確認した全国24社の中央値399,200円を下回ったのは7件中4件です。ただし、照合できた5件のうち2件は公式サイトの金額がIBJの掲載と異なり、公式の金額を優先すると中央値は418,000円になります。お見合い料やオプション費用は含んでいません（2026年12月21日確認）。",
+    a: "IBJ公式サイトに掲載されている東大阪市内の加盟相談所7件について、年代などの条件がないプランのうち最も安いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）を当サイトで計算したところ、中央値は369,600円、範囲は325,600円〜488,000円でした。当サイトが料金を確認した全国22社の中央値399,200円を下回ったのは7件中4件です。ただし、照合できた5件のうち2件は公式サイトの金額がIBJの掲載と異なり、公式の金額を優先すると中央値は418,000円になります。お見合い料やオプション費用は含んでいません（2026年12月21日確認）。",
   },
   {
     q: "東大阪市が主催する婚活イベントはありますか？",
@@ -169,7 +169,7 @@ export default function KnowledgeHigashiosaka() {
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full shrink-0" />東大阪市では、市内の民間相談所に加えて、市の婚活イベントと府の「なにわ縁結び」を利用できます
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている東大阪市内の加盟相談所は<strong>7件</strong>です。公表料金から成婚料込みの1年総額を計算すると<strong>中央値は369,600円</strong>（325,600円〜488,000円）で、全国24社の中央値399,200円を下回る相談所が4件ありました。公式サイトの金額を優先すると中央値は418,000円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている東大阪市内の加盟相談所は<strong>7件</strong>です。公表料金から成婚料込みの1年総額を計算すると<strong>中央値は369,600円</strong>（325,600円〜488,000円）で、全国22社の中央値399,200円を下回る相談所が4件ありました。公式サイトの金額を優先すると中央値は418,000円です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>東大阪市は<strong>市主催の婚活イベント「恋トライ2026」</strong>を開いています。次回は<strong>令和9年1月31日の運動会婚活（25〜36歳・参加費1,500円）</strong>で、申込みは令和8年12月24日12時から始まります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>府の<strong>「なにわ縁結び」</strong>は<strong>登録料38,500円（2年間・29歳以下は27,500円）、月会費0円</strong>です。2026年12月21日時点で受付停止のお知らせはありません。市の結婚新生活支援事業（住居費の補助）は公式サイトで確認できませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>東大阪市の婚姻件数は2025年に2,172件で府内33市のうち3番目に多く、2019年からの減少率（約12.2%）は府全体（約12.4%）とほぼ同じです。</span></li>
@@ -186,13 +186,13 @@ export default function KnowledgeHigashiosaka() {
                   <tr className={tr}><td className={td}><a href={IBJ_CITY_URL} {...ext}>市内のIBJ加盟相談所</a><br />（民間・7件）</td><td className={td}>1年総額の中央値 369,600円（325,600円〜488,000円）。公式サイトの金額を優先すると418,000円</td><td className={td}>各相談所の入会条件による</td><td className={td}>相談所ごとの料金は下の表のとおり</td></tr>
                   <tr className={tr}><td className={td}><a href={KOI2_URL} {...ext}>恋トライ2026 第2弾 運動会婚活</a><br />（東大阪市）</td><td className={td}>参加費 1,500円</td><td className={td}>市内在住または市内への居住を検討している25〜36歳の独身の方（男女各30名・先着順）</td><td className={td}>令和9年1月31日開催。令和8年12月24日12時から申込み受付</td></tr>
                   <tr className={tr}><td className={td}><a href={NANIWA_URL} {...ext}>なにわ縁結び</a><br />（大阪府・JBA）</td><td className={td}>登録料 38,500円（29歳以下 27,500円）・2年間。月会費0円。お見合い料1回6,600円、成婚料66,000円</td><td className={td}>20歳以上の独身で、府内に在住・在勤・在学または移住の意思がある方</td><td className={td}>受付中（停止のお知らせなし）</td></tr>
-                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査24社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
+                  <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
                   <tr className={tr}><td className={td}><a href={KOI2_URL} {...ext}>恋トライ2026 フォトウエディング</a><br />（東大阪市）</td><td className={td}>無料</td><td className={td}>令和5年度以降に市へ婚姻届を提出した夫婦（令和8年度中の婚姻予定を含む）・15組</td><td className={td}>令和9年2月28日開催。令和8年12月24日〜令和9年1月24日に申込み（多数の場合は抽選）</td></tr>
                   <tr className={tr}><td className={td}>市の結婚新生活支援事業</td><td className={td}>—</td><td className={td}>—</td><td className={td}>市の公式サイトで確認できませんでした</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月21日確認）。市内7件と24社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
+            <p className={src}>出典：表内の各公式ページ（いずれも2026年12月21日確認）。市内7件と22社の総額は、1年で成婚退会した場合の当サイトの計算値です。</p>
           </div>
         </section>
 
@@ -214,7 +214,7 @@ export default function KnowledgeHigashiosaka() {
             </div>
             <p className={src}>※金額はIBJの掲載値で、1年総額の低い順に並べています。「付近」はIBJの掲載が町名までの相談所です。Groovinは、IBJに掲載されているプランが「若者応援プラン」（IBJの注記は「20・30代の方限定」）の1件のみのため、このプランで集計しています。小阪マリアージュの「若者応援プラン」（34才まで・1年総額297,000円）、婚活パートナー Syuriの「U35応援プラン」（同386,000円）と「初心者応援プラン」（最大2カ月）、アイカタの「20代応援プラン」は代表値から除いています。</p>
             <p>
-              7件の1年総額の中央値は{num(median)}円で、当サイトが料金を確認した全国24社の中央値399,200円より29,600円低い水準です。399,200円を下回る相談所は7件中{below}件でした。項目別の中央値は初期費用60,000円、月会費8,800円、成婚料198,000円です。初期費用は55,000円が3件で最も多く、月会費は6,600円から16,500円まで約2.5倍の開きがあります。月会費が1万円を下回る4件のうち、mimiブライダルと小阪マリアージュはお見合いのたびにお見合い料がかかるプランで、この費用は1年総額に含まれていません。
+              7件の1年総額の中央値は{num(median)}円で、当サイトが料金を確認した全国22社の中央値399,200円より29,600円低い水準です。399,200円を下回る相談所は7件中{below}件でした。項目別の中央値は初期費用60,000円、月会費8,800円、成婚料198,000円です。初期費用は55,000円が3件で最も多く、月会費は6,600円から16,500円まで約2.5倍の開きがあります。月会費が1万円を下回る4件のうち、mimiブライダルと小阪マリアージュはお見合いのたびにお見合い料がかかるプランで、この費用は1年総額に含まれていません。
             </p>
             <h3 className="text-base font-medium text-[#2C2C2C] pt-2">公式サイトとの照合で分かったこと</h3>
             <p>

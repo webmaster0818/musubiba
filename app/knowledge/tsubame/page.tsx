@@ -166,7 +166,7 @@ export default function KnowledgeTsubame() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>燕市地域振興課は、2015年度から婚活イベント「<strong>つばコン</strong>」を開いています。プロジェクト全体の実績は<strong>成立カップル175組・成婚15組</strong>（2026年3月末現在）です。2026年11月30日時点で募集中のイベントはありません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新潟県の婚活マッチングシステム「ハートマッチにいがた」の登録料は、燕市が<strong>全額を補助</strong>します（1人1回限り・登録と支払いの後に申請・令和9年3月31日まで）。20代・30代は登録料が無料のため、主に40歳以上の方が対象になります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>無料の恋愛相談会「<strong>ラフに恋バナ</strong>」の令和8年度第3回は<strong>令和9年2月13日（土）</strong>で、同じ会場にハートマッチにいがたの臨時窓口が開設されます。結婚後の住居費などを補助する<strong>結婚新生活支援金</strong>は上限60万円です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からお相手の紹介を継続して受けたい場合は、民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜709,500円（中央値399,200円）</Link>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からお相手の紹介を継続して受けたい場合は、民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
 
@@ -358,7 +358,7 @@ export default function KnowledgeTsubame() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>ハートマッチにいがた（20〜39歳）</td><td className={td}>登録料無料＋お引合せ1回2,100円</td><td className={td}>会員がシステムで検索し、サポーター立会いでお引合せ</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>ハートマッチにいがた（40歳以上・燕市の補助を利用）</td><td className={td}>2年登録11,000円を全額補助（1人1回）＋お引合せ1回2,100円</td><td className={td}>同上</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>燕縁の会</td><td className={td}>年会費 男性1,000円・女性無料、お見合い 男性2,000円・女性500円</td><td className={td}>世話人による個別紹介・婚活パーティー</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜709,500円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による（担当者による紹介・助言を行う会社が多い）</td></tr>
                 </tbody>
               </table>
             </div>
