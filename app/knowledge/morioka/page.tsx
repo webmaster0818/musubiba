@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-07 確認）。
 // ・盛岡市公式サイトの「結婚支援」カテゴリに掲載されているのはi-サポの案内1件のみ（令和3年8月27日更新）。i-サポの入会条件・入会登録料1万円・登録から2年間有効・メールマガジンは会員以外も登録可・担当 子ども未来部 子ども青少年課（019-613-8354）：
@@ -183,6 +184,8 @@ export default function KnowledgeMorioka() {
           盛岡市で婚活をする方へ：i-サポ盛岡、市が補助する「盛岡であい応援プロジェクト」の相談会・マッチングイベント、登録料助成と新婚補助の状況、婚姻件数と未婚率
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月7日（盛岡市の結婚支援・こども・子育て支援事業・活動報告書、岩手県のi-サポ登録料助成・結婚新生活支援事業・県主催イベントは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+
+        <CenterStopNotice center="iwate" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

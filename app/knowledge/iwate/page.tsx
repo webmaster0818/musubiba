@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-12-06 確認）。
 // ・i-サポの概要（盛岡・宮古・奥州の3センター、会員登録制の1対1の出会い、おでかけi-サポ（釜石・久慈・二戸・一関で月2回）、2024年12月18日のマッチングシステムのリニューアル内容（性格診断マッチング・趣味検索・オンライン登録・自宅閲覧）、入会条件、予約制、150組以上の成婚）：岩手県「“いきいき岩手”結婚サポートセンター『i‐サポ』」（令和6年12月3日更新）
@@ -177,6 +178,8 @@ export default function KnowledgeIwate() {
           岩手県の婚活支援：県の「i-サポ」の料金・入会条件・会員数と、市町村の登録料助成、婚姻件数の推移
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月6日（料金・入会条件・拠点・会員数・助成制度・婚姻件数は同日に岩手県公式サイト、盛岡市・一関市・奥州市・久慈市の公式サイト、e-Statの人口動態統計で確認）</p>
+
+        <CenterStopNotice center="iwate" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

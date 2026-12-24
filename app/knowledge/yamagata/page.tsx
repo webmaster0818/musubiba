@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-21 確認）。
 // ・センターの設立（平成27年4月1日、山形県・県内全市町村・商工団体等で設立）、旧称（やまがた出会いサポートセンターを令和3年4月1日改称）、構成団体、事務局、事業内容：やまがたハッピーサポートセンター「やまがたハッピーサポートセンターとは」
@@ -131,6 +132,8 @@ export default function KnowledgeYamagata() {
           山形県の結婚相談所選び：県の「Aiナビやまがた」の料金・利用条件・実績、市町村の補助と、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月21日（料金・利用条件・会員数・市町村の取組みは同日にやまがたハッピーサポートセンター公式サイト、山形県公式サイトで確認）</p>
+
+        <CenterStopNotice center="yamagata" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

@@ -16,6 +16,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・結婚相談日（土曜日）・相談方法：同センター「結婚相談」
 // ・いわき地域の民間イベント掲載例（11月28日・いわき市田人町・25〜59歳・参加費 男性5,500円／女性3,500円）：同センター「婚活イベント情報」イベント詳細
 // ・結婚新生活支援事業（対象世帯・補助上限60万円／30万円）と令和8年度実施49市町村、地域結婚支援重点推進事業ほかの令和8年度実施24市町村（いずれもいわき市の掲載なし）：福島県「市町村における地域少子化対策重点推進交付金を活用した事業について」
+// ・申込み（仮登録）時39歳以下・県内在住の方は令和8年4月1日から登録料無料（男女とも・更新/再入会含む）：同センター お知らせ（2026年4月1日・2026-12-24 確認）
 // ・民間相談所の1年総額：当サイト /knowledge/cost/ の22社実査値
 
 const CITY_URL = "https://www.city.iwaki.lg.jp/www/contents/1637884643474/index.html";
@@ -26,6 +27,7 @@ const HAPI_URL = "https://hapifukunavi.jp/hapifuku/";
 const HAPI_HOWTO_URL = "https://hapifukunavi.jp/hapifuku/howto.html";
 const HAPI_KIYAKU_URL = "https://hapifukunavi.jp/hapifuku/kiyaku.html";
 const HAPI_SEIDO_URL = "https://hapifukunavi.jp/hapifuku/seido.html";
+const HAPI_FREE_URL = "https://hapifukunavi.jp/news/detail.html?no=340";
 const MEDIATOR_URL = "https://hapifukunavi.jp/mediator/";
 const MEDIATOR_LIST_URL = "https://hapifukunavi.jp/mediator/search.html";
 const CONSULT_URL = "https://hapifukunavi.jp/consult/";
@@ -53,7 +55,7 @@ const prefLists = [
 export const metadata: Metadata = {
   title: "いわき市で婚活する方へ｜市主催の婚活イベントは実施なし、福島県の「はぴ福なび」は登録料10,000円で2年間、いわき市在住の世話やき人11人と民間との費用比較",
   description:
-    "いわき市は現在、市主催の婚活イベントを実施していません。いわき市民が使える県の「はぴ福なび」（登録料10,000円・登録期間2年間・会員1,701人）、相談無料の結婚世話やき人（いわき市在住11人）、県の一覧でのいわき市の掲載状況、民間の結婚相談所との費用の違いを公式情報で整理しています。",
+    "いわき市は現在、市主催の婚活イベントを実施していません。いわき市民が使える県の「はぴ福なび」（登録料10,000円・39歳以下の県内在住者は無料・登録期間2年間・会員1,701人）、相談無料の結婚世話やき人（いわき市在住11人）、県の一覧でのいわき市の掲載状況、民間の結婚相談所との費用の違いを公式情報で整理しています。",
   alternates: { canonical: "/knowledge/iwaki/" },
 };
 
@@ -64,7 +66,7 @@ const faqs = [
   },
   {
     q: "はぴ福なびの費用はいくらですか？いわき市の助成はありますか？",
-    a: "はぴ福なびの利用規約では、登録料は10,000円（税込）で、登録期間は申込み（仮登録）日から2年間です。納入された登録料は理由を問わず返還されません。規約に月会費やお見合い料、成婚料の記載はありません。登録料を助成する市町村はセンターの公式サイトに一覧で掲載されていますが、2026年11月21日時点で、いわき市は一覧に含まれていませんでした。",
+    a: "はぴ福なびの利用規約では、登録料は10,000円（税込）で、登録期間は申込み（仮登録）日から2年間です。納入された登録料は理由を問わず返還されません。規約に月会費やお見合い料、成婚料の記載はありません。また、センターのお知らせによると、申込み（仮登録）時に39歳以下で県内在住の方は、2026年4月1日から登録料が無料です（更新・再入会を含む）。登録料を助成する市町村はセンターの公式サイトに一覧で掲載されていますが、2026年11月21日時点で、いわき市は一覧に含まれていませんでした。",
   },
   {
     q: "いわき市に住んでいて、はぴ福なびに登録するにはどこへ行けばよいですか？",
@@ -128,7 +130,7 @@ export default function KnowledgeIwaki() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>いわき市の公式ページには「<strong>現在、いわき市主催による出会いの場の提供等、婚活イベントは実施しておりません</strong>」と記載されています。市は福島県と協力して結婚支援を行うとしており、県の「ふくしま結婚・子育て応援センター」を案内しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県のオンライン型紹介システム「<strong>はぴ福なび</strong>」は、県内在住の20歳以上の独身の方が登録でき、<strong>登録料10,000円（税込）で登録期間は2年間</strong>です。会員数は1,701人（2026年9月末）で、来所しなくても書類のアップロードと振込みで登録できます。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県のオンライン型紹介システム「<strong>はぴ福なび</strong>」は、県内在住の20歳以上の独身の方が登録でき、<strong>登録料10,000円（税込）で登録期間は2年間</strong>です。申込み（仮登録）時に39歳以下で県内在住の方は、2026年4月1日から登録料が<strong>無料</strong>です（更新・再入会を含む）。会員数は1,701人（2026年9月末）で、来所しなくても書類のアップロードと振込みで登録できます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>相談無料のボランティア「<strong>結婚世話やき人</strong>」の公開リスト84人のうち、<strong>いわき市在住の方は11人</strong>でした（当サイト集計）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の結婚新生活支援（令和8年度49市町村）や、はぴ福なびの登録料助成（13市町村）の一覧に<strong>いわき市は含まれていません</strong>（当サイトが2026年11月21日に確認）。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
@@ -169,7 +171,7 @@ export default function KnowledgeIwaki() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>内容</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会員になれる方</td><td className={td}>結婚を誠実に希望し、自ら婚活の努力をする20歳以上の独身男女／インターネット環境とメールが使えるスマートフォンを持っている方／福島県内に住んでいる方、または近い将来福島県への移住を考えている方</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>登録料</td><td className={td}>10,000円（税込）。納入後は理由を問わず返還なし。利用規約に月会費・お見合い料・成婚料の記載はありません</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>登録料</td><td className={td}>10,000円（税込）。申込み（仮登録）時に39歳以下で県内在住の方は無料（2026年4月1日から・更新/再入会を含む）。納入後は理由を問わず返還なし。利用規約に月会費・お見合い料・成婚料の記載はありません</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>登録期間</td><td className={td}>申込み（仮登録）日から2年間（申込月から2年後の同月末まで）。満了すると自動的に退会となり、継続する場合は改めて手続きが必要</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>必要書類</td><td className={td}>独身証明書または戸籍抄本（発行から3か月以内）、写真付きの身分証、健康保険証、所得証明書または源泉徴収票、本人の写真1枚</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>紹介の仕組み</td><td className={td}>希望条件に合う方の紹介状が水曜日にマイページへ届く。利用方法のページでは検索してリクエストする方法も案内されているが、登録者全員の情報を検索できるものではない。価値観診断（EQアセスメント・任意）を双方が受検すると合致度が表示される。紹介状の配信は約束されていない</td></tr>
@@ -183,7 +185,7 @@ export default function KnowledgeIwaki() {
             <p>
               お見合いは30分〜1時間程度で、お互いの居住地が離れている場合は女性の居住地の近くで行うよう求められています。交際期間はおおむね3か月とされています。会員数・成婚数は県全体の数値で、いわき市在住の会員数は公式には記載がありません。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={HAPI_URL} {...ext}>ふくしま結婚・子育て応援センター「はぴ福なび」</a>・<a href={HAPI_KIYAKU_URL} {...ext}>「利用規約及び誓約」（2025年9月改定）</a>・<a href={HAPI_HOWTO_URL} {...ext}>「利用方法」</a>・<a href={PREF_CENTER_URL} {...ext}>福島県「ふくしま結婚・子育て応援センターについて」</a>（いずれも2026年11月21日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={HAPI_URL} {...ext}>ふくしま結婚・子育て応援センター「はぴ福なび」</a>・<a href={HAPI_KIYAKU_URL} {...ext}>「利用規約及び誓約」（2025年9月改定）</a>・<a href={HAPI_HOWTO_URL} {...ext}>「利用方法」</a>・<a href={PREF_CENTER_URL} {...ext}>福島県「ふくしま結婚・子育て応援センターについて」</a>（いずれも2026年11月21日確認）・<a href={HAPI_FREE_URL} {...ext}>同センター「令和8年4月1日より39歳以下の方 登録料無料」</a>（2026年12月24日確認）。</p>
           </div>
         </section>
 
@@ -236,7 +238,7 @@ export default function KnowledgeIwaki() {
               県の結婚新生活支援事業は、令和8年1月1日から令和9年3月31日までに入籍し、夫婦ともに婚姻日の年齢が39歳以下、夫婦の所得の合計が500万円未満などの条件を満たす世帯に、住宅の購入・賃借や引越しの費用を補助するもので、上限は夫婦ともに29歳以下の場合60万円、それ以外は30万円です。新居のある市町村で申請する制度のため、いわき市に新居を構える場合は、2026年11月21日時点の一覧では対象になりません。
             </p>
             <p>
-              はぴ福なびの登録料助成は、須賀川市・石川町・喜多方市・南相馬市など13市町村が実施しており、いわき市民は登録料10,000円を自己負担することになります。いずれの一覧も年度途中で更新される可能性があるため、最新の状況はいわき市の地域振興課または県にご確認ください。
+              はぴ福なびの登録料助成は、須賀川市・石川町・喜多方市・南相馬市など13市町村が実施しており、いわき市民のうち40歳以上の方は登録料10,000円を自己負担することになります（39歳以下の県内在住の方は、県の制度で登録料が無料です）。いずれの一覧も年度途中で更新される可能性があるため、最新の状況はいわき市の地域振興課または県にご確認ください。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={PREF_KOUFU_URL} {...ext}>福島県「市町村における地域少子化対策重点推進交付金を活用した事業について」</a>・<a href={HAPI_SEIDO_URL} {...ext}>ふくしま結婚・子育て応援センター「はぴ福なび登録料 助成制度実施市町村」</a>（いずれも2026年11月21日確認。掲載数は当サイトが数えた値で、センターの一覧はページ上に表示されている市町村のみを数えています）。</p>
           </div>
@@ -262,7 +264,7 @@ export default function KnowledgeIwaki() {
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>サービス</th><th className={th}>費用</th><th className={th}>1年あたりの目安（当サイト計算）</th><th className={th}>1対1の紹介</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>はぴ福なび（福島県）</td><td className={td}>登録料10,000円で2年間（いわき市の助成なし）</td><td className={td}>5,000円</td><td className={td}>あり（システムによる紹介）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>はぴ福なび（福島県）</td><td className={td}>登録料10,000円で2年間（いわき市の助成なし。39歳以下の県内在住者は無料）</td><td className={td}>5,000円（39歳以下は0円）</td><td className={td}>あり（システムによる紹介）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>結婚世話やき人（福島県）</td><td className={td}>相談無料（公式ページの表記）</td><td className={td}>0円（相談無料の表記による）</td><td className={td}>あり（ボランティアによる紹介・確約なし）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>県主催の婚活イベント（例：大川荘 恋結び 2026）</td><td className={td}>参加料金3,000円/回</td><td className={td}>参加回数による</td><td className={td}>なし（イベント形式）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>初期費用・月会費・成婚料</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
@@ -270,7 +272,7 @@ export default function KnowledgeIwaki() {
               </table>
             </div>
             <p>
-              はぴ福なびの1年あたりの目安は、登録料10,000円を登録期間の2年間で割った当サイトの計算値で、民間の結婚相談所の1年総額の中央値（399,200円）と比べると約80分の1です。ただし、はぴ福なびは紹介状の配信が約束されておらず、合致するお相手がいない場合は紹介されないことが公式サイトに明記されています。登録料は返還されないため、登録前に仕組みを確認しておくことをおすすめします。
+              はぴ福なびの1年あたりの目安は、登録料10,000円を登録期間の2年間で割った当サイトの計算値（40歳以上の場合。39歳以下の県内在住者は無料）で、民間の結婚相談所の1年総額の中央値（399,200円）と比べると約80分の1です。ただし、はぴ福なびは紹介状の配信が約束されておらず、合致するお相手がいない場合は紹介されないことが公式サイトに明記されています。登録料は返還されないため、登録前に仕組みを確認しておくことをおすすめします。
             </p>
             <p>
               いわき市には市主催の婚活事業が現在ないため、費用を抑えたい場合は県のはぴ福なびと世話やき人を併用し、担当者の継続的な支援や会員数の多さを重視する場合は民間の結婚相談所を検討するのが一つの目安です。いわき市から通える範囲の対面型の相談所のほか、オンライン型の結婚相談所や、仙台市の結婚相談所も選択肢になります。

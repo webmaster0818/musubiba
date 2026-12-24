@@ -3,6 +3,7 @@ import Link from "next/link";
 import A8Banner from "@/components/A8Banner";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-22 確認）。
 // ・センターの開設日（平成28年1月12日）・委託先（一般社団法人高知県法人会連合会）・高知センターの所在地と電話・開設時間：こうち出会いサポートセンター公式トップ
@@ -149,6 +150,8 @@ export default function KnowledgeKochi() {
           高知県で結婚相談所を探す方へ：こうち出会いサポートセンターの料金・入会条件と、市町村の登録料補助、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月22日（料金・入会条件・拠点・実績・市町村の補助は同日にこうち出会いサポートセンター公式サイトと各市町の公式サイトで確認）</p>
+
+        <CenterStopNotice center="kochi" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

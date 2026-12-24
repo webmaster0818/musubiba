@@ -121,7 +121,7 @@ const survey = [
 const COST_MEDIAN = 399200;
 
 export const metadata: Metadata = {
-  title: "平塚の婚活｜市内のIBJ加盟相談所は1件、近隣3市を含む20件の1年総額は中央値425,700円",
+  title: "平塚の婚活｜市内のIBJ加盟相談所は1件、近隣3市を含む20件の1年総額は中央値429,550円",
   description:
     "平塚市で婚活をする方向けに、IBJに掲載された市内1件と近隣の茅ヶ崎・秦野・厚木の計20件の料金を集計しました（成婚料込みの1年総額は中央値429,550円）。市の婚活事業と新婚補助の有無、県「恋カナ！」の市内開催、婚姻件数と未婚率も公式情報で整理しています。",
   alternates: { canonical: "/knowledge/hiratsuka/" },

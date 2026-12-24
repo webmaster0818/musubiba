@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-30 確認）。
 // ・市の結婚支援事業の一覧（縁結び支援事業・i-サポ等入会登録助成・おでかけiサポ一関・4市町合同婚活事業・新婚夫婦生活支援補助金・出会い創出支援事業費補助金・縁結び支援員の募集）、担当課（まちづくり推進部交流推進課・0191-21-8194）：一関市「結婚支援メニュー」（2025年6月11日更新）
@@ -195,6 +196,8 @@ export default function KnowledgeIchinoseki() {
           一関市で婚活する方へ：市の縁結び支援事業、i-サポ登録料の助成、4市町合同婚活イベント、新婚夫婦生活支援補助金と民間の結婚相談所の比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月30日（市の事業は同日に一関市公式サイト、県の事業とi-サポの情報は岩手県公式サイト、みやマリ！はみやぎ結婚支援センター公式サイト、未婚率は総務省統計局の国勢調査の表で確認）</p>
+
+        <CenterStopNotice center="iwate" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

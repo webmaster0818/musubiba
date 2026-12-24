@@ -172,7 +172,7 @@ const agencies = [
   {
     name: "nikoブライダル",
     href: "/review/niko-bridal/",
-    cond: "男女とも20歳以上で、定職・定収入のある方（年収300万円以上）",
+    cond: "男女とも20歳以上で、定職・定収入のある方（年収250万円以上。2026年12月24日確認）",
     doc: "源泉徴収票または確定申告書のコピー。女性はプロフィールに公開する場合のみ",
     url: "https://www.niko-bridal.jp/plan",
   },
@@ -393,7 +393,7 @@ export default function KnowledgeKyabajou() {
               </table>
             </div>
             <p>
-              女性にも年収の金額を条件としているのは、10社のうちIBJメンバーズ（250万円以上）とnikoブライダル（300万円以上）の2社です。リングベル、マリッジプロ、nikoブライダルは、女性の収入証明を、年収を公開する場合に限って求めています。一方、男性は定職・安定した収入・年収基準のいずれかを条件とする相談所が多く、男性の条件は<Link href="/knowledge/freeter/" className={link}>フリーターの婚活</Link>のページでも整理しています。年齢の条件は<Link href="/knowledge/nyukai-nenrei/" className={link}>結婚相談所の入会年齢</Link>のページで24社分を比較しています。
+              女性にも年収の金額を条件としているのは、10社のうちIBJメンバーズ（250万円以上）とnikoブライダル（250万円以上）の2社です。リングベル、マリッジプロ、nikoブライダルは、女性の収入証明を、年収を公開する場合に限って求めています。一方、男性は定職・安定した収入・年収基準のいずれかを条件とする相談所が多く、男性の条件は<Link href="/knowledge/freeter/" className={link}>フリーターの婚活</Link>のページでも整理しています。年齢の条件は<Link href="/knowledge/nyukai-nenrei/" className={link}>結婚相談所の入会年齢</Link>のページで24社分を比較しています。
             </p>
             <p className={src}>出典：表中の各社公式サイト（2026年12月15日確認）。条件は変更されることがあるため、最新の内容は各社の公式サイトと無料相談でご確認ください。</p>
           </div>

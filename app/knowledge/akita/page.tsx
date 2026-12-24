@@ -4,7 +4,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
 
 // 事実はすべて一次情報から転記（2026-11-17 確認）。
-// ・会員数861人（R8年10月末現在）・成婚報告者数2,145人（H23～累計）・設立団体：あきた結婚支援センター公式トップページの表示
+// ・会員数858人（R8年11月末現在）・成婚報告者数2,150人（H23～累計。2026-12-24 確認）・設立団体：あきた結婚支援センター公式トップページの表示
 // ・料金・入会条件・必要書類・入会/活動の流れ・AI紹介/検索の上限：同「入会のご案内・初めての方へ」
 // ・2年間の起算・追加費用・回答期限・交際期間・写真公開：同「よくあるご質問」
 // ・拠点（中央・北・南センター）：同「組織・アクセス」
@@ -39,7 +39,7 @@ const cityRules = [
 export const metadata: Metadata = {
   title: "あきた結婚支援センター（あきまっち）の料金と入会条件｜登録料1万円・2年有効、県内25市町村に助成制度【2026年】",
   description:
-    "秋田県のあきた結婚支援センター（あきまっち）は、入会登録料10,000円・2年間有効で、月会費・成婚料はかかりません。会員861人・成婚報告者2,145人（公式表示）、入会条件、必要書類、AI紹介の流れ、3か所の拠点、登録料を助成する25市町村の条件を公式情報で整理しています。",
+    "秋田県のあきた結婚支援センター（あきまっち）は、入会登録料10,000円・2年間有効で、月会費・成婚料はかかりません。会員858人・成婚報告者2,150人（公式表示）、入会条件、必要書類、AI紹介の流れ、3か所の拠点、登録料を助成する25市町村の条件を公式情報で整理しています。",
   alternates: { canonical: "/knowledge/akita/" },
 };
 
@@ -118,7 +118,7 @@ export default function KnowledgeAkita() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>入会登録料は<strong>10,000円（税込・2年間有効）</strong>。<strong>月会費・紹介料・成婚料はかかりません</strong>。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員数は<strong>861人（令和8年10月末現在）</strong>、成婚報告者数は<strong>2,145人（平成23年からの累計）</strong>です（公式トップページの表示）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員数は<strong>858人（令和8年11月末現在）</strong>、成婚報告者数は<strong>2,150人（平成23年からの累計）</strong>です（公式トップページの表示）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>オリエンテーションは<strong>対面かオンライン（Zoom）</strong>を選べるため、センターに行かずに入会できます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県内<strong>25市町村すべて</strong>に登録料の助成様式がありますが、年齢・回数などの条件は市町村ごとに異なります。</span></li>
           </ul>
@@ -134,8 +134,8 @@ export default function KnowledgeAkita() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>運営</td><td className={td}>一般社団法人あきた結婚支援センター（愛称「あきまっち」）。秋田県・県内全市町村・秋田県商工会議所連合会・秋田県医師会などが共同で設立した法人</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>入会登録料</td><td className={td}>10,000円（税込）。会員番号を発行した月から2年間有効</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>その他の費用</td><td className={td}>月会費・紹介料・成婚料はなし。必要書類の発行手数料、お見合い・交際時の飲食代は自己負担</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会員数</td><td className={td}>861人（令和8年10月末現在）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>成婚報告者数</td><td className={td}>2,145人（平成23年〜の累計）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会員数</td><td className={td}>858人（令和8年11月末現在）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>成婚報告者数</td><td className={td}>2,150人（平成23年〜の累計）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>主な事業</td><td className={td}>会員制の個別マッチング（AI紹介・検索）、すこやかあきた出会い応援隊などによるイベント情報の発信、結婚コーディネーターによる無料相談</td></tr>
                 </tbody>
               </table>
@@ -143,7 +143,7 @@ export default function KnowledgeAkita() {
             <p>
               成婚報告者数は「人」単位の表示で、組数ではありません。また、公式の表示にはお見合い経由かイベント経由かの内訳が示されていないため、当サイトでは表示どおりの数値を掲載しています。会員数は男女別の内訳が公表されていません。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={TOP_URL} {...ext}>あきた結婚支援センター 公式トップページ</a>・<a href={ABOUT_URL} {...ext}>「入会のご案内・初めての方へ」</a>・<a href={FAQ_URL} {...ext}>「よくあるご質問」</a>（いずれも2026年11月17日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={TOP_URL} {...ext}>あきた結婚支援センター 公式トップページ</a>（会員数・成婚報告者数は2026年12月24日確認）・<a href={ABOUT_URL} {...ext}>「入会のご案内・初めての方へ」</a>・<a href={FAQ_URL} {...ext}>「よくあるご質問」</a>（いずれも2026年11月17日確認）。</p>
           </div>
         </section>
 

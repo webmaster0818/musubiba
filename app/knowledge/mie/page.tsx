@@ -8,7 +8,7 @@ import CenterStopNotice from "@/components/CenterStopNotice";
 // ・導入時期・登録開始日・運営の委託先：三重県 報道発表「マッチングシステム『みえむすび』の会員登録を開始します」
 // ・登録要件・登録料：三重県「マッチングシステム『みえむすび』」（イベント・募集情報）、みえ出逢いサポートセンター「AIマッチングシステム みえむすび」
 // ・登録有効期間・費用・申込み上限・AIおすすめの更新日・交際ルール：同センター「みえむすびに関するよくある質問」
-// ・申込者数・成婚数：同センター公式トップページの表示（HTML の data-target 値。2026-11-17 時点）
+// ・申込者数・成婚数：同センター公式トップページの表示（HTML の data-target 値。2026-11-17 時点。2026-12-24 に再確認し申込者数を令和8年11月末の1,519名に更新、成婚数43組は同じ）
 // ・相談窓口・開所時間：同センター「出会いや結婚について相談したい」
 // ・市町の取り組み：同センター「市町の取り組み」（29市町）、同「四日市市」
 // ・民間相談所の1年総額：当サイト /knowledge/cost/ の24社実査値
@@ -25,7 +25,7 @@ const YOKKAICHI_URL = "https://deai-mie.jp/cityiniti/yokkaichi/";
 export const metadata: Metadata = {
   title: "三重県で結婚相談所を探す方へ｜県の「みえむすび」は登録無料・2年有効、民間との費用比較",
   description:
-    "三重県が運営するマッチングシステム「みえむすび」は、登録料・成婚料が無料で、登録有効期間は本登録から2年です。申込者数1,452名（令和8年10月末時点）、登録要件、必要書類、活動の流れ、相談窓口、民間の結婚相談所との費用の違いを公式情報で整理しています。",
+    "三重県が運営するマッチングシステム「みえむすび」は、登録料・成婚料が無料で、登録有効期間は本登録から2年です。申込者数1,519名（令和8年11月末時点）、登録要件、必要書類、活動の流れ、相談窓口、民間の結婚相談所との費用の違いを公式情報で整理しています。",
   alternates: { canonical: "/knowledge/mie/" },
 };
 
@@ -102,7 +102,7 @@ export default function KnowledgeMie() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>三重県は<strong>2025年12月</strong>に、ご自身でお相手を探すマッチングシステム「みえむすび」を導入しました。運営はみえ出逢いサポートセンター（県の委託で株式会社デルタスタジオが運営）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>登録料・成婚料はかかりません</strong>。登録有効期間は本登録完了日から<strong>2年</strong>です。地域サポーターの顔合わせ同席を希望する場合のみ、1回1,000円がかかります。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトの表示では、<strong>みえむすび申込者数は1,452名</strong>（令和8年10月末日時点）、センターを利用した成婚数は<strong>43組</strong>（平成26年度からの累計・イベント等による成婚を含む）です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトの表示では、<strong>みえむすび申込者数は1,519名</strong>（令和8年11月末日時点）、センターを利用した成婚数は<strong>43組</strong>（平成26年度からの累計・イベント等による成婚を含む）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が<strong>125,400円〜807,400円</strong>です。費用の差は大きい一方、みえむすびは申込み数などに上限があり、活動はご自身で進める仕組みです。</span></li>
           </ul>
         </div>
@@ -169,7 +169,7 @@ export default function KnowledgeMie() {
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>数値</th><th className={th}>出典</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>みえむすび申込者数</td><td className={td}>1,452名（令和8年10月末日時点）</td><td className={td}>センター公式トップページの表示（2026年11月17日確認）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>みえむすび申込者数</td><td className={td}>1,519名（令和8年11月末日時点）</td><td className={td}>センター公式トップページの表示（2026年12月24日確認）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>センターを利用した成婚数</td><td className={td}>43組（センター開設の平成26年度からの累計。出逢いイベント等による成婚を含む）</td><td className={td}>同上</td></tr>
                 </tbody>
               </table>
@@ -177,7 +177,7 @@ export default function KnowledgeMie() {
             <p>
               公式サイトに表示されているのは「申込者数」で、本登録を終えた会員数や男女別・年代別の内訳は掲載されていません。また、成婚数43組はみえむすび導入前のイベント等による成婚を含む累計値で、みえむすび単独の成婚数ではありません。活動中の会員数の目安を知りたい方は、面談の際にセンターへご確認ください。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={TOP_URL} target="_blank" rel="noopener noreferrer" className="underline">みえ出逢いサポートセンター 公式サイト</a>（2026年11月17日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={TOP_URL} target="_blank" rel="noopener noreferrer" className="underline">みえ出逢いサポートセンター 公式サイト</a>（申込者数・成婚数は2026年12月24日、その他は2026年11月17日確認）。</p>
           </div>
         </section>
 

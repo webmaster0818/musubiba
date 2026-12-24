@@ -5,7 +5,7 @@ import AuthorBox from "@/components/AuthorBox";
 
 // 事実はすべて一次情報から転記（2026-11-30 確認）。
 // ・AI（あい）であうの登録料（青森県内（弘前市を除く）10,000円・弘前市と県外12,000円、令和6年5月1日〜、登録月の2年後の同月末まで有効）・ひとり親家庭の父母は無料・登録条件・Web申込のみ・県ページが掲げる登録料補助の市町村（全額：平内町・深浦町・三戸町、半額：八戸市・十和田市・平川市・七戸町）：青森県「あおもりマッチングシステム『AI（あい）であう』」（2026年5月15日更新）
-// ・青森県と県内37市町村の共同運営・所在地・営業時間・利用登録者806人（男性537人・女性269人）・成婚退会159人（利用登録者同士61組122人・外部成婚37人）（令和8年11月1日現在）・面談90〜120分・月額費用/お見合い料/成婚料なし・独身証明書の発行費用は通常300〜400円程度：あおもり出会いサポートセンター 公式トップページ
+// ・青森県と県内37市町村の共同運営・所在地・営業時間・利用登録者800人（男性537人・女性263人）・成婚退会165人（利用登録者同士64組128人・外部成婚37人）（令和8年12月1日現在。2026-12-24 確認）・面談90〜120分・月額費用/お見合い料/成婚料なし・独身証明書の発行費用は通常300〜400円程度：あおもり出会いサポートセンター 公式トップページ
 // ・登録料を補助する10市町村（振込前申請：八戸市・平川市・深浦町・三戸町、振込後申請：十和田市・横浜町・平内町・七戸町・新郷村・東北町）と補助額・担当課：同「市町村による登録料の補助について」
 // ・出張登録会（十和田市12月5日・おいらせ町12月20日）：同「出張登録会」。12月20日 おいらせ町：同イベントページ（2026/11/11/43012）
 // ・青森市内の婚活イベント（12月12日 青森みらいライオンズクラブ・12月29日 珠手箱）：同イベントページ（2026/11/11/43007・2026/11/10/43002）
@@ -228,8 +228,8 @@ export default function KnowledgeAomori() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>お相手の探し方</td><td className={td}>スマートフォンで条件検索、AIによる紹介</td><td className={td}>プロフィールを閲覧して会いたい方を選び、センターが仲介。お見合いの冒頭はボランティアの出愛サポーターが同席</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込み</td><td className={td}>Web申込みのみ（電話・来所での申込みは不可）。面談・本登録は90〜120分</td><td className={td}>希望日の3日前の19時までに電話またはメールで予約して来所。代理登録は不可</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>所在地・営業時間</td><td className={td}>青森市古川1-20-11 メゾンビル2階。火・水・金11:00〜19:00、土・日・祝11:00〜17:00（月・木曜定休）。017-721-1250</td><td className={td}>弘前市駅前町9番地20 ヒロロ3階「ヒロロスクエア」内。火〜土曜10:00〜19:00（日・月曜・祝日定休）。0172-35-1123</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>公表されている会員数</td><td className={td}>806人（男性537人・女性269人、令和8年11月1日現在）</td><td className={td}>339名（男性229名・女性110名、令和8年10月末時点）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>公表されている実績</td><td className={td}>成婚退会159人（利用登録者同士61組122人・外部成婚37人）</td><td className={td}>お見合い実施1,050件・連絡先交換553件（いずれも累計）、成婚43件（平成26年10月〜平成29年3月の前身センターの実績を含む）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>公表されている会員数</td><td className={td}>800人（男性537人・女性263人、令和8年12月1日現在）</td><td className={td}>339名（男性229名・女性110名、令和8年10月末時点）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>公表されている実績</td><td className={td}>成婚退会165人（利用登録者同士64組128人・外部成婚37人）</td><td className={td}>お見合い実施1,050件・連絡先交換553件（いずれも累計）、成婚43件（平成26年10月〜平成29年3月の前身センターの実績を含む）</td></tr>
                 </tbody>
               </table>
             </div>
@@ -239,7 +239,7 @@ export default function KnowledgeAomori() {
             <p>
               青森県の計画書によると、AI（あい）であうの新規利用登録数は令和6年度に403人、マッチングシステムによる引き合わせが成立した人数は1,474人でした。一方、県の20〜39歳の独身者におけるセンターの認知率は17.8％（令和5年度）にとどまるとされています。AI（あい）であうの必要書類や登録後の利用ルール、八戸市の登録料助成の手順は、<Link href="/knowledge/hachinohe/" className="underline">八戸市のページ</Link>で詳しく整理しています。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={PREF_AIDEAU_URL} {...ext}>青森県「あおもりマッチングシステム『AI（あい）であう』」（2026年5月15日更新）</a>・<a href={ADSC_TOP_URL} {...ext}>あおもり出会いサポートセンター 公式トップページ</a>・<a href={AOMORI_CITY_URL} {...ext}>青森市「あおもりマッチングシステム『AI（あい）であう』」（2025年10月1日更新）</a>・<a href={HIROSAKI_URL} {...ext}>弘前市「ひろさき広域出愛サポートセンター」</a>・<a href={HIROSAKI_PLAN_PDF} {...ext}>同「地域少子化対策重点推進交付金 実施計画書（出愛サポートセンター運営事業）」（PDF）</a>・<a href={PREF_CENTER_PDF} {...ext}>青森県「あおもり出会いサポートセンター運営事業」実施計画書（PDF）</a>（いずれも2026年11月30日確認）。倍率・割合は公表値から当サイトが算出しました。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={PREF_AIDEAU_URL} {...ext}>青森県「あおもりマッチングシステム『AI（あい）であう』」（2026年5月15日更新）</a>・<a href={ADSC_TOP_URL} {...ext}>あおもり出会いサポートセンター 公式トップページ</a>（会員数・成婚退会数は2026年12月24日確認）・<a href={AOMORI_CITY_URL} {...ext}>青森市「あおもりマッチングシステム『AI（あい）であう』」（2025年10月1日更新）</a>・<a href={HIROSAKI_URL} {...ext}>弘前市「ひろさき広域出愛サポートセンター」</a>・<a href={HIROSAKI_PLAN_PDF} {...ext}>同「地域少子化対策重点推進交付金 実施計画書（出愛サポートセンター運営事業）」（PDF）</a>・<a href={PREF_CENTER_PDF} {...ext}>青森県「あおもり出会いサポートセンター運営事業」実施計画書（PDF）</a>（いずれも2026年11月30日確認）。倍率・割合は公表値から当サイトが算出しました。</p>
           </div>
         </section>
 
@@ -442,7 +442,7 @@ export default function KnowledgeAomori() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>青森県「AI（あい）であう」</td><td className={td}>10,000円（弘前市・県外は12,000円）。10市町村の住民は補助により5,000円または0円</td><td className={td}>登録月の2年後の同月末まで</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>ひろさき広域出愛サポートセンター（弘前圏域8市町村）</td><td className={td}>登録料・年会費無料（お見合いの際にサポーターへ500円）</td><td className={td}>2年（更新可）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/akita/" className="text-[#A08447] underline">秋田県「あきた結婚支援センター」</Link></td><td className={td}>登録料10,000円</td><td className={td}>2年</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/yamagata/" className="text-[#A08447] underline">山形県「Aiナビやまがた」</Link></td><td className={td}>5,000円/年</td><td className={td}>1年</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/yamagata/" className="text-[#A08447] underline">山形県「Aiナビやまがた」</Link>（2026年12月24日時点でシステム停止中・再開時期未定）</td><td className={td}>5,000円/年</td><td className={td}>1年</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>

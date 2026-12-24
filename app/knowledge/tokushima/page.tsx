@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 
 // 事実はすべて一次情報から転記（2026-11-22 確認）。
 // ・入会登録料10,000円（2年間）・お引合せ料2,000円（オンラインは無料）・閲覧方法（センターのタブレット／自宅、1日1回45分）・登録の流れ・成婚記念品：とくしまマリッジサポートセンター（マリッサとくしま）「マッチング」
@@ -133,6 +134,8 @@ export default function KnowledgeTokushima() {
           徳島県で結婚相談所を探す方へ：県の「マリッサとくしま」の料金・登録条件と市町村の登録料補助、民間の結婚相談所との比較
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月22日（料金・登録条件・利用規約・会員数・市町村の補助は同日にマリッサとくしま公式サイト、委託の内容は徳島県公式サイト、各市町の補助は阿波市・三好市・勝浦町・海陽町・東みよし町の公式サイトで確認）</p>
+
+        <CenterStopNotice center="tokushima" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

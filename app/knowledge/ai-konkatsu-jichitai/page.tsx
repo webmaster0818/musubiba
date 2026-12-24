@@ -51,7 +51,7 @@ type Row = {
 // 2026年12月13日に公式サイトを閲覧でき、マッチングシステムの案内を確認できたもの（北から順）
 const running: Row[] = [
   { pref: "青森県", name: "AI（あい）であう", fee: "10,000円（弘前市・県外にお住まいの方は12,000円）", feeNum: 10000, years: 2, record: "利用登録者800人・成婚退会165人（令和8年12月1日現在）", ai: "公式サイト", src: "https://adsc.jp/", srcLabel: "あおもり出会いサポートセンター", page: "/knowledge/aomori/" },
-  { pref: "岩手県", name: "i‐サポ", fee: "通常10,000円（県内30市町村が全額または半額を助成・令和7年10月1日現在）", feeNum: 10000, years: 2, record: "公式ページでは確認できず", ai: "県公式ページ", src: "https://www.pref.iwate.jp/kurashikankyou/kosodate/shoushika/1003458/1067589.html", srcLabel: "岩手県「i‐サポ」登録料助成について", page: "/knowledge/iwate/" },
+  { pref: "岩手県", name: "i‐サポ（12月24日時点で会員向けシステム停止中）", fee: "通常10,000円（県内30市町村が全額または半額を助成・令和7年10月1日現在）", feeNum: 10000, years: 2, record: "公式ページでは確認できず", ai: "県公式ページ", src: "https://www.pref.iwate.jp/kurashikankyou/kosodate/shoushika/1003458/1067589.html", srcLabel: "岩手県「i‐サポ」登録料助成について", page: "/knowledge/iwate/" },
   { pref: "宮城県", name: "みやマリ！", fee: "11,000円（入会面談時点で20歳代は5,500円）", feeNum: 11000, years: 2, record: "会員1,265名・お見合い10,029組・成婚退会264組（2021年11月のマッチング開始から、2026年10月31日現在）", ai: "公式サイト", src: "https://miya-mari.net/guide/", srcLabel: "みやぎ結婚支援センター", page: "/knowledge/sendai/" },
   { pref: "秋田県", name: "あきまっち", fee: "10,000円（県内全市町村が全額を助成）", feeNum: 10000, years: 2, record: "会員858人（令和8年11月末現在）・成婚報告者2,150人（平成23年からの累計）", ai: "公式サイト", src: "https://www.sukoyaka-akita.com/about/", srcLabel: "あきた結婚支援センター", page: "/knowledge/akita/" },
   { pref: "福島県", name: "はぴ福なび", fee: "10,000円（令和8年4月1日から39歳以下は無料）", feeNum: 10000, years: 2, record: "会員1,701人・お見合い実施数10,162人・交際人数4,812人（2026年9月末現在）", ai: "こども家庭庁資料（2016年導入）", src: "https://hapifukunavi.jp/hapifuku/", srcLabel: "ふくしま結婚・子育て応援センター", page: "/knowledge/iwaki/" },
@@ -60,7 +60,7 @@ const running: Row[] = [
   { pref: "東京都", name: "TOKYO縁結び", fee: "11,000円", feeNum: 11000, years: 2, record: "累計入会申込数 約42,000人（令和8年11月15日時点）", ai: "公式サイト", src: "https://www.futari-story.metro.tokyo.lg.jp/ai-matching/", srcLabel: "TOKYOふたりSTORY「AIマッチングシステム」", page: "/knowledge/kanto/" },
   { pref: "石川県", name: "縁結びマッチング（12月17日時点でシステム停止中）", fee: "10,000円", feeNum: 10000, years: 2, record: "公式ページでは確認できず", ai: "こども家庭庁資料（2022年導入）", src: "https://kekkon.i-oyacomi.net/matching/", srcLabel: "いしかわ結婚支援センター", page: "/knowledge/ishikawa/" },
   { pref: "福井県", name: "ふく恋", fee: "10,000円（新規の女性は半額、嶺南にお住まいの女性は無料のキャンペーンあり・令和9年3月31日まで）", feeNum: 10000, years: 2, record: "公式ページでは確認できず", ai: "公式サイト", src: "https://www.fukui-konkatsucafe.jp/matching_system", srcLabel: "ふくい婚活サポートセンター", page: "/knowledge/fukui/" },
-  { pref: "愛知県", name: "あいマリ", fee: "無料（入会料・登録更新料・成婚料なし）", feeNum: 0, years: 2, record: "会員4,836名・マッチング6,253組・成婚62組（2026年10月31日時点）", ai: "公式サイト", src: "https://ai-mari.pref.aichi.jp/beginner", srcLabel: "あいち結婚サポートセンター", page: "/knowledge/okazaki/" },
+  { pref: "愛知県", name: "あいマリ", fee: "無料（入会料・登録更新料・成婚料なし）", feeNum: 0, years: 2, record: "会員4,890名・マッチング6,542組・成婚65組（2026年11月30日時点）", ai: "公式サイト", src: "https://ai-mari.pref.aichi.jp/beginner", srcLabel: "あいち結婚サポートセンター", page: "/knowledge/okazaki/" },
   { pref: "滋賀県", name: "しが結", fee: "15,000円", feeNum: 15000, years: 2, record: "公式ページでは確認できず", ai: "県公式ページ", src: "https://www.pref.shiga.lg.jp/ja00/11635.html", srcLabel: "滋賀県「しが結」", page: "/knowledge/shiga/" },
   { pref: "京都府", name: "きょう婚ナビ", fee: "利用実費3,000円（1回限り）", feeNum: 3000, years: 2, record: "公式ページでは確認できず", ai: "公式サイト", src: "https://pref-kyoto-konkatsu.jp/faq/", srcLabel: "きょうと婚活応援センター「よくある質問」", page: "/knowledge/fukuchiyama/" },
   { pref: "兵庫県", name: "はばタン会員", fee: "5,000円（年間）", feeNum: 5000, years: 1, record: "会員登録者3,351人（R7年度実績）・累積成婚2,300組（イベント等による成婚を含む）", ai: "公式サイト", src: "https://habatan-hyogo.jp/pages/habatan_top", srcLabel: "ひょうご出会いサポートセンター", page: "/knowledge/hyogo-deai/" },
@@ -82,7 +82,7 @@ const stopped = [
 
 // 2026年12月13日にマッチングシステムのページ（またはセンターの公式サイト）を開いたところ「システムメンテナンス」の表示だけで、閲覧できなかったもの（停止の理由は記載なし）
 const maintenance = [
-  { pref: "山形県", name: "Aiナビやまがた（マッチングのページ）", page: "/knowledge/yamagata/" },
+  { pref: "山形県", name: "Aiナビやまがた（マッチングのページ。12月21日の発表で、他自治体の不正アクセスを受けた予防的措置としての停止と案内）", page: "/knowledge/yamagata/" },
   { pref: "長野県", name: "NAGANO ai MATCH", page: "/knowledge/nagano/" },
   { pref: "熊本県（熊本市など）", name: "くまもと出会いサポートセンター Kumarry", page: "/knowledge/kumamoto/" },
   { pref: "鹿児島県", name: "かごしま出会いサポートセンター", page: "/knowledge/kagoshima/" },
