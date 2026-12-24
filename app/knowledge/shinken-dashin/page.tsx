@@ -515,6 +515,7 @@ export default function KnowledgeShinkenDashin() {
             <Link href="/knowledge/kari-kousai-shuryo/" className={pill}>仮交際の終了</Link>
             <Link href="/knowledge/propose/" className={pill}>結婚相談所のプロポーズ</Link>
             <Link href="/knowledge/kousai-kikan/" className={pill}>結婚までの交際期間</Link>
+            <Link href="/knowledge/shinken-horyu/" className={pill}>真剣交際の返事を保留するときのルール</Link>
             <Link href="/knowledge/omiai-kekka/" className={pill}>お見合いの結果と返事の期限</Link>
             <Link href="/knowledge/renmei/" className={pill}>結婚相談所の連盟</Link>
             <Link href="/knowledge/flow/" className={pill}>入会から成婚までの流れ</Link>

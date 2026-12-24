@@ -293,6 +293,7 @@ export default function KnowledgeRenmei() {
           <div className="flex flex-wrap gap-3">
             <Link href="/knowledge/nakoudo-kyoukai/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">日本仲人協会の運営法人と料金</Link>
             <Link href="/review/naresome/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">ナレソメ予備校（IBJ加盟）の料金</Link>
+            <Link href="/review/presia/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">プレシア（オンライン型・IBJ加盟と記載）の料金</Link>
             <Link href="/knowledge/kekkonsoudanjo-toha/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">結婚相談所とは</Link>
             <Link href="/compare/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">料金比較（24社・確認日記載）</Link>
             <Link href="/compare/cheap/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">1年総額の安い順ランキング</Link>

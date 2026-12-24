@@ -210,6 +210,8 @@ for (const r of ["/knowledge/omiai-enkyori", "/knowledge/koujou", "/knowledge/it
 for (const r of ["/knowledge/konkatsu-umakuikanai-dansei", "/knowledge/shikoku", "/knowledge/tondabayashi", "/knowledge/tama", "/knowledge/truck-driver"]) UPDATED[r] = "2026-12-23";
 // 2026-12-24 深夜2時の回: 競合参考ページ拡張（kwexp）で knowledge に5本追加
 for (const r of ["/knowledge/heijitsu-yasumi", "/knowledge/kakemochi", "/knowledge/tohoku", "/knowledge/tokai", "/knowledge/hiseiki-40dai-josei"]) UPDATED[r] = "2026-12-24";
+// 2026-12-24 20:00の回: 競合参考ページ拡張（kwexp）で review 1本・knowledge 4本追加
+for (const r of ["/review/presia", "/knowledge/shinken-horyu", "/knowledge/kekkon-aseri-josei", "/knowledge/renai-shitakunai-dansei", "/knowledge/omiai-saimoushikomi", "/knowledge"]) UPDATED[r] = "2026-12-24";
 // 2026-12-23 朝③: 平塚（湘南結婚相談室の代表プラン・茅ヶ崎割）・東広島（こいのわの会員登録停止）・岐阜県4ページ（県システム停止）・鈴鹿（募集中イベント）・費用（22社の上限額）
 for (const r of ["/knowledge/hiratsuka", "/knowledge/higashihiroshima", "/knowledge/gifu", "/knowledge/tajimi", "/knowledge/ogaki", "/knowledge/kakamigahara", "/knowledge/suzuka", "/knowledge/kagoshima", "/knowledge/cost", "/knowledge"]) UPDATED[r] = "2026-12-23";
 // 2026-12-02 12:00 成長ルーチン: ベルロード 競合差分（総額表・FAQ4問）を公式で確認して反映
@@ -439,6 +441,7 @@ const STATIC_ROUTES = [
   "/knowledge/omiai-enkyori", "/knowledge/koujou", "/knowledge/itabashi", "/knowledge/urayasu", "/knowledge/chigasaki",
   "/knowledge/konkatsu-umakuikanai-dansei", "/knowledge/shikoku", "/knowledge/tondabayashi", "/knowledge/tama", "/knowledge/truck-driver",
   "/knowledge/heijitsu-yasumi", "/knowledge/kakemochi", "/knowledge/tohoku", "/knowledge/tokai", "/knowledge/hiseiki-40dai-josei",
+  "/review/presia", "/knowledge/shinken-horyu", "/knowledge/kekkon-aseri-josei", "/knowledge/renai-shitakunai-dansei", "/knowledge/omiai-saimoushikomi",
   "/review/nagareyama-otakanomori", "/review/code-for-marriage", "/compare/cheap",
   "/review/niko-bridal", "/mens",
   "/area/tokyo", "/area/osaka", "/area/yokohama", "/area/nagoya", "/area/fukuoka",
