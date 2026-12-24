@@ -258,6 +258,7 @@ export default function KnowledgeSingleMother() {
           <div className="flex flex-wrap gap-3">
             <Link href="/knowledge/saikon/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">離婚後の再婚</Link>
             <Link href="/review/komochikon/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">子持ち婚の評判・料金</Link>
+            <Link href="/knowledge/single-mother-kekkon/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">シングルマザーと結婚したい男性の確認点</Link>
             <Link href="/knowledge/single-father/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">シングルファザーの再婚</Link>
             <Link href="/knowledge/shibetsu-saikon/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">死別後の再婚</Link>
             <Link href="/knowledge/cost/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">結婚相談所の費用</Link>
