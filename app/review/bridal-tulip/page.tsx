@@ -95,7 +95,11 @@ const faqs = [
   },
   {
     q: "ブライダルチューリップに悪い口コミはありますか？",
-    a: "IBJ公式サイトの口コミ268件のうち、星1は8件です（2026年10月25日確認、星2・星3は0件）。本文のある6件では、担当者の対応・回答の質への不満が3件、写真変更後に半年間お見合いが組めなかったという内容が1件、無料カウンセリングが営業中心だったという内容が1件、断った後の勧誘電話への不満が1件でした。本文のある星1はいずれも「2年前」〜「9年前」の表示で、直近1年以内の星1は本文のない1件のみです。",
+    a: "IBJ公式サイトの口コミ268件のうち、星1は8件です（2026年10月25日確認、星2・星3は0件）。本文のある6件では、担当者の対応・回答の質への不満が3件、写真変更後に半年間お見合いが組めなかったという内容が1件、無料カウンセリングが営業中心だったという内容が1件、断った後の勧誘電話への不満が1件でした。本文のある星1はいずれも「2年前」〜「9年前」の表示で、直近1年以内の星1は本文のない1件のみです。口コミ投稿サイト（jm-h.com）では、星の付いた216件のうち星2以下が7件あり、内訳は入会後の対応への不満が4件、入会前の説明や勧誘への不満が3件です（2026年12月25日確認）。",
+  },
+  {
+    q: "営業時間と定休日はいつですか？",
+    a: "公式サイトの料金関連ページでは、電話の問い合わせの営業時間は10:00〜18:30、水曜定休と記載されています（2026年12月25日確認）。寺社コンの特設ページには10:00〜19:00と記載されており、終了時刻の表記が異なります。夕方以降に連絡する場合は、18:30までを目安にすると確実です。",
   },
   {
     q: "途中で退会できますか？費用はかかりますか？",
@@ -128,15 +132,15 @@ const REVIEW_EXTRA = {
     {
       "media": "IBJ公式サイト Bridalチューリップのクチコミ",
       "score": "平均4.8",
-      "count": "270件（2026年12月14日時点）",
-      "detail": "10月25日に全件を確認した268件の内訳は、星5が244件（91%）・星4が16件（6%）・星1が8件（3%）です。11月11日の再確認で1件増えて269件となり、増えた1件（表示は「1週間前」）は星3で、ネット型の相談所に不安があり、費用を抑えて担当者付きでIBJのシステムを使いたい方に勧めるという内容でした。12月14日の再確認では270件・平均4.8で、新着順の先頭に「2週間前」表示の星5が1件増えていました（スタッフの明るさと相談対応に触れた内容）。IBJの相談所ページには成婚者エピソードも18件掲載されています。",
+      "count": "270件（2026年12月25日時点）",
+      "detail": "10月25日に全件を確認した268件の内訳は、星5が244件（91%）・星4が16件（6%）・星1が8件（3%）です。11月11日の再確認で1件増えて269件となり、増えた1件（表示は「1週間前」）は星3で、ネット型の相談所に不安があり、費用を抑えて担当者付きでIBJのシステムを使いたい方に勧めるという内容でした。12月14日の再確認では270件・平均4.8で、新着順の先頭に「2週間前」表示の星5が1件増えていました（スタッフの明るさと相談対応に触れた内容）。12月25日の再確認でも270件・平均4.8で変わりません。IBJの相談所ページには成婚者エピソードも19件掲載されています。",
       "url": "https://www.ibjapan.com/area/tokyo/80557/"
     },
     {
       "media": "結婚相談所の口コミ投稿サイト（jm-h.com）ブライダルチューリップの口コミ",
       "score": "4.65",
-      "count": "234件（2026年12月14日確認）",
-      "detail": "掲載件数は234件で、平均4.65は直近5年の星評価157件の平均と記載されています。利用者が投稿する第三者の口コミサイトで、当サイトでは投稿内容の事実関係を確認していません。",
+      "count": "234件（2026年12月25日確認）",
+      "detail": "掲載件数は234件で、平均4.65は直近5年の星評価156件の平均と記載されています。星の付いた投稿216件の内訳は、星5が154件・星4が51件・星3が4件・星2が2件・星1が5件です（当サイト集計。低評価の内容は「口コミ投稿サイトの低評価7件の内訳」の表をご参照ください）。利用者が投稿する第三者の口コミサイトで、当サイトでは投稿内容の事実関係を確認していません。",
       "url": "https://jm-h.com/kuchikomi-tyuripe/"
     },
     {
@@ -179,7 +183,7 @@ export default function BridalTulipReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           ブライダルチューリップの口コミ・評判｜料金3プラン・成婚率の定義まで公式情報で検証
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月14日（公式「職業別の特別プラン」「ご紹介制度」ページで看護師向け白衣コンプラン・シングルペアレントプラン・ライフステージ割引・紹介割引・J婚の一時停止を確認し、特別プランと割引制度の節を追加。IBJの口コミ件数（270件）と口コミ投稿サイトjm-h.comの件数を同日に確認。料金表・入会金の内訳・費用項目の説明・14日間お試し会員の料金を{feeCheckedOn("bridal-tulip")}に公式サイトで再確認・変更なし。成婚率の注記の範囲を2026年12月2日に公式トップで再確認し、期間の注記が1年以内成婚率にだけ付いている点を本文に反映。IBJの口コミ件数を同日に再確認。10月25日にIBJ公式サイトの口コミ268件のテーマ別集計と、公式「お客様の声」205件の内訳を追加）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月25日（寺社コン参加者限定の入会金55,555円プラン、お試し期間の表記の違い、営業時間、口コミ投稿サイトjm-h.comの低評価7件の内訳を追加。12月14日に公式「職業別の特別プラン」「ご紹介制度」ページで看護師向け白衣コンプラン・シングルペアレントプラン・ライフステージ割引・紹介割引・J婚の一時停止を確認し、特別プランと割引制度の節を追加。IBJの口コミ件数（270件）と口コミ投稿サイトjm-h.comの件数を同日に確認。料金表・入会金の内訳・費用項目の説明・14日間お試し会員の料金を{feeCheckedOn("bridal-tulip")}に公式サイトで再確認・変更なし。成婚率の注記の範囲を2026年12月2日に公式トップで再確認し、期間の注記が1年以内成婚率にだけ付いている点を本文に反映。IBJの口コミ件数を同日に再確認。10月25日にIBJ公式サイトの口コミ268件のテーマ別集計と、公式「お客様の声」205件の内訳を追加）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -278,7 +282,7 @@ export default function BridalTulipReview() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">特別プランと割引制度（税込・2026年12月14日確認）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">特別プランと割引制度（税込・2026年12月25日確認）</h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
             上記の基本3プランのほかに、公式サイトでは職業や家族構成に応じた特別プランと、年齢・再婚・紹介による割引制度が案内されています。対象条件があるため、該当するかどうかは無料相談でご確認ください。
           </p>
@@ -297,6 +301,7 @@ export default function BridalTulipReview() {
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 whitespace-nowrap">シニア割</td><td className="px-4 py-3">60歳以上の方</td><td className="px-4 py-3">初期費用から3万円を割引。</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 whitespace-nowrap">リベンジ割</td><td className="px-4 py-3">再婚の方（再々婚以上も対象）</td><td className="px-4 py-3">初期費用から1万円を割引。</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 whitespace-nowrap">お友達ご紹介制度</td><td className="px-4 py-3">会員・成婚者から紹介を受けた方</td><td className="px-4 py-3">紹介された方は入会時に総費用から3万円を割引。紹介した方には、紹介から入会に至った場合に謝礼3万円。特典の併用はできないと記載されています。</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 whitespace-nowrap">寺社コン参加者限定プラン</td><td className="px-4 py-3">お寺・神社好きの男女の縁結び企画「寺社コン」の参加者</td><td className="px-4 py-3">入会金55,555円（42歳未満の通常プラン105,000円より49,445円、42歳以上プラン150,800円より95,245円低い金額です）。無料カウンセリングの問い合わせフォームの備考欄に「寺社コン参加者」と記入し、当日に参加を確認できるものを提示するか、寺社コンの公式サイトから申し込みます。月会費・お見合い料・成婚料や、年齢による違いは特設ページに記載がありません。</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 whitespace-nowrap">J婚（自衛隊婚活）</td><td className="px-4 py-3">自衛官とのご縁を望む方</td><td className="px-4 py-3">月額制のオプションサービス（料金表の記載はJ婚利用料5,000円／月）ですが、公式ページには「現在サービスを一時停止しています」と記載されています。</td></tr>
               </tbody>
             </table>
@@ -305,7 +310,8 @@ export default function BridalTulipReview() {
             上記の料金表と同じ前提（お見合い年12件・交際成立1件・1年で成婚）で当サイトが試算すると、シングルペアレントプランの1年総額の目安は約257,280円（57,200円＋7,300円×12＋4,390円×12＋成婚料59,800円）です。白衣コンプランは月会費だけが下がるため、通常プランと比べた1年間の差額はAプラン18,120円・Bプラン31,080円・42歳以上プラン27,000円となります。
           </p>
           <ul className="space-y-1 text-xs text-[#2C2C2C]/60 leading-relaxed">
-            <li>※出典：Bridalチューリップ公式サイト「<a href="https://bridal-tulip.info/SpecialCourse.htm" target="_blank" rel="nofollow noopener noreferrer" className="underline">職業別の特別プラン</a>」「<a href="https://bridal-tulip.info/friend.htm" target="_blank" rel="nofollow noopener noreferrer" className="underline">お友達ご紹介制度</a>」（いずれも2026年12月14日確認・税込）。割引同士や他の特典との併用条件、割引の適用対象となる費用の範囲は、契約前に書面でご確認ください。</li>
+            <li>※出典：Bridalチューリップ公式サイト「<a href="https://bridal-tulip.info/SpecialCourse.htm" target="_blank" rel="nofollow noopener noreferrer" className="underline">職業別の特別プラン</a>」「<a href="https://bridal-tulip.info/friend.htm" target="_blank" rel="nofollow noopener noreferrer" className="underline">お友達ご紹介制度</a>」「<a href="https://bridal-tulip.info/jisyacon.htm" target="_blank" rel="nofollow noopener noreferrer" className="underline">寺社コン特設ページ</a>」（いずれも2026年12月25日確認・税込）。割引同士や他の特典との併用条件、割引の適用対象となる費用の範囲は、契約前に書面でご確認ください。</li>
+            <li>※お試し体験の期間は、公式サイトの専用ページでは「14日間・5,500円（税込）」、「職業別の特別プラン」ページの案内では「10日間」と記載されており、公式サイト内で表記が異なります（2026年12月25日確認）。当ページでは料金の記載がある専用ページの14日間を採用しています。申し込みの際に日数をご確認ください。</li>
           </ul>
           {/* 2026-12-14 白衣コン（A8 s00000014346002・ブライダルチューリップの看護師向けプラン）の計測リンク。公式「職業別の特別プラン」で白衣コンプランの掲載を同日確認 */}
           <A8Banner ad="hakuikon" />
@@ -358,6 +364,30 @@ export default function BridalTulipReview() {
             <li>※出典：<a href="https://www.ibjapan.com/area/tokyo/80557/review/" target="_blank" rel="nofollow noopener noreferrer" className="underline">IBJ公式サイト Bridalチューリップのクチコミ一覧</a>（2026年10月25日に全27ページを確認）。分類は当サイトによる語句の集計で、口コミの本文は転載していません。</li>
             <li>※投稿時期は相対表記のみで、直近1年以内（「〇ヵ月前」以内の表示）の投稿は57件（星5が56件・星1が1件）、残る211件は「1年前」〜「9年前」の表示です（最多は「3年前」の60件）。</li>
             <li>※本文が完全に一致する投稿が10組（21件）あり、上の件数はそれらを含めて数えています。口コミは投稿者個人の見解で、当サイトでは事実関係を確認していません。</li>
+          </ul>
+
+          <h3 className="font-medium text-[#A08447] mt-8 mb-3 tracking-wider">口コミ投稿サイトの低評価7件の内訳（2026年12月25日確認）</h3>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            結婚相談所の口コミ投稿サイト（jm-h.com）には234件の口コミが掲載されています。当サイトで全24ページを確認したところ、星の付いた投稿は216件で、星2以下は7件（約3%）でした。7件の内容は、入会前の説明や勧誘に関するものと、入会後の対応に関するものに分かれます。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
+              <thead>
+                <tr className="bg-[#F5F0EB]">
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">分類</th>
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C] whitespace-nowrap">件数</th>
+                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">内容の傾向（投稿時期）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">入会後の対応</td><td className="px-4 py-3">4件</td><td className="px-4 py-3">お見合いの日程調整の行き違いなど、組織としての管理への不安（2026年8月）／面談の回数や相談への受け答えへの不満（2023年1月）／話を聞いてもらえないと感じた、退会時の対応や返金への不満（2020年9月・2021年8月）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">入会前の説明・勧誘</td><td className="px-4 py-3">3件</td><td className="px-4 py-3">説明が長時間で断りにくいと感じた、契約前に担当カウンセラーと話せなかった、断った後も電話やメールの連絡があった（2022年5月〜2023年1月）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul className="space-y-1 text-xs text-[#2C2C2C]/60 leading-relaxed">
+            <li>※出典：<a href="https://jm-h.com/kuchikomi-tyuripe/" target="_blank" rel="nofollow noopener noreferrer" className="underline">jm-h.com ブライダルチューリップの口コミ</a>（2026年12月25日に全24ページを確認）。分類は当サイトによるもので、口コミの本文は転載していません。投稿者個人の見解であり、当サイトでは事実関係を確認していません。</li>
+            <li>※星2以下の7件のうち、直近1年以内の投稿は2026年8月の1件です。勧誘に関する3件はいずれも2022年5月〜2023年1月の投稿のため、現在の対応は無料相談でご確認ください。</li>
           </ul>
 
           <h3 className="font-medium text-[#A08447] mt-8 mb-3 tracking-wider">公式「お客様の声」205件の内訳（2026年10月25日確認）</h3>
