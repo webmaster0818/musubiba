@@ -366,6 +366,8 @@ for (const r of [
   "/knowledge/kumamoto", "/knowledge/toyama", "/knowledge/asahi-toyama", "/knowledge/kurobe", "/knowledge/nyuzen", "/knowledge/takaoka",
   "/knowledge/takamatsu", "/knowledge/marugame", "/knowledge/income-male-400", "/knowledge/income-male-600", "/knowledge/20s-dansei", "/area/kobe",
 ]) UPDATED[r] = "2026-12-22";
+// 2026-12-25 朝③: 山口県センターのシステム停止（3ページ）・下関市の補助金エントリー終了・連盟の加盟状況7社・フィオーレの年代別成婚率の注記・愛媛/熊本/岩手/富山の停止告知の更新
+for (const r of ["/knowledge/yamaguchi", "/knowledge/shimonoseki", "/knowledge/ube", "/knowledge/renmei", "/knowledge/40s", "/knowledge/50s", "/review/fiore", "/knowledge/ai-konkatsu-jichitai", "/knowledge/hiseiki-40dai-josei", "/knowledge/shikoku", "/knowledge/ehime", "/knowledge/kumamoto", "/knowledge/suzuka", "/knowledge/single-mother", "/knowledge"]) UPDATED[r] = "2026-12-25";
 // 2026-12-25 0:00受け皿強化
 for (const r of ["/review/bridal-tulip", "/review/folli-partner"]) UPDATED[r] = "2026-12-25";
 const STATIC_ROUTES = [

@@ -78,7 +78,7 @@ const stops = [
     center: "えひめ結婚支援センター（愛結び）",
     since: "県のページに開始日の記載はありません",
     detail: "緊急メンテナンスの実施に伴い、ホームページ等を含むシステムを一時停止しているとされています。再開は目途が立ち次第、県のページで知らせるとされています。",
-    keep: "停止中の手続きの扱いは、県のページでは確認できませんでした。",
+    keep: "「愛結び」は、引き合わせが決まっているものは実施し、新たなお見合いの申込みなどは停止。会員期間は停止期間に応じて延長する方針です。出会いイベントはシステムを使わず可能な範囲で実施されています（県の12月24日更新のページ・12月25日確認）。",
     tel: "089-998-6770",
     src: { label: "愛媛県「えひめ結婚支援センターについて」（2026年12月10日更新）", url: EH_PREF_URL },
   },
@@ -228,7 +228,7 @@ const faqs = [
   },
   {
     q: "停止中に登録していた会員の期間はどうなりますか？",
-    a: "徳島県・香川県・高知県は、停止期間分の会員期間を延長し、お引合せの回答期限なども停止日数分を確保すると案内しています。愛媛県の県のページでは、停止中の会員期間の扱いは確認できませんでした。決まっているお引合せやイベントについては、各センターの電話窓口に問い合わせるよう案内されています。",
+    a: "徳島県・香川県・高知県は、停止期間分の会員期間を延長し、お引合せの回答期限なども停止日数分を確保すると案内しています。愛媛県は、停止期間に応じて会員期間を延長する方針としています（県の12月24日更新のページ・12月25日確認）。決まっているお引合せやイベントについては、各センターの電話窓口に問い合わせるよう案内されています。",
   },
   {
     q: "四国で未婚率が高いのはどの県ですか？",
@@ -298,7 +298,7 @@ export default function KnowledgeShikoku() {
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />四国4県の結婚支援センターは、2026年12月23日時点で4県とも停止しています
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2">{dot}<span><strong>徳島・香川・高知は2026年12月8日から、愛媛も県のページでシステムの一時停止を案内しています</strong>。再開の時期は4県とも未定です。徳島・香川・高知は停止期間分の会員期間を延長するとしています。</span></li>
+            <li className="flex gap-2">{dot}<span><strong>徳島・香川・高知は2026年12月8日から、愛媛も県のページでシステムの一時停止を案内しています</strong>。再開の時期は4県とも未定です。4県とも、停止期間に応じて会員期間を延長する方針を示しています。</span></li>
             <li className="flex gap-2">{dot}<span>通常稼働時の登録料は<strong>4県とも2年間10,000円</strong>で、お引合せは1人2,000円、成婚料はかかりません。香川県は2027年3月31日まで新規会員を5,000円、高知県は20代・30代に半年3,000円のコースを設けています。</span></li>
             <li className="flex gap-2">{dot}<span>25〜39歳の未婚率は<strong>高知県が男女とも最も高く、香川県が最も低い</strong>値です。4県とも女性の未婚率は全国を下回り、未婚男性が未婚女性より多い傾向は全国より強く出ています。</span></li>
             <li className="flex gap-2">{dot}<span>2025年の婚姻件数は4県計{num(shikoku.y2025)}件で、前年比{rate(shikoku.y2025, shikoku.y2024)}（全国は{rate(NATIONAL.y2025, NATIONAL.y2024)}）、2019年比{rate(shikoku.y2025, shikoku.y2019)}（全国は{rate(NATIONAL.y2025, NATIONAL.y2019)}）です。前年より増えたのは愛媛県だけです。</span></li>
@@ -335,7 +335,7 @@ export default function KnowledgeShikoku() {
             <p>
               当サイトでは、停止の事実と各県の説明だけを掲載し、再開時期の見通しは記載していません。登録や更新を予定している方は、各センターの電話窓口か県のページで最新の状況をご確認ください。ほかの地域の停止状況は<Link href="/knowledge/ai-konkatsu-jichitai/" className="underline">自治体のAI婚活のページ</Link>で整理しています。
             </p>
-            <p className={note}>出典：{stops.map((s, i) => (<span key={s.pref}>{i > 0 && "・"}<a href={s.src.url} {...ext}>{s.src.label}</a></span>))}・<a href={KG_PREF_URL} {...ext}>香川県「かがわ縁結び支援センター(EN-MUSUかがわ)」</a>・<a href={KC_EVENT_URL} {...ext}>高知県「『こうちで恋しよ!!応援サイト』システムメンテナンス中の婚活イベントについて」（2026年12月23日更新）</a>・各センターの公式サイト（<a href={TK_TOP_URL} {...ext}>徳島</a>・<a href={KG_TOP_URL} {...ext}>香川</a>・<a href={EH_TOP_URL} {...ext}>愛媛</a>・<a href={KC_TOP_URL} {...ext}>高知</a>）（いずれも{CHECKED}確認）。イベントの件数は同日の掲載数で、日々変わります。</p>
+            <p className={note}>出典：{stops.map((s, i) => (<span key={s.pref}>{i > 0 && "・"}<a href={s.src.url} {...ext}>{s.src.label}</a></span>))}・<a href={KG_PREF_URL} {...ext}>香川県「かがわ縁結び支援センター(EN-MUSUかがわ)」</a>・<a href="https://www.pref.ehime.jp/page/167494.html" {...ext}>愛媛県「えひめ結婚支援センターにおける会員情報について」（2026年12月24日更新・12月25日確認）</a>・<a href={KC_EVENT_URL} {...ext}>高知県「『こうちで恋しよ!!応援サイト』システムメンテナンス中の婚活イベントについて」（2026年12月23日更新）</a>・各センターの公式サイト（<a href={TK_TOP_URL} {...ext}>徳島</a>・<a href={KG_TOP_URL} {...ext}>香川</a>・<a href={EH_TOP_URL} {...ext}>愛媛</a>・<a href={KC_TOP_URL} {...ext}>高知</a>）（いずれも{CHECKED}確認）。イベントの件数は同日の掲載数で、日々変わります。</p>
           </div>
         </section>
 
@@ -576,7 +576,7 @@ export default function KnowledgeShikoku() {
           <div className={body}>
             <ul className="space-y-2.5">
               <li className="flex gap-2">{dot}<span>4県のセンターの公式サイトが停止中のため、{CHECKED}時点の公式サイト上の料金表、会員数・成婚数の最新値は確認できませんでした。お引合せ費用は、停止前に保存された公式ページと当サイトの過去の確認内容によります。</span></li>
-              <li className="flex gap-2">{dot}<span>愛媛県のセンターの停止開始日、停止中の会員期間・お引合せ・イベントの扱いは、県のページでは確認できませんでした。</span></li>
+              <li className="flex gap-2">{dot}<span>愛媛県のセンターの停止開始日は、県のページでは確認できませんでした。</span></li>
               <li className="flex gap-2">{dot}<span>4県のセンターの再開時期は、いずれの県も未定としており、確認できませんでした。</span></li>
               <li className="flex gap-2">{dot}<span>IBJ加盟相談所の料金は、アスマリ高知店とオーネット徳島店を除き、各社の公式サイトとの照合を行っていません。IBJに加盟していない相談所は、本ページの件数に含まれていません。</span></li>
             </ul>

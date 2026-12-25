@@ -19,7 +19,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ■ 結婚相談所の入会条件・収入証明書・料金：各社公式サイト（URL は agencies / costRows）。当サイトがレビューする24社のうち、男性専門のヒーローマリッジ、
 //   公式サイトがメンテナンス表示のスマリッジ・エン婚活エージェントを除く21社を分類（2＋7＋4＋8＝21、収入証明 9＋6＋6＝21）
 // ■ 費用の割合＝1年総額（入会時の支払い＋月会費×12＋成婚料、税込）÷188万円（非正規の推計中央値）。税・社会保険料を引く前の年収に対する値
-// ■ 自治体のセンター：各公式ページ。停止中の19県は components/CenterStopNotice.tsx の15県と岩手県・山形県・徳島県・高知県の各公式告知を 2026-12-24 に再確認し、再開の案内は0
+// ■ 自治体のセンター：各公式ページ。停止中の19県は components/CenterStopNotice.tsx の15県と岩手県・山形県・徳島県・高知県の各公式告知を 2026-12-24 に再確認し、再開の案内は0。2026-12-25 に山口県を加えて20県を再確認（再開0）
 // ■ 社会保険・税：日本年金機構・厚生労働省・国税庁の各ページ（SS_ / NTA_ の URL）
 // ■ 書き分け：25〜39歳の年収・働き方は futsuu-josei、雇用形態別の未婚率は freeter、各歳別の婚姻件数の一覧は 40s、500万円以上は income-female-500、24社の入会年齢は nyukai-nenrei
 
@@ -366,8 +366,8 @@ export default function KnowledgeHiseiki40daiJosei() {
           <h2 className={h2Cls}>費用を抑える選択肢：自治体の結婚支援センター</h2>
           <div className={body}>
             <div className="border border-[#A08447] rounded-xl px-5 py-4 space-y-2">
-              <p><strong>お申し込みの前に、システムの稼働状況をご確認ください。</strong>2026年12月7日以降、自治体のマッチングシステムの停止が相次いでいます。当サイトが{CHECKED}に各公式ページを確認したところ、次の19県で停止の案内が続いており、再開の案内は確認できませんでした。</p>
-              <p>岩手県・山形県・新潟県・富山県・石川県・長野県・岐阜県・静岡県・三重県・鳥取県・島根県・岡山県・徳島県・香川県・愛媛県・高知県・熊本県（熊本市など）・宮崎県・鹿児島県</p>
+              <p><strong>お申し込みの前に、システムの稼働状況をご確認ください。</strong>2026年12月7日以降、自治体のマッチングシステムの停止が相次いでいます。当サイトが2026年12月25日に各公式ページを確認したところ、次の20県で停止の案内が続いており、再開の案内は確認できませんでした。</p>
+              <p>岩手県・山形県・新潟県・富山県・石川県・長野県・岐阜県・静岡県・三重県・鳥取県・島根県・岡山県・山口県・徳島県・香川県・愛媛県・高知県・熊本県（熊本市など）・宮崎県・鹿児島県</p>
               <p>停止中も相談やイベントを続けているセンターがあります。告知の内容と日付は<Link href="/knowledge/ai-konkatsu-jichitai/" className={linkCls}>自治体のAI婚活</Link>と各県のページでご確認ください。</p>
             </div>
             <p>
@@ -386,7 +386,7 @@ export default function KnowledgeHiseiki40daiJosei() {
             <p>
               TOKYO縁結びの登録料11,000円は、年収188万円の約0.6%です。公的なセンターでも、収入や勤務先の書類を求められることが多くあります。確認した範囲では、大分県は年収を公開する方のみの提出で、京都府の必要書類には収入の証明の記載がありませんでした。登録には、県内での居住・勤務や移住の希望などの条件もあります。
             </p>
-            <p className={note}>出典：表の各公式サイト（埼玉県の書類は<a href="https://koitama.jp/flow/" {...ext}>ご利用の流れ</a>）。停止の案内は、<a href="https://www.ikiiki-iwate.jp/7516" {...ext}>岩手県</a>、<a href="https://www.dsc-yamagata.jp/2026/12/21/1221/" {...ext}>山形県</a>、<a href="https://www.pref.niigata.lg.jp/sec/kodomokatei/0812101.html" {...ext}>新潟県</a>、<a href="https://www.msc-toyama.jp/" {...ext}>富山県</a>、<a href="https://kekkon.i-oyacomi.net/notice/261/" {...ext}>石川県</a>、<a href="https://www.cheerful-nagano.com/news-marriage/33293/" {...ext}>長野県</a>、<a href="https://www.pref.gifu.lg.jp/page/8309.html" {...ext}>岐阜県</a>、<a href="https://sigma-jp.co.jp/education/public/shizumari_temporary/" {...ext}>静岡県</a>、<a href="https://deai-mie.jp/" {...ext}>三重県</a>、<a href="https://entry-tottori.jp/news/10459/" {...ext}>鳥取県</a>、<a href="https://www.shimane-enmusubi.com/archives/4717" {...ext}>島根県</a>、<a href="https://www.pref.okayama.lg.jp/page/1070417.html" {...ext}>岡山県</a>、<a href="https://www.pref.tokushima.lg.jp/ippannokata/kurashi/kekkonshien/7318653/" {...ext}>徳島県</a>、<a href="https://www.pref.kochi.lg.jp/doc/2026120900295/" {...ext}>高知県</a>、<a href="https://www.pref.kagawa.lg.jp/kosodate-kyoiku/shoshika-kekkon/1022078/1027149/index.html" {...ext}>香川県</a>、<a href="https://www.pref.ehime.jp/page/7035.html" {...ext}>愛媛県</a>、<a href="https://www.city.kumamoto.jp/kiji00358895/index.html" {...ext}>熊本市</a>、<a href="https://www.miyazakikekkon.com/post-news/3858/" {...ext}>宮崎県</a>、<a href="https://www.pref.kagoshima.jp/ab14/kagosapo-deai.html" {...ext}>鹿児島県</a>（いずれも{CHECKED}確認）。</p>
+            <p className={note}>出典：表の各公式サイト（埼玉県の書類は<a href="https://koitama.jp/flow/" {...ext}>ご利用の流れ</a>）。停止の案内は、<a href="https://www.ikiiki-iwate.jp/7516" {...ext}>岩手県</a>、<a href="https://www.dsc-yamagata.jp/2026/12/21/1221/" {...ext}>山形県</a>、<a href="https://www.pref.niigata.lg.jp/sec/kodomokatei/0812101.html" {...ext}>新潟県</a>、<a href="https://www.msc-toyama.jp/" {...ext}>富山県</a>、<a href="https://kekkon.i-oyacomi.net/notice/261/" {...ext}>石川県</a>、<a href="https://www.cheerful-nagano.com/news-marriage/33293/" {...ext}>長野県</a>、<a href="https://www.pref.gifu.lg.jp/page/8309.html" {...ext}>岐阜県</a>、<a href="https://sigma-jp.co.jp/education/public/shizumari_temporary/" {...ext}>静岡県</a>、<a href="https://deai-mie.jp/" {...ext}>三重県</a>、<a href="https://entry-tottori.jp/news/10459/" {...ext}>鳥取県</a>、<a href="https://www.shimane-enmusubi.com/archives/4717" {...ext}>島根県</a>、<a href="https://www.pref.okayama.lg.jp/page/1070417.html" {...ext}>岡山県</a>、<a href="https://www.pref.yamaguchi.lg.jp/soshiki/51/372962.html" {...ext}>山口県</a>、<a href="https://www.pref.tokushima.lg.jp/ippannokata/kurashi/kekkonshien/7318653/" {...ext}>徳島県</a>、<a href="https://www.pref.kochi.lg.jp/doc/2026120900295/" {...ext}>高知県</a>、<a href="https://www.pref.kagawa.lg.jp/kosodate-kyoiku/shoshika-kekkon/1022078/1027149/index.html" {...ext}>香川県</a>、<a href="https://www.pref.ehime.jp/page/7035.html" {...ext}>愛媛県</a>、<a href="https://www.city.kumamoto.jp/kiji00358895/index.html" {...ext}>熊本市</a>、<a href="https://www.miyazakikekkon.com/post-news/3858/" {...ext}>宮崎県</a>、<a href="https://www.pref.kagoshima.jp/ab14/kagosapo-deai.html" {...ext}>鹿児島県</a>（表は{CHECKED}、停止の案内は2026年12月25日確認）。</p>
           </div>
         </section>
 

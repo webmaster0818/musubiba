@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
+import CenterStopNotice from "@/components/CenterStopNotice";
 import { ruleCheckedOn } from "@/data/fees";
 
 // 事実はすべて一次情報から転記（2026-11-25 確認）。
@@ -62,18 +63,18 @@ const venues = [
 export const metadata: Metadata = {
   title: "山口県で結婚相談所を探す方へ｜県の「やまぐち結婚応縁センター（出逢いませ山口）」は入会金・更新料無料、県内4か所の窓口・成婚数292組と民間との費用比較",
   description:
-    "山口県が設置する「やまぐち結婚応縁センター（出逢いませ山口）」は入会金・更新料が無料で、20歳以上の独身の方が登録できます。必要書類、登録期間（1年・更新2回まで）、県内4か所の窓口、成婚数292組（2026年10月31日時点）、民間の結婚相談所との費用の違いを公式情報で整理しています。",
+    "山口県の「やまぐち結婚応縁センター（出逢いませ山口）」は入会金・更新料が無料です。2026年12月25日時点でシステム停止中のため、新規の会員登録はできません。通常時の入会条件、必要書類、県内4か所の窓口、成婚数292組（2026年10月31日時点）、民間との費用の違いを整理しています。",
   alternates: { canonical: "/knowledge/yamaguchi/" },
 };
 
 const faqs = [
   {
     q: "やまぐち結婚応縁センター（出逢いませ山口）の料金はいくらですか？",
-    a: "センターの公式サイトでは、マッチング会員の入会金・更新料は無料と案内されています。インターネットの接続料や、お見合いなどにかかる飲食代は個人の負担です。このほか、登録に必要な独身証明書の取得には、本籍地の市区町村が定める手数料がかかります。",
+    a: "センターの公式サイトでは、マッチング会員の入会金・更新料は無料と案内されています。インターネットの接続料や、お見合いなどにかかる飲食代は個人の負担です。このほか、登録に必要な独身証明書の取得には、本籍地の市区町村が定める手数料がかかります。なお、2026年12月25日時点ではシステムの停止により、新規の会員登録はできません。",
   },
   {
     q: "山口県外に住んでいても登録できますか？",
-    a: "センターのよくあるご質問では、20歳以上で結婚を希望する独身の方であれば、県外にお住まいでも登録できると案内されています。手続きはオンラインまたは県内の窓口への来所（事前予約制）で行い、どちらも手続きの内容に違いはありません。オンラインの場合、写真付きの本人確認書類は運転免許証かマイナンバーカードに限られます。",
+    a: "センターのよくあるご質問では、20歳以上で結婚を希望する独身の方であれば、県外にお住まいでも登録できると案内されています。手続きはオンラインまたは県内の窓口への来所（事前予約制）で行い、どちらも手続きの内容に違いはありません。オンラインの場合、写真付きの本人確認書類は運転免許証かマイナンバーカードに限られます。ただし、2026年12月25日時点ではシステムの停止により、新規の会員登録は受け付けていません。",
   },
   {
     q: "センターがお相手を紹介してくれますか？",
@@ -103,7 +104,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-25",
-  dateModified: "2026-11-25",
+  dateModified: "2026-12-25",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/yamaguchi/",
 };
 
@@ -137,7 +138,9 @@ export default function KnowledgeYamaguchi() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           山口県の結婚相談所選び：県の「やまぐち結婚応縁センター（出逢いませ山口）」の料金・入会条件、市町の支援と、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月25日（料金・入会条件・窓口・成婚数・イベントは同日にやまぐち結婚応縁センター公式サイト、山口県の公表資料、長門市の公表資料で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月25日（システムの停止を山口県の公式ページで確認して追記。料金・入会条件・窓口・成婚数・イベントは2026年11月25日にやまぐち結婚応縁センター公式サイト、山口県の公表資料、長門市の公表資料で確認）</p>
+
+        <CenterStopNotice center="yamaguchi" />
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -145,7 +148,7 @@ export default function KnowledgeYamaguchi() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>「やまぐち結婚応縁センター（出逢いませ山口）」は、山口県が平成27年9月に開設した独身者の出会いと結婚のサポート拠点です。会員制のマッチングシステムで<strong>自分でお相手を探してお見合いを申し込む方式</strong>で、センターから特定の方を紹介することはありません。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>マッチング会員の<strong>入会金・更新料は無料</strong>です。登録できるのは<strong>20歳以上の結婚を希望する独身の方</strong>で、県外在住の方も登録できます。手続きはオンラインまたは窓口への来所で行います。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>マッチング会員の<strong>入会金・更新料は無料</strong>です。登録できるのは<strong>20歳以上の結婚を希望する独身の方</strong>で、県外在住の方も登録できます。手続きはオンラインまたは窓口への来所で行いますが、<strong>システムの停止中は新規の会員登録ができません</strong>（2026年12月25日確認）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録の有効期間は<strong>1年間で、更新は2回まで（最長3年）</strong>です。窓口は山口市・下関市・萩市・岩国市の<strong>4か所</strong>で、来所は事前予約制です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公式サイトのトップには<strong>成婚数{marriages}組（令和8年10月31日時点）</strong>と表示されています。県の資料では、令和7年3月31日現在のマッチング会員は<strong>{members.total}人（男性{members.male}人・女性{members.female}人）</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。センターは費用がほとんどかからない一方、お相手探しは自分で行い、窓口の開設日時も限られます。</span></li>
@@ -249,7 +252,7 @@ export default function KnowledgeYamaguchi() {
               </table>
             </div>
             <p>
-              いずれの窓口も、来所には事前予約が必要です。センターのよくあるご質問では、4か所のどのセンターでも受けられるサービスは同じと案内されています。入会手続きはオンラインでもできるため、窓口から遠い方は、運転免許証かマイナンバーカードがあればオンラインで手続きを進められます。
+              いずれの窓口も、来所には事前予約が必要です。センターのよくあるご質問では、4か所のどのセンターでも受けられるサービスは同じと案内されています。入会手続きはオンラインでもできるため、窓口から遠い方は、運転免許証かマイナンバーカードがあればオンラインで手続きを進められます。ただし、システムの停止中は、オンライン・来所のいずれも新規の会員登録はできません（2026年12月25日確認）。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={ACCESS_URL} {...ext}>やまぐち結婚応縁センター「当センターアクセス」</a>・<a href={FAQ_CENTER_URL} {...ext}>同 よくあるご質問「当センターについて」</a>・<a href={FAQ_ENTRY_URL} {...ext}>同「新規登録について」</a>（いずれも2026年11月25日確認）。</p>
           </div>
@@ -263,7 +266,7 @@ export default function KnowledgeYamaguchi() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>取組</th><th className={th}>内容</th><th className={th}>出典の時点</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>やまぐちマッチングイベント（県主催）</td><td className={td}>今年度は県内5か所で開催。夏期は下関市（7月26日）と周南市（8月22日）で、対象25〜39歳、各回男女各30名、参加費2,000円</td><td className={td}>山口県 記者配布資料（2026年6月23日）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>やまぐち恋叶パーティーin防府（県主催）</td><td className={td}>2026年12月20日・防府グランドホテル。対象30〜45歳、男女各50名、会費2,000円。申込みは11月25日で締め切られました（定員を超えた場合は抽選）</td><td className={td}>センター お知らせ（2026年10月16日）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>やまぐち恋叶パーティーin防府（県主催）</td><td className={td}>2026年12月20日・防府グランドホテル。対象30〜45歳、男女各50名、会費2,000円。申込みは11月25日で締め切られました（定員を超えた場合は抽選）。開催日を過ぎています</td><td className={td}>センター お知らせ（2026年10月16日）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>男性マッチング会員向けコミュニケーション講座</td><td className={td}>2026年11月29日開催。お見合いやデートでの会話、連絡の取り方などを扱う、男性マッチング会員限定の講座</td><td className={td}>センター お知らせ（2026年11月9日）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>やまぐち結婚応援団</td><td className={td}>県内の非営利団体や飲食店・ホテル等が出会いの場づくりを行う登録制度。団員のイベントはセンターのWebサイトで紹介される（結婚斡旋を業務とする企業は対象外）</td><td className={td}>センター「やまぐち結婚応援団」</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>GO-ENセンター（萩市・長門市・美祢市）</td><td className={td}>3市共同の結婚相談窓口。相談員による会員同士の1対1の出会い支援。会員規約上の入会登録料・更新登録料は2,000円（令和4〜7年度は附則で無料）</td><td className={td}>長門市掲載の会員規約、県の手引き（令和7年4月）</td></tr>

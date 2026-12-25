@@ -420,7 +420,7 @@ export default function KnowledgeShimane() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>しまコ（島根県）</td><td className={td}>10,000円/2年（2027年3月31日まで男性5,000円・女性0円）</td><td className={td}>センターでは交通費・飲物代不要。喫茶店等はサポーター交通費1,000円＋飲物代</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/tottori/" className="text-[#A08447] underline">鳥取県「えんトリー」</Link></td><td className={td}>0円（2年間有効・更新も無料）</td><td className={td}>お見合い1回につき1人1,000円＋飲食代</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/okayama/" className="text-[#A08447] underline">岡山県「おかやま縁むすびネット」</Link></td><td className={td}>10,000円/2年（2027年3月31日まで無料）</td><td className={td}>お引合せ1回2,000円（オンライン1,000円）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/yamaguchi/" className="text-[#A08447] underline">山口県「やまぐち結婚応縁センター」</Link></td><td className={td}>入会金・更新料は無料</td><td className={td}>登録期間1年・更新2回まで</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/yamaguchi/" className="text-[#A08447] underline">山口県「やまぐち結婚応縁センター」</Link></td><td className={td}>入会金・更新料は無料</td><td className={td}>登録期間1年・更新2回まで（2026年12月25日時点でシステム停止中・新規登録は不可）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>

@@ -9,6 +9,9 @@ import { IBJ_MEMBERS } from "@/data/ibj";
 
 // 各社の加盟連盟は、各レビューページの実査記録（公式サイト確認）から転記。
 // レビュー本文に加盟の明記がない社は「公表を確認できず」とし、推測で補わない。
+// 2026-12-25: 「確認できず」としていた7社を公式で確認。セブン（https://seven-007.net/ IBJ・SCRUM）、マーズカフェ（https://marzcafe.com/service/ IBJ・TMS）、
+//   サンマリエ・ツヴァイ（https://www.ibjapan.jp/corporate/group IBJのグループ会社）、パートナーエージェント（https://www.p-a.jp/ コネクトシップ・スクラム・IBJ）、
+//   フィオーレ（https://www.total-marriage.com/ SCRUM・CONNECT-ship、/pricing/ TMS へのプロフィール掲載）。スマリッジは公式が停止中のため 2026-11-03 の確認内容。
 // プラン別料金を data/fees.ts の PLAN_FEES から「下限〜上限」で表示する（金額を直書きしない）。
 function planRange(slug: string, key: "monthly" | "success") {
   const v = PLAN_FEES.filter((p) => p.slug === slug).map((p) => p[key]);
@@ -42,6 +45,10 @@ const ibjRows: Row[] = [
   { slug: "marriage-pro", name: "マリッジプロ", federation: "IBJ加盟", monthly: `${planRange("marriage-pro", "monthly")}（男性${mpMonthly("男性プラン")}・女性${mpMonthly("女性プラン")}。0円は18歳以下の子と同居のひとり親限定「パパママキッズ婚活」・${feeCheckedOn("marriage-pro")}公式確認）`, success: planRange("marriage-pro", "success") },
   // 2026-10-27 公式トップ（https://ringbell-marriage.com/）の「IBJ加盟」表記と「IBJ連盟の会員11.1万人からお相手を探せます」で確認
   { slug: "ringbell", name: "リングベル", federation: "IBJ加盟（IBJ連盟の会員11.1万人から検索可・2026年10月27日公式確認）", monthly: planRange("ringbell", "monthly"), success: planRange("ringbell", "success") },
+  { slug: "seven", name: "結婚相談所セブン", federation: "IBJ・SCRUM（2連盟。SCRUMは追加料金で利用・2026年12月25日公式確認）", monthly: "9,800円", success: "50,000円" },
+  { slug: "mars-cafe", name: "マーズカフェ", federation: "IBJ・TMS（2団体。会員数の合計は約18万人・2026年12月25日公式確認）", monthly: "7,700円〜11,000円", success: "220,000円" },
+  { slug: "zwei", name: "ツヴァイ", federation: "株式会社IBJのグループ会社（2026年12月25日にIBJの会社情報で確認）。IBJプランでIBJ会員にも申込み可", monthly: "15,950円〜18,700円", success: "0円〜220,000円（IBJプランでIBJ会員と成婚した場合のみ発生）" },
+  { slug: "sunmarie", name: "サンマリエ", federation: "株式会社IBJのグループ会社（2026年12月25日にIBJの会社情報で確認）。公式の会員数はIBJの加盟会員数を含む", monthly: "18,700円", success: "220,000円" },
 ];
 
 const otherRows: Row[] = [
@@ -49,13 +56,13 @@ const otherRows: Row[] = [
   { slug: "naco-do", name: "naco-do（ナコード）", federation: "JBA・CONNECT-ship・SCRUM（3連盟／検索会員数19.1万人・2026年11月12日公式確認）", monthly: "16,800円", success: "0円（公式明記）" },
   { slug: "en-konkatsu", name: "エン婚活エージェント", federation: "複数データベース（紹介可能17.4万人以上）・IBJ Online利用可", monthly: "16,500円", success: "0円（公式明記）" },
   { slug: "onet", name: "オーネット", federation: "独自会員システム＋IBJ加盟ネットワークの2系統", monthly: "13,200円〜", success: "IBJ会員と成婚時220,000円（オーネット会員同士は0円）" },
+  { slug: "partner-agent", name: "パートナーエージェント", federation: "CONNECT-ship・SCRUM・IBJのネットワークを利用（3つの合計192,000人・2025年9月18日時点・2026年12月25日公式確認）", monthly: "14,300円〜26,400円", success: "220,000円" },
+  { slug: "fiore", name: "FIORE（フィオーレ）", federation: "SCRUM・CONNECT-ship（登録会員数75,048名・2026年7月時点）。TMSへのプロフィール掲載もあり（2026年12月25日公式確認）", monthly: "5,830円〜17,600円", success: "0円〜220,000円（コース別）" },
+  { slug: "smartread", name: "スマリッジ", federation: "IBJ online・CONNECT-shipから活動先を選択（2026年11月3日確認。11月19日からサービス停止中のため、最新の内容は未確認）", monthly: "9,900円", success: "0円" },
 ];
-
-const unknownNames = ["ツヴァイ", "サンマリエ", "パートナーエージェント", "スマリッジ", "FIORE（フィオーレ）", "マーズカフェ", "結婚相談所セブン"];
 
 const ibjCount = ibjRows.length;
 const otherCount = otherRows.length;
-const disclosed = ibjCount + otherCount;
 
 // IBJ系の月会費（各社の下限）の最小・最大を data/fees.ts の FEES から出す
 const ibjFees = ibjRows.map((r) => {
@@ -71,7 +78,7 @@ const ibjMonthlyRatio = (ibjHi.monthly / ibjLo.monthly).toFixed(1);
 export const metadata: Metadata = {
   title: "結婚相談所の「連盟」とは？IBJ・BIU・良縁ネットの違いと24社の加盟状況【2026年10月】",
   description:
-    `結婚相談所の連盟は、紹介される会員の母数を決める仕組みです。実査24社中${disclosed}社が加盟連盟を公表しており、そのうち${ibjCount}社がIBJ系でした。同じIBJ系でも月会費${ibjMonthlyRange}、成婚料80,000円〜300,000円と開きがあります。連盟だけで選ぶことをおすすめしない理由を解説します。`,
+    `結婚相談所の連盟は、紹介される会員の母数を決める仕組みです。実査した24社のうち${ibjCount}社がIBJ系でした。同じIBJ系でも月会費は${ibjMonthlyRange}、成婚料は50,000円〜300,000円（ツヴァイのご紹介プランは0円）と開きがあります。連盟だけで選ぶことをおすすめしない理由を解説します。`,
   alternates: { canonical: "/knowledge/renmei/" },
 };
 
@@ -82,7 +89,7 @@ const faqs = [
   },
   {
     q: "どの連盟に加盟している相談所を選べばよいですか？",
-    a: `連盟だけで選ぶのはおすすめしません。当サイトが実査した24社のうち加盟連盟を公表していたのは${disclosed}社で、そのうち${ibjCount}社がIBJ系でした。つまり「IBJ加盟」は差別化要素になりにくく、同じIBJのネットワークを使っていても月会費は${ibjMonthlyRange}、成婚料は80,000円〜300,000円と開きがあります。重視すべきは連盟ではなく、その相談所の料金体系・サポート内容・担当者との相性です。`,
+    a: `連盟だけで選ぶのはおすすめしません。当サイトが実査した24社のうち、${ibjCount}社がIBJ系でした。つまり「IBJ加盟」は差別化要素になりにくく、同じIBJのネットワークを使っていても月会費は${ibjMonthlyRange}、成婚料は50,000円〜300,000円（ツヴァイのご紹介プランは0円）と開きがあります。重視すべきは連盟ではなく、その相談所の料金体系・サポート内容・担当者との相性です。`,
   },
   {
     q: "複数の連盟に加盟している相談所のほうが有利ですか？",
@@ -113,7 +120,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-09-24",
-  dateModified: "2026-10-27",
+  dateModified: "2026-12-25",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/renmei/",
 };
 
@@ -169,7 +176,7 @@ export default function KnowledgeRenmei() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           結婚相談所の「連盟」とは？IBJ・BIU・良縁ネットの違いと24社の加盟状況
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年10月27日</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月25日（加盟連盟を「確認できず」としていた7社を公式サイトなどで確認し、表に反映しました）</p>
 
         <div className="rounded-2xl overflow-hidden mb-8">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -182,8 +189,8 @@ export default function KnowledgeRenmei() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>連盟は<strong>紹介してもらえる会員の母数を決める仕組み</strong>です。相談所どうしが会員情報を共有し、お見合いを組めるようにしています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが実査した24社のうち、加盟連盟を公表していたのは<strong>{disclosed}社</strong>で、そのうち<strong>{ibjCount}社がIBJ系</strong>でした。<strong>「IBJ加盟」は加盟連盟を公表している相談所の多くに共通する条件</strong>であり、それだけでは相談所ごとの違いは分かりません。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>同じIBJのネットワークを使っていても、<strong>月会費は{ibjMonthlyRange}（約{ibjMonthlyRatio}倍）、成婚料は80,000円〜300,000円（約3.8倍）</strong>の開きがあります。差がつくのは連盟ではなく<strong>相談所側の料金とサポート</strong>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが実査した24社のうち、<strong>{ibjCount}社がIBJ系</strong>（IBJの加盟店・直営・グループ会社）でした。<strong>「IBJ加盟」は多くの相談所に共通する条件</strong>であり、それだけでは相談所ごとの違いは分かりません。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>同じIBJのネットワークを使っていても、<strong>月会費は{ibjMonthlyRange}（約{ibjMonthlyRatio}倍）、成婚料は50,000円〜300,000円（6倍）</strong>の開きがあります（成婚料は、0円となるツヴァイのご紹介プランを除く）。差がつくのは連盟ではなく<strong>相談所側の料金とサポート</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>複数連盟に加盟していれば母数は増えます（最大は4連盟・紹介可能約33万人）。ただし<strong>会員数の公表値は連盟ごとに集計時点が違う</strong>ため、単純に足し算して比べられる数字ではありません。</span></li>
           </ul>
           <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの加盟状況・金額は、当サイトが各社公式サイトを実査して各レビューページに記録したものです（確認日は各レビューページに明記）。公式に記載が見つからなかった項目は「確認できず」と表示しています。</p>
@@ -203,11 +210,12 @@ export default function KnowledgeRenmei() {
             <div className="border border-[#E5DCCF] rounded-xl p-5">
               <p className="font-medium text-[#2C2C2C] mb-2">主な連盟・プラットフォーム</p>
               <ul className="space-y-1.5">
-                <li>・<strong>IBJ（日本結婚相談所連盟）</strong> — 株式会社IBJが運営。当サイトの実査では、加盟連盟を公表していた{disclosed}社のうち{ibjCount}社がIBJ系</li>
+                <li>・<strong>IBJ（日本結婚相談所連盟）</strong> — 株式会社IBJが運営。当サイトが実査した24社のうち{ibjCount}社がIBJ系</li>
                 <li>・<strong>BIU（日本ブライダル連盟）</strong> — 仲人型の相談所が多く加盟</li>
                 <li>・<strong>TMS（全国結婚相談事業者連盟）</strong> — 良縁ネットと統合</li>
                 <li>・<strong>JBA（日本結婚相談協会）</strong></li>
                 <li>・<strong>CONNECT-ship（コネクトシップ）</strong> — 連盟ではなく、事業者間で会員を相互紹介できるプラットフォーム</li>
+                <li>・<strong>SCRUM（スクラム）</strong> — 当サイトの実査では、セブン・フィオーレ・パートナーエージェント・naco-do・Bridalチューリップが利用</li>
               </ul>
               <p className="text-xs text-[#2C2C2C]/55 mt-3">※ 連盟ごとの会員数は各連盟が公表していますが、集計時点がそろっていないため、当サイトでは横並びの比較表は作成していません。各社が公表している「紹介可能会員数」を下の表にそのまま記載しています。</p>
             </div>
@@ -227,33 +235,28 @@ export default function KnowledgeRenmei() {
             <p className="font-medium text-[#2C2C2C] mb-2">この表から読み取れること</p>
             <ul className="space-y-2 text-[#2C2C2C]/80">
               <li>・<strong>月会費は{yen(ibjLo.monthly)}（{ibjLo.name}）〜{yen(ibjHi.monthly)}（{ibjHi.name}）で約{ibjMonthlyRatio}倍です</strong>。同じネットワークの会員に申し込める点は変わりません。</li>
-              <li>・<strong>成婚料は80,000円（ベルロード）〜300,000円（東京フォリパートナー上限）で約3.8倍です</strong>。総額に最も大きく影響する項目です。</li>
-              <li>・<strong>会員数を具体的な人数で公表していたのは5社</strong>でした（IBJメンバーズ{IBJ_MEMBERS.count}（IBJ会員・{IBJ_MEMBERS.asOf}・{IBJ_MEMBERS.checkedOn}確認）・nikoブライダル111,160名（2026年9月現在・10月27日確認）・ウェルスマ{WM.ibj}（IBJ会員・{WM.ibjAsOf}・{WM.checkedOn}確認）・リングベル11.1万人（IBJ会員）・Bridalチューリップ約19万名）。多くは「IBJ会員ネットワークを利用」とのみ記載されています。</li>
+              <li>・<strong>成婚料は50,000円（セブン）〜300,000円（東京フォリパートナー上限）で6倍です</strong>（0円となるツヴァイのご紹介プランを除く）。総額に最も大きく影響する項目です。</li>
+              <li>・<strong>紹介を受けられる会員数を具体的な人数で公表している相談所があります</strong>（IBJメンバーズ{IBJ_MEMBERS.count}（IBJ会員・{IBJ_MEMBERS.asOf}・{IBJ_MEMBERS.checkedOn}確認）・nikoブライダル111,160名（2026年9月現在・10月27日確認）・ウェルスマ{WM.ibj}（IBJ会員・{WM.ibjAsOf}・{WM.checkedOn}確認）・リングベル11.1万人（IBJ会員）・Bridalチューリップ約19万名・マーズカフェ約18万人・セブン（IBJ約109,000人、SCRUM約67,000人）など）。「IBJ会員ネットワークを利用」とのみ記載している相談所もあります。</li>
             </ul>
           </div>
 
-          <Table rows={otherRows} caption={`■ IBJ以外の連盟・プラットフォーム ${otherCount}社`} />
+          <Table rows={otherRows} caption={`■ 複数の連盟・プラットフォームや独自の会員システムを使う相談所 ${otherCount}社`} />
 
           <p className="text-xs text-[#2C2C2C]/55 mb-8 -mt-2">
             ※ オーネットは自社の独自会員システムを主軸としつつ、IBJ加盟のネットワーク経由でも成婚に至った事例が確認できたため、こちらの表に入れています。
-            IBJのネットワークを使うと明記していた相談所は、上の表の{ibjCount}社とオーネットを合わせて{ibjCount + 1}社です。
+            上の表の{ibjCount}社のほか、この表のムスベル・エン婚活エージェント・パートナーエージェントなども、IBJのネットワークやIBJのサービスを利用できると案内しています。
           </p>
 
-          <div className="border border-[#E5DCCF] rounded-xl p-5 text-sm leading-relaxed">
-            <p className="font-medium text-[#2C2C2C] mb-2">加盟連盟を公式サイトで確認できなかった{unknownNames.length}社</p>
-            <p className="text-[#2C2C2C]/75">{unknownNames.join("／")}</p>
-            <p className="text-xs text-[#2C2C2C]/55 mt-2">
-              「確認できず」は加盟していないことを意味するものではなく、公式サイト上で記載を確認できなかったことを示しています。
-              自社会員のみで運営している場合もあるため、無料相談で紹介を受けられる会員数を直接ご確認ください。
-            </p>
-          </div>
+          <p className="text-xs text-[#2C2C2C]/55">
+            出典（2026年12月25日に確認した分）：<a href="https://seven-007.net/" target="_blank" rel="noopener noreferrer" className="underline">セブン結婚相談所</a>・<a href="https://marzcafe.com/service/" target="_blank" rel="noopener noreferrer" className="underline">マーズカフェ「サービスの特徴」</a>・<a href="https://www.ibjapan.jp/corporate/group" target="_blank" rel="noopener noreferrer" className="underline">株式会社IBJ「グループ会社」</a>・<a href="https://www.p-a.jp/" target="_blank" rel="noopener noreferrer" className="underline">パートナーエージェント</a>・<a href="https://www.total-marriage.com/" target="_blank" rel="noopener noreferrer" className="underline">フィオーレ</a>。ほかの相談所の確認日は、各レビューページに記載しています。
+          </p>
         </section>
 
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">複数連盟に加盟している相談所</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              実査した中で、複数の連盟への加盟を明記していたのは次の4社でした。母数を広げたい場合の選択肢になります。
+              実査した中で、複数の連盟・プラットフォームの利用を明記していた主な相談所は次のとおりです。母数を広げたい場合の選択肢になります。
             </p>
             <div className="grid sm:grid-cols-2 gap-4">
               <div className="border border-[#E5DCCF] rounded-xl p-5">
@@ -271,6 +274,22 @@ export default function KnowledgeRenmei() {
               <div className="border border-[#E5DCCF] rounded-xl p-5">
                 <p className="font-medium text-[#2C2C2C] mb-1">ムスベル</p>
                 <p className="text-xs">JBU・BIU・IBJ・TMSの<strong>4連盟</strong>／94,763人（公式掲載の2024年10月時点の値・2026年10月23日確認）</p>
+              </div>
+              <div className="border border-[#E5DCCF] rounded-xl p-5">
+                <p className="font-medium text-[#2C2C2C] mb-1">パートナーエージェント</p>
+                <p className="text-xs">CONNECT-ship・SCRUM・IBJの<strong>3つのネットワーク</strong>／合計192,000人（2025年9月18日時点・2026年12月25日公式確認）</p>
+              </div>
+              <div className="border border-[#E5DCCF] rounded-xl p-5">
+                <p className="font-medium text-[#2C2C2C] mb-1">FIORE（フィオーレ）</p>
+                <p className="text-xs">SCRUM・CONNECT-ship／登録会員数75,048名（2026年7月時点。重複を除いた数・2026年12月25日公式確認）</p>
+              </div>
+              <div className="border border-[#E5DCCF] rounded-xl p-5">
+                <p className="font-medium text-[#2C2C2C] mb-1">マーズカフェ</p>
+                <p className="text-xs">IBJ・TMSの<strong>2団体</strong>／約18万人（2団体での活動は月額2,200円の追加・2026年12月25日公式確認）</p>
+              </div>
+              <div className="border border-[#E5DCCF] rounded-xl p-5">
+                <p className="font-medium text-[#2C2C2C] mb-1">結婚相談所セブン</p>
+                <p className="text-xs">IBJ・SCRUMの<strong>2連盟</strong>／IBJ約109,000人・SCRUM約67,000人（SCRUMは初回3,300円と月1,500円の追加・2026年12月25日公式確認）</p>
               </div>
             </div>
             <p className="text-xs text-[#2C2C2C]/55">

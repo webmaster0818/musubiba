@@ -44,7 +44,7 @@ const faqs = [
   },
   {
     q: "50代の成婚率は公表されていますか？",
-    a: "年代別の成婚率を公表している相談所は多くありません。当サイトの実査では、結婚相談所フィオーレが公式ページで「50歳〜38.2%」と掲載していました（2026年11月11日確認）。ただし年代別の数値については集計期間や分母の記載がないため、目安としてご覧いただき、ご自身の年代の実績は無料相談で確認することをおすすめします。",
+    a: "年代別の成婚率を公表している相談所は多くありません。当サイトの実査では、結婚相談所フィオーレが公式ページで「50歳〜38.2%」と掲載していました（2026年12月25日確認）。公式ページの注記は「2025年退会の20代本会員293名中176名」「年代別比較は当社会員様内のもの」で、20代の集計の対象は示されていますが、50代の人数と集計期間の記載はないため、目安としてご覧いただき、ご自身の年代の実績は無料相談で確認することをおすすめします。",
   },
   {
     q: "50代の婚活で最初に確認すべきことは何ですか？",
@@ -153,7 +153,7 @@ export default function Knowledge50s() {
               <table className="w-full min-w-[620px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>相談所</th><th className={th}>公表内容</th><th className={th}>確認日</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/fiore/" className="text-[#A08447] underline">フィオーレ</Link></td><td className={td}>年代別の成婚率として「50歳〜38.2%」（全体は52.0%）を掲載。年代別の数値は集計期間・分母の記載なし</td><td className={td}>2026年11月11日</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/fiore/" className="text-[#A08447] underline">フィオーレ</Link></td><td className={td}>年代別の成婚率として「50歳〜38.2%」（全体は52.0%）を掲載。注記は20代の集計対象（2025年退会の20代本会員293名中176名）のみで、50代の人数・集計期間の記載はなし</td><td className={td}>2026年12月25日</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/bridal-tulip/" className="text-[#A08447] underline">Bridalチューリップ</Link></td><td className={td}>42歳以上は専用プラン（入会金150,800円・2026年10月21日確認）。公式「お客様の声」205件のうち、50代は6件・60代は1件（当サイト集計）</td><td className={td}>2026年10月25日</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/nagareyama-otakanomori/" className="text-[#A08447] underline">流山おおたかの森結婚相談所</Link></td><td className={td}>公式掲載の成婚者の声37件のうち、50代は3件・60代以上は3件</td><td className={td}>2026年10月27日</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/ringbell/" className="text-[#A08447] underline">リングベル</Link></td><td className={td}>入会資格は男性20〜49歳・女性20〜39歳のため、50代は入会の対象外</td><td className={td}>2026年12月1日</td></tr>

@@ -8,7 +8,9 @@ import AuthorBox from "@/components/AuthorBox";
 // ・母子世帯の統計：厚生労働省「令和3年度 全国ひとり親世帯等調査結果の概要」（令和4年12月26日公表・推計値）。
 //   原ページは国立国会図書館WARPに保存（こども家庭庁「全国ひとり親世帯等調査」ページからリンク）。
 // ・再婚件数の割合：厚生労働省「令和7(2025)年人口動態統計月報年計（概数）の概況」結果の概要・図表4-6
-// ・親権を行う者別の離婚件数：厚生労働省「令和4年度 離婚に関する統計」（人口動態統計特殊報告）第11-1表（令和2年）
+// ・親権を行う者別の離婚件数：厚生労働省「令和4年度 離婚に関する統計」（人口動態統計特殊報告）第11-1表（令和2年）。妻の年齢別の内訳に使用
+// ・2025年の離婚件数と親権者：人口動態統計（確定数）上巻 離婚 第10.9表－1（statInfId=000040503737）・第10.10表（000040503739）。
+//   2025年 総数179,073・子どもあり89,922・妻が全児77,856・夫が全児9,675・その他2,391（2026-12-25 に CSV で確認）
 //   子ありの件数・割合・年齢階級の合計は当サイトによる計算。
 // ・児童扶養手当：児童扶養手当法 第3条第3項・第4条第2項・第9条第2項、同法施行令 第2条の4第5項（e-Gov法令検索）、
 //   こども家庭庁「児童扶養手当制度の概要」（令和8年4月8日更新の資料。受給者数は令和7年3月）
@@ -21,6 +23,8 @@ const SURVEY_URL = "https://www.cfa.go.jp/policies/hitori-oya/reserch_single-par
 const SURVEY_PDF = "https://warp.da.ndl.go.jp/20230423/20230404180946/http://www.mhlw.go.jp/content/11920000/001027754.pdf";
 const VITAL_URL = "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai25/index.html";
 const RIKON_URL = "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/tokusyu/rikon22/index.html";
+const RIKON_KO_URL = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040503737";
+const RIKON_SHINKEN_URL = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040503739";
 const CFA_TEATE_URL = "https://www.cfa.go.jp/policies/hitori-oya/fuyou-teate/";
 const TEATE_LAW_URL = "https://laws.e-gov.go.jp/law/336AC0000000238";
 const TEATE_REI_URL = "https://laws.e-gov.go.jp/law/336CO0000000405";
@@ -85,7 +89,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-17",
-  dateModified: "2026-11-17",
+  dateModified: "2026-12-25",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/single-mother/",
 };
 
@@ -114,7 +118,7 @@ export default function KnowledgeSingleMother() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           シングルマザーの婚活と再婚｜母子世帯の統計と、再婚前に確認したい手当・控除・養育費のルール
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月17日（統計・制度・条文は同日に厚生労働省・こども家庭庁・国税庁・法務省・e-Gov法令検索で確認。相談所のプランは同日に各社公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月25日（親権を行う子がいる離婚の件数を2025年の確定数に更新。そのほかの統計・制度・条文は2026年11月17日に厚生労働省・こども家庭庁・国税庁・法務省・e-Gov法令検索で確認。相談所のプランは同日に各社公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -163,16 +167,16 @@ export default function KnowledgeSingleMother() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>統計</th><th className={th}>値</th><th className={th}>読み方の注意</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>婚姻のうち妻が再婚である割合（2025年・概数）</td><td className={td}>15.4%（2024年 15.6%、2015年 16.8%）。2025年の婚姻件数は48万9,119組</td><td className={td}>子どもの有無は区別されていません</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>離婚のうち親権を行う子がいる離婚（2020年）</td><td className={td}>19万3,253件のうち11万1,335件（57.6%）</td><td className={td}>件数・割合は当サイトが第11-1表から計算</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>上記のうち妻が全児の親権を行う離婚（2020年）</td><td className={td}>9万4,291件（子がいる離婚の84.7%）</td><td className={td}>夫が全児 1万3,126件、夫妻で分け合う 3,918件</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>妻が全児の親権を行う離婚の、届出時の妻の年齢（2020年）</td><td className={td}>30〜44歳が5万3,118件（56.3%）。25〜29歳を含めると71.0%</td><td className={td}>割合は当サイトによる計算</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>離婚のうち親権を行う子がいる離婚（2025年）</td><td className={td}>17万9,073件のうち8万9,922件（50.2%）</td><td className={td}>割合は当サイトによる計算。2022年4月から「子」の年齢が18歳未満に変わったため、2020年（19万3,253件のうち11万1,335件）とは単純に比べられません</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>上記のうち妻が全児の親権を行う離婚（2025年）</td><td className={td}>7万7,856件（子がいる離婚の86.6%）</td><td className={td}>夫が全児 9,675件、夫妻で分け合う 2,391件。2020年は9万4,291件（84.7%）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>妻が全児の親権を行う離婚の、届出時の妻の年齢（2020年）</td><td className={td}>30〜44歳が5万3,118件（56.3%）。25〜29歳を含めると71.0%</td><td className={td}>割合は当サイトによる計算。親権者別に妻の年齢を集計した表は、2020年分（特殊報告）を使用しています</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
               離婚によって母子世帯となる方の多くは30代から40代前半で離婚届を出しています。結婚相談所の会員層と重なる年代であり、再婚を希望する場合に活動を始めやすい時期と考えられます。ただし、離婚後に再婚した人数を子どもの有無別に集計した公的統計はないため、子どものいる女性の再婚のしやすさを数値で示すことはできません。再婚全体の推移は<Link href="/knowledge/saikon/" className="text-[#A08447] underline">離婚後の再婚</Link>のページでまとめています。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={VITAL_URL} target="_blank" rel="noopener noreferrer" className="underline">厚生労働省「令和7(2025)年人口動態統計月報年計（概数）の概況」</a> 結果の概要・図表4-6、<a href={RIKON_URL} target="_blank" rel="noopener noreferrer" className="underline">厚生労働省「令和4年度 離婚に関する統計」（人口動態統計特殊報告）</a> 第11-1表（いずれも2026年11月17日確認）。「親権を行う子」は、2022年3月までは20歳未満、同年4月からは18歳未満の未婚の子をいいます。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={VITAL_URL} target="_blank" rel="noopener noreferrer" className="underline">厚生労働省「令和7(2025)年人口動態統計月報年計（概数）の概況」</a> 結果の概要・図表4-6、<a href={RIKON_URL} target="_blank" rel="noopener noreferrer" className="underline">厚生労働省「令和4年度 離婚に関する統計」（人口動態統計特殊報告）</a> 第11-1表（いずれも2026年11月17日確認）、同「人口動態統計（確定数）」令和7年 上巻 離婚 <a href={RIKON_KO_URL} target="_blank" rel="noopener noreferrer" className="underline">第10.9表－1</a>・<a href={RIKON_SHINKEN_URL} target="_blank" rel="noopener noreferrer" className="underline">第10.10表</a>（e-Stat。2026年12月25日確認）。「親権を行う子」は、2022年3月までは20歳未満、同年4月からは18歳未満の未婚の子をいいます。</p>
           </div>
         </section>
 

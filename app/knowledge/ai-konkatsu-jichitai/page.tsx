@@ -182,7 +182,7 @@ export default function KnowledgeAiKonkatsuJichitai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           自治体のAI婚活（AIマッチング）の全体像：国の資料にある導入状況、各都道府県の登録料と実績、2026年12月のシステム停止状況
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月17日（香川県・石川県・熊本市・長野県・宮崎県・鹿児島県の停止状況と、愛媛電算の発表を追記）。前回更新: 2026年12月13日（こども家庭庁の資料と、各都道府県・結婚支援センターの公式サイトを同日に確認。1年あたりの登録料などの計算値は当サイト算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月25日（岐阜県・山口県・徳島県・愛媛県・高知県の停止と、熊本市の再開見通しを追記）。前回更新: 2026年12月17日（香川県・石川県・熊本市・長野県・宮崎県・鹿児島県の停止状況と、愛媛電算の発表を追記）。前回更新: 2026年12月13日（こども家庭庁の資料と、各都道府県・結婚支援センターの公式サイトを同日に確認。1年あたりの登録料などの計算値は当サイト算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -251,6 +251,9 @@ export default function KnowledgeAiKonkatsuJichitai() {
             </p>
 <p>
               <strong>2026年12月17日の追記：</strong>香川県の「EN-MUSUかがわ」は、12月8日17時から予防措置として全てのサービスを一時停止しています（<a href="https://www.pref.kagawa.lg.jp/kosodate-kyoiku/shoshika-kekkon/1022078/1027149/index.html" {...ext}>香川県</a>）。石川県の「あいきゅん」は、緊急メンテナンスのためシステムを停止しており、期間は未定です（<a href="https://kekkon.i-oyacomi.net/" {...ext}>いしかわ結婚支援センター</a>）。上で理由の記載がないとした熊本市などの「Kumarry」は、管理委託先の愛媛電算株式会社から、他の自治体のシステムで不正アクセスが発生したとの報告を受けて一時停止したと、熊本市が公表しています（<a href="https://www.city.kumamoto.jp/kiji00358895/index.html" {...ext}>熊本市・12月15日更新</a>）。長野県の「NAGANO ai MATCH」は、運用事業者が運用する他団体のシステムで不正なアクセスが確認されたため、12月8日から予防措置として停止しています（<a href="https://www.cheerful-nagano.com/news-marriage/33293/" {...ext}>チアフルながの</a>）。宮崎県のセンターも、同様のシステムを導入している他の自治体の事案を受け、12月8日の発表で当面の利用停止を案内しています（<a href="https://www.miyazakikekkon.com/post-news/3848/" {...ext}>みやざき結婚サポートセンター</a>）。鹿児島県のセンターは、不正アクセス防止に向けた対応のためのメンテナンスと説明しています（<a href="https://www.msc-kagoshima.jp/" {...ext}>12月15日付のお知らせ</a>）。これらのセンターはいずれも、自らのセンターでの不正アクセスの被害や個人情報の流出は確認されていない、または発生していないと説明しています。
+            </p>
+            <p>
+              <strong>2026年12月25日の追記：</strong>12月13日の時点で稼働状況を確認できなかった県のうち、岐阜県・山口県・徳島県・愛媛県・高知県のセンターも、県の公式ページでシステムの停止が案内されています（<a href="https://www.pref.gifu.lg.jp/page/8309.html" {...ext}>岐阜県</a>・<a href="https://www.pref.yamaguchi.lg.jp/soshiki/51/372962.html" {...ext}>山口県</a>・<a href="https://www.pref.tokushima.lg.jp/ippannokata/kurashi/kekkonshien/7318653/" {...ext}>徳島県</a>・<a href="https://www.pref.ehime.jp/page/7035.html" {...ext}>愛媛県</a>・<a href="https://www.pref.kochi.lg.jp/doc/2026120900295/" {...ext}>高知県</a>）。熊本市は、管理委託先の愛媛電算から、令和8年度内（令和9年3月末まで）のサービス再開を目指しているとの報告を受けたと公表しており、具体的な時期は確定していないとしています（<a href="https://www.city.kumamoto.jp/kiji00358895/index.html" {...ext}>熊本市・12月24日更新</a>）。同日に確認した範囲では、再開を発表した県はありませんでした。
             </p>
             <p>
               株式会社愛媛電算は12月14日に第1報を公表し（15日更新）、新潟県の「ハートマッチにいがた」で不正アクセスによる情報漏えいが発生したことを認めています。発生原因と影響範囲は調査中で、外部のセキュリティ専門機関に相談しているとしています（<a href="https://www.ehime-densan.co.jp/pdf/top/%E5%BD%93%E7%A4%BE%E3%81%8C%E4%BF%9D%E5%AE%88%E3%83%BB%E9%81%8B%E7%94%A8%E3%82%92%E5%8F%97%E8%A8%97%E3%81%99%E3%82%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E7%AC%AC1%E5%A0%B1%EF%BC%89.pdf" {...ext}>愛媛電算「当社が保守・運用を受託するシステムにおける個人情報漏えいについて（第1報）」</a>・2026年12月17日確認）。
