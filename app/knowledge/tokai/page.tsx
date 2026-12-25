@@ -762,6 +762,7 @@ export default function KnowledgeTokai() {
             <Link href="/knowledge/kansai/" className={pill}>関西の公的な結婚支援</Link>
             <Link href="/knowledge/kanto/" className={pill}>関東の結婚支援センター</Link>
             <Link href="/compare/online/" className={pill}>オンライン結婚相談所の比較</Link>
+            <Link href="/knowledge/nagoya-40dai/" className={pill}>名古屋の40代の婚活と相談所</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
           </div>
         </section>

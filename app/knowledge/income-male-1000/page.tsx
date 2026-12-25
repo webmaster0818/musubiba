@@ -266,6 +266,7 @@ export default function KnowledgeIncomeMale1000() {
             <Link href="/knowledge/40s/" className={pill}>40代の婚活</Link>
             <Link href="/mens/" className={pill}>男性の結婚相談所比較</Link>
             <Link href="/review/celebkon/" className={pill}>セレブ婚（年収1,000万円以上の男性専門）の評判・料金</Link>
+            <Link href="/knowledge/income-male-800/" className={pill}>30歳・年収800万円の男性の婚活</Link>
             <Link href="/knowledge/how-to-choose/" className={pill}>結婚相談所の選び方</Link>
             <Link href="/compare/" className={pill}>24社の料金比較</Link>
           </div>

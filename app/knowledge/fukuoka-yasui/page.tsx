@@ -372,6 +372,7 @@ export default function KnowledgeFukuokaYasui() {
             <Link href="/compare/cheap/" className={pill}>1年総額で比べる結婚相談所</Link>
             <Link href="/knowledge/seikonryou-taikaigo/" className={pill}>成婚料と退会後のこと</Link>
             <Link href="/knowledge/ai-konkatsu-jichitai/" className={pill}>自治体の婚活支援</Link>
+            <Link href="/knowledge/fukuoka-40dai/" className={pill}>福岡の40代の婚活と相談所</Link>
             <Link href="/knowledge/how-to-choose/" className={pill}>結婚相談所の選び方</Link>
           </div>
         </section>
