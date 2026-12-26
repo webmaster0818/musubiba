@@ -454,6 +454,7 @@ export default function KnowledgeKekkonsoudanjoToha() {
             <Link href="/knowledge/flow/" className={pill}>入会から成婚までの流れ</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
             <Link href="/knowledge/how-to-choose/" className={pill}>結婚相談所の選び方</Link>
+            <Link href="/knowledge/kinshi-jikou/" className={pill}>結婚相談所の禁止事項</Link>
             <Link href="/knowledge/renmei/" className={pill}>結婚相談所の連盟</Link>
             <Link href="/knowledge/kaiyaku/" className={pill}>解約・返金のルール</Link>
             <Link href="/knowledge/nyukai-nenrei/" className={pill}>入会できる年齢</Link>

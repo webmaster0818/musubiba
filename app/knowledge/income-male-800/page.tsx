@@ -297,6 +297,7 @@ export default function KnowledgeIncomeMale800() {
           <div className="flex flex-wrap gap-3">
             <Link href="/knowledge/income-male-600/" className={pill}>年収600万円の男性と婚活</Link>
             <Link href="/knowledge/income-male-1000/" className={pill}>年収1000万円の男性と婚活</Link>
+            <Link href="/knowledge/income-male-700/" className={pill}>20代・年収700万円の男性の婚活</Link>
             <Link href="/knowledge/income-male-400/" className={pill}>年収400万円の男性と結婚</Link>
             <Link href="/knowledge/30sai/" className={pill}>30歳で結婚できないと感じたら</Link>
             <Link href="/knowledge/tekireiki/" className={pill}>結婚適齢期と平均初婚年齢</Link>

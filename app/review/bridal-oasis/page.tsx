@@ -333,6 +333,7 @@ export default function BridalOasisFee() {
             <Link href="/compare/cheap/" className={pill}>安い結婚相談所の1年総額</Link>
             <Link href="/knowledge/renmei/" className={pill}>結婚相談所の連盟の違い</Link>
             <Link href="/area/tokyo/" className={pill}>東京都の結婚相談所</Link>
+            <Link href="/review/bridal-bridge/" className={pill}>新宿・高円寺のブライダルブリッジの料金</Link>
             <Link href="/knowledge/senior/" className={pill}>シニアの婚活</Link>
             <Link href="/knowledge/saikon/" className={pill}>再婚の婚活</Link>
             <Link href="/knowledge/kaiyaku/" className={pill}>解約・返金のルール</Link>

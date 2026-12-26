@@ -366,6 +366,7 @@ export default function KnowledgeJiyugaoka() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>
           <div className="flex flex-wrap gap-3">
+            <Link href="/review/bridal-salon-jiyugaoka/" className={pill}>自由が丘駅南口のブライダルサロン自由が丘の料金</Link>
             <Link href="/knowledge/omotesando/" className={pill}>表参道の結婚相談所</Link>
             <Link href="/knowledge/setagaya/" className={pill}>世田谷区の結婚相談・婚活支援</Link>
             <Link href="/knowledge/ota/" className={pill}>大田区の結婚相談・婚活支援</Link>
