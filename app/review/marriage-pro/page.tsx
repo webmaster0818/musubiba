@@ -20,30 +20,32 @@ const overview = {
   initialFee: `80,000〜110,000円（入会金30,000〜60,000円＋登録料50,000円・プラン別・税込／${feeCheckedOn("marriage-pro")}公式確認）`,
   monthlyFee: "9,000〜13,000円（男性13,000円／女性12,000円／U-28 11,000円／地方9,000円・税込）",
   matchingFee: "180,000〜220,000円（男性・女性・地方220,000円／U-28 180,000円・成婚退会時・税込）",
-  age: "20代・30代専門（入会者の97%以上が20〜30代・公式サイト記載・2026年12月5日確認）",
+  age: "20代・30代専門（2025年の入会者は女性23〜39歳・男性27〜32歳、平均30.2歳／公式「2025年【成婚・入会】報告」・2026年12月27日確認）",
   successRate: "80.4%（2025年・成婚退会者数÷全退会者数／平均活動期間7.9ヶ月・公式サイト記載・2026年12月5日確認）",
 };
 
 // 2026-10-29: 4項目とも公式サイトの「選ばれる理由」（トップ）・「弊社の強み」（/merit/）・会社概要（/counselor/）の記載で確認し、出典URLを付けた。
 // 旧3項目の「専任で担当」「婚活戦略の立案・PDCA」は公式のサービス説明に記載がない（prop-p.com 全484URLを検索。「専任」は2023年の成婚者インタビュー1件の個人の感想のみ）ため 10/27 に削除済み。
-const STRENGTH_CHECKED = "2026年10月29日";
+const STRENGTH_CHECKED = "2026年12月27日";
 const strengths: { title: string; desc: string; sources: { label: string; href: string }[] }[] = [
   {
-    title: "20代・30代専門で、同世代カウンセラーの男女チームが担当",
-    desc: "公式サイトでは「入会される方の97％以上が『20〜30代』」と記載し、同世代カウンセラーの男女チームで客観的かつ多角的なサポートを提供すると案内しています。カウンセラー紹介には、代表カウンセラー（男性）とチーフカウンセラー（女性）の2名が掲載されています。また、少人数制サポート（カウンセラー1人あたり30名まで）を採用していると記載しています。",
+    title: "20代・30代専門で、男女のカウンセラーがサポート",
+    desc: "公式サイトでは、20代・30代の婚活に精通した男女カウンセラーがサポートすると案内しています。カウンセラー紹介には、代表カウンセラー（男性）とチーフカウンセラー（女性）の2名が掲載されています。また、少人数制サポートのため、間を空けないレスポンスと面談対応を強みとしています。公式の「2025年【成婚・入会】報告」では、2025年の入会者の年齢を女性23〜39歳、男性27〜32歳（平均30.2歳）と公表しています。",
     sources: [
       { label: "公式トップ「marriage proが選ばれる理由」", href: "https://prop-p.com/" },
       { label: "弊社の強み（POINT 02・04）", href: "https://prop-p.com/merit/" },
       { label: "カウンセラー紹介・会社概要", href: "https://prop-p.com/counselor/" },
+      { label: "2025年【成婚・入会】報告", href: "https://prop-p.com/2026114-2/" },
     ],
   },
   {
     title: "「10ヶ月成婚」を掲げ、成婚率・活動期間を公表",
-    desc: "公式サイトでは相談所理念を「成婚ファースト」とし、「どんな方でも10ヶ月で成婚を目指します」と記載しています。2025年の成婚者は38名、成婚率は80.4%（注記は「2025年の成婚退会者数÷全退会者社数」）、平均活動期間は7.9ヶ月（最頻値4ヶ月・男性8.2ヶ月・女性7.8ヶ月）、開業以来の累計成婚100名突破（2026年7月26日に100名）を公表しています。成婚率の分母は退会者のため、入会者のうち成婚する割合を示す数値ではありません。",
+    desc: "公式サイトでは相談所理念を「成婚ファースト」とし、「どんな方でも10ヶ月で成婚を目指します」と記載しています。2025年の成婚者は38名、成婚率は80.4%（注記は「2025年の成婚退会者数÷全退会者社数」）、平均活動期間は7.9ヶ月（最頻値4ヶ月・男性8.2ヶ月・女性7.8ヶ月）、開業以来の累計成婚100名突破（2026年7月26日に100名）を公表しています。同社の「2025年【成婚・入会】報告」では、2025年の成婚者のうち10ヶ月以内に成婚退会した方は78.9%、成婚者の26.3%は他のIBJ加盟相談所からの乗り換えと公表しています。成婚率の分母は退会者のため、入会者のうち成婚する割合を示す数値ではありません。",
     sources: [
       { label: "公式トップ", href: "https://prop-p.com/" },
       { label: "弊社の強み（POINT 03）", href: "https://prop-p.com/merit/" },
       { label: "お知らせ「開業以来、累計100名のご成婚となりました」", href: "https://prop-p.com/2026100-2/" },
+      { label: "2025年【成婚・入会】報告", href: "https://prop-p.com/2026114-2/" },
     ],
   },
   {
@@ -56,17 +58,19 @@ const strengths: { title: string; desc: string; sources: { label: string; href: 
   },
   {
     title: "IBJ加盟で、IBJの会員ネットワークを利用可能",
-    desc: "会社概要の加盟連盟はIBJ（日本結婚相談所連盟）で、公式トップでは「東証プライム上場企業のIBJの正規加盟店」と記載しています。お相手探しはIBJの会員ネットワークが対象です。公式トップではIBJ AWARD 2021〜2025の受賞を掲載しており、2026年7月11日のお知らせではIBJ AWARD 2026上期（PREMIUM部門）の受賞を発表しています。",
+    desc: "会社概要の加盟連盟はIBJ（日本結婚相談所連盟）で、公式トップでは「東証プライム上場企業のIBJの正規加盟店」と記載しています。お相手探しはIBJの会員ネットワークが対象です。公式サイトの「弊社の強み」ではIBJ AWARD 2021〜2026年上期の連続受賞を掲載しており、2026年7月11日のお知らせではIBJ AWARD 2026上期（PREMIUM部門）の受賞を発表しています。2026年11月19日の「IBJサミット2026」では、全国約4,900社のIBJ加盟相談所のうち6社がノミネートされた「成婚コミット賞」を受賞したと公式に発表しています。また、「弊社の強み」ではマル適マーク（CMS）を取得していると記載しています。",
     sources: [
       { label: "カウンセラー紹介・会社概要", href: "https://prop-p.com/counselor/" },
       { label: "公式トップ", href: "https://prop-p.com/" },
       { label: "お知らせ「IBJ AWARD 2026上期 受賞のお知らせ」", href: "https://prop-p.com/2026710-2/" },
+      { label: "お知らせ「成婚コミット賞」受賞", href: "https://prop-p.com/20261119-2/" },
+      { label: "弊社の強み（POINT 02・06）", href: "https://prop-p.com/merit/" },
     ],
   },
 ];
 
 const pros = [
-  "20代・30代専門で、同世代カウンセラーの男女チームが担当",
+  "20代・30代専門で、男女のカウンセラーがサポート",
   "2025年成婚率80.4%・平均活動期間7.9ヶ月を定義つきで公表",
   "LINE相談24時間365日・面談回数の制限なし・22:30まで営業",
   "IBJ加盟でIBJの会員ネットワークを利用できる",
@@ -93,7 +97,7 @@ const faqs = [
   },
   {
     q: "マリッジプロのカウンセラーはどのような方ですか？",
-    a: "公式サイトでは、会員と同世代のカウンセラーが男女のチームでサポートすると案内されています。プロフィール作成、お見合いやデートの会話のアドバイス、ファッションのアドバイスのほか、LINEでの相談に24時間365日対応しています（公式サイト記載・2026年10月26日確認）。",
+    a: "公式サイトでは、20代・30代の婚活に精通した男女カウンセラーがサポートすると案内されています。プロフィール作成、お見合いやデートの会話のアドバイス、ファッションのアドバイスのほか、LINEでの相談に24時間365日対応しています（公式サイト記載・2026年10月26日確認）。",
   },
   {
     q: "マリッジプロの無料相談では何ができますか？",
@@ -146,18 +150,20 @@ export default function MarriageProReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           マリッジプロ（婚活サロン marriage pro）の口コミ・評判｜新宿・料金・成婚率80.4%
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月15日（成婚者インタビュー55本の集計を追加。料金とクーリングオフ・中途解約の規定は{feeCheckedOn("marriage-pro")}に公式の料金ページで再確認し、乗換えプランの掲載終了を反映。成婚実績・お客様の声は2026年12月5日、会社概要は2026年10月27日に<a href="https://prop-p.com/" target="_blank" rel="noopener noreferrer" className="underline">公式サイト</a>で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月27日（IBJの相談所ページのクチコミ37件の集計、2025年報告の値、受賞・カウンセラー体制の表記を公式で確認して更新。12月15日に成婚者インタビュー55本の集計を追加。料金とクーリングオフ・中途解約の規定は{feeCheckedOn("marriage-pro")}に公式の料金ページで再確認し、乗換えプランの掲載終了を反映。成婚実績・お客様の声は2026年12月5日、会社概要は2026年10月27日に<a href="https://prop-p.com/" target="_blank" rel="noopener noreferrer" className="underline">公式サイト</a>で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />マリッジプロの特徴と適している方
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>結論</strong>：新宿で、20代・30代の方が対面またはオンラインで、こまめな連絡を受けながら短期の成婚を目指す場合に検討しやすい相談所です。2025年の成婚率は80.4%（成婚退会者数÷全退会者数）で、IBJの相談所ページに掲載されたクチコミ37件の評価は5と4のみです（2026年12月27日確認）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>どんな相談所か</strong>：東京都新宿区西新宿（東京メトロ丸ノ内線「西新宿駅」徒歩2分）の20代・30代専門のIBJ加盟相談所です。正式名称は「婚活サロン marriage pro」で、運営はプロパティプロフェッショナル株式会社です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>実績</strong>：<strong>2025年の成婚率80.4%</strong>（成婚退会者数÷全退会者数）・成婚者38名・平均活動期間7.9ヶ月、開業以来の累計成婚100名突破を公式に掲載しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：月会費9,000〜13,000円＋成婚料180,000〜220,000円（プラン別・お見合い料無料・{feeCheckedOn("marriage-pro")}公式確認）。男性プランで1年成婚した場合の総額目安は<strong>約48.6万円</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>評判・口コミ</strong>：公式「お客様の声」4件は、勧誘のない無料相談、同世代の担当者による服装・デートプランの助言、ルールの明確さに触れています。成婚者インタビュー55本を当サイトで集計したところ、活動期間の中央値は7ヶ月、お見合い回数の中央値は16.5回でした。いずれも相談所が掲載した内容である点にご留意ください（<a href="#reviews" className="underline text-[#A08447]">詳細</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：20代・30代で同世代のカウンセラーに相談したい方、平日夜（22:30まで）や新宿での対面・オンラインで相談したい方に適しています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>合わない可能性がある方</strong>：初期費用（8〜11万円）と成婚料（18〜22万円）をできるだけ抑えたい方、カウンセラーの助言を受けずに自分のペースで活動したい方には合わない場合があります。拠点は新宿の1か所です。40代以上の方は、入会の可否を無料相談でご確認ください。</span></li>
           </ul>
           <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金・実績は公式サイトの公表情報にもとづきます（料金は{feeCheckedOn("marriage-pro")}、実績は2026年12月5日、会社概要は2026年10月27日確認）。ご利用前に、<strong>公式サイトおよび無料相談</strong>にて最新の数値・契約条件をご確認ください。</p>
         </div>
@@ -253,10 +259,12 @@ export default function MarriageProReview() {
               <tbody>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">男性プラン</td><td className="px-4 py-3">入会金60,000円＋登録料50,000円／月会費13,000円／成婚料220,000円</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">女性プラン</td><td className="px-4 py-3">入会金50,000円＋登録料50,000円／月会費12,000円／成婚料220,000円</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">U-28プラン（28歳以下・女性のみ）</td><td className="px-4 py-3">入会金30,000円＋登録料50,000円／月会費11,000円／成婚料180,000円</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">地方プラン（首都圏・大阪以外）</td><td className="px-4 py-3">入会金45,000円＋登録料50,000円／月会費9,000円／成婚料220,000円（東京・神奈川・千葉・埼玉・愛知・大阪・京都の方とお見合いをしない方が対象）</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">ひとり親限定プラン</td><td className="px-4 py-3">入会金30,000円・登録料/月会費無料／お見合い料3,000円／成婚料200,000円（18歳以下の子と同居のシングルマザー・ファーザー対象）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">U-28プラン（28歳以下・女性のみ）</td><td className="px-4 py-3">入会金30,000円＋登録料50,000円／月会費11,000円／成婚料180,000円（28歳も対象。活動中に29歳を迎えた場合、月会費と成婚料は女性プランに変更）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">地方プラン（7都府県の方とお見合いをしない方）</td><td className="px-4 py-3">入会金45,000円＋登録料50,000円／月会費9,000円／成婚料220,000円（東京・神奈川・千葉・埼玉・愛知・大阪・京都の方とお見合いをしない方が対象）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">ひとり親限定プラン</td><td className="px-4 py-3">入会金30,000円・登録料/月会費無料／お見合い料3,000円／成婚料200,000円（18歳以下の子と同居のシングルマザー・ファーザー対象）／紹介件数10件</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">共通</td><td className="px-4 py-3">お見合い料無料（ひとり親プラン除く）・申込100件/月（不足時は無料で100件追加可）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">サポート内容（全プラン共通）</td><td className="px-4 py-3">プロフィール作成・修正、プロフィール写真撮影の同行、お見合い日程の設定、LINE相談（24時間365日）、来店またはオンライン面談（制限なし）、お見合い・LINEの練習、デートプラン作成、ファッションアドバイス、IBJアナリティクスなど</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">キャンペーン（2026年12月27日確認）</td><td className="px-4 py-3">プレミアムパック1ヶ月分無料・ピックアップ掲載3回無料（プロフィール公開から2ヶ月以内）。期限の記載はないため、申込時に公式サイトでご確認ください</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">1年で成婚した場合の総額目安</td><td className="px-4 py-3 font-medium">男性: 約486,000円（110,000＋13,000×12＋220,000）／女性: 約464,000円（100,000＋12,000×12＋220,000）</td></tr>
               </tbody>
             </table>
@@ -289,6 +297,26 @@ export default function MarriageProReview() {
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-3">
             4件のうち3件が「担当者の年代が近いこと」に触れており、公式が掲げる「同世代カウンセラー」の方針と一致しています。成婚者については、公式サイトの<a href="https://prop-p.com/married-interview/" target="_blank" rel="noopener noreferrer" className="underline text-[#A08447]">成婚者インタビュー</a>が#55（2026年10月4日公開）まで掲載されています。
           </p>
+          <h3 id="ibj-reviews" className="text-lg font-medium mt-8 mb-3">IBJの相談所ページに掲載されたクチコミ37件の傾向</h3>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            IBJ（日本結婚相談所連盟）の<a href="https://www.ibjapan.com/area/tokyo/37284/" target="_blank" rel="noopener noreferrer" className="underline text-[#A08447]">マリッジプロの相談所ページ</a>には、クチコミが37件掲載されています（2026年12月27日取得）。評価の内訳は5が34件、4が3件で、3以下はありません。本文のある35件を当サイトで確認し、多く触れられていた点を数えました（本文の転載は行っていません）。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-gray-100 rounded-lg overflow-hidden">
+              <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">触れている点</th><th className="px-4 py-3">件数（35件中）</th></tr></thead>
+              <tbody>
+                {[
+                  ["LINEの返信・連絡の早さ", "11件"],
+                  ["プロフィール写真の撮影同行・プロフィール作成", "9件"],
+                  ["会員向けの女子会", "6件"],
+                ].map(([k, v]) => (
+                  <tr key={k} className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">{k}</td><td className="px-4 py-3">{v}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed mb-3">※1件のクチコミが複数の点に触れている場合は、それぞれに数えています。投稿時期は1年以内が6件、1年前が4件、2年以上前が27件で、古い投稿が多くを占めます。不満に触れたクチコミは見当たりませんでしたが、IBJは相談所が加盟する連盟のため、中立的な口コミサイトとは性質が異なる点にご留意ください。</p>
+
           <h3 id="interviews" className="text-lg font-medium mt-8 mb-3">成婚者インタビュー55本の集計（活動期間・お見合い回数・仮交際の人数）</h3>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
             公式の成婚者インタビューには、成婚した会員の活動期間やお見合い回数が記載されています。#1〜#55の全55本（1本は会員同士の成婚のため計56名・女性46名、男性10名）を当サイトで集計しました（2026年12月15日取得）。活動期間の中央値は<strong>7ヶ月</strong>、お見合い回数の中央値は<strong>16.5回</strong>です。

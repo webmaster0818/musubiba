@@ -374,6 +374,8 @@ for (const r of [
 for (const r of ["/knowledge/yamaguchi", "/knowledge/shimonoseki", "/knowledge/ube", "/knowledge/renmei", "/knowledge/40s", "/knowledge/50s", "/review/fiore", "/knowledge/ai-konkatsu-jichitai", "/knowledge/hiseiki-40dai-josei", "/knowledge/shikoku", "/knowledge/ehime", "/knowledge/kumamoto", "/knowledge/suzuka", "/knowledge/single-mother", "/knowledge"]) UPDATED[r] = "2026-12-25";
 // 2026-12-25 0:00受け皿強化
 for (const r of ["/review/bridal-tulip", "/review/folli-partner"]) UPDATED[r] = "2026-12-25";
+// 2026-12-27 0:00受け皿強化③: マリッジプロ（IBJクチコミ37件・2025年報告・受賞・カウンセラー体制の表記）
+UPDATED["/review/marriage-pro"] = "2026-12-27";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",
