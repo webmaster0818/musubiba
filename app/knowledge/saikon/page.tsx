@@ -6,13 +6,15 @@ import AuthorBox from "@/components/AuthorBox";
 // 数値・条文はすべて一次情報から転記（2026-11-15 確認）。
 // ・再婚禁止期間の廃止・嫡出推定の見直し：法務省「民法等の一部を改正する法律（令和4年法律第102号）について」
 // ・条文：民法 第772条・第798条（e-Gov法令検索）。第733条（再婚禁止期間）は「削除」
-// ・再婚件数の割合・離婚件数：厚生労働省「令和6年(2024)人口動態統計月報年計（概数）の概況」表11・結果の概要
+// ・再婚件数の割合：厚生労働省「令和6年(2024)人口動態統計月報年計（概数）の概況」表11・結果の概要
+// ・2024年の婚姻件数485,092・離婚件数185,904：同「令和6年（2024）人口動態統計（確定数）の概況」結果の概要（2026-12-26 確認。概数 485,063・185,895 から是正）
 // ・年齢別の離別割合：国立社会保障・人口問題研究所「人口統計資料集（2024年版）」表6-24（国勢調査2020年・不詳補完値）
 // ・相談所の再婚の扱い：当サイトのレビューページの実査記録（各行に確認日）。オリコン再婚目的部門のサンマリエの得点は 2026-11-15 に再確認
 
 const MOJ_URL = "https://www.moj.go.jp/MINJI/minji07_00315.html";
 const MINPO_URL = "https://laws.e-gov.go.jp/law/129AC0000000089";
 const MHLW_URL = "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai24/index.html";
+const MHLW_KAKUTEI_URL = "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei24/index.html";
 const IPSS_URL = "https://www.ipss.go.jp/syoushika/tohkei/Popular/Popular2024.asp?chap=6";
 
 const remarriageShare = [
@@ -140,7 +142,7 @@ export default function KnowledgeSaikon() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">再婚の割合の推移</h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            全婚姻件数のうち、夫・妻がそれぞれ再婚である割合です。2024年の婚姻件数は48万5,063組、離婚件数は18万5,895組でした。
+            全婚姻件数のうち、夫・妻がそれぞれ再婚である割合です。2024年の婚姻件数は48万5,092組、離婚件数は18万5,904組でした（確定数）。表の再婚の割合は、月報年計（概数）の値です。
           </p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full min-w-[420px] text-sm border border-[#E5DCCF]">
@@ -152,7 +154,7 @@ export default function KnowledgeSaikon() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-[#2C2C2C]/55">出典：<a href={MHLW_URL} target="_blank" rel="noopener noreferrer" className="underline">厚生労働省「令和6年(2024)人口動態統計月報年計（概数）の概況」</a> 表11・結果の概要（2026年11月15日確認）。</p>
+          <p className="text-xs text-[#2C2C2C]/55">出典：<a href={MHLW_URL} target="_blank" rel="noopener noreferrer" className="underline">厚生労働省「令和6年(2024)人口動態統計月報年計（概数）の概況」</a> 表11・結果の概要（2026年11月15日確認）、婚姻件数・離婚件数は<a href={MHLW_KAKUTEI_URL} target="_blank" rel="noopener noreferrer" className="underline">「令和6年（2024）人口動態統計（確定数）の概況」</a>結果の概要（2026年12月26日確認）。</p>
         </section>
 
         <section className="mb-12">

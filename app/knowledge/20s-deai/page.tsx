@@ -41,7 +41,7 @@ const KOITAMA_NEWS_URL =
   "https://koitama.jp/topics/%e3%80%90%e5%8b%9f%e9%9b%86%e5%ae%9a%e5%93%a1%e9%96%93%e8%bf%91%e3%80%9120%e4%bb%a3%e9%99%90%e5%ae%9a%ef%bc%81%e5%88%a9%e7%94%a8%e7%99%bb%e9%8c%b2%e6%96%99%e7%84%a1%e6%96%99%e3%82%ad%e3%83%a3%e3%83%b3/";
 const YAMANASHI_URL = "https://www.pref.yamanashi.jp/kekkon-portal/jigyo/oshirase/oshirase097.html";
 const ISHIKAWA_URL = "https://kekkon.i-oyacomi.net/news/2026/02/17/219/";
-const ISHIKAWA_STOP_URL = "https://kekkon.i-oyacomi.net/notice/261/";
+const ISHIKAWA_STOP_URL = "https://kekkon.i-oyacomi.net/notice/263/";
 const PAIRS_URL = "https://www.pairs.lv/price";
 const ONET_URL = "https://onet.co.jp/service/entry/";
 const ONET_QA_URL = "https://onet.co.jp/service/qa/";
@@ -387,7 +387,7 @@ export default function Knowledge20sDeai() {
               </table>
             </div>
             <p>
-              石川県の「いしかわ縁結びマッチング」も、2027年3月31日までの期間で20代の登録料（通常2年間1万円）を無料としています。ただし、登録に使う「あいきゅん」のシステムは、12月21日の時点で緊急メンテナンスのため停止しています（期間未定）。ほかの県のシステムにも停止があるため、<Link href="/knowledge/ai-konkatsu-jichitai/" className={linkCls}>自治体のAI婚活</Link>のページとあわせてご確認ください。
+              石川県の「いしかわ縁結びマッチング」も、2027年3月31日までの期間で20代の登録料（通常2年間1万円）を無料としています。ただし、登録に使う「あいきゅん」のシステムは、他の自治体の結婚支援システムへの不正アクセスを受けた予防措置として2026年12月8日から停止しており、センターの12月25日の更新では早期の再開は難しい見込みとされています。ほかの県のシステムにも停止があるため、<Link href="/knowledge/ai-konkatsu-jichitai/" className={linkCls}>自治体のAI婚活</Link>のページとあわせてご確認ください。
             </p>
             <h3 className={h3}>結婚相談所の20代向け料金と、通常料金との差</h3>
             <div className="overflow-x-auto">
@@ -425,7 +425,7 @@ export default function Knowledge20sDeai() {
               20代の割引の対象は、相談所により異なります。オーネットとパートナーエージェントは入会時の費用と月会費の両方、リングベルとフィオーレは入会時の費用のみです。全国の相談所の費用は<Link href="/knowledge/cost/" className={linkCls}>結婚相談所の費用</Link>のページで比較しています。
             </p>
             <p className={src}>
-              出典：表内の各公式ページ、<a href={ONET_QA_URL} {...ext}>オーネット「Q&amp;A」</a>、<a href={RB_PRICE_URL} {...ext}>リングベル「料金プラン」</a>・<a href={RB_FAQ_URL} {...ext}>「よくある質問」</a>、いしかわ結婚支援センター<a href={ISHIKAWA_URL} {...ext}>「登録キャンペーン」</a>・<a href={ISHIKAWA_STOP_URL} {...ext}>「あいきゅんシステム停止のお知らせ」</a>（{CHECKED}確認）。1年の活動費・差額・総額は当サイトの計算で、お見合い料やオプションの費用は含みません。
+              出典：表内の各公式ページ、<a href={ONET_QA_URL} {...ext}>オーネット「Q&amp;A」</a>、<a href={RB_PRICE_URL} {...ext}>リングベル「料金プラン」</a>・<a href={RB_FAQ_URL} {...ext}>「よくある質問」</a>、いしかわ結婚支援センター<a href={ISHIKAWA_URL} {...ext}>「登録キャンペーン」</a>・<a href={ISHIKAWA_STOP_URL} {...ext}>「【重要】あいきゅんシステム（「いしかわ縁結びイベント」・「いしかわ縁結びマッチング」・「縁結びistによるお見合い」）の停止について」（2026年12月25日更新）</a>（2026年12月26日確認）。1年の活動費・差額・総額は当サイトの計算で、お見合い料やオプションの費用は含みません。
             </p>
           </div>
         </section>

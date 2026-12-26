@@ -15,7 +15,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・やまぐち結婚応縁センター https://www.yamaguchi-msc.jp/contents/faq/activity は 2026-12-24 にメンテナンス表示（curl 403・headless でお知らせのみ）。
 //   Wayback 20251214064115 の保存版で確認。停止は山口県 https://www.pref.yamaguchi.lg.jp/soshiki/51/372962.html（2026年12月18日更新）。
 // ・相談所の公式コラム・FAQ は rows の url 列。ゼルムはお見合い後のお断りについて https://www.zelm.co.jp/27369（2026.06.18）と https://www.zelm.co.jp/7661（2019.02.22）も使用。
-// ・いしかわ結婚支援センター「あいきゅんシステム停止のお知らせ」https://kekkon.i-oyacomi.net/notice/261/（2026-12-21 12:03 更新）。縁結びマッチングが対象かは告知に記載なし。
+// ・いしかわ結婚支援センター「あいきゅんシステム停止のお知らせ」https://kekkon.i-oyacomi.net/notice/263/（2026-12-21 12:03 更新）。縁結びマッチングが対象かは告知に記載なし。
 // ・高知県 https://www.pref.kochi.lg.jp/doc/2026120900295/（2026-12-17 更新）12/8 17時から全サービス一時停止。
 // ・連盟本部・規約で記載がなかったものは noneRows。エン婚活エージェント（en-konkatsu.com）は不正アクセス対応のサービス一時停止の告知のみ表示され、取得できず。
 // ・件数はすべて当サイトが rows / noneRows を数えた値（sources.csv・scripts/count.py）：
@@ -31,7 +31,7 @@ const KOCHI_FAQ_WB_URL = "https://web.archive.org/web/20260810101928/https://www
 const YAMAGUCHI_FAQ_WB_URL = "https://web.archive.org/web/20251214064115/https://www.yamaguchi-msc.jp/contents/faq/activity";
 const YAMAGUCHI_STOP_URL = "https://www.pref.yamaguchi.lg.jp/soshiki/51/372962.html";
 const KOCHI_STOP_URL = "https://www.pref.kochi.lg.jp/doc/2026120900295/";
-const ISHIKAWA_STOP_URL = "https://kekkon.i-oyacomi.net/notice/261/";
+const ISHIKAWA_STOP_URL = "https://kekkon.i-oyacomi.net/notice/263/";
 const RV_URL =
   "https://rv-konkatsu.com/column_news/%E7%B5%90%E5%A9%9A%E7%9B%B8%E8%AB%87%E6%89%80%E3%81%A7%E3%80%81%E3%81%8A%E6%96%AD%E3%82%8A%E3%81%97%E3%81%9F%E5%A5%B3%E6%80%A7%E3%81%AB%E3%80%81%E3%81%8A%E8%A6%8B%E5%90%88%E3%81%84%E3%82%84%E5%BE%A9/";
 const MORITO_URL = "https://morito-yuko.com/omiai-propose-again-1/";
@@ -382,7 +382,7 @@ export default function KnowledgeOmiaiSaimoushikomi() {
             <p>
               4センターとも、再申し込みまでの待機期間や回数の上限は記載していませんでした。なお、2026年12月24日時点で、こうち出会いサポートセンター（2026年12月8日から全サービスを一時停止）とやまぐち結婚応縁センターは、システムを停止しています。いしかわ結婚支援センターも「あいきゅん」システムを緊急メンテナンスで停止していますが、縁結びマッチングがこの停止の対象かどうかは告知からは確認できませんでした。利用できる時期は各センターの告知でご確認ください。自治体の結婚支援サービスの概要は、<Link href="/knowledge/ai-konkatsu-jichitai/" className={inLink}>自治体のAI婚活</Link>のページで紹介しています。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={SAPPORO_FAQ_URL} {...ext}>さっぽろ結婚支援センター「よくある質問」</a>、<a href={ISHIKAWA_FAQ_URL} {...ext}>いしかわ結婚支援センター「よくいただく質問」</a>、<a href={KOCHI_FAQ_WB_URL} {...ext}>こうち出会いサポートセンター「よくあるご質問」（保存版）</a>、<a href={YAMAGUCHI_FAQ_WB_URL} {...ext}>やまぐち結婚応縁センター「よくあるご質問」（保存版）</a>、<a href={KOCHI_STOP_URL} {...ext}>高知県「『こうちで恋しよ!!応援サイト』の一時停止について」</a>（2026年12月17日更新）、<a href={YAMAGUCHI_STOP_URL} {...ext}>山口県「やまぐち結婚応援センター　システム停止のお知らせ」</a>（2026年12月18日更新）、<a href={ISHIKAWA_STOP_URL} {...ext}>いしかわ結婚支援センター「あいきゅんシステム停止のお知らせ」</a>（2026年12月21日更新）（いずれも{CHECKED}確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={SAPPORO_FAQ_URL} {...ext}>さっぽろ結婚支援センター「よくある質問」</a>、<a href={ISHIKAWA_FAQ_URL} {...ext}>いしかわ結婚支援センター「よくいただく質問」</a>、<a href={KOCHI_FAQ_WB_URL} {...ext}>こうち出会いサポートセンター「よくあるご質問」（保存版）</a>、<a href={YAMAGUCHI_FAQ_WB_URL} {...ext}>やまぐち結婚応縁センター「よくあるご質問」（保存版）</a>、<a href={KOCHI_STOP_URL} {...ext}>高知県「『こうちで恋しよ!!応援サイト』の一時停止について」</a>（2026年12月17日更新）、<a href={YAMAGUCHI_STOP_URL} {...ext}>山口県「やまぐち結婚応援センター　システム停止のお知らせ」</a>（2026年12月18日更新）、<a href={ISHIKAWA_STOP_URL} {...ext}>いしかわ結婚支援センター「【重要】あいきゅんシステム（「いしかわ縁結びイベント」・「いしかわ縁結びマッチング」・「縁結びistによるお見合い」）の停止について」（2026年12月25日更新）</a>（いずれも{CHECKED}確認。石川の告知は2026年12月26日に確認）。</p>
           </div>
         </section>
 
