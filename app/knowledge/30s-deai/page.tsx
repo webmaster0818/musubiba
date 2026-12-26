@@ -575,6 +575,7 @@ export default function Knowledge30sDeai() {
             <Link href="/compare/30s/" className={pill}>30代の結婚相談所の比較</Link>
             <Link href="/knowledge/30sai/" className={pill}>30歳で結婚できないと感じたら</Link>
             <Link href="/knowledge/deai-nenrei/" className={pill}>結婚相手と出会う年齢</Link>
+            <Link href="/knowledge/omiai-30dai/" className={pill}>30代のお見合いの件数・期間・費用</Link>
             <Link href="/knowledge/miai-renai/" className={pill}>お見合い結婚と恋愛結婚の割合</Link>
             <Link href="/knowledge/community/" className={pill}>婚活コミュニティの種類と独身確認</Link>
             <Link href="/knowledge/shumi/" className={pill}>趣味と婚活</Link>

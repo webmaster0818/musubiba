@@ -442,6 +442,7 @@ export default function KnowledgeNagoya40dai() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>
           <div className="flex flex-wrap gap-3">
             <Link href="/area/nagoya/" className={pill}>名古屋・愛知の結婚相談所</Link>
+            <Link href="/knowledge/nagoya-30dai/" className={pill}>名古屋の結婚相談所と30代</Link>
             <Link href="/knowledge/40s/" className={pill}>40代の婚活の現状</Link>
             <Link href="/knowledge/seikonritsu-40dai-josei/" className={pill}>40代女性の成婚率</Link>
             <Link href="/knowledge/hiseiki-40dai-josei/" className={pill}>非正規で働く40代女性の婚活</Link>

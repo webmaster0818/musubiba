@@ -354,6 +354,7 @@ export default function KnowledgeSaikonAge() {
           <div className="flex flex-wrap gap-3">
             <Link href="/knowledge/saikon/" className={pill}>離婚後の再婚</Link>
             <Link href="/knowledge/shibetsu-saikon/" className={pill}>死別後の再婚</Link>
+            <Link href="/knowledge/saikon-30dai/" className={pill}>39歳の再婚（1歳ごとの件数と割合）</Link>
             <Link href="/knowledge/40s/" className={pill}>40代の婚活</Link>
             <Link href="/knowledge/50s/" className={pill}>50代の婚活</Link>
             <Link href="/knowledge/single-mother/" className={pill}>シングルマザーの婚活</Link>

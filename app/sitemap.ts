@@ -376,6 +376,8 @@ for (const r of ["/knowledge/yamaguchi", "/knowledge/shimonoseki", "/knowledge/u
 for (const r of ["/review/bridal-tulip", "/review/folli-partner"]) UPDATED[r] = "2026-12-25";
 // 2026-12-27 0:00受け皿強化③: マリッジプロ（IBJクチコミ37件・2025年報告・受賞・カウンセラー体制の表記）
 UPDATED["/review/marriage-pro"] = "2026-12-27";
+// 2026-12-27 深夜4時の回: 競合参考ページ拡張（kwexp）で knowledge 5本追加
+for (const r of ["/knowledge/omiai-30dai", "/knowledge/saikon-30dai", "/knowledge/nagoya-30dai", "/knowledge/iryou-jujisha", "/knowledge/shiriai", "/knowledge"]) UPDATED[r] = "2026-12-27";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",
@@ -456,6 +458,7 @@ const STATIC_ROUTES = [
   "/review/presia", "/knowledge/shinken-horyu", "/knowledge/kekkon-aseri-josei", "/knowledge/renai-shitakunai-dansei", "/knowledge/omiai-saimoushikomi",
   "/knowledge/ibj-kameiten", "/knowledge/ibj-counselor", "/knowledge/seikonritsu-40dai-josei", "/knowledge/single-mother-kekkon", "/knowledge/shinken-skinship",
   "/knowledge/income-male-800", "/knowledge/fukuoka-40dai", "/knowledge/nagoya-40dai", "/knowledge/wakamono-kekkon", "/review/bridal-oasis",
+  "/knowledge/omiai-30dai", "/knowledge/saikon-30dai", "/knowledge/nagoya-30dai", "/knowledge/iryou-jujisha", "/knowledge/shiriai",
   "/review/bridal-salon-jiyugaoka", "/review/bridal-bridge", "/knowledge/nenshu-tedori", "/knowledge/kinshi-jikou", "/knowledge/income-male-700",
   "/review/nagareyama-otakanomori", "/review/code-for-marriage", "/compare/cheap",
   "/review/niko-bridal", "/mens",
