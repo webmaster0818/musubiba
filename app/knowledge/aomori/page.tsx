@@ -102,25 +102,18 @@ const singles = [
 
 const upcomingEvents = [
   {
-    url: "https://adsc.jp/2026/11/11/43007/",
-    date: "2026年12月12日（土）12:00〜15:00",
-    name: "第15回青森みらいライオンズクラブ婚活パーティ出愛ForFuture",
-    org: "青森みらいライオンズクラブ",
-    detail: "会場：わいん倶楽部（青森市新町）。25〜50歳位の独身の方。定員は男性30名・女性30名。参加費は男性8,500円・女性3,500円（前金制）。応募締切は2026年12月6日",
-  },
-  {
-    url: "https://adsc.jp/2026/11/11/43012/",
-    date: "2026年12月20日（日）",
-    name: "あおもりマッチングシステム「AI（あい）であう」出張登録会 in おいらせ町",
-    org: "おいらせ町",
-    detail: "AI（あい）であうの出張登録会です。対象・時間・申込方法はセンターのページに記載がないため、おいらせ町にご確認ください",
-  },
-  {
     url: "https://adsc.jp/2026/11/10/43002/",
     date: "2026年12月29日（火）第1部13:00〜・第2部16:00〜",
     name: "珠結び婚活パーティー",
     org: "珠手箱",
     detail: "会場：青森市古川。第1部は1980年代生まれ（37〜47歳）、第2部は1990年代生まれ（26〜36歳）の独身の方。定員12名（男女各6名）。参加費は男性6,500円・女性2,500円（事前振込・先着順）。応募締切は2026年12月28日",
+  },
+  {
+    url: "https://adsc.jp/2026/12/02/43093/",
+    date: "2027年1月30日（土）第1部13:00〜15:00・第2部16:00〜18:00",
+    name: "珠結び婚活パーティー",
+    org: "珠手箱",
+    detail: "会場：縁結びBar 珠手箱（青森市古川）。第1部は20〜30代、第2部は40〜50代の独身の方。各部12名（男女各6名）。参加費は男性6,500円・女性1,500円（税込・事前振込・先着順）。申込みは2027年1月29日まで（定員に達し次第終了）",
   },
 ];
 
@@ -396,9 +389,9 @@ export default function KnowledgeAomori() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">青森市・県南の開催予定の婚活イベントと出張登録会（2026年11月30日時点）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">青森市の開催予定の婚活イベント（2026年12月27日時点）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <p>あおもり出会いサポートセンターのイベント一覧に掲載されているもののうち、応募締切前の催しです。いずれも各団体が主催しており、申込みは主催団体へ直接行います（センターでは受け付けていません）。八戸市内のイベントは<Link href="/knowledge/hachinohe/" className="underline">八戸市のページ</Link>で整理しています。</p>
+            <p>あおもり出会いサポートセンターのイベント一覧に掲載されているもののうち、青森市内で開かれる応募締切前の婚活パーティーです。いずれも各団体が主催しており、申込みは主催団体へ直接行います（センターでは受け付けていません）。八戸市内のイベントは<Link href="/knowledge/hachinohe/" className="underline">八戸市のページ</Link>で整理しています。</p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>開催日時</th><th className={th}>名称・主催</th><th className={th}>募集条件・参加費</th></tr></thead>
@@ -414,9 +407,9 @@ export default function KnowledgeAomori() {
               </table>
             </div>
             <p>
-              弘前圏域の「クラフトビールでつながる2026」（12月5日）は応募締切（11月22日）を過ぎているため、表には含めていません。ひろさき広域出愛サポートセンターは、予約不要で当日登録ができる休日登録会も開いています。日程は弘前市のページでご確認ください。
+              AI（あい）であうの出張登録会は、2027年2月27日（土）に大鰐町で開かれる回が一覧に掲載されています。ひろさき広域出愛サポートセンターは、予約不要で当日登録ができる休日登録会も開いています。日程は弘前市のページでご確認ください。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={ADSC_EVENTS_URL} {...ext}>あおもり出会いサポートセンター イベント一覧</a>・<a href={ADSC_SHUTCHOU_URL} {...ext}>同「出張登録会」</a>・各イベントページ（上表のリンク先）・<a href={HIROSAKI_URL} {...ext}>弘前市「ひろさき広域出愛サポートセンター」</a>（いずれも2026年11月30日確認）。日程・定員・参加費は変更される場合があります。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={ADSC_EVENTS_URL} {...ext}>あおもり出会いサポートセンター イベント一覧</a>・<a href={ADSC_SHUTCHOU_URL} {...ext}>同「出張登録会」</a>・各イベントページ（上表のリンク先）・<a href={HIROSAKI_URL} {...ext}>弘前市「ひろさき広域出愛サポートセンター」</a>（イベント一覧と各イベントページは2026年12月27日、そのほかは11月30日確認）。日程・定員・参加費は変更される場合があります。</p>
           </div>
         </section>
 

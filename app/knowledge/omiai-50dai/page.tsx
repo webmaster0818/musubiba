@@ -18,6 +18,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   ・/seikon-hakusho/760/（2026-06-18）図「1ヶ月あたりの申受数（年代別・成婚女性）」50代13.8（中央値）。
 //
 // ■ 費用の表（feeRows の13件）。金額は各社公式の料金ページ（税込・割引適用前）。入会時の費用がもっとも低く、50代が選べるプランを採用。
+//   エクセレンス青山のお見合い料は女性5,500円・男性8,800円（2026-12-27 公式 price.html で確認。男性の試算は8,800円×13回）。
 //   女性の試算＝入会時＋月会費×8か月＋お見合い料×7回＋成婚料（241日÷30.4＝7.9→8か月。50～54歳女性の中央値）
 //   男性の試算＝入会時＋月会費×14か月＋お見合い料×13回＋成婚料（406日÷30.4＝13.4→14か月。50～54歳男性の中央値）
 //   セブンは退会手数料1,800円（男女）と1年ごとの更新料16,200円（男性のみ1回）を加算。ムスベルの更新料55,000円は更新の時期の記載がないため含めていない。
@@ -71,6 +72,8 @@ type FeeRow = {
   initial: number;
   monthly: number;
   omiai: number;
+  /** 男性のお見合い料が女性と違う場合のみ */
+  omiaiM?: number;
   success: number;
   /** 女性 50～54歳の中央値（8か月・7回） */
   f: number;
@@ -85,7 +88,7 @@ const feeRows: FeeRow[] = [
   { name: "オーネット スーペリア", plan: "基本サービス＋お引き合わせ", age: "45歳以上", initial: 33000, monthly: 12100, omiai: 5500, success: 0, f: 168300, m: 273900, url: SUPERIOR_URL },
   { name: "ウェルスマ", review: "wellsma", plan: "マイペース", age: "20歳以上65歳未満", initial: 19800, monthly: 9800, omiai: 0, success: 109800, f: 208000, m: 266800, url: "https://www.wealsma.com/plan-2/" },
   { name: "ツヴァイ", review: "zwei", plan: "ご紹介プラン", age: "18歳以上（上限の記載なし）", initial: 118800, monthly: 15950, omiai: 0, success: 0, f: 246400, m: 342100, url: "https://www.zwei.com/price/" },
-  { name: "エクセレンス青山", review: "excellence-aoyama", plan: "スタンダード", age: "上限なしと明記", initial: 55000, monthly: 7700, omiai: 5500, success: 220000, f: 375100, m: 454300, url: "https://www.excellence-aoyama.jp/price.html" },
+  { name: "エクセレンス青山", review: "excellence-aoyama", plan: "スタンダード", age: "上限なしと明記", initial: 55000, monthly: 7700, omiai: 5500, omiaiM: 8800, success: 220000, f: 375100, m: 497200, url: "https://www.excellence-aoyama.jp/price.html" },
   { name: "Code For Marriage", review: "code-for-marriage", plan: "スタンダード", age: "制限なしと明記", initial: 77000, monthly: 11000, omiai: 0, success: 220000, f: 385000, m: 451000, url: "https://cf-m.jp/price" },
   { name: "マーズカフェ", review: "mars-cafe", plan: "Aコース", age: "20歳以上（上限の記載なし）", initial: 110000, monthly: 7700, omiai: 2200, success: 220000, f: 407000, m: 466400, url: "https://marzcafe.com/price/" },
   { name: "パートナーエージェント", review: "partner-agent", plan: "オンライン", age: "20歳以上（上限の記載なし）", initial: 99000, monthly: 14300, omiai: 0, success: 220000, f: 433400, m: 519200, url: "https://www.p-a.jp/guide/course/" },
@@ -164,7 +167,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-17",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-27",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/omiai-50dai/",
 };
 
@@ -202,7 +205,7 @@ export default function KnowledgeOmiai50dai() {
           お見合いは50代でもできる？成婚までの件数・期間と、入会できる相談所の費用
         </h1>
         <p className="text-xs text-[#8B8580] mb-6">
-          最終更新: {CHECKED}（成婚者のデータ、各社・各センターの年齢条件と料金は同日に公式資料で確認。費用の試算とパーティーの集計は当サイトによるもの）
+          最終更新: 2026年12月27日（エクセレンス青山の男性のお見合い料を同日に公式サイトで確認し、試算を修正。そのほかは{CHECKED}に確認。成婚者のデータ、各社・各センターの年齢条件と料金は公式資料で確認。費用の試算とパーティーの集計は当サイトによるもの）
         </p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
@@ -316,7 +319,7 @@ export default function KnowledgeOmiai50dai() {
                       <td className={cell}>{r.age}</td>
                       <td className={num}>{yen(r.initial)}</td>
                       <td className={num}>{yen(r.monthly)}</td>
-                      <td className={num}>{r.omiai === 0 ? "0円" : `1回${yen(r.omiai)}`}</td>
+                      <td className={num}>{r.omiai === 0 ? "0円" : r.omiaiM ? `1回 女性${yen(r.omiai)}・男性${yen(r.omiaiM)}` : `1回${yen(r.omiai)}`}</td>
                       <td className={num}>{yen(r.success)}</td>
                       <td className={`${num} font-medium`}>{yen(r.f)}</td>
                       <td className={`${num} font-medium`}>{r.m === null ? "試算なし" : yen(r.m)}</td>
@@ -334,7 +337,7 @@ export default function KnowledgeOmiai50dai() {
               <li><strong>ムスベル</strong>：更新時に55,000円の更新料がかかりますが、更新の時期を確認できないため含めていません。</li>
             </ul>
             <p>
-              お見合い料がかかるプランでは、件数が増えるほど差が広がります。ムスベルのカジュアルコースは13回で143,000円、エクセレンス青山のスタンダードコースとP!っと縁結びのエントリープランは13回で71,500円です。件数を多く重ねる予定の方は、お見合い料が0円のプランと総額を比べることをおすすめします。
+              お見合い料がかかるプランでは、件数が増えるほど差が広がります。ムスベルのカジュアルコースは13回で143,000円、エクセレンス青山のスタンダードコースは男性のお見合い料が1回8,800円（女性は5,500円）のため13回で114,400円、P!っと縁結びのエントリープランは13回で71,500円です。件数を多く重ねる予定の方は、お見合い料が0円のプランと総額を比べることをおすすめします。
             </p>
             <p>
               50代が入会できない相談所もあります。{CHECKED}時点で、<a href={IBJM_FAQ_URL} {...ext}>IBJメンバーズ</a>の入会資格は女性20〜39歳・男性25〜44歳、<a href={RINGBELL_URL} {...ext}>リングベル</a>は男性20〜49歳・女性20〜39歳です。当サイトがレビューしている24社の年齢条件は<Link href="/knowledge/nyukai-nenrei/" className={linkCls}>結婚相談所の入会年齢のページ</Link>に一覧があります。

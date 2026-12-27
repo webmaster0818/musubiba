@@ -10,7 +10,7 @@ import CenterStopNotice from "@/components/CenterStopNotice";
 // ・移住・定住促進事業補助金（転入者40万円／市内在住者20万円・35歳以下・取得価格1,000万円以上・180日以内）：桑名市 sdgs/20230530.html（2026年11月6日更新）
 // ・市の出会い支援（Pairs運営事業者との連携協定 令和4年11月・ペアーズ恋愛ゼミ 令和5〜7年・幸せエピソード9組）：桑名市 sdgs/20260311.html（2026年3月25日更新）、市長定例記者会見 令和8年5月7日資料
 // ・独身証明書（1通300円・受付場所と時間）：桑名市 koseki-dokushin.html（2025年12月2日更新）
-// ・みえむすび停止（令和8年12月8日14時30分頃から・再開未定）、桑名市内のイベント（12月29日・2027年2月14日×2）と終了分、みえ結婚支援プロジェクト参加市町：みえ出逢いサポートセンター公式
+// ・みえむすび停止（令和8年12月8日14時30分頃から・再開未定）、桑名市内のイベント（2027年2月14日×2。12月29日の回は12-26締切で 12-27 に除外）と終了分、みえ結婚支援プロジェクト参加市町：みえ出逢いサポートセンター公式
 // ・あいマリ（入会条件に「県内在勤」・費用無料・会員4,890名 2026年11月30日時点）、津島市のイベント（愛知・岐阜・三重に在住または在勤）：あいち結婚サポートセンター公式 faq／トップ／イベント情報
 // ・IBJ加盟相談所：www.ibjapan.com/area/mie/{kuwana,yokkaichi,inabe}/ の 3+12+1=16件・38プラン（「近くにある結婚相談所」欄は除く）
 //   1年総額 = 入会時の支払い + 月会費×12 + 成婚料。代表値は、IBJ掲載プランのうち性別・年齢・先着などの条件がないものの最低額
@@ -32,7 +32,6 @@ const DEAI = "https://deai-mie.jp";
 const DEAI_EVENT_URL = `${DEAI}/event/`;
 const DEAI_STOP_URL = `${DEAI}/information/%e3%81%bf%e3%81%88%e3%82%80%e3%81%99%e3%81%b3%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%81%ae%e4%b8%80%e6%99%82%e5%81%9c%e6%ad%a2%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/`;
 const DEAI_FES_URL = `${DEAI}/100-100fes/`;
-const DEAI_CAFE_URL = `${DEAI}/%e3%82%ab%e3%83%95%e3%82%a7%e5%a9%9a-%e6%a1%91%e5%90%8d-in-%e3%82%b3%e3%83%b3%e3%83%81%e3%82%a7%e3%83%ab%e3%83%88-12-29%e3%80%8a%ef%bc%91%e9%83%a8%e3%83%bb%ef%bc%92%e9%83%a8%e3%80%8b/`;
 const DEAI_VALENTINE_URL = `${DEAI}/%e3%83%90%e3%83%ac%e3%83%b3%e3%82%bf%e3%82%a4%e3%83%b3%e5%a9%9a%e3%80%80%e3%83%81%e3%83%a7%e3%82%b3%e3%81%a3%e3%81%a8%e6%81%8b%e6%b4%bb%e3%81%97%e3%81%a6%e3%81%bf%e3%81%be%e3%81%9b%e3%82%93%e3%81%8b/`;
 const DEAI_R7_URL = `${DEAI}/r7kuwanapt/`;
 const DEAI_PT_URL = `${DEAI}/information/r8pt/`;
@@ -200,7 +199,7 @@ export default function KnowledgeKuwana() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           桑名市の婚活の場と費用：市内のイベント、名古屋へ通勤する方が使える支援、新婚世帯への補助、市内と近隣の結婚相談所16件の料金
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月22日（日程・制度・料金は、同日に各公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月27日（イベントの募集状況は12月27日、制度・料金は12月22日に各公式サイトで確認）</p>
 
         <CenterStopNotice center="mie" />
 
@@ -210,7 +209,7 @@ export default function KnowledgeKuwana() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>三重県の「みえむすび」は12月8日から停止中です。桑名市に住む就業者の<strong>{pct(aichi.all, workers.all)}%（{num(aichi.all)}人）は愛知県で働いており</strong>、愛知県内に在勤の方は、愛知県のあいち結婚サポートセンター（あいマリ）の入会条件にあてはまります。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>桑名市内では3件のイベントが参加者を募集しています。申込期限が最も近いのは、12月29日の回（<strong>12月26日まで</strong>）です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>桑名市内では2件のイベントが参加者を募集しています（2026年12月27日時点）。どちらも2027年2月14日（日）の開催で、申込期限が近いのは、なばなの里で開かれる三重県主催の回（<strong>2027年1月17日まで</strong>）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ加盟の相談所は市内3件で、成婚料込みの1年総額は367,360円〜495,000円です。四日市市・いなべ市を含む16件の<strong>中央値は{num(median)}円</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、<strong>最大60万円</strong>の桑名市結婚新生活支援補助金があります（夫婦ともに29歳以下の場合。その他の39歳以下は最大30万円）。申請は2027年2月26日13時までです。</span></li>
           </ul>
@@ -223,7 +222,7 @@ export default function KnowledgeKuwana() {
               <table className={wideTable}>
                 <thead><tr className={headRow}><th className={th}>婚活の場</th><th className={th}>費用</th><th className={th}>対象</th><th className={th}>2026年12月22日時点の状況</th></tr></thead>
                 <tbody>
-                  <tr className={tr}><td className={td}><a href={DEAI_EVENT_URL} {...ext}>桑名市内で開かれるイベント</a><br />（県センターのサイトに掲載）</td><td className={td}>1,000円〜6,000円</td><td className={td}>回ごとに20〜39歳、28〜38歳、38〜48歳など</td><td className={td}>3件が募集中</td></tr>
+                  <tr className={tr}><td className={td}><a href={DEAI_EVENT_URL} {...ext}>桑名市内で開かれるイベント</a><br />（県センターのサイトに掲載）</td><td className={td}>2,000円〜3,000円</td><td className={td}>2件とも20〜39歳</td><td className={td}>2件が募集中（2026年12月27日確認）</td></tr>
                   <tr className={tr}><td className={td}><Link href="/knowledge/mie/" className={inner}>三重県「みえむすび」</Link></td><td className={td}>登録料・成婚料なし</td><td className={td}>18歳以上で三重県に在住・在勤・在学またはゆかりのある独身の方</td><td className={td}>停止中（再開日時は未定）</td></tr>
                   <tr className={tr}><td className={td}><a href={AIMARI_TOP_URL} {...ext}>愛知県「あいマリ」</a></td><td className={td}>入会金・月会費・成婚料なし</td><td className={td}>18歳から概ね49歳までの独身の方。愛知県に在住・在勤・在学、または移住の意思があること</td><td className={td}>入会を受付中</td></tr>
                   <tr className={tr}><td className={td}>桑名市・四日市市・いなべ市のIBJ加盟相談所（16件）</td><td className={td}>1年総額の中央値{num(median)}円</td><td className={td}>各相談所の入会条件による</td><td className={td}>随時（下の表のとおり）</td></tr>
@@ -244,19 +243,18 @@ export default function KnowledgeKuwana() {
               <table className={wideTable}>
                 <thead><tr className={headRow}><th className={th}>開催日</th><th className={th}>イベント・主催</th><th className={th}>会場</th><th className={th}>年齢・定員</th><th className={th}>参加費</th><th className={th}>申込期限</th></tr></thead>
                 <tbody>
-                  <tr className={tr}><td className={td}>2026年12月29日（火）<br />1部13時〜、2部15時〜</td><td className={td}><a href={DEAI_CAFE_URL} {...ext}>カフェ婚 桑名 in コンチェルト</a><br />三重結婚サポート</td><td className={td}>パスタ・デ・コンチェルト（星見ヶ丘）</td><td className={td}>1部38〜48歳、2部28〜38歳・各部男女6名</td><td className={td}>男性6,000円<br />女性1,000円</td><td className={td}>12月26日（抽選）</td></tr>
                   <tr className={tr}><td className={td}>2027年2月14日（日）<br />13時45分〜17時40分頃</td><td className={td}><a href={DEAI_FES_URL} {...ext}>大規模交流FES in なばなの里</a><br />三重県、みえ出逢いサポートセンター</td><td className={td}>なばなの里 長島ビール園（長島町）</td><td className={td}>三重県に在住・在勤の20〜39歳・最大200名程度</td><td className={td}>2,000円（入村・ベゴニアガーデン入館を含む）</td><td className={td}>2027年1月17日（多数の場合は抽選）</td></tr>
                   <tr className={tr}><td className={td}>2027年2月14日（日）<br />14時45分〜17時30分</td><td className={td}><a href={DEAI_VALENTINE_URL} {...ext}>バレンタイン婚</a><br />諸戸アイサン住拓株式会社</td><td className={td}>パティスリー＆カフェ 魔法庵（星川）</td><td className={td}>20〜39歳・男女各6名</td><td className={td}>男性3,000円<br />女性2,000円</td><td className={td}>2027年2月8日（先着順）</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              2月14日の2件は開催時間が重なるため、両方に参加することはできません。20代から30代の方が多くの人と会うことを重視する場合は最大200名程度のなばなの里、参加者全員と1対1で話すことを重視する場合は男女各6名のバレンタイン婚が選択肢です。40代の方が参加できるのは、3件のうち12月29日の1部（38〜48歳）です。
+              2月14日の2件は開催時間が重なるため、両方に参加することはできません。20代から30代の方が多くの人と会うことを重視する場合は最大200名程度のなばなの里、参加者全員と1対1で話すことを重視する場合は男女各6名のバレンタイン婚が選択肢です。対象年齢は2件とも20〜39歳で、2026年12月27日時点で40代の方が申し込める市内のイベントは掲載されていません。
             </p>
             <p>
-              2026年12月6日の「恋するクリスマス」（30代）と12月12日の「カフェ婚 桑名」（30〜40歳）は、いずれも終了しています。また、三重県と桑名市を含む北勢の8市町による「みえ結婚支援プロジェクト」は、2026年3月21日に桑名市西別所で30〜39歳程度を対象とした無料のイベントを開きました。2026年度の北勢エリアの回は亀山市で11月21日に終了し、次回の日程は掲載されていません。
+              2026年12月6日の「恋するクリスマス」（30代）と12月12日の「カフェ婚 桑名」（30〜40歳）は終了し、12月29日の「カフェ婚 桑名」（28〜38歳・38〜48歳）は12月26日に申込みが締め切られました。また、三重県と桑名市を含む北勢の8市町による「みえ結婚支援プロジェクト」は、2026年3月21日に桑名市西別所で30〜39歳程度を対象とした無料のイベントを開きました。2026年度の北勢エリアの回は亀山市で11月21日に終了し、次回の日程は掲載されていません。
             </p>
-            <p className={src}>出典：<a href={DEAI_EVENT_URL} {...ext}>みえ出逢いサポートセンター「イベント・セミナー」</a>と表内の各イベントページ（2026年12月26日に再確認）、<a href={DEAI_R7_URL} {...ext}>2026年3月21日のイベント</a>、<a href={DEAI_PT_URL} {...ext}>「みえ結婚支援プロジェクトについて」</a>（いずれも2026年12月22日確認）。募集状況は変わるため、申込み前に各ページをご確認ください。</p>
+            <p className={src}>出典：<a href={DEAI_EVENT_URL} {...ext}>みえ出逢いサポートセンター「イベント・セミナー」</a>と表内の各イベントページ（2026年12月27日に再確認）、<a href={DEAI_R7_URL} {...ext}>2026年3月21日のイベント</a>、<a href={DEAI_PT_URL} {...ext}>「みえ結婚支援プロジェクトについて」</a>（いずれも2026年12月22日確認）。募集状況は変わるため、申込み前に各ページをご確認ください。</p>
           </div>
         </section>
 

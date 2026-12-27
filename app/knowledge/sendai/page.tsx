@@ -253,7 +253,7 @@ export default function KnowledgeSendai() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">仙台市内で開かれる公的な婚活イベント（2026年12月）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              みやマリ！の「イベント・パーティー情報」に掲載されたイベントのうち、仙台市内を会場とするものを転記しました（2026年12月6日確認）。みやマリ！主催のイベントは会員以外の方も参加できると案内されています。
+              みやマリ！の「イベント・パーティー情報」に掲載されたイベントのうち、仙台市内を会場とするものを転記しました（2026年12月6日確認）。表の4件は、いずれも開催日を過ぎています。今後の日程は同ページでご確認ください。みやマリ！主催のイベントは会員以外の方も参加できると案内されています。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[720px] text-sm border border-[#E5DCCF]">

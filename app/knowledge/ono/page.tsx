@@ -262,7 +262,7 @@ export default function KnowledgeOno() {
               </table>
             </div>
             <p>
-              掲載の8割（{KITA_TOTAL}件中24件）が三木市内の開催で、小野市内を会場とするものはありませんでした。2026年11月27日時点で申込締切前の三木市内のイベントは次の3件です。三木市の窓口・イベントの全体像は、当サイトの<Link href="/knowledge/miki/" className="text-[#A08447] underline">三木市の婚活（みきで愛サポートセンター）</Link>で整理しています。
+              掲載の8割（{KITA_TOTAL}件中24件）が三木市内の開催で、小野市内を会場とするものはありませんでした。2026年11月27日時点で申込締切前だった三木市内のイベントは次の3件で、いずれも12月21日までに申込締切を過ぎています。三木市の窓口・イベントの全体像は、当サイトの<Link href="/knowledge/miki/" className="text-[#A08447] underline">三木市の婚活（みきで愛サポートセンター）</Link>で整理しています。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">

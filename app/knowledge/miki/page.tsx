@@ -163,7 +163,7 @@ export default function KnowledgeMiki() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>三木市の婚活支援の中心は、市の委託で三木市役所 縁結び課内に置かれている<strong>「みきで愛（出会い）サポートセンター」</strong>です。ボランティアの「出会いサポーター」が相談を受けてお相手を紹介する仕組みで、<strong>相談・紹介の費用は無料</strong>です（飲食代やパーティー参加費は自己負担）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>対象は未成年者を除く<strong>50歳未満</strong>の独身の方で、市外の方も三木市に縁がある方や三木市に住んでみたい方であれば相談できます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターのイベント情報には、2026年4〜12月開催分として<strong>{EVENT_TOTAL}件</strong>が掲載されています（センター主催{countBy("center")}件・センターに登録した「婚活応援団」の主催{countBy("harima") + countBy("dei")}件、当サイト集計）。<strong>11月29日・12月11日・12月19日・12月27日の4件</strong>は2026年11月24日時点で申込締切前です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターのイベント情報には、2026年4〜12月開催分として<strong>{EVENT_TOTAL}件</strong>が掲載されています（センター主催{countBy("center")}件・センターに登録した「婚活応援団」の主催{countBy("harima") + countBy("dei")}件、当サイト集計）。<strong>11月29日・12月11日・12月19日・12月27日の4件</strong>は、いずれも申込締切を過ぎています。2027年以降の日程は、センターのイベント情報でご確認ください。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、市の「トカイナカ三木新生活応援事業」で、39歳以下の新婚世帯に住居費・引越費用などを<strong>上限30万円</strong>（夫婦ともに29歳以下は60万円、空き家バンク利用で最大100万円）補助しています。県の「ひょうご出会いサポートセンター」は年5,000円で、三木市は登録料の補助対象に入っていません。</span></li>
           </ul>
         </div>
@@ -238,7 +238,7 @@ export default function KnowledgeMiki() {
                 <tbody>
                   {events.map((e) => (
                     <tr key={e.date + e.name} className="border-t border-[#E5DCCF] align-top">
-                      <td className={td}>{e.date}{e.open ? "（11月24日時点で受付中）" : "（終了）"}</td>
+                      <td className={td}>{e.date}{e.open ? "（申込締切済み）" : "（終了）"}</td>
                       <td className={td}><a href={e.href} {...ext}>{e.name}</a></td>
                       <td className={td}>{ORGANIZER_LABEL[e.org]}</td>
                       <td className={td}>{e.fee}</td>

@@ -185,7 +185,7 @@ export default function KnowledgeEbina() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている海老名市内の加盟相談所は<strong>7件</strong>で、成婚料込みの1年総額は<strong>中央値462,000円</strong>（367,000円〜616,000円）でした。厚木市（6件）・大和市（5件）・座間市（4件）より多く、25〜39歳の未婚者1万人あたりでは近隣3市の約1.6〜2.3倍です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市が運営する結婚相談所・婚活イベントと、<strong>新婚世帯向けの補助（結婚新生活支援事業）は、当サイトが確認した範囲では海老名市にありません</strong>。市の婚活事業の記録は、平成28年度に座間市・綾瀬市と合同で開いた婚活セミナー（全3回）が最後です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の恋カナ！プロジェクトは<strong>2026年11月15日にロマンスカーミュージアムで婚活イベント（男女各50名）</strong>を開きました。この回は終了しており、現在は逗子・二宮・川崎の回を募集しています。隣の厚木市の婚活ツアーは、女性であれば市外在住でも申し込めます（2026年12月22日締切）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の恋カナ！プロジェクトは<strong>2026年11月15日にロマンスカーミュージアムで婚活イベント（男女各50名）</strong>を開きました。この回は終了しており、現在は逗子・二宮・川崎の回を募集しています。隣の厚木市の婚活ツアーは、女性であれば市外在住でも申し込めますが、2027年1月24日の回の募集は2026年12月22日に終了しました。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>海老名市の婚姻件数は2025年に604件で、2019年から約14.4%減りました。30〜34歳女性の未婚率は27.8%で、県（35.7%）を大きく下回ります。</span></li>
           </ul>
         </div>
@@ -199,7 +199,7 @@ export default function KnowledgeEbina() {
                 <tbody>
                   <tr className={tr}><td className={td}><a href={IBJ_CITY_URL} {...ext}>市内のIBJ加盟相談所</a><br />（民間・7件）</td><td className={td}>1年総額の中央値 462,000円（367,000円〜616,000円）</td><td className={td}>各相談所の入会条件による</td><td className={td}>相談所ごとの料金は下の表のとおり</td></tr>
                   <tr className={tr}><td className={td}><a href={KOIKANA_EVENT_URL} {...ext}>恋カナ！婚活イベント</a><br />（神奈川県主催）</td><td className={td}>1回 3,000円〜3,800円（募集中の3回）</td><td className={td}>神奈川県在住の独身の方（年齢条件は回ごとに異なる）</td><td className={td}>海老名市内の回（2026年11月15日）は終了。逗子・二宮・川崎の回を募集中</td></tr>
-                  <tr className={tr}><td className={td}><a href={ATSUGI_TOUR_URL} {...ext}>ATSUGI 婚活ツアー</a><br />（厚木市）</td><td className={td}>男性2,500円・女性2,000円</td><td className={td}>男性は厚木市在住・在勤の25〜39歳、女性は25〜39歳（居住地の条件なし）。学生は対象外</td><td className={td}>2027年1月24日開催分を2026年12月22日まで募集</td></tr>
+                  <tr className={tr}><td className={td}><a href={ATSUGI_TOUR_URL} {...ext}>ATSUGI 婚活ツアー</a><br />（厚木市）</td><td className={td}>男性2,500円・女性2,000円</td><td className={td}>男性は厚木市在住・在勤の25〜39歳、女性は25〜39歳（居住地の条件なし）。学生は対象外</td><td className={td}>2027年1月24日開催分の募集は2026年12月22日で終了</td></tr>
                   <tr className={tr}><td className={td}><a href={OIWAI_URL} {...ext}>恋カナ！結婚祝い金</a><br />（神奈川県）</td><td className={td}>受け取る側：1組3万円（顔写真の掲載にも協力すると8万円）</td><td className={td}>令和5年度以降の恋カナ！婚活イベントを通じて成婚した夫婦</td><td className={td}>婚姻届の提出日から6か月以内に申請</td></tr>
                   <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
                   <tr className={tr}><td className={td}>市の結婚相談所・婚活イベント</td><td className={td}>—</td><td className={td}>—</td><td className={td}>市の公式サイトで確認できませんでした</td></tr>

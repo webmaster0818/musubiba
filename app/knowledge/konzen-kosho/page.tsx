@@ -22,7 +22,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   ツヴァイ https://www.zwei.com/qa/（curl は403、headless で取得）、パートナーエージェント https://www.p-a.jp/visitor/questions/ ・https://www.p-a.jp/policy/rule/（特定商取引法に基づく表記）、
 //   サンマリエ https://www.sunmarie.co.jp/qa/ 、IBJメンバーズ https://www.loungemembers.com/faq 、TMS（全国結婚相談事業者連盟）https://www.nakoudonet.com/faq/ 、
 //   良縁ネット https://www.yoi-en.com/faq ・https://www.yoi-en.com/faq-category/member_faq/
-//   日本仲人協会・コネクトシップ（CONNECT-ship）は公式サイトを特定できず、公開文書を確認できなかった。
+//   日本仲人協会は omiaink.com/commerce/ の規約を 2026-12-27 に確認。コネクトシップ（CONNECT-ship）は公式サイトを特定できず、公開文書を確認できなかった。
 // ・司法統計：最高裁判所事務総局「令和7年 司法統計年報 3 家事編」（令和8年6月公表）
 //   https://www.courts.go.jp/saikosai/vc-files/saikosai/toukei/toukei-pdf-16677.pdf 第19表「婚姻関係事件数―申立ての動機別申立人別―全家庭裁判所」
 //   取得列：申立人 夫・妻 の「総数」「性格が合わない」「性的不調和」ほか12の動機＋「その他」「不詳」。
@@ -151,7 +151,7 @@ const noneRows: { name: string; note: string; url: string; label: string }[] = [
   { name: "IBJメンバーズ", note: "公開文書では確認できず（IBJのルール＆マナーは上の表を参照）", url: "https://www.loungemembers.com/faq", label: "よくあるご質問" },
   { name: "TMS（全国結婚相談事業者連盟）", note: "成婚は「プロポーズをして結婚を約束したタイミング」と記載。婚前交渉・宿泊の扱いは確認できず", url: "https://www.nakoudonet.com/faq/", label: "よくある質問" },
   { name: "良縁ネット", note: "公開文書では確認できず", url: "https://www.yoi-en.com/faq", label: "よくある質問" },
-  { name: "日本仲人協会", note: "公式サイトを特定できず、公開文書では確認できず", url: "", label: "" },
+  { name: "日本仲人協会", note: "ペナルティー規定に婚前交渉・宿泊の記載は確認できず。お見合い日から交際期間が6か月を経過した場合（婚約や入籍をせずに同居する場合を含む）は成婚料相当額と記載（2026年12月27日確認）", url: "https://omiaink.com/commerce/", label: "特定商取引法に基づく表記・ご利用規約" },
   { name: "コネクトシップ（CONNECT-ship）", note: "公式サイトを特定できず、公開文書では確認できず", url: "", label: "" },
 ];
 

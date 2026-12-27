@@ -277,8 +277,8 @@ export default function KnowledgeKitakyushu() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>福岡ふらっとカフェ 北九州会場の開催日（2026年）</th><th className={th}>時間</th><th className={th}>状況</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>8月19日（水）・9月11日（金）・10月15日（木）・11月12日（木）</td><td className={td}>19時〜21時</td><td className={td}>終了</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>12月3日（木）</td><td className={td}>19時〜21時</td><td className={td}>予定</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>12月23日（水）</td><td className={td}>19時〜21時</td><td className={td}>予定</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>12月3日（木）</td><td className={td}>19時〜21時</td><td className={td}>開催日を過ぎています</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>12月23日（水）</td><td className={td}>19時〜21時</td><td className={td}>開催日を過ぎています</td></tr>
                 </tbody>
               </table>
             </div>

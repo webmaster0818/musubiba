@@ -8,7 +8,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・医療施設従事医師の性・年齢階級別：同 表2／施設の種別・平均年齢：同 表3／診療科別の構成割合：同 表4／病院・診療所の男女割合：同 表5
 // ・令和4年の女性割合（23.6%）は表1の令和4年医師数から当サイトが計算。
 // ・時間外・休日労働の上限（A・連携B・B・C-1・C-2水準）：厚生労働省「医師の働き方改革」ページ掲載の「医師の働き方改革概要」PDF
-// ・国勢調査（令和2年・抽出詳細集計）の配偶関係×職業のクロスは職業中分類「保健医療従事者」までのため、医師単独の未婚率は算出していない。
+// ・国勢調査（令和2年・抽出詳細集計）の配偶関係×職業のクロスは職業中分類「保健医療従事者」まで。医師単独の未婚率は 令和4年就業構造基本調査 全国編 第25表（statInfId=000040077283・Ｂ121医師・従業者規模総数・従業上の地位総数）から「うち未婚÷総数」で算出（2026-12-27）。
 
 const MHLW_R6_URL = "https://www.mhlw.go.jp/toukei/saikin/hw/ishi/24/index.html";
 const MHLW_R6_DOCTOR_PDF = "https://www.mhlw.go.jp/toukei/saikin/hw/ishi/24/dl/R06_kekka-1.pdf";
@@ -56,6 +56,14 @@ export const metadata: Metadata = {
   alternates: { canonical: "/knowledge/ishi/" },
 };
 
+// 就業構造基本調査 第25表（2022年10月1日現在）。未婚率は当サイト計算
+const mikon = [
+  { age: "25〜29歳", m: "72.8%", mn: "17,700人／24,300人", f: "75.6%", fn: "11,800人／15,600人", am: "75.1%", af: "70.1%" },
+  { age: "30代", m: "30.0%", mn: "15,200人／50,600人", f: "24.2%", fn: "5,600人／23,100人", am: "41.1%", af: "35.3%" },
+  { age: "40代", m: "5.3%", mn: "2,600人／49,500人", f: "19.8%", fn: "4,900人／24,700人", am: "26.3%", af: "20.5%" },
+  { age: "50代", m: "2.6%", mn: "1,400人／54,800人", f: "15.8%", fn: "2,600人／16,500人", am: "19.8%", af: "15.1%" },
+];
+
 const faqs = [
   {
     q: "医師は全国に何人いますか？女性の割合はどのくらいですか？",
@@ -71,7 +79,7 @@ const faqs = [
   },
   {
     q: "医師の未婚率はわかりますか？",
-    a: "当サイトでは、令和2年国勢調査の抽出詳細集計で配偶関係と職業を組み合わせた表を確認しましたが、職業の区分は中分類「保健医療従事者」（看護師などを含む区分）までで、医師だけの未婚率を算出できる公表表は確認できませんでした（2026年12月10日確認）。そのため、本ページでは医師の未婚率を掲載していません。年齢別の未婚率については、全体の統計を「結婚適齢期」のページで紹介しています。",
+    a: "総務省の令和4年就業構造基本調査（2022年10月1日現在）から当サイトが計算すると、医師として働く人の未婚率は、25〜29歳が男性72.8%・女性75.6%、30代が男性30.0%・女性24.2%、40代が男性5.3%・女性19.8%です。30代は、有業者全体（男性41.1%・女性35.3%）より低い水準です（2026年12月27日確認）。標本調査による推計値で、年代別の人数が少ない区分は誤差が大きくなります。",
   },
   {
     q: "医師と出会える結婚相談所はありますか？",
@@ -93,7 +101,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-10",
-  dateModified: "2026-12-10",
+  dateModified: "2026-12-27",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/ishi/",
 };
 
@@ -122,7 +130,7 @@ export default function KnowledgeIshi() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           医者（医師）との婚活｜医師の人数・男女比・年齢と勤務先の分布、2024年から始まった時間外労働の上限規制
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月10日（人数は同日に厚生労働省「令和6(2024)年医師・歯科医師・薬剤師統計の概況」、制度は厚生労働省「医師の働き方改革」ページで確認。2022年の女性割合は当サイトによる計算）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月27日（医師の未婚率を同日に追加。人数は2026年12月10日に厚生労働省「令和6(2024)年医師・歯科医師・薬剤師統計の概況」、制度は厚生労働省「医師の働き方改革」ページで確認。2022年の女性割合は当サイトによる計算）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -241,12 +249,28 @@ export default function KnowledgeIshi() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">医師の未婚率について（公表統計で確認できる範囲）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              職業別の未婚率は国勢調査で集計されていますが、当サイトが確認した令和2年国勢調査の抽出詳細集計では、配偶関係と職業を組み合わせた表の職業区分は中分類「保健医療従事者」までで、看護師などの他の職業と合わせた数値になっています。医師だけの未婚率を算出できる公表表は確認できなかったため、本ページでは医師の未婚率を掲載していません（2026年12月10日確認）。
+              総務省の「令和４年就業構造基本調査」は、職業別に有業者数と未婚の人数を公表しており、「医師」が独立した区分になっています。2022年10月1日現在の数値から未婚率を計算すると、次のとおりです。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3 font-medium text-[#2C2C2C]">年代</th><th className="px-4 py-3 font-medium text-[#2C2C2C]">医師 男性</th><th className="px-4 py-3 font-medium text-[#2C2C2C]">医師 女性</th><th className="px-4 py-3 font-medium text-[#2C2C2C]">有業者全体 男性</th><th className="px-4 py-3 font-medium text-[#2C2C2C]">有業者全体 女性</th></tr></thead>
+                <tbody>
+                  {mikon.map((r) => (
+                    <tr key={r.age} className="border-t border-[#E5DCCF] align-top"><td className="px-4 py-3 text-[#2C2C2C]/75">{r.age}</td><td className="px-4 py-3 text-[#2C2C2C]/75">{r.m}<br /><span className="text-xs">{r.mn}</span></td><td className="px-4 py-3 text-[#2C2C2C]/75">{r.f}<br /><span className="text-xs">{r.fn}</span></td><td className="px-4 py-3 text-[#2C2C2C]/75">{r.am}</td><td className="px-4 py-3 text-[#2C2C2C]/75">{r.af}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p>
+              医師の未婚率は、20代後半では有業者全体と大きな差がなく、30代では男女とも全体を下回ります。40代では男性が5.3%まで下がる一方、女性は19.8%で全体（20.5%）に近い水準です。標本調査による推計値のため、人数の少ない区分は目安としてご覧ください。看護師などほかの医療職との比較は<Link href="/knowledge/iryou-jujisha/" className="text-[#A08447] underline">医療従事者の未婚率</Link>のページに掲載しています。
+            </p>
+            <p>
+              なお、令和2年国勢調査の抽出詳細集計にも配偶関係と職業を組み合わせた表がありますが、職業の区分は中分類「保健医療従事者」までで、看護師などの他の職業と合わせた数値になっています。
             </p>
             <p>
               年齢別の未婚率や平均初婚年齢は<Link href="/knowledge/tekireiki/" className="text-[#A08447] underline">結婚適齢期と年齢別の未婚率</Link>のページで、年収の高い男性の結婚経験の統計は<Link href="/knowledge/income-male-1000/" className="text-[#A08447] underline">年収1000万円の男性と婚活</Link>のページで紹介しています。医師と同じく勤務の制度が特徴的な職業として、<Link href="/knowledge/jieikan/" className="text-[#A08447] underline">自衛隊員との婚活</Link>のページもあわせてご覧ください。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">参照：<a href={CENSUS_URL} target="_blank" rel="noopener noreferrer" className="underline">総務省統計局「令和2年国勢調査 抽出詳細集計」（政府統計の総合窓口 e-Stat）</a> 第7表 男女，年齢（5歳階級），配偶関係，従業上の地位，職業（中分類）別就業者数（2026年12月10日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href="https://www.e-stat.go.jp/stat-search/files?stat_infid=000040077283" target="_blank" rel="noopener noreferrer" className="underline">総務省統計局「令和４年就業構造基本調査」全国編 第25表（e-Stat）</a>（2026年12月27日確認）。未婚率は「うち未婚」÷「総数」による当サイトの計算で、小さい数字は「未婚の人数／有業者数」です。参照：<a href={CENSUS_URL} target="_blank" rel="noopener noreferrer" className="underline">総務省統計局「令和2年国勢調査 抽出詳細集計」（政府統計の総合窓口 e-Stat）</a> 第7表 男女，年齢（5歳階級），配偶関係，従業上の地位，職業（中分類）別就業者数（2026年12月10日確認）。</p>
           </div>
         </section>
 

@@ -109,7 +109,7 @@ const faqs = [
   },
   {
     q: "これから申し込める各務原市の婚活イベントはありますか？",
-    a: "2026年12月23日時点で、市の公式サイトに、12月24日以降に申し込めるイベントの案内は確認できませんでした。直近で募集していたのは、相談所の会員限定イベント「であえーる」の2027年1月30日（土）の2回で、応募期限は12月23日（水）です。対象は概ね40〜59歳の回と概ね50〜69歳の回で、定員は各回男女各6名、参加費は無料です。20代〜40代前半を対象とした令和8年度の「空宙婚」は、10月11日の回で終了しています。",
+    a: "2026年12月23日時点で、市の公式サイトに、12月24日以降に申し込めるイベントの案内は確認できませんでした。直近で募集していたのは、相談所の会員限定イベント「であえーる」の2027年1月30日（土）の2回で、応募期限の12月23日（水）を過ぎています。対象は概ね40〜59歳の回と概ね50〜69歳の回で、定員は各回男女各6名、参加費は無料です。20代〜40代前半を対象とした令和8年度の「空宙婚」は、10月11日の回で終了しています。",
   },
   {
     q: "各務原市に結婚新生活支援補助金はありますか？",
@@ -185,7 +185,7 @@ export default function KnowledgeKakamigahara() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>各務原市の結婚相談所「縁むすび応援センターかかみがはら愛meets（あいみーつ）」は、<strong>水曜・土曜の日中と金曜の夜に開所し、登録料・手数料は無料</strong>です。会員には、市が認定した「おせっかいさん」が担当制で無償のサポートを行う制度もあります。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員限定イベント<strong>「であえーる」の2027年1月30日の2回（概ね40〜59歳、概ね50〜69歳）は、応募期限が2026年12月23日</strong>です。12月24日以降に申し込める市のイベントは、12月23日時点で確認できませんでした。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員限定イベント<strong>「であえーる」の2027年1月30日の2回（概ね40〜59歳、概ね50〜69歳）は、2026年12月23日に応募期限を過ぎました</strong>。12月24日以降に申し込める市のイベントは、12月23日時点で確認できませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>お相手探しに使う<strong>岐阜県のマッチングシステム「おみサポ・ぎふ」は停止中</strong>で、復旧時期は示されていません。登録の前に、利用できる範囲を相談所へご確認ください。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間では、IBJの公式サイトで所在地が各務原市の加盟相談所は1件です。公表されている料金で1年間活動して成婚した場合は<strong>378,400円</strong>（お見合い料は別）となります。</span></li>
           </ul>
@@ -201,7 +201,7 @@ export default function KnowledgeKakamigahara() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>婚活の場</th><th className={th}>費用</th><th className={th}>対象</th><th className={th}>2026年12月18日時点の状況</th></tr></thead>
                 <tbody>
                   <tr className={tr}><td className={td}><a href={SOUDAN_URL} {...ext}>かかみがはら愛meets</a><br />（市の結婚相談所）</td><td className={td}>登録料・手数料は無料</td><td className={td}>結婚・再婚を望む独身の方</td><td className={td}>開所日の相談を案内中。連携する県のシステムは停止中</td></tr>
-                  <tr className={tr}><td className={td}><a href={DEAERU_URL} {...ext}>であえーる</a><br />（市主催）</td><td className={td}>無料</td><td className={td}>市の結婚相談所の会員。回ごとに対象年齢あり</td><td className={td}>2027年1月30日の2回は12月23日が応募期限。次回の案内なし（12月23日確認）</td></tr>
+                  <tr className={tr}><td className={td}><a href={DEAERU_URL} {...ext}>であえーる</a><br />（市主催）</td><td className={td}>無料</td><td className={td}>市の結婚相談所の会員。回ごとに対象年齢あり</td><td className={td}>2027年1月30日の2回は12月23日に応募終了。次回の案内なし（12月23日確認）</td></tr>
                   <tr className={tr}><td className={td}><a href={EV_R8_URL} {...ext}>空宙婚（そらこん）</a><br />（市主催）</td><td className={td}>無料</td><td className={td}>市内在住・在勤、または市への観光や移住に関心のある独身の方</td><td className={td}>令和8年度の6回は終了</td></tr>
                   <tr className={tr}><td className={td}><a href={CAFE_URL} {...ext}>マリサポカフェ</a><br />（岐阜県主催）</td><td className={td}>無料</td><td className={td}>県内在住・在勤の独身の方</td><td className={td}>市役所での開催は2026年7月20日に終了</td></tr>
                   <tr className={tr}><td className={td}><a href={IBJ_ANGEL_URL} {...ext}>ANGEL</a><br />（民間・IBJ加盟）</td><td className={td}>初期費用110,000円、月会費13,200円、成婚料110,000円、お見合い料5,000円（税込）</td><td className={td}>相談所の入会条件による</td><td className={td}>IBJの公式サイトに掲載</td></tr>
@@ -252,9 +252,9 @@ export default function KnowledgeKakamigahara() {
         </section>
 
         <section className={section}>
-          <h2 className={h2}>市主催の婚活イベント：募集中の回と終了した回</h2>
+          <h2 className={h2}>市主催の婚活イベント：直近の回と終了した回</h2>
           <div className={body}>
-            <h3 className="text-base font-medium text-[#2C2C2C]">応募期限は12月23日：会員限定「であえーる」（2027年1月30日）</h3>
+            <h3 className="text-base font-medium text-[#2C2C2C]">応募を終了した会員限定「であえーる」（2027年1月30日・応募期限12月23日）</h3>
             <div className="overflow-x-auto">
               <table className={table}>
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>午前の回</th><th className={th}>午後の回</th></tr></thead>

@@ -219,7 +219,7 @@ export default function KnowledgeOta() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">東京都の交流イベント（大田区の近隣での開催）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              東京都は、都主催の交流イベントと、JMICと連携した結婚相談所の相談員によるサポート付きの交流イベントを開いています。参加するには、都の交流イベント会員またはTOKYO縁結びの会員登録が必要です。入会資格は18歳以上の独身で都内在住・在学・在勤の方で、本人確認書類と独身証明書の提出が求められます。申し込みが多い場合は抽選です。
+              東京都は、都主催の交流イベントと、JMICと連携した結婚相談所の相談員によるサポート付きの交流イベントを開いています。参加するには、都の交流イベント会員またはTOKYO縁結びの会員登録が必要です。入会資格は18歳以上の独身で都内在住・在学・在勤の方で、本人確認書類と独身証明書の提出が求められます。申し込みが多い場合は抽選です。次の表の12月20日の回は開催日を過ぎているため、今後の回の参考としてご覧ください。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
@@ -234,7 +234,7 @@ export default function KnowledgeOta() {
               </table>
             </div>
             <p>
-              大田区に隣接する品川区の会場で開かれるため、大田区の方も参加しやすいイベントです。今後の日程は、TOKYOふたりSTORYのイベントカレンダーと各交流イベントのページで案内されています。
+              大田区に隣接する品川区の会場で開かれるため、大田区の方も参加しやすい立地です。今後の日程は、TOKYOふたりSTORYのイベントカレンダーと各交流イベントのページで案内されています。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={OI_EVENT_PDF_URL} {...ext}>東京都「大井競馬場de縁結び」チラシ（PDF）</a>・<a href={JMIC_URL} {...ext}>TOKYOふたりSTORY「東京都×JMIC 交流イベント」</a>・<a href={KOURYU_URL} {...ext}>同「交流イベント」</a>・<a href={FS_TOP_URL} {...ext}>同トップページ</a>（いずれも2026年11月25日確認）。</p>
           </div>

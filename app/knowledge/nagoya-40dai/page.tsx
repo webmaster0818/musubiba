@@ -119,12 +119,11 @@ const under = [
   { id: "94997", name: "良縁の神様", ward: "東区", plan: "シンプルコース", ini: 46200, mo: 11000, fee: 220000 },
 ];
 
-// 20代・30代向けの割引・限定プランがある22件（ibj_age.csv）。y＝若い年代のプランで最も低い1年総額、m40＝40代男性の代表プランの1年総額
+// 20代・30代向けの割引・限定プランがある22件（ibj_age.csv）のうち、差額を比べられる21件。Sweet Suite（07503）は20代限定割がライトコース対象外のため除外（公式 /price/ 2026-12-27確認）。y＝若い年代のプランで最も低い1年総額、m40＝40代男性の代表プランの1年総額
 const youth = [
   { id: "01502", name: "オーネット名古屋店", young: "スタンダードプラン（20代割）", y: 497200, m40: 599280 },
   { id: "03316", name: "結婚相談所 HAPPY", young: "20代コース", y: 374000, m40: 380600 },
   { id: "06303", name: "MORE HAPPINESS", young: "20代応援プラン", y: 521400, m40: 583000 },
-  { id: "07503", name: "marriage concierge Sweet Suite", young: "20代は初期費用20,000円引き（説明文）", y: 373800, m40: 393800 },
   { id: "14252", name: "結婚相談所 HEART LINK plus", young: "20代限定プラン", y: 360800, m40: 462000 },
   { id: "15421", name: "ブライダルサロンZERO名古屋店", young: "20代限定プラン", y: 413600, m40: 440000 },
   { id: "20206", name: "婚活名古屋 ラパンブラン結婚相談所", young: "U39応援プラン（39歳以下の方限定）", y: 407000, m40: 550000 },
@@ -149,6 +148,8 @@ const totals = FEES.map((f) => oneYearTotal(f.slug)).filter((n): n is number => 
 const median = (xs: number[]) => (xs.length % 2 ? xs[(xs.length - 1) / 2] : (xs[xs.length / 2 - 1] + xs[xs.length / 2]) / 2);
 const yenMan = (n: number) => `${(n / 10000).toFixed(1)}万円`;
 
+const SWEET_URL = "https://mc-sweetsuite.com/price/";
+
 const TITLE = "名古屋の結婚相談所と40代｜40代前半の未婚率は男性34.5%・女性23.9%、市内143件の1年総額は男性中央値45.6万円";
 
 export const metadata: Metadata = {
@@ -169,7 +170,7 @@ const faqs = [
   },
   {
     q: "40代だと結婚相談所の料金は高くなりますか？",
-    a: "名古屋市のIBJ加盟143件のうち22件が、20代・30代向けの割引プランや年齢限定プランをIBJのページに掲載していました。この22件では、若い年代が使えるプランの1年総額と、40代男性が申し込める代表プランの1年総額の差は中央値73,000円（6,600円〜176,000円）です。一方、40代以上を名指ししたプランや記載は3件で、そのうち1件（ソレイユ）は40代以降の月会費が30代までより4,000円高い設定でした。",
+    a: "名古屋市のIBJ加盟143件のうち22件が、20代・30代向けの割引プランや年齢限定プランをIBJのページに掲載していました。このうち割引後の総額を比べられる21件では、若い年代が使えるプランの1年総額と、40代男性が申し込める代表プランの1年総額の差は中央値77,000円（6,600円〜176,000円）です。一方、40代以上を名指ししたプランや記載は3件で、そのうち1件（ソレイユ）は40代以降の月会費が30代までより4,000円高い設定でした。",
   },
   {
     q: "名古屋市の公的な婚活支援は40代も利用できますか？",
@@ -200,7 +201,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-25",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-27",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/nagoya-40dai/",
 };
 
@@ -238,7 +239,7 @@ export default function KnowledgeNagoya40dai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           名古屋の結婚相談所と40代の婚活：名古屋市の40代の未婚率、IBJ加盟143件の1年総額と年齢による料金差、40代が対象になる公的支援
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CHECKED}（IBJの相談所検索の名古屋市・16区のページと143件の相談所ページ、あいち結婚サポートセンター、名古屋市の結婚支援のページは同日に確認。未婚率は令和7年国勢調査から当サイトが算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月27日（Sweet Suiteの割引の対象コースを同日に公式サイトで確認して修正。そのほかは{CHECKED}に確認。IBJの相談所検索の名古屋市・16区のページと143件の相談所ページ、あいち結婚サポートセンター、名古屋市の結婚支援のページを使用。未婚率は令和7年国勢調査から当サイトが算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -247,7 +248,7 @@ export default function KnowledgeNagoya40dai() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>未婚率</strong>：名古屋市の40〜44歳は<strong>男性34.5%・女性23.9%</strong>で、愛知県（男性32.6%・女性18.9%）より高く、女性は全国（23.1%）も上回ります。40〜49歳の未婚者は男性{unmarried40s.m.toLocaleString("ja-JP")}人・女性{unmarried40s.f.toLocaleString("ja-JP")}人です（令和7年国勢調査）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>相談所の数と費用</strong>：IBJの相談所検索で名古屋市に所在する加盟相談所は<strong>{ibj.n}件</strong>で、うち{nakaNakamura}件が中区と中村区にあります。40代が申し込める代表プランの1年総額の中央値は<strong>男性{yen(ibj.male.median)}・女性{yen(ibj.female.median)}</strong>で、当サイトが公式料金を確認している24社のうち初期費用・月会費・成婚料を公表している{totals.length}社の中央値{yen(natMed)}を上回ります（当サイト集計）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>年齢による料金差</strong>：143件のうち<strong>22件</strong>が20代・30代向けの割引や年齢限定プランを掲載しており、40代男性の代表プランとの差は中央値{yen(diffMed)}です。40代以上を名指ししたプランは3件でした。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>年齢による料金差</strong>：143件のうち<strong>22件</strong>が20代・30代向けの割引や年齢限定プランを掲載しており、40代男性の代表プランとの差は、比較できる21件の中央値で{yen(diffMed)}です。40代以上を名指ししたプランは3件でした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>公的な支援</strong>：県の<strong>あいマリ（18歳から概ね49歳まで・費用なし）</strong>は40代も利用できます。名古屋市の令和8年度の婚活イベント3件のうち40代前半が参加できたのは1件（終了）で、<strong>結婚新生活支援事業は夫婦ともに39歳以下が条件</strong>です。</span></li>
           </ul>
         </div>
@@ -338,7 +339,7 @@ export default function KnowledgeNagoya40dai() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">年齢によって料金が変わる相談所（143件中22件）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              143件の料金プランのプラン名と説明文から、年齢に関する記載を抜き出しました。20代・30代向けの割引や、29歳以下・33歳以下・39歳以下などの年齢限定プランを掲載していたのは22件です。若い年代が使えるプランの1年総額と、40代男性が申し込める代表プランの1年総額を並べると、差は中央値{yen(diffMed)}（{yen(diffs[0])}〜{yen(diffs[diffs.length - 1])}）でした。
+              143件の料金プランのプラン名と説明文から、年齢に関する記載を抜き出しました。20代・30代向けの割引や、29歳以下・33歳以下・39歳以下などの年齢限定プランを掲載していたのは22件です。このうち21件について、若い年代が使えるプランの1年総額と、40代男性が申し込める代表プランの1年総額を並べると、差は中央値{yen(diffMed)}（{yen(diffs[0])}〜{yen(diffs[diffs.length - 1])}）でした。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[680px] text-sm border border-[#E5DCCF]">
@@ -351,6 +352,9 @@ export default function KnowledgeNagoya40dai() {
               </table>
             </div>
             <p>
+              表に含めていない1件はmarriage concierge Sweet Suiteです。同社は20代の方の初期費用を20,000円割り引いていますが、<a href={SWEET_URL} {...ext}>公式の料金ページ</a>では、総額が最も低いライトコース（1年総額393,800円）は割引の対象外です。割引後のスタンダードコースは1年総額468,400円で、ライトコースを上回ります（2026年12月27日確認、当サイト計算）。
+            </p>
+            <p>
               40代以上を名指ししたプランや記載があったのは3件です。ソレイユは「レギュラープラン（30代まで）」の月会費11,000円に対し、「レギュラープラン（40代以降）」は15,000円で、40代の方が高い設定です。コスモスプリマリエは40〜60歳を対象とする「ティアラSPプラン」を掲載しています。Compassionが掲載している唯一のプランは「45歳以上、再婚希望の方に寄り添うプラン」と説明されています（公式サイトでは再婚専門の相談所と案内されています）。
             </p>
             <p>
@@ -359,7 +363,7 @@ export default function KnowledgeNagoya40dai() {
             <p>
               相談所全体の入会年齢の上限を記載したIBJのページは、143件の中では確認できませんでした。年齢の条件はプラン単位で記載されているのみです。入会年齢の上限は公式サイトや無料相談で示される場合があるため、事前にご確認ください。大手の相談所の入会年齢の条件は<Link href="/knowledge/nyukai-nenrei/" className={lnk}>結婚相談所は何歳から入会できるか</Link>で整理しています。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：IBJの各相談所のページ（143件）の料金プラン欄と「この相談所の特徴」欄（{CHECKED}確認）。説明文に割引額が書かれている2件（marriage concierge Sweet Suite・ブライダルサロンbouquet）は、その額を差し引いて若い年代の1年総額を計算しました。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：IBJの各相談所のページ（143件）の料金プラン欄と「この相談所の特徴」欄（{CHECKED}確認）。説明文に割引額が書かれているブライダルサロンbouquetは、その額を差し引いて若い年代の1年総額を計算しました。</p>
           </div>
         </section>
 

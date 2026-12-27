@@ -195,7 +195,7 @@ export default function KnowledgeKure() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の「こいのわ出会いサポートセンター」は、<strong>会員登録を一時停止</strong>しています（県のページの2026年12月18日掲載分）。呉市主催の婚活イベントの募集は確認できませんでした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県のページに掲載されている催しは、<strong>三原市（2027年1月24日・2,500円）</strong>と尾道市（1月17日・4,000円、申込は12月23日まで）の2件です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県のページに掲載されている催しは、<strong>三原市（2027年1月24日・2,500円、申込は1月10日まで）</strong>と尾道市（1月17日・4,000円）の2件です。尾道市の回は、12月23日に申込期限を過ぎています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ加盟の相談所は市内1件で、1年総額は372,000円です。東広島市・竹原市と広島市の南区・東区を含む9件の<strong>中央値は{num(median)}円</strong>（{num(totals[0])}円〜{num(totals[totals.length - 1])}円）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、市内の中古住宅を購入する40歳未満の新婚夫婦などに<strong>最大100万円の補助</strong>があります。2026年12月14日の時点で、残りは2件分程度です。</span></li>
           </ul>
@@ -236,7 +236,7 @@ export default function KnowledgeKure() {
               <table className={wideTable}>
                 <thead><tr className={headRow}><th className={th}>開催日・会場</th><th className={th}>内容</th><th className={th}>対象・定員</th><th className={th}>参加費</th><th className={th}>申込期限</th></tr></thead>
                 <tbody>
-                  <tr className={tr}><td className={td}>2027年1月17日（日）12時〜16時<br />尾道市 The RESTAURANT（ONOMICHI U2）</td><td className={td}><a href={EV_ONOMICHI_URL} {...ext}>お食事付き婚活パーティー</a>（尾道市主催）</td><td className={td}>20〜39歳の独身の方・男女各20名（抽選）</td><td className={td}>4,000円</td><td className={td}>2026年12月23日（水）</td></tr>
+                  <tr className={tr}><td className={td}>2027年1月17日（日）12時〜16時<br />尾道市 The RESTAURANT（ONOMICHI U2）</td><td className={td}><a href={EV_ONOMICHI_URL} {...ext}>お食事付き婚活パーティー</a>（尾道市主催）</td><td className={td}>20〜39歳の独身の方・男女各20名（抽選）</td><td className={td}>4,000円</td><td className={td}>2026年12月23日（水）で終了</td></tr>
                   <tr className={tr}><td className={td}>2027年1月24日（日）14時〜17時<br />三原市 広島エアポートホテル</td><td className={td}><a href={EV_MIHARA_URL} {...ext}>新春の恋活イベント</a>（三原市主催・みはら縁結びサポーター運営）</td><td className={td}>20〜35歳の独身の方・男女各12名（多数の場合は抽選）</td><td className={td}>2,500円</td><td className={td}>2027年1月10日（日）</td></tr>
                 </tbody>
               </table>

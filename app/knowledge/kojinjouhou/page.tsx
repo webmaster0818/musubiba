@@ -7,7 +7,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・個人情報保護法（415AC0000000057_20261102_508AC0000000062）第22条・第26条・第27条（第1項・第5項第3号）・第33条・第35条
 // ・個人情報保護法施行規則（428M60020000003_20260614_508M60020000002）第7条
 // ・IBJ https://www.ibjapan.jp/individual_renmei_lounge 〈個人情報の提供利用〉〈個人情報の利用目的について〉〈個人情報の開示・訂正・削除等について〉
-// ・各社プライバシーポリシー：rows の url。ZWEI（https://www.zwei.com/privacy/）は curl・headless とも 403 で未確認。日本仲人協会（nakoudo.or.jp）はサーバー初期ページのみで未確認。
+// ・各社プライバシーポリシー：rows の url。ZWEI（https://www.zwei.com/privacy/）は curl・headless とも 403 で未確認。日本仲人協会の公式サイトは omiaink.com（2026-12-27 に /privacy/・/member/faq/・/commerce/ を確認）。
 // ・Pマークは各社の自社表示（JIPDEC の付与事業者検索は取得できず）。
 // ・JMIC https://www.jmic.gr.jp/policy/approach.html ・ /guide.html ・ /pdf/advice_240327.pdf（令和4年度実績）・ /pdf/shishin_221226.pdf
 // ・スマリッジ https://s-marriage.jp/ 〈【重要】不正アクセスの発生およびサービスの一時停止について（第一報）〉2026年11月19日
@@ -147,7 +147,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "結婚相談所に登録した写真やプロフィールは、誰に見られますか？",
-    a: "IBJの「相談所連盟およびラウンジ事業に関する個人情報の取扱い」では、お見合い成立前の段階で、写真を含む会員が公開する全ての情報を、IBJシステムで活動中の全ての異性会員と、IBJシステムに登録する全ての結婚相談所に提供利用すると定めています。名前（フルネーム）はお見合い成立後、電話番号・メールアドレス・LINE IDは交際成立後に、当事者の会員と双方の相談所に提供されます。写真の公開範囲を限定できるかどうかは、当サイトでは公開文書から確認できませんでした。入会前の無料相談でご確認ください。",
+    a: "IBJの「相談所連盟およびラウンジ事業に関する個人情報の取扱い」では、お見合い成立前の段階で、写真を含む会員が公開する全ての情報を、IBJシステムで活動中の全ての異性会員と、IBJシステムに登録する全ての結婚相談所に提供利用すると定めています。名前（フルネーム）はお見合い成立後、電話番号・メールアドレス・LINE IDは交際成立後に、当事者の会員と双方の相談所に提供されます。写真を見せる相手を限定できるかどうかは相談所によって異なり、例えばリングベルは、写真を非公開に設定し、自分から申し込んだ相手にだけ表示できると案内しています（2026年12月27日確認）。入会前の無料相談でご確認ください。",
   },
   {
     q: "退会したら、個人情報は削除されますか？",
@@ -220,7 +220,7 @@ export default function KnowledgeKojinjouhou() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJは、お見合い成立前の段階で、<strong>写真を含む会員が公開する全ての情報</strong>を、IBJシステムで活動中の全ての異性会員と、登録する全ての結婚相談所に提供利用すると定めています。<strong>名前（フルネーム）はお見合い成立後、電話番号・メールアドレス・LINE IDは交際成立後</strong>に当事者間で提供されます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>個人情報保護法は本人の同意のない第三者提供を原則禁じています。ただし、項目・範囲・目的・管理責任者を事前に公表した<strong>共同利用</strong>の相手は「第三者に該当しない」とされます（第27条第5項第3号）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが確認した8社のうち、<strong>退会後の保存期間を具体的に公開していたのはnaco-doのみ</strong>でした（契約・会計7年、活動履歴3年、その他1年）。開示請求の手数料は、<strong>無料〜2,000円</strong>と社によって異なります。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>プライバシーマークの取得を自社サイトに表示していたのは、IBJ・サンマリエ・タメニー（パートナーエージェント）の3社です。ZWEIと日本仲人協会は、公式文書を取得できず未確認です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>プライバシーマークの取得を自社サイトに表示していたのは、IBJ・サンマリエ・タメニー（パートナーエージェント）の3社です。ZWEIは公式文書を取得できず未確認です。日本仲人協会は、プライバシーポリシーと特定商取引法に基づく表記に、プライバシーマークの記載を確認できませんでした。</span></li>
           </ul>
         </div>
 
@@ -269,7 +269,10 @@ export default function KnowledgeKojinjouhou() {
               連盟や外部サービスとの関係は、社によって定め方が異なります。リングベルとP!っと縁結びは連盟システムでの「共同利用」、naco-doは会員が希望した場合に同意を得て行う「第三者提供」、エン婚活エージェントはコネクトシップ参画企業との「共同利用」としています。
             </p>
             <p>
-              ZWEIのプライバシーポリシーは当サイトの取得環境からアクセスできず、日本仲人協会は公式サイトの内容を表示できなかったため、いずれも未確認です（{CHECKED}時点）。
+              ZWEIのプライバシーポリシーは当サイトの取得環境からアクセスできず、未確認です（{CHECKED}時点）。
+            </p>
+            <p>
+              日本仲人協会の<a href="https://omiaink.com/privacy/" target="_blank" rel="noopener noreferrer" className="underline">プライバシーポリシー</a>には、本人から開示や抹消を求められた場合、本人からの依頼であることを確認したうえで遅滞なく行うと記載されています。名前と連絡先は、<a href="https://omiaink.com/member/faq/" target="_blank" rel="noopener noreferrer" className="underline">交際が成立したお相手にのみ知らせる</a>と案内されています。退会後の保存期間と開示の手数料は、同ページでは記載を確認できませんでした（2026年12月27日確認）。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：表内の各社公式ページ（いずれも{CHECKED}確認）。naco-doのプライバシーポリシーはJavaScriptで表示されるページのため、ブラウザで表示した内容を確認しました。プライバシーマークは各社サイトの表示によるもので、付与事業者検索での照合は行っていません。社数は当サイトが数えた値です。</p>
           </div>
@@ -342,7 +345,7 @@ export default function KnowledgeKojinjouhou() {
             <p>当サイトでは、入会前の無料相談で次の点を確認しておくことをおすすめします。</p>
             <ul className="list-disc pl-6 space-y-2">
               <li>加盟する連盟や外部サービス（IBJ・コネクトシップなど）に、どの項目が、どの段階で提供されるか</li>
-              <li>写真やプロフィールの公開範囲を限定できるか（知人に見られたくない場合など）</li>
+              <li>写真やプロフィールの公開範囲を限定できるか（知人に見られたくない場合など。各社の案内は<Link href="/knowledge/shiriai/" className="text-[#A08447] underline">知り合いに見つかる可能性</Link>のページで比較しています）</li>
               <li>退会後に個人情報を保存する期間と、削除を依頼する方法</li>
               <li>グループ会社や提携先の広告・案内に利用されるか、停止を依頼できるか</li>
               <li>開示請求の窓口と手数料</li>

@@ -42,7 +42,7 @@ const MMSC_FAQ_URL = `${MMSC}/faq`;
 const MMSC_CENTER_URL = `${MMSC}/support-center-information`;
 const MMSC_NOBEOKA_URL = `${MMSC}/municipalities/nobeoka/`;
 const MMSC_STOP_URL = `${MMSC}/post-news/3848/`;
-const MMSC_CONSULT_URL = `${MMSC}/event/hanamichi%e5%80%8b%e5%88%a5%e7%9b%b8%e8%ab%87day%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%8812%e6%9c%88%ef%bc%89/`;
+const MMSC_CONSULT_URL = `${MMSC}/event/hanamichi%e5%80%8b%e5%88%a5%e7%9b%b8%e8%ab%87day%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%881%e6%9c%88%ef%bc%89/`;
 const MMSC_KENPOKU_URL = `${MMSC}/event/%e6%88%90%e5%a9%9a%e4%ba%8b%e4%be%8b%e3%81%8b%e3%82%89%e8%a6%8b%e3%81%a4%e3%81%91%e3%82%8b%ef%bc%81hanamichi%e5%a9%9a%e6%b4%bb%e5%bf%9c%e6%8f%b4%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e9%96%8b/`;
 const VITAL_2025_URL = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040503637";
 const VITAL_2024_URL = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040320373";
@@ -275,12 +275,12 @@ export default function KnowledgeNobeoka() {
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>催し（みやざき結婚サポートセンター）</th><th className={th}>日時・会場</th><th className={th}>内容・申込み</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>Hanamichi個別相談DAY（12月）</td><td className={td}>2026年12月20日（日）11時〜16時45分の5枠、12月25日（金）17時〜18時45分の2枠（各45分）。延岡会場はエンシティホテル延岡1階</td><td className={td}>システムの使い方、プロフィールの書き方、お見合い後の進め方などの個別相談。事前予約制で、会員以外も参加できる（0982-20-4110）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>Hanamichi個別相談DAY（2027年1月）</td><td className={td}>2027年1月24日（日）11時〜16時45分の5枠、1月29日（金）17時〜18時45分の2枠（各45分）。延岡会場はエンシティホテル延岡1階</td><td className={td}>システムの使い方、プロフィールの書き方、お見合い後の進め方などの個別相談。事前予約制で、会員以外も参加できる（0982-20-4110）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>【県北エリア】婚活応援イベント（終了）</td><td className={td}>2026年11月29日（日）13時〜16時、エンシティホテル延岡4階</td><td className={td}>主に延岡センターの利用者を対象とした男女交流イベント。参加無料・男性5名／女性5名で、会員以外も参加できた</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CITY_EVENT_URL} {...ext}>延岡市「婚活イベントの開催に対する補助をします」（2026年4月1日更新）</a>・<a href={CITY_EVENT_YOUKOU_URL} {...ext}>「延岡市婚活支援事業補助金交付要綱」（PDF）</a>・<a href={CITY_EVENT_BOSHU_URL} {...ext}>「延岡市婚活支援事業補助金募集要項」（PDF）</a>・<a href={MMSC_CONSULT_URL} {...ext}>みやざき結婚サポートセンター「Hanamichi個別相談DAY開催のお知らせ（12月）」</a>・<a href={MMSC_KENPOKU_URL} {...ext}>「【県北エリア】成婚事例から見つける！Hanamichi婚活応援イベント開催のお知らせ」</a>（いずれも2026年12月13日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CITY_EVENT_URL} {...ext}>延岡市「婚活イベントの開催に対する補助をします」（2026年4月1日更新）</a>・<a href={CITY_EVENT_YOUKOU_URL} {...ext}>「延岡市婚活支援事業補助金交付要綱」（PDF）</a>・<a href={CITY_EVENT_BOSHU_URL} {...ext}>「延岡市婚活支援事業補助金募集要項」（PDF）</a>・<a href={MMSC_CONSULT_URL} {...ext}>みやざき結婚サポートセンター「Hanamichi個別相談DAY開催のお知らせ（1月）」</a>（2026年12月27日確認）・<a href={MMSC_KENPOKU_URL} {...ext}>「【県北エリア】成婚事例から見つける！Hanamichi婚活応援イベント開催のお知らせ」</a>（記載のないものは2026年12月13日確認）。</p>
           </div>
         </section>
 

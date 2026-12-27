@@ -22,7 +22,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・記載を確認できなかったページ：リングベル https://ringbell-marriage.com/faq ・https://ringbell-marriage.com/column/konkatsu_column/32 、
 //   P!っと縁結び https://pi-enmusubi.pipjapan.co.jp/faq ・https://pi-enmusubi.pipjapan.co.jp/column/222 、
 //   オーネット https://onet.co.jp/marriage_column/3499/ 、ノッツェ https://www.nozze.com/matchmaker/502/ 、TMS https://www.nakoudonet.com/faq/
-// ・確認できなかったもの：ツヴァイ（公式サイトが当サイトからの取得を受け付けず）、日本仲人協会（公式サイトを特定できず未確認）、naco-do（今回未確認）。
+// ・確認できなかったもの：ツヴァイ（公式サイトが当サイトからの取得を受け付けず）、日本仲人協会（2026-12-27 に omiaink.com の FAQ・規約を確認し記載なし。12件には含めない）、naco-do（今回未確認）。
 // ・本文の「12件」は temiyageRows の件数（連盟3・相談所9）、「2件」はお見合い相手への手土産に直接触れていた件数（パートナーエージェント・ムスベル）。当サイトが数えた値。行を変えたら本文の数も直す。
 
 const CHECKED = "2026年12月14日";
@@ -292,7 +292,7 @@ export default function KnowledgeOmiaiTemiyage() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">記載を確認できなかった連盟・相談所</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              ツヴァイは、公式サイトが当サイトからの取得を受け付けなかったため確認できませんでした。日本仲人協会は、今回公式サイトを確認できていません。naco-doなどその他の相談所は今回確認していません。これらの相談所に入会する場合は、無料相談の際にご確認ください。各連盟の違いは<Link href="/knowledge/renmei/" className="text-[#A08447] underline">結婚相談所の連盟</Link>のページで整理しています。
+              ツヴァイは、公式サイトが当サイトからの取得を受け付けなかったため確認できませんでした。日本仲人協会は、<a href="https://omiaink.com/member/faq/" target="_blank" rel="noopener noreferrer" className="underline">よくあるご質問</a>と<a href="https://omiaink.com/commerce/" target="_blank" rel="noopener noreferrer" className="underline">利用規約</a>に、お見合いの手土産についての記載を確認できませんでした（2026年12月27日確認。上の12件には含めていません）。naco-doなどその他の相談所は今回確認していません。これらの相談所に入会する場合は、無料相談の際にご確認ください。各連盟の違いは<Link href="/knowledge/renmei/" className="text-[#A08447] underline">結婚相談所の連盟</Link>のページで整理しています。
             </p>
           </div>
         </section>

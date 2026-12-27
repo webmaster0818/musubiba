@@ -81,7 +81,7 @@ const faqs = [
   },
   {
     q: "つくば市独自の結婚支援はありますか？",
-    a: "つくば市はこども・保健部こども政策課が結婚支援事業を担当しており、茨城県から委嘱されたボランティア「いばらきマリッジサポーター」が相談に応じる「つくば市結婚相談会」を開いています。直近の回は2026年12月22日（火）10時〜15時、つくば市役所3階で、相談は無料・予約制です（申込受付は2026年12月1日から）。新婚世帯の住居費や引越費用を補助する結婚新生活支援事業は、茨城県の令和8年度実施市町村一覧につくば市の掲載がなく、当サイトでは確認できませんでした。",
+    a: "つくば市はこども・保健部こども政策課が結婚支援事業を担当しており、茨城県から委嘱されたボランティア「いばらきマリッジサポーター」が相談に応じる「つくば市結婚相談会」を開いています。2026年12月22日（火）の回は、10時〜15時につくば市役所3階で、無料・予約制で開かれる案内でした（申込みは終了）。次回以降の日程は、市の案内でご確認ください。新婚世帯の住居費や引越費用を補助する結婚新生活支援事業は、茨城県の令和8年度実施市町村一覧につくば市の掲載がなく、当サイトでは確認できませんでした。",
   },
   {
     q: "つくば市外に住んでいて、つくば市内に勤めている場合も相談会を利用できますか？",
@@ -160,9 +160,9 @@ export default function KnowledgeTsukuba() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会員制のお相手探し（AIマッチング）</td><td className={td}>いばらき出会いサポートセンター（県などが支援する一般社団法人）</td><td className={td}>利用可。入会登録料11,000円・3年間有効</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>入会登録料の助成</td><td className={td}>各市町村</td><td className={td}>つくば市は設置市町村一覧（R8.4.1現在）に掲載なし</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>つくば市結婚相談会</td><td className={td}>つくば市（協力：いばらきマリッジサポーター県南・つくば支部）</td><td className={td}>市内在住・在勤の方が対象。無料・予約制。次回は2026年12月22日</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>つくば市結婚相談会</td><td className={td}>つくば市（協力：いばらきマリッジサポーター県南・つくば支部）</td><td className={td}>市内在住・在勤の方が対象。無料・予約制。2026年12月22日の回は終了。次回の日程は市の案内を確認</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>出張相談会・登録会</td><td className={td}>いばらき出会いサポートセンター</td><td className={td}>2025年5月〜2027年1月の案内につくば市での開催はなし（下記で集計）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>結婚支援コンシェルジュのイベント</td><td className={td}>茨城県</td><td className={td}>県内各地で開催。2026年12月20日は常総市で開催予定</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>結婚支援コンシェルジュのイベント</td><td className={td}>茨城県</td><td className={td}>県内各地で開催。2026年12月20日の常総市の回は開催日を過ぎています</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>結婚新生活支援（住居費・引越費用の補助）</td><td className={td}>各市町村（国・県の交付金を活用）</td><td className={td}>県の令和8年度実施市町村一覧（21市町村）につくば市の掲載なし</td></tr>
                 </tbody>
               </table>
@@ -261,14 +261,14 @@ export default function KnowledgeTsukuba() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">つくば市の結婚支援：無料の結婚相談会（2026年12月22日）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">つくば市の結婚支援：無料の結婚相談会（2026年12月22日の回の内容）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>内容</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>内容</td><td className={td}>茨城県から委嘱された結婚支援ボランティア「いばらきマリッジサポーター」が、結婚を希望する独身の方やご家族の相談に応じる</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時・会場</td><td className={td}>2026年12月22日（火）10時〜15時、つくば市役所3階 会議室301・302</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時・会場</td><td className={td}>2026年12月22日（火）10時〜15時、つくば市役所3階 会議室301・302（終了）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象</td><td className={td}>つくば市に在住または在勤で、結婚を希望する独身の方（市外在住で市内勤務の方も可）。ご家族の相談も可。年齢制限なし</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>定員・費用</td><td className={td}>10時・11時・13時・14時からの各1時間に2枠ずつ（予約制）。相談は無料</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込み</td><td className={td}>受付は2026年12月1日（火）から。電話（こども政策課 029-883-1111 内線1525、12月18日12時締切）またはいばらき電子申請・届出サービス（12月16日23時59分締切）</td></tr>

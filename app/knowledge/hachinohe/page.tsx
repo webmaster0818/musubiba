@@ -33,22 +33,23 @@ const CITY_KOUFUKIN_URL = "https://www.city.hachinohe.aomori.jp/soshikikarasagas
 const CITY_EVENT_PLAN_URL = "https://www.city.hachinohe.aomori.jp/material/files/group/99/R8konkatujissikeikaku.pdf";
 const CITY_JOSEI_PLAN_URL = "https://www.city.hachinohe.aomori.jp/material/files/group/99/R8macchingujoseikeikaku.pdf";
 
+// 2026-12-27 に三八地域の一覧と各ページのチラシ（画像）で確認。12月19日・20日の回は開催日を過ぎたため差し替え
 const upcomingEvents = [
   {
-    url: "https://adsc.jp/2026/11/11/42991/",
-    date: "2026年12月19日（土）18:00〜20:30",
-    name: "八戸圏域冬婚パーティー「恋するほろ酔いNight」",
+    url: "https://adsc.jp/2026/12/23/43180/",
+    date: "2027年1月31日（日）午前の部10:15〜13:00・午後の部15:00〜17:45",
+    name: "八戸圏域冬婚パーティー「恋するSweets♡Buffet2027」",
     org: "八戸圏域連携中枢都市圏縁結び支援事業協議会",
     detail:
-      "会場：八戸グランドホテル（八戸市番町）。八戸圏域8市町村に在住・在勤、または移住を予定・希望している20〜49歳の独身の方。定員は男女各30名で、申込多数の場合は抽選。参加費は男性4,000円・女性2,000円。応募締切は2026年12月9日18時",
+      "会場：八戸プラザホテル（八戸市柏崎）。八戸圏域8市町村に在住・在勤、または移住を予定・希望している20〜49歳の独身の方。定員は各部60名（男女各30名）で、申込多数の場合は抽選。参加費は男性4,000円・女性2,000円（税込）。申込締切は2027年1月20日18時",
   },
   {
-    url: "https://adsc.jp/2026/11/13/43021/",
-    date: "2026年12月20日（日）第一部13:00〜・第二部16:00〜",
-    name: "八戸アートミュージアムむすび",
-    org: "東北電力フロンティア株式会社",
+    url: "https://adsc.jp/2026/12/15/43163/",
+    date: "2027年2月13日（土）17:00〜20:30",
+    name: "はちのへマジ婚",
+    org: "八戸法人会青年部会",
     detail:
-      "会場：八戸市美術館。第一部は20〜39歳、第二部は40〜59歳の独身の方。各部男女各40名。前売り参加費は女性4,400円・男性5,800円（税込）",
+      "会場：八戸パークホテル（八戸市吹上）。20代〜40代の独身の方。定員は男女各20名程度。参加費は男性7,000円・女性4,000円（軽食付き）。申込締切は2027年1月22日",
   },
 ];
 
@@ -96,7 +97,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-23",
-  dateModified: "2026-11-23",
+  dateModified: "2026-12-27",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/hachinohe/",
 };
 
@@ -126,7 +127,7 @@ export default function KnowledgeHachinohe() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           八戸市で結婚相談所を探す方へ：青森県「AI（あい）であう」の料金・入会条件と八戸市の登録料助成、市内の婚活イベント、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月23日（料金・入会条件・登録者数・イベント情報は同日にあおもり出会いサポートセンター公式サイトと青森県公式サイト、助成制度と市の取組は八戸市公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月27日（市内のイベント情報を更新。料金・入会条件・登録者数は2026年11月23日にあおもり出会いサポートセンター公式サイトと青森県公式サイト、助成制度と市の取組は八戸市公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -136,7 +137,7 @@ export default function KnowledgeHachinohe() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>青森県と県内37市町村が共同で運営する「あおもり出会いサポートセンター」（青森市）が、AIマッチングシステム「AI（あい）であう」を運営しています。<strong>登録料は2年で10,000円</strong>で、月額費用・お見合い料・成婚料はかかりません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>八戸市は登録料の<strong>2分の1（上限5,000円）を助成</strong>しています。<strong>登録料を振り込む前</strong>に市の若者活躍応援課へ申請する必要があります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和8年12月1日現在の登録者は800人（男性537人・女性263人）、成婚退会は165人です。面談はオンラインでも受けられます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>八戸市内では、<strong>2026年12月に婚活イベント2件</strong>がセンターのイベント一覧に掲載されています（八戸圏域の婚活パーティーを含む）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>八戸市内では、<strong>2027年1月31日と2月13日の婚活イベント2件</strong>がセンターのイベント一覧に掲載され、申込みを受け付けています（2026年12月27日確認。八戸圏域の婚活パーティーを含む）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。費用を抑えたい方は県のシステム、担当者の継続的なサポートを重視する方は民間、という比べ方が目安になります。</span></li>
           </ul>
         </div>
@@ -216,9 +217,9 @@ export default function KnowledgeHachinohe() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">八戸市内で受付中・開催予定の婚活イベント（2件・2026年11月23日時点）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">八戸市内で受付中・開催予定の婚活イベント（2件・2026年12月27日時点）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <p>あおもり出会いサポートセンターのイベント一覧（三八地域）に掲載されている、八戸市内で開かれる婚活イベントです。このほか、一覧には交流目的（恋愛目的の参加は不可）のイベントも掲載されていますが、ここでは除いています。いずれも各団体が主催しており、申込みは主催団体へ直接行います（センターでは受け付けていません）。</p>
+            <p>あおもり出会いサポートセンターのイベント一覧（三八地域）に掲載されている、八戸市内で開かれる婚活イベントです。このほか、一覧には2027年1月24日に八戸市で開かれる民間の相談所の無料相談会も2件掲載されていますが、ここでは除いています。いずれも各団体が主催しており、申込みは主催団体へ直接行います（センターでは受け付けていません）。</p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>開催日時</th><th className={th}>名称・主催</th><th className={th}>募集条件・参加費</th></tr></thead>
@@ -234,12 +235,12 @@ export default function KnowledgeHachinohe() {
               </table>
             </div>
             <p>
-              八戸市は、八戸圏域の8市町村（八戸市・三戸町・五戸町・田子町・南部町・階上町・新郷村・おいらせ町）と連携して婚活イベントを開いています。市が公表している令和8年度の実施計画書では、年3回・定員計160人（男女各20人×1回、男女各30人×2回）、対象はおおむね20〜49歳、参加費は男性4,000円・女性2,000円と定められています。令和7年度の実績は参加者150人・カップル成立20組で、令和8年度は参加者160人・25組を目標としています。12月19日の「恋するほろ酔いNight」は、主催が八戸圏域連携中枢都市圏縁結び支援事業協議会で、定員・参加費とも計画書の内容と同じです。
+              八戸市は、八戸圏域の8市町村（八戸市・三戸町・五戸町・田子町・南部町・階上町・新郷村・おいらせ町）と連携して婚活イベントを開いています。市が公表している令和8年度の実施計画書では、年3回・定員計160人（男女各20人×1回、男女各30人×2回）、対象はおおむね20〜49歳、参加費は男性4,000円・女性2,000円と定められています。令和7年度の実績は参加者150人・カップル成立20組で、令和8年度は参加者160人・25組を目標としています。1月31日の「恋するSweets♡Buffet2027」は、主催が八戸圏域連携中枢都市圏縁結び支援事業協議会で、参加費と各部の定員は計画書の内容と同じです。
             </p>
             <p>
-              市町村主催の「AI（あい）であう」出張登録会は、2026年11月23日時点で平川市（11月29日）、十和田市（12月5日）、おいらせ町（12月20日）の3件が掲載されており、八戸市内での開催は掲載されていません。出張登録会の申込みは各主催の市町村へ行います。住民以外が参加できるかは、当サイトでは確認できませんでした。
+              市町村主催の「AI（あい）であう」出張登録会は、2026年11月23日時点で平川市（11月29日）、十和田市（12月5日）、おいらせ町（12月20日）の3件が掲載されており、いずれも開催日を過ぎています。八戸市内での開催は掲載されていませんでした。出張登録会の申込みは各主催の市町村へ行います。住民以外が参加できるかは、当サイトでは確認できませんでした。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={EVENTS_URL} {...ext}>あおもり出会いサポートセンター イベント一覧（三八地域）</a>・各イベントページ（上表のリンク先）・<a href={SHUTCHOU_URL} {...ext}>「出張登録会」</a>・<a href={CITY_KOUFUKIN_URL} {...ext}>八戸市「令和8年度地域少子化対策重点推進交付金活用事業について」（2026年6月15日更新）</a>・<a href={CITY_EVENT_PLAN_URL} {...ext}>同「八戸圏域婚活イベント事業 実施計画書」（PDF）</a>（いずれも2026年11月23日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={EVENTS_URL} {...ext}>あおもり出会いサポートセンター イベント一覧（三八地域）</a>・各イベントページ（上表のリンク先）・<a href={SHUTCHOU_URL} {...ext}>「出張登録会」</a>・<a href={CITY_KOUFUKIN_URL} {...ext}>八戸市「令和8年度地域少子化対策重点推進交付金活用事業について」（2026年6月15日更新）</a>・<a href={CITY_EVENT_PLAN_URL} {...ext}>同「八戸圏域婚活イベント事業 実施計画書」（PDF）</a>（イベント一覧と上表のイベントは2026年12月27日、そのほかは2026年11月23日確認）。</p>
           </div>
         </section>
 

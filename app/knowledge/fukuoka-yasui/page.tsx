@@ -111,7 +111,7 @@ const faqs = [
   },
   {
     q: "福岡県の婚活イベントの参加費はいくらですか？",
-    a: "福岡県出会い・結婚応援事業のイベント一覧に2026年12月19日時点で表示されていた20件のうち、福岡市内で開かれる12件の参加費は3,500円〜5,300円でした。参加費は主催する企業・団体に支払います。県が主催する「福岡ふらっとカフェ」（福岡会場は12月25日に天神で開催）の参加費は1,000円程度です。イベント情報を受け取るメールマガジン「あかい糸めーる」と公式LINEの登録は無料です。",
+    a: "福岡県出会い・結婚応援事業のイベント一覧に2026年12月19日時点で表示されていた20件のうち、福岡市内で開かれる12件の参加費は3,500円〜5,300円でした。参加費は主催する企業・団体に支払います。県が主催する「福岡ふらっとカフェ」（福岡会場は天神で月1回程度開催）の参加費は1,000円程度です。イベント情報を受け取るメールマガジン「あかい糸めーる」と公式LINEの登録は無料です。",
   },
   {
     q: "福岡市に結婚新生活支援事業（結婚時の住居費などの補助）はありますか？",
@@ -200,7 +200,7 @@ export default function KnowledgeFukuokaYasui() {
                   <tr className={tr}><td className={td}><a href={JUNOALL_FACILITY_URL} {...ext}>ふくおか出会いサポートセンター</a><br />（JUNOALL・NPO法人、博多区）</td><td className={td}>無料（入会金・お見合い料・成婚報酬なし）</td><td className={td}>20歳以上の独身の方。来所面談と書類の提出が必要</td><td className={td}>受付中。年末年始は休所（マイページは利用可）</td></tr>
                   <tr className={tr}><td className={td}><a href={PREF_SODAN_URL} {...ext}>福岡県出会い・結婚応援事業の個別相談</a><br />（県の委託事業、中央区天神）</td><td className={td}>無料</td><td className={td}>出会い・交際・結婚について相談したい方</td><td className={td}>受付中。事務局は2026年12月29日〜2027年1月3日休み</td></tr>
                   <tr className={tr}><td className={td}><a href={PREF_EVENT_URL} {...ext}>県に登録した団体の出会いイベント</a></td><td className={td}>福岡市内開催の12件で3,500円〜5,300円</td><td className={td}>イベントごとの年齢条件あり</td><td className={td}>12月19日〜31日開催分を一覧に掲載</td></tr>
-                  <tr className={tr}><td className={td}><a href={FLATCAFE_URL} {...ext}>福岡ふらっとカフェ</a>（福岡県）</td><td className={td}>1,000円程度</td><td className={td}>主に20〜30代程度の独身の方・各会場20名程度</td><td className={td}>福岡会場は12月25日（金）19時〜21時、天神</td></tr>
+                  <tr className={tr}><td className={td}><a href={FLATCAFE_URL} {...ext}>福岡ふらっとカフェ</a>（福岡県）</td><td className={td}>1,000円程度</td><td className={td}>主に20〜30代程度の独身の方・各会場20名程度</td><td className={td}>福岡会場（天神）は12月25日の回が終了。次回の日程は県のページで確認</td></tr>
                   <tr className={tr}><td className={td}><a href={IBJ_CITY_URL} {...ext}>市内のIBJ加盟相談所</a>（民間・{total}件）</td><td className={td}>1年総額の中央値447,700円（288,200円〜807,400円）</td><td className={td}>各相談所の入会条件による</td><td className={td}>内訳は下の集計のとおり</td></tr>
                   <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年総額の中央値399,200円（125,400円〜807,400円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
                 </tbody>
