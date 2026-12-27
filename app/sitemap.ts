@@ -476,7 +476,7 @@ const STATIC_ROUTES = [
 UPDATED["/review/hero-marriage"] = "2026-12-22";
 for (const p of ["/review/rkon", "/review/inakakon", "/review/purekon"]) UPDATED[p] = "2026-12-23";
 // 2026-12-28 0:00受け皿強化: ウェルスマ（入会資格を満18歳に訂正・年末年始・契約更新）、セブン（入会後の相談方法の訂正）
-for (const p of ["/review/wellsma", "/review/seven"]) UPDATED[p] = "2026-12-28";
+for (const p of ["/review/wellsma", "/review/seven", "/review/ibj-matching"]) UPDATED[p] = "2026-12-28";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。
