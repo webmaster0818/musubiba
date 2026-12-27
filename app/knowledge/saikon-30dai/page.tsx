@@ -464,6 +464,7 @@ export default function KnowledgeSaikon30dai() {
             <Link href="/knowledge/single-mother/" className={pill}>シングルマザーの婚活・再婚</Link>
             <Link href="/knowledge/single-father/" className={pill}>シングルファザーの再婚</Link>
             <Link href="/compare/" className={pill}>結婚相談所の料金比較</Link>
+            <Link href="/knowledge/35sai-dansei/" className={pill}>35歳の男性の結婚の状況</Link>
           </div>
         </section>
 

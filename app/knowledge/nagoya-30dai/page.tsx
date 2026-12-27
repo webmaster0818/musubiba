@@ -474,6 +474,7 @@ export default function KnowledgeNagoya30dai() {
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
             <Link href="/knowledge/tokai/" className={pill}>東海の婚活</Link>
             <Link href="/knowledge/ichinomiya/" className={pill}>一宮市の婚活支援</Link>
+            <Link href="/knowledge/fukuoka-20dai/" className={pill}>福岡の20代の婚活</Link>
           </div>
         </section>
 

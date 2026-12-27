@@ -529,6 +529,8 @@ export default function KnowledgeOmiai30dai() {
             <Link href="/knowledge/omiai-warikan/" className={pill}>お見合いのお茶代</Link>
             <Link href="/knowledge/nyukai-nenrei/" className={pill}>結婚相談所の入会年齢</Link>
             <Link href="/compare/" className={pill}>結婚相談所の料金比較</Link>
+            <Link href="/knowledge/35sai-dansei/" className={pill}>35歳の男性の結婚の状況</Link>
+            <Link href="/compare/sunmarie-vs-ibj-members/" className={pill}>サンマリエとIBJメンバーズの比較</Link>
           </div>
         </section>
 

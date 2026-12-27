@@ -380,6 +380,8 @@ UPDATED["/review/marriage-pro"] = "2026-12-27";
 for (const r of ["/knowledge/omiai-30dai", "/knowledge/saikon-30dai", "/knowledge/nagoya-30dai", "/knowledge/iryou-jujisha", "/knowledge/shiriai", "/knowledge"]) UPDATED[r] = "2026-12-27";
 // 2026-12-27 朝③: 公式料金との不一致2件（名古屋40代・50代のお見合い）、医師の未婚率、日本仲人協会の公式サイト、期限を過ぎた催しの表示、鳥取・山形・宮崎の停止告知を是正
 for (const r of ["/knowledge/nagoya-40dai", "/knowledge/omiai-50dai", "/knowledge/kuwana", "/knowledge/ishi", "/knowledge/kojinjouhou", "/knowledge/konzen-kosho", "/knowledge/omiai-temiyage", "/knowledge/nobeoka", "/knowledge/akashi", "/knowledge/kanazawa", "/knowledge/kure", "/knowledge/tsukuba", "/knowledge/miki", "/knowledge/ono", "/knowledge/takasaki", "/knowledge/sendai", "/knowledge/fujinomiya", "/knowledge/tachikawa", "/knowledge/ota", "/knowledge/kitakyushu", "/knowledge/fukuoka-yasui", "/knowledge/ebina", "/knowledge/kakamigahara", "/knowledge/hirosaki", "/knowledge/hachinohe", "/knowledge/aomori", "/knowledge/tottori", "/knowledge/yonago", "/knowledge/yamagata", "/knowledge/miyazaki"]) UPDATED[r] = "2026-12-27";
+// 2026-12-27 20:00の回: 競合参考ページ拡張（kwexp）で3本追加
+for (const r of ["/knowledge/35sai-dansei", "/knowledge/fukuoka-20dai", "/compare/sunmarie-vs-ibj-members"]) UPDATED[r] = "2026-12-27";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",
@@ -461,6 +463,7 @@ const STATIC_ROUTES = [
   "/knowledge/ibj-kameiten", "/knowledge/ibj-counselor", "/knowledge/seikonritsu-40dai-josei", "/knowledge/single-mother-kekkon", "/knowledge/shinken-skinship",
   "/knowledge/income-male-800", "/knowledge/fukuoka-40dai", "/knowledge/nagoya-40dai", "/knowledge/wakamono-kekkon", "/review/bridal-oasis",
   "/knowledge/omiai-30dai", "/knowledge/saikon-30dai", "/knowledge/nagoya-30dai", "/knowledge/iryou-jujisha", "/knowledge/shiriai",
+  "/knowledge/35sai-dansei", "/knowledge/fukuoka-20dai", "/compare/sunmarie-vs-ibj-members",
   "/review/bridal-salon-jiyugaoka", "/review/bridal-bridge", "/knowledge/nenshu-tedori", "/knowledge/kinshi-jikou", "/knowledge/income-male-700",
   "/review/nagareyama-otakanomori", "/review/code-for-marriage", "/compare/cheap",
   "/review/niko-bridal", "/mens",
