@@ -83,6 +83,7 @@ const relatedLinks = [
   { href: "/review/musbell/", label: "ムスベルの料金・評判を見る（成婚料を含む総額の目安）" },
   { href: "/review/ringbell/", label: "リングベルの料金・評判を見る（IBJ加盟のオンライン結婚相談所）" },
   { href: "/review/marriage-pro/", label: "マリッジプロの料金・評判を見る（成婚料の考え方の参考に）" },
+  { href: "/knowledge/seikonryou/", label: "成功報酬（成婚料）を24社で比較し、成婚の定義を見る" },
   { href: "/knowledge/how-to-choose/", label: "結婚相談所の選び方｜タイプ別の違いを見る" },
   { href: "/knowledge/flow/", label: "入会から成婚までの流れ・活動期間の目安を見る" },
 ];

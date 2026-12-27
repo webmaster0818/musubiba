@@ -373,6 +373,7 @@ export default function KnowledgeAkihabara() {
             <Link href="/review/otakon/" className={pill}>ヲタ婚（アニメ・マンガ・ゲーム好き男女専門）の評判・料金</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
             <Link href="/compare/" className={pill}>24社の料金比較</Link>
+            <Link href="/knowledge/kudanshita/" className={pill}>九段下の結婚相談所の料金と所在地</Link>
             <Link href="/knowledge/kitasenju/" className={pill}>北千住（足立区）の結婚相談所・婚活支援</Link>
             <Link href="/knowledge/oogata/" className={pill}>大潟村の婚活支援</Link>
             <Link href="/knowledge/shimanto/" className={pill}>四万十市の婚活支援</Link>

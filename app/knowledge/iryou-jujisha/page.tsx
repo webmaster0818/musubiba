@@ -374,6 +374,7 @@ export default function KnowledgeIryouJujisha() {
             <Link href="/knowledge/rigaku-ryouhoushi/" className={pill}>理学療法士の婚活</Link>
             <Link href="/knowledge/shinkyuushi/" className={pill}>鍼灸師の結婚</Link>
             <Link href="/knowledge/heijitsu-yasumi/" className={pill}>平日休みの婚活</Link>
+            <Link href="/knowledge/shika-ishi/" className={pill}>歯科医師の勤務先と職場の人数</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
             <Link href="/compare/" className={pill}>24社の料金比較</Link>
           </div>
