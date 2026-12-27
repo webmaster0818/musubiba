@@ -9,7 +9,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   （e-Stat statInfId=000040077301、fileKind=0 の xlsx）。男・従業上の地位総数・教育総数の列。配偶関係は「総数」「うち未婚」の2区分のみ。
 //   割合の分母は所得階級（50万円未満〜1500万円以上）の合計＝所得不詳を除く。1000万円以上＝1000〜1249万円・1250〜1499万円・1500万円以上の合計。
 //   800万円以上＝800〜899万円以上の合計。割合・合計・「結婚経験がある割合」（（総数－うち未婚）÷総数）はすべて当サイト算出
-// ・男性の給与階級別給与所得者数（令和2年分・令和6年分）、男性の平均給与587万円：国税庁「令和6年分 民間給与実態統計調査」（R06_000.pdf）第1部 概要・第16表。
+// ・男性の給与階級別給与所得者数（令和3年分・令和7年分）、男性の平均給与597万円・男性給与所得者2,934万人：国税庁「令和7年分 民間給与実態統計調査」（minkan2025/pdf/2025_001.pdf）第1部 概要・第16表（2026-12-27 確認。令和6年分から更新）。
 //   1,000万円超・800万円超の合計と構成比は人数から当サイト算出
 // ・IBJの男性会員の年収分布（2026年9月時点・1,000万円以上12.8%・〜999万円11.8%）：IBJ「数字でIBJチェック！」男女別の年収（ブラウザのUAで取得）
 // ・IBJメンバーズの男性の年収基準（最も高い区分が40〜44歳・エリア①の650万円以上）：公式「よくあるご質問」（2026-12-07 確認）
@@ -17,8 +17,8 @@ import AuthorBox from "@/components/AuthorBox";
 //   年収1,000万円以上を入会条件とする相談所の公式な条件一覧（本ページでは扱わない）、2022年10月以降の未婚男性の所得分布
 
 const ES_T40 = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040077301";
-const NTA_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2024/minkan.htm";
-const NTA_PDF = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2024/pdf/R06_000.pdf";
+const NTA_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/minkan.htm";
+const NTA_PDF = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/pdf/2025_001.pdf";
 const IBJ_DATA_URL = "https://www.ibjapan.com/ibj/data/";
 const IBJM_FAQ = "https://www.loungemembers.com/faq";
 
@@ -44,12 +44,12 @@ const high = [
 
 // 民間給与実態統計調査 第16表（男・千人・%）
 const ntaTop = [
-  { label: "800万円超 900万円以下", r2: 1262, r6: 1467, p: "5.0" },
-  { label: "900万円超 1,000万円以下", r2: 864, r6: 1051, p: "3.6" },
-  { label: "1,000万円超 1,500万円以下", r2: 1615, r6: 2059, p: "7.0" },
-  { label: "1,500万円超 2,000万円以下", r2: 326, r6: 509, p: "1.7" },
-  { label: "2,000万円超 2,500万円以下", r2: 100, r6: 131, p: "0.4" },
-  { label: "2,500万円超", r2: 118, r6: 161, p: "0.6" },
+  { label: "800万円超 900万円以下", r3: 1359, r7: 1536, p: "5.2" },
+  { label: "900万円超 1,000万円以下", r3: 903, r7: 1096, p: "3.7" },
+  { label: "1,000万円超 1,500万円以下", r3: 1713, r7: 2135, p: "7.3" },
+  { label: "1,500万円超 2,000万円以下", r3: 381, r7: 539, p: "1.8" },
+  { label: "2,000万円超 2,500万円以下", r3: 114, r7: 147, p: "0.5" },
+  { label: "2,500万円超", r3: 133, r7: 178, p: "0.6" },
 ];
 
 export const metadata: Metadata = {
@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: "年収1,000万円を超える男性は全体の何%ですか？",
-    a: "国税庁の令和6年分民間給与実態統計調査では、1年を通じて勤務した男性の給与所得者2,925万人のうち、年間給与が1,000万円を超える方は286万人で9.8%でした（当サイト算出）。令和2年分の7.3%から増えています。既婚・未婚の区別はなく、自営業の方は含まれません。",
+    a: "国税庁の令和7年分民間給与実態統計調査では、1年を通じて勤務した男性の給与所得者2,934万人のうち、年間給与が1,000万円を超える方は約300万人で10.2%でした（当サイト算出）。令和3年分の7.8%から増えています。既婚・未婚の区別はなく、自営業の方は含まれません。",
   },
   {
     q: "結婚相談所には年収1,000万円以上の男性会員がいますか？",
@@ -96,7 +96,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-07",
-  dateModified: "2026-12-07",
+  dateModified: "2026-12-27",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/income-male-1000/",
 };
 
@@ -128,7 +128,7 @@ export default function KnowledgeIncomeMale1000() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           年収1000万円の男性と婚活｜未婚男性で該当する割合と、年収1,000万円以上の男性の結婚経験
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月7日（統計値は同日に e-Stat の令和4年就業構造基本調査の統計表、国税庁の公表資料、IBJ の公開データで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月27日（国税庁の民間給与実態統計調査を令和7年分に更新。就業構造基本調査・IBJ の値は2026年12月7日に確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -137,7 +137,7 @@ export default function KnowledgeIncomeMale1000() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>総務省の令和4年就業構造基本調査によると、働いている未婚男性のうち<strong>年収1,000万円以上の方は30〜39歳の合計で約3.5万人（1.4%）</strong>でした。800万円以上に広げても3.4%です（当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>年収1,000万円以上の男性のうち<strong>未婚の方は、35〜39歳で12.5%、40〜44歳で7.6%</strong>です。年収が高い層ほど結婚を経験している方の割合が高く、同年代の年収400万円台の男性を上回ります（当サイト算出。因果関係を示すものではありません）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>国税庁の令和6年分民間給与実態統計調査では、1年を通じて勤務した<strong>男性の9.8%（286万人）が年間給与1,000万円超</strong>でした。既婚の方を含む全体の値で、平均給与は587万円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>国税庁の令和7年分民間給与実態統計調査では、1年を通じて勤務した<strong>男性の10.2%（約300万人）が年間給与1,000万円超</strong>でした。既婚の方を含む全体の値で、平均給与は597万円です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの公開データでは、男性会員のうち年収1,000万円以上の方は<strong>12.8%</strong>（2026年9月時点）です。年収1,000万円以上を条件にする場合は、年齢などほかの条件の幅をあわせて検討することが目安になります。</span></li>
           </ul>
         </div>
@@ -213,24 +213,24 @@ export default function KnowledgeIncomeMale1000() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">男性の高額給与の分布（国税庁 民間給与実態統計調査）</h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            国税庁の民間給与実態統計調査は、民間の事業所に1年を通じて勤務した給与所得者の年間給与の集計です。既婚・未婚の区別はなく、自営業の方は含まれません。令和6年分の男性の給与所得者は2,925万人です。
+            国税庁の民間給与実態統計調査は、民間の事業所に1年を通じて勤務した給与所得者の年間給与の集計です。既婚・未婚の区別はなく、自営業の方は含まれません。令和7年分の男性の給与所得者は2,934万人です。
           </p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
-              <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>年間給与額（男性）</th><th className={th}>令和2年分</th><th className={th}>令和6年分</th><th className={th}>令和6年分の構成比</th></tr></thead>
+              <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>年間給与額（男性）</th><th className={th}>令和3年分</th><th className={th}>令和7年分</th><th className={th}>令和7年分の構成比</th></tr></thead>
               <tbody>
                 {ntaTop.map((r) => (
-                  <tr key={r.label} className="border-t border-[#E5DCCF]"><td className={td}>{r.label}</td><td className={td}>{fmt(r.r2)}千人</td><td className={td}>{fmt(r.r6)}千人</td><td className={td}>{r.p}%</td></tr>
+                  <tr key={r.label} className="border-t border-[#E5DCCF]"><td className={td}>{r.label}</td><td className={td}>{fmt(r.r3)}千人</td><td className={td}>{fmt(r.r7)}千人</td><td className={td}>{r.p}%</td></tr>
                 ))}
               </tbody>
             </table>
           </div>
           <div className="space-y-3 text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            <p>男性で年間給与1,000万円超の方は、令和6年分で2,860千人（<strong>9.8%</strong>）、令和2年分の2,159千人（7.3%）から増えています。800万円超では5,378千人（18.4%）です（合計と構成比は当サイト算出）。1,000万円超の方の多くは1,000万円超1,500万円以下の区分（2,059千人）に属しています。</p>
+            <p>男性で年間給与1,000万円超の方は、令和7年分で2,999千人（<strong>10.2%</strong>）、令和3年分の2,341千人（7.8%）から増えています。800万円超では5,631千人（19.2%）です（合計と構成比は当サイト算出）。1,000万円超の方の多くは1,000万円超1,500万円以下の区分（2,135千人）に属しています。</p>
             <p>この調査の対象には既婚の方が多く含まれます。上の就業構造基本調査でみたとおり、未婚男性に限ると年収1,000万円以上の割合は大きく下がる点にご留意ください。</p>
           </div>
           <p className="text-xs text-[#2C2C2C]/55">
-            出典：<a href={NTA_URL} {...ext}>国税庁「令和6年分 民間給与実態統計調査」</a>（<a href={NTA_PDF} {...ext}>調査結果報告 PDF</a>）第1部 概要、第16表「給与階級別給与所得者数・構成割合」（男）。2026年12月7日確認。合計と合算した構成比は人数から当サイト算出です。
+            出典：<a href={NTA_URL} {...ext}>国税庁「令和7年分 民間給与実態統計調査」</a>（<a href={NTA_PDF} {...ext}>調査結果報告 PDF</a>）第1部 概要、第16表「給与階級別給与所得者数・構成割合」（男）。2026年12月27日確認。合計と合算した構成比は人数から当サイト算出です。
           </p>
         </section>
 
