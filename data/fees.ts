@@ -209,7 +209,7 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   sunmarie: { date: "2026-12-17" },
   "folli-partner": { date: "2026-12-17" },
   "ibj-members": { date: "2026-12-17" },
-  "partner-agent": { date: "2026-12-16" },
+  "partner-agent": { date: "2026-12-27" },
   fiore: { date: "2026-12-16" },
   "marriage-pro": { date: "2026-12-22" },
   ringbell: { date: "2026-12-21" },
