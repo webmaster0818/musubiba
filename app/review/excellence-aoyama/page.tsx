@@ -92,6 +92,14 @@ const faqs = [
     a: "公式サイト（2026年12月14日確認）によると、資料は無地の封筒で郵送されます。また、会員以外は写真を見ることができず、写真を掲載しないことも可能で、ネット上の情報には個人を特定する内容を含めていないと説明されています。成婚・退会時には写真を含む書類が返却されます。ご家族などに知られないかどうかは郵送先や連絡方法にもよるため、連絡方法（メール・電話）の希望は申込み時に伝えることをおすすめします。",
   },
   {
+    q: "エクセレンス青山の入会に必要な書類は何ですか？",
+    a: "公式の「ご入会案内」（2026年12月28日確認）では、入会申込書・身上書、お見合い写真、独身証明書または戸籍謄本、住民票、身分証明書のコピー、卒業証明書または卒業証書のコピー（短大卒以上の方）、男性は収入を証明できるもの（源泉徴収票または確定申告書）が挙げられています。",
+  },
+  {
+    q: "医師向けのコースはありますか？",
+    a: "男性の医師・歯科医師限定のドクターコースがあります。入会金110,000円（キャンペーン中は66,000円）、月会費7,700円、お見合い料5,500円、成婚料220,000円です（税込・2026年12月28日に公式サイトで確認）。女性の医師・歯科医師は、花形コースの対象職業に含まれています。",
+  },
+  {
     q: "20代でも入会しやすいプランはありますか？",
     a: "20代限定のトライアルコースが11,000円（税込・1ヶ月）で用意されています。エグゼクティブ向け相談所を低コストで試せる位置づけのコースです。適用条件の詳細は公式サイトでご確認ください。",
   },
@@ -202,7 +210,7 @@ export default function ExcellenceAoyamaReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           エクセレンス青山の口コミ・評判｜4連盟33万人・料金コース・成婚率の注意点まで検証
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月14日（2026年12月14日に公式サイトで、全コース共通の特徴（毎月最大200名までのお見合い申込み・最大20名の個別紹介）、電話・メールの相談受付時間、40代以上限定のPLATINUMコースと花形コース・エグゼクティブプレミアムコースの料金、資料の郵送方法を確認して追記し、お見合い回数別の12か月総額を追加。口コミ件数をTrustindex（Googleの口コミを含む）の34件・平均4.6に更新。料金を{feeCheckedOn("excellence-aoyama")}に公式の料金ページで再確認・変更なし。料金・解約条件・4連盟の会員数・成婚率の注記・キャンペーンを2026年12月2日に公式サイトで再確認し、ラグジュアリーコースのお見合い料を男女別に修正。IBJ公式サイトの口コミ41件のテーマ別集計を追加）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月28日（2026年12月28日に公式サイトで入会条件・必要書類・支払い方法・年末年始の休業とドクターコースの料金を確認して追記。2026年12月14日に公式サイトで、全コース共通の特徴（毎月最大200名までのお見合い申込み・最大20名の個別紹介）、電話・メールの相談受付時間、40代以上限定のPLATINUMコースと花形コース・エグゼクティブプレミアムコースの料金、資料の郵送方法を確認して追記し、お見合い回数別の12か月総額を追加。口コミ件数をTrustindex（Googleの口コミを含む）の34件・平均4.6に更新。料金を{feeCheckedOn("excellence-aoyama")}に公式の料金ページで再確認・変更なし。料金・解約条件・4連盟の会員数・成婚率の注記・キャンペーンを2026年12月2日に公式サイトで再確認し、ラグジュアリーコースのお見合い料を男女別に修正。IBJ公式サイトの口コミ41件のテーマ別集計を追加）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-6">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -327,10 +335,10 @@ export default function ExcellenceAoyamaReview() {
 
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">
-            年代・職業別の限定コース（PLATINUM・花形・エグゼクティブプレミアム）
+            年代・職業別の限定コース（PLATINUM・ドクター・花形・エグゼクティブプレミアム）
           </h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            エクセレンス青山には、通常のコースのほかに対象者を限定したコースがあります。公式のPLATINUMページ（2026年12月14日確認）に掲載されている料金は次のとおりです（税込）。
+            エクセレンス青山には、通常のコースのほかに対象者を限定したコースがあります。公式の各コースのページに掲載されている料金は次のとおりです（税込・PLATINUMは2026年12月14日、ほかの3コースは2026年12月28日確認）。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
@@ -344,6 +352,7 @@ export default function ExcellenceAoyamaReview() {
               </thead>
               <tbody>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">PLATINUM（40代以上の方限定）</td><td className="px-4 py-3 text-center">55,000円（キャンペーン中33,000円）</td><td className="px-4 py-3 text-center">7,700円</td><td className="px-4 py-3 text-center">男性8,800円・女性5,500円</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">ドクター（男性の医師・歯科医師限定）</td><td className="px-4 py-3 text-center">110,000円（キャンペーン中66,000円）</td><td className="px-4 py-3 text-center">7,700円</td><td className="px-4 py-3 text-center">5,500円</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">花形（女性のみ・対象職業の方）</td><td className="px-4 py-3 text-center">110,000円（キャンペーン中66,000円）</td><td className="px-4 py-3 text-center">14,300円</td><td className="px-4 py-3 text-center">4人まで無料（5人目から5,500円）</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">エグゼクティブプレミアム（男性のみ）</td><td className="px-4 py-3 text-center">33,000円（キャンペーン中5,500円）</td><td className="px-4 py-3 text-center">7,700円</td><td className="px-4 py-3 text-center">11,000円</td></tr>
               </tbody>
@@ -351,9 +360,38 @@ export default function ExcellenceAoyamaReview() {
           </div>
           <ul className="space-y-1 text-xs text-[#2C2C2C]/60 leading-relaxed mt-4">
             <li>※PLATINUMコースは、再婚を希望される方やお子様がいらっしゃる方の登録も歓迎するコースで、初婚の方も入会できると案内されています。月額とお見合い料はスタンダードコースと同じ金額です。</li>
+            <li>※ドクターコースは入会金・月会費・お見合い料がプライムコース（男性）の通常料金と同じで、公式は「2年目以降の更新料無料」「女性会員を優先的に紹介可能」と案内しています（<a href="https://www.excellence-aoyama.jp/doctor.html" target="_blank" rel="noopener noreferrer" className="underline">公式ドクターコース</a>）。</li>
             <li>※花形コースの対象職業の例として、公式トップには医師・歯科医師・弁護士・税理士・会社経営者・国家公務員・国家資格職・モデル・キャビンアテンダントなどが挙げられています。</li>
             <li>※いずれのコースも成婚時に成婚料220,000円がかかります。キャンペーンの適用と入会には審査があり、他のキャンペーンとは併用できません。キャンペーン価格は月ごとの告知のため、申込み前に公式サイトでご確認ください。</li>
             <li>※出典：<a href="https://excellence-aoyama.com/platinum/" target="_blank" rel="noopener noreferrer" className="underline">エクセレンス青山PLATINUM 公式ページ</a>・<a href="https://excellence-aoyama.com/" target="_blank" rel="noopener noreferrer" className="underline">エクセレンス青山 公式サイト（excellence-aoyama.com）</a>（いずれも運営は有限会社ランドコム・2026年12月14日確認）</li>
+          </ul>
+        </section>
+
+        <section id="prepare" className="mb-12">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">
+            入会の条件・必要書類と年末年始の休業
+          </h2>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            公式の「ご入会案内」「よくあるご質問」などに分かれて掲載されている内容を、入会前に確認しやすいように当サイトでまとめました（2026年12月28日確認）。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
+              <thead>
+                <tr className="bg-[#F5F0EB]"><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">項目</th><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">公式の案内</th></tr>
+              </thead>
+              <tbody>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium align-top min-w-[7rem]">年末年始の休業</td><td className="px-4 py-3">2026年12月29日（火）〜2027年1月3日（日）。休業中も資料請求・見学予約・お問い合わせはWebで受け付け、会員登録・カウンセリングなどの対応は1月4日（月）から</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium align-top min-w-[7rem]">入会資格</td><td className="px-4 py-3">21歳以上の女性・23歳以上の男性で、現在独身の方。年齢の上限なし</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium align-top min-w-[7rem]">必要書類</td><td className="px-4 py-3">入会申込書・身上書、お見合い写真、独身証明書または戸籍謄本、住民票、身分証明書のコピー、卒業証明書または卒業証書のコピー（短大卒以上の方）、収入を証明できるもの（男性・源泉徴収票または確定申告書）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium align-top min-w-[7rem]">入会までの流れ</td><td className="px-4 py-3">無料の見学 → 無料カウンセリング → 必要書類の提出と確認 → 契約・入会。書類に虚偽があると入会できない</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium align-top min-w-[7rem]">来店の要否</td><td className="px-4 py-3">入会時は青山の店舗でのカウンセリングが必要と案内。来店前の相談には無料のオンラインカウンセリングを利用可能</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium align-top min-w-[7rem]">支払い方法</td><td className="px-4 py-3">現金・銀行振込・クレジットカード（JCB、Mastercard、Visa、Diners Club、Discover、Amex）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul className="space-y-1 text-xs text-[#2C2C2C]/60 leading-relaxed mt-4">
+            <li>※独身証明書は本籍地の市区町村が発行します。郵送で請求する場合は日数がかかるため、早めの準備をおすすめします。</li>
+            <li>※出典：エクセレンス青山公式<a href="https://www.excellence-aoyama.jp/nyukai.html" target="_blank" rel="noopener noreferrer" className="underline">「ご入会案内」</a>・<a href="https://www.excellence-aoyama.jp/question.html" target="_blank" rel="noopener noreferrer" className="underline">「よくあるご質問」</a>・公式トップのお知らせ（いずれも2026年12月28日確認）</li>
           </ul>
         </section>
 

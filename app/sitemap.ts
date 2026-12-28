@@ -485,6 +485,8 @@ for (const p of ["/review/wellsma", "/review/seven", "/review/ibj-matching"]) UP
 
 // 2026-12-28 12:00成長: エン婚活（公式再開・不正アクセスの公表・申込み可能数）、ハッピーカムカム（公式再照合・年代別成婚率）、比較ネット（支援金1月分）、見直しの窓口（合同無料相談会）
 for (const p of ["/review/en-konkatsu", "/review/happy-comecome", "/review/kekkon-hikaku-net", "/review/minaoshi-madoguchi"]) UPDATED[p] = "2026-12-28";
+// 2026-12-28 12:00成長（再対策）: マーズカフェ（成婚STORY集計）、エクセレンス青山（入会条件・ドクターコース）
+for (const p of ["/review/mars-cafe", "/review/excellence-aoyama"]) UPDATED[p] = "2026-12-28";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。

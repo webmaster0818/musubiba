@@ -96,6 +96,10 @@ const faqs = [
     a: "エキテンに掲載されている口コミ13件（2019〜2023年投稿）のうち、活動期間に触れている9件を当サイトで集計すると、6か月以内が4件、7か月〜1年が4件、1年半が1件でした。IBJの口コミ44件では、期間に触れた17件のうち6か月以内が3件、7か月〜1年が9件、1年超が5件でした。投稿は成婚退会した方のものが中心で、全会員の平均ではありません。なお、公式の「よくあるご質問」では、成婚退会者の平均活動期間を約10か月、最頻値を6か月としています（2026年11月14日確認）。",
   },
   {
+    q: "マーズカフェでは何歳くらいの方が成婚していますか？",
+    a: "公式サイトの「成婚STORY」125件を当サイトで集計すると、30代が71件（57％）、40代が36件（29％）、20代が12件、50歳以上が6件でした（2026年12月28日確認）。最年少は24歳、最年長は67歳です。相談所が選んで掲載している記事の集計のため、年代別の成婚率を示すものではありません。",
+  },
+  {
     q: "マーズカフェはカフェなのですか？",
     a: "いいえ、飲食店ではなく東京都中野区の結婚相談所です（運営は株式会社マーズ）。中野駅南口から徒歩3分のオルド中野ビル2Fにあります。",
   },
@@ -154,7 +158,7 @@ export default function MarsCafeReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           結婚相談所マーズカフェの口コミ・評判｜料金3コース・成婚率の定義・運営会社
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月14日（料金・成婚率・会員数・成婚STORYの件数・月別の成婚退会者数・入会条件・入会から成婚までの流れ・サポート内容・クーリングオフは2026年12月14日に公式サイトで確認。IBJの口コミ44件は2026年11月14日に集計）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月28日（成婚STORY125件の年齢・性別の集計を追加し、月別の成婚退会者数に2026年11月分を反映。料金・成婚率・会員数・入会条件・入会から成婚までの流れ・サポート内容・クーリングオフは2026年12月14日に公式サイトで確認。IBJの口コミ44件は2026年11月14日に集計）</p>
 
         <nav className="bg-white border border-gray-100 rounded-xl p-5 mb-8 text-sm" aria-label="目次">
           <p className="font-medium text-[#2C2C2C] mb-2 tracking-wider">目次</p>
@@ -163,6 +167,7 @@ export default function MarsCafeReview() {
             <li><a href="#ibj-reviews" className="underline">IBJの口コミ44件の集計</a></li>
             <li><a href="#ekiten-reviews" className="underline">エキテンの口コミ13件の集計</a></li>
             <li><a href="#monthly" className="underline">月別の成婚退会者数</a></li>
+            <li><a href="#story" className="underline">成婚STORY125件の年齢・性別の集計</a></li>
             <li><a href="#flow" className="underline">入会条件・必要書類・成婚までの流れ</a></li>
             <li><a href="#course-calc" className="underline">AコースとBコースの損益分岐と6か月の総額</a></li>
             <li><a href="#fit" className="underline">マーズカフェが向いている方・向いていない方</a></li>
@@ -335,7 +340,7 @@ export default function MarsCafeReview() {
             公式のお知らせから集計した月別の成婚退会者数
           </h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            マーズカフェは、公式トップページのお知らせで毎月の成婚退会者数を男女別に公表しています。当サイトが2026年11月14日に確認し、2025年1月〜2026年10月分を集計しました（2026年12月14日の再確認でも、2026年11月2日の「10月は7名」が最新のお知らせで、11月分は未掲載でした）。<strong>2025年は年間38名（男性19名・女性19名）、2026年は1〜10月で33名（男性16名・女性17名）</strong>です。1か月あたり2〜5名で推移していましたが、2026年10月は7名（2026年11月2日のお知らせ）でした。2025年1〜10月の30名と比べると、2026年の同時期は33名です。
+            マーズカフェは、公式トップページのお知らせで毎月の成婚退会者数を男女別に公表しています。当サイトが2026年12月28日に確認し、2025年1月〜2026年11月分を集計しました。<strong>2025年は年間38名（男性19名・女性19名）、2026年は1〜11月で35名（男性16名・女性19名）</strong>です。1か月あたり2〜5名で推移していましたが、2026年10月は7名、11月は2名（いずれも女性）でした。2025年1〜11月の33名と比べると、2026年の同時期は35名です。
           </p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
@@ -357,16 +362,49 @@ export default function MarsCafeReview() {
                 <tr className="border-t border-gray-50"><td className="px-4 py-3">8月</td><td className="px-4 py-3 text-center">3名（男性1・女性2）</td><td className="px-4 py-3 text-center">3名（男性1・女性2）</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3">9月</td><td className="px-4 py-3 text-center">3名（男性2・女性1）</td><td className="px-4 py-3 text-center">3名（男性2・女性1）</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3">10月</td><td className="px-4 py-3 text-center">2名（男性1・女性1）</td><td className="px-4 py-3 text-center">7名（男性3・女性4）</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3">11月</td><td className="px-4 py-3 text-center">3名（男性2・女性1）</td><td className="px-4 py-3 text-center">－</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">11月</td><td className="px-4 py-3 text-center">3名（男性2・女性1）</td><td className="px-4 py-3 text-center">2名（女性2）</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3">12月</td><td className="px-4 py-3 text-center">5名（男性2・女性3）</td><td className="px-4 py-3 text-center">－</td></tr>
-                <tr className="border-t border-gray-100 bg-[#FAF7F2]"><td className="px-4 py-3 font-medium">合計</td><td className="px-4 py-3 text-center font-medium">38名（男性19・女性19）</td><td className="px-4 py-3 text-center font-medium">33名（1〜10月・男性16・女性17）</td></tr>
+                <tr className="border-t border-gray-100 bg-[#FAF7F2]"><td className="px-4 py-3 font-medium">合計</td><td className="px-4 py-3 text-center font-medium">38名（男性19・女性19）</td><td className="px-4 py-3 text-center font-medium">35名（1〜11月・男性16・女性19）</td></tr>
               </tbody>
             </table>
           </div>
           <ul className="text-xs text-[#2C2C2C]/60 leading-relaxed space-y-1">
             <li>※ 人数は公式のお知らせ（例：2026年11月2日「10月は7名(男性3名・女性4名)が成婚退会されました」）の記載をそのまま集計したものです。成婚率72.5%（2025年1〜12月の全退会者に占める成婚退会者の割合・公式）の算出に使われた退会者総数は公表されていません。</li>
-            <li>※ 公式サイトの「成婚STORY」は2026年11月26日掲載の124件目が最新です（2026年12月14日確認）。</li>
-            <li>※ 出典：<a href="https://marzcafe.com/" target="_blank" rel="noopener noreferrer" className="underline">マーズカフェ公式サイト（お知らせ）</a>（2026年11月14日確認・2026年12月14日再確認）</li>
+            <li>※ 公式サイトの「成婚STORY」は2026年12月25日掲載の125件目が最新です（2026年12月28日確認）。</li>
+            <li>※ 出典：<a href="https://marzcafe.com/" target="_blank" rel="noopener noreferrer" className="underline">マーズカフェ公式サイト（お知らせ）</a>（2026年12月28日確認）</li>
+          </ul>
+        </section>
+
+        <section id="story" className="mb-12">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">
+            公式の成婚STORY125件を年齢・性別で集計
+          </h2>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            マーズカフェの公式サイトには、成婚した会員のエピソードを紹介する「成婚STORY」が125件掲載されています。当サイトが2026年12月28日に一覧の全7ページを確認し、表示されている年齢と性別を集計しました。<strong>30代が71件（57％）、40代が36件（29％）</strong>で、掲載年齢の中央値は男性38歳・女性36歳です。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
+              <thead>
+                <tr className="bg-[#F5F0EB]"><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">掲載年齢</th><th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">男性</th><th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">女性</th><th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">合計</th></tr>
+              </thead>
+              <tbody>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">20代</td><td className="px-4 py-3 text-center">4件</td><td className="px-4 py-3 text-center">8件</td><td className="px-4 py-3 text-center">12件</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">30〜34歳</td><td className="px-4 py-3 text-center">14件</td><td className="px-4 py-3 text-center">23件</td><td className="px-4 py-3 text-center">37件</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">35〜39歳</td><td className="px-4 py-3 text-center">17件</td><td className="px-4 py-3 text-center">17件</td><td className="px-4 py-3 text-center">34件</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">40〜44歳</td><td className="px-4 py-3 text-center">12件</td><td className="px-4 py-3 text-center">13件</td><td className="px-4 py-3 text-center">25件</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">45〜49歳</td><td className="px-4 py-3 text-center">6件</td><td className="px-4 py-3 text-center">5件</td><td className="px-4 py-3 text-center">11件</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">50歳以上</td><td className="px-4 py-3 text-center">3件</td><td className="px-4 py-3 text-center">3件</td><td className="px-4 py-3 text-center">6件</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">合計</td><td className="px-4 py-3 text-center">56件</td><td className="px-4 py-3 text-center">69件</td><td className="px-4 py-3 text-center">125件</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">最年少／最年長</td><td className="px-4 py-3 text-center">25歳／67歳</td><td className="px-4 py-3 text-center">24歳／53歳</td><td className="px-4 py-3 text-center">24歳／67歳</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            タイトルにお見合いの回数が書かれている記事は8件あり、2回・4回（2件）・38回・60回・100回・153回・200回超と差があります。お見合いの回数が多くなる場合、1件ごとに2,200円がかかるAコースより、お見合い料0円のBコースのほうが費用を抑えられます（<a href="#course-calc" className="underline">損益分岐の計算</a>）。
+          </p>
+          <ul className="text-xs text-[#2C2C2C]/60 leading-relaxed space-y-1">
+            <li>※ 相談所が選んで掲載している成婚者の記事の集計です。会員全体の年齢構成や、年代別の成婚率を示すものではありません。</li>
+            <li>※ 出典：<a href="https://marzcafe.com/voice/" target="_blank" rel="noopener noreferrer" className="underline">マーズカフェ公式「成婚STORY」</a>（Vol.1〜Vol.125・2026年12月28日確認）</li>
           </ul>
         </section>
 
