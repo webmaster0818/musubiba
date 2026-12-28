@@ -15,7 +15,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・30歳の未婚率：総務省統計局「令和7年国勢調査 人口等基本集計」不詳補完値 第4-1表（e-Stat statInfId=000040506664）。全国・国籍総数。
 //   未婚÷（総数－配偶関係「不詳」）。男性30歳 403,064÷(665,542−2)=60.56%、女性30歳 310,796÷(633,325−2)=49.07%。
 //   30〜34歳 男性 1,761,319÷(3,273,933−11)=53.80%、女性 1,303,738÷(3,110,265−9)=41.92%。/knowledge/30sai/ の値と一致。
-// ・男性30〜34歳の平均給与512万円：国税庁「令和6年分 民間給与実態統計調査」（R06_000.pdf）第14図 年齢階層別の平均給与（p.21）。
+// ・男性30〜34歳の平均給与5,287千円：国税庁「令和7年分 民間給与実態統計調査」統計表 第10表 その3（2025_10.xlsx、2026-12-28 確認。令和6年分から更新）。
 // ・女性が結婚相手の経済力を重視・考慮する割合：国立社会保障・人口問題研究所「第17回出生動向基本調査」図表3-3 グラフデータCSV
 //   （JNFS17gaiyoFigure3-3.csv）。第17回(2025)・女性・経済力 重視する541・考慮する712・総数1,388 → (541+712)÷1,388=90.3%、重視する39.0%。
 //   第16回(2021) 重視する36.3%。/knowledge/omiai-shitsumon/ ほかの値と一致。
@@ -26,8 +26,8 @@ import AuthorBox from "@/components/AuthorBox";
 
 const ES_T40 = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040077301";
 const ES_R7_41 = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040506664";
-const NTA_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2024/minkan.htm";
-const NTA_PDF = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2024/pdf/R06_000.pdf";
+const NTA_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/minkan.htm";
+const NTA_T10 = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/excel/2025_10.xlsx";
 const IPSS_URL = "https://www.ipss.go.jp/ps-doukou/j/doukou17/doukou17_gaiyo.html";
 const IPSS_CSV_URL = "https://www.ipss.go.jp/ps-doukou/j/db_17/17GaiyoBaseData/JNFS17gaiyoFigure3-3.csv";
 const HAKUSHO24_PDF_URL = "https://www.ibjapan.jp/information/wp-content/uploads/2025/04/2024IBJseikon_hakusyo.pdf";
@@ -115,7 +115,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-25",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-28",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/income-male-800/",
 };
 
@@ -148,7 +148,7 @@ export default function KnowledgeIncomeMale800() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           30歳・年収800万円の男性の婚活｜30代前半の未婚男性の年収分布と、年収800万円以上の男性の結婚経験
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月25日（統計値は同日に e-Stat の統計表、国税庁・国立社会保障・人口問題研究所の公表資料、IBJ の公開資料で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月28日（国税庁の民間給与実態統計調査を令和7年分に更新。そのほかの統計値は2026年12月25日に e-Stat の統計表、国立社会保障・人口問題研究所の公表資料、IBJ の公開資料で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -157,7 +157,7 @@ export default function KnowledgeIncomeMale800() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>総務省の令和4年就業構造基本調査によると、30〜34歳の働いている未婚男性のうち<strong>年収800万円以上の方は41,700人（2.9%）</strong>で、約34人に1人の割合です。最も多い年収階級は300〜399万円（24.2%）でした（当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>同じ年代で年収800万円以上の男性146,100人のうち、<strong>未婚の方は28.5%</strong>、結婚経験がある方は71.5%です。年収700〜799万円（77.8%）と比べて高いわけではありません（当サイト算出）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和7年国勢調査では、<strong>30歳の男性の60.6%、30歳の女性の49.1%が未婚</strong>です。国税庁の統計による30〜34歳の男性の平均給与は512万円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和7年国勢調査では、<strong>30歳の男性の60.6%、30歳の女性の49.1%が未婚</strong>です。国税庁の統計による30〜34歳の男性の平均給与は529万円です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚の意思がある18〜34歳の未婚女性で、結婚相手の経済力を「重視する」方は39.0%（「考慮する」を含めると90.3%）です。IBJの成婚白書では、<strong>30〜34歳・年収800〜900万円の男性の成婚率は63%</strong>でした。</span></li>
           </ul>
         </div>
@@ -191,10 +191,10 @@ export default function KnowledgeIncomeMale800() {
           <div className="space-y-3 text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
             <p>30〜34歳の働く未婚男性（所得が判明している1,417,500人）のうち、年収800万円以上の方は41,700人で2.9%でした。年収500万円以上では20.7%、600万円以上では9.2%、700万円以上では4.5%です。年収の条件を800万円以上にすると、600万円以上と比べて該当する方は約3分の1になります（いずれも当サイト算出）。</p>
             <p>年齢別にみると、働く未婚男性のうち年収800万円以上の方は25〜29歳で1.1%、35〜39歳で3.9%、40〜44歳で4.4%です。既婚の方を含む30〜34歳の男性有業者全体では4.9%で、未婚男性に限ると割合が下がります（当サイト算出）。</p>
-            <p>参考として、国税庁の令和6年分民間給与実態統計調査では、1年を通じて勤務した30〜34歳の男性の平均給与は512万円です。既婚・未婚を合わせた値で、調査の対象と年次は上の表と異なります。</p>
+            <p>参考として、国税庁の令和7年分民間給与実態統計調査では、1年を通じて勤務した30〜34歳の男性の平均給与は529万円です。既婚・未婚を合わせた値で、調査の対象と年次は上の表と異なります。</p>
           </div>
           <p className="text-xs text-[#2C2C2C]/55">
-            出典：総務省「令和4年就業構造基本調査」<a href={ES_T40} {...ext}>第40表「男女、配偶関係、年齢、従業上の地位・雇用形態・起業の有無、所得（主な仕事からの年間収入・収益）、教育別人口（有業者）－全国」</a>（男・従業上の地位総数・教育総数、e-Stat、{CHECKED}確認）。人数は表の値（百人単位で表章）で、割合・合計は当サイト算出です。割合の分母は所得が不詳の方（30,100人）を除いた人数です。平均給与は<a href={NTA_URL} {...ext}>国税庁「令和6年分 民間給与実態統計調査」</a>（<a href={NTA_PDF} {...ext}>調査結果報告 PDF</a>）第14図「年齢階層別の平均給与」（{CHECKED}確認）。
+            出典：総務省「令和4年就業構造基本調査」<a href={ES_T40} {...ext}>第40表「男女、配偶関係、年齢、従業上の地位・雇用形態・起業の有無、所得（主な仕事からの年間収入・収益）、教育別人口（有業者）－全国」</a>（男・従業上の地位総数・教育総数、e-Stat、{CHECKED}確認）。人数は表の値（百人単位で表章）で、割合・合計は当サイト算出です。割合の分母は所得が不詳の方（30,100人）を除いた人数です。平均給与は<a href={NTA_URL} {...ext}>国税庁「令和7年分 民間給与実態統計調査」</a>の統計表<a href={NTA_T10} {...ext}>第10表 その3 平均給与</a>（合計・男、Excel、2026年12月28日確認。千円単位の値を万円に四捨五入）。
           </p>
         </section>
 

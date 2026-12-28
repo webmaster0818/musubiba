@@ -9,7 +9,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・区が東京都の結婚支援事業（TOKYOふたりSTORY・TOKYO縁結び・交流イベント・Web相談）を案内していること：千代田区「東京都 結婚支援事業についてのお知らせ」（2025年10月10日更新）
 // ・次世代育成住宅助成（親元近居助成の対象は区内に引き続き5年以上居住する親がいる新婚世帯・子育て世帯、新婚世帯は婚姻届出日から2年以内の夫婦またはパートナーシップ関係の方のみの世帯、区内転居助成は子育て世帯のみ、2人世帯の年間所得189万6千円〜1,038万8千円・専有面積30.0平方メートル以上、2人世帯の家賃助成は1年目月44,000円〜8年目月16,000円、転居費用助成一律10万円（初回のみ）、原則として契約締結前に仮申請、先着順、問い合わせ 住宅課住宅管理係 03-5211-4319）：千代田区「次世代育成住宅助成」（2026年7月5日更新）。8年間の合計は当サイト算出（世帯人数が2人のまま変わらない場合）
 // ・千代田区の婚姻件数・離婚件数（平成14年〜令和6年）：東京都保健医療局「人口動態統計 年次推移（区市町村別）」婚姻・離婚件数（CSV）。増減・倍率は当サイト算出
-// ・千代田区・特別区部・全国の年齢別未婚者数・配偶関係不詳：総務省統計局「令和2年国勢調査 人口等基本集計」第4-3表（e-Stat）。未婚率（配偶関係不詳を除いて算出）・未婚者数の合計・男女差・不詳の割合は当サイト算出
+// ・千代田区・特別区部・全国の年齢別未婚者数・配偶関係不詳：総務省統計局「令和7年国勢調査 人口等基本集計（不詳補完値）」第4-3表（e-Stat）。未婚率（配偶関係不詳を除いて算出）・未婚者数の合計・男女差・不詳の割合は当サイト算出
 // ・TOKYO縁結びの入会条件（18歳以上の独身・都内在住・在勤・在学）・登録料11,000円（2年間）・累計入会申込数約42,000人（令和8年11月15日時点）：TOKYOふたりSTORY「AIマッチングシステム」
 // ・お試し結婚相談（実施期間 令和8年6月8日〜令和9年3月31日・全888人・毎月111名先着順・一人1回限り・A/Bコース・交際サポートは対象外）：TOKYOふたりSTORY「お試し結婚相談」。報道発表（2026年5月25日）時点の期間は令和9年1月31日まで
 // ・千代田区内の相談所（名称・所在地）：当サイトの相談所データベース data-agencies-tokyo.json（Googleマップの公開情報、2026年8月18日取得）。所在地が千代田区の相談所は7件（有楽町3・丸の内2・紀尾井町1・九段南1）で、いずれも個別ページあり。外神田・神田・台東区秋葉原を所在地とする相談所は0件。台東区は3件（上野2丁目・上野3丁目・蔵前1丁目、/knowledge/ueno/ で紹介）。料金・評点は掲載しない
@@ -22,7 +22,7 @@ const CHIYODA_KEKKONSHIEN_URL = `${CHIYODA}/koho/kurashi/volunteer/tokyo-kekkons
 const CHIYODA_JISEDAI_URL = `${CHIYODA}/koho/machizukuri/sumai/jose/jisedai.html`;
 const HOKENIRYO_KUSHI_URL = "https://www.hokeniryo.metro.tokyo.lg.jp/kiban/chosa_tokei/jinkodotaitokei/kushityosonbetsu";
 const HOKENIRYO_KON_CSV_URL = "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/05konninnrikon-1-csv";
-const CENSUS_URL = "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032142476&fileKind=0";
+const CENSUS_URL = "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040506666&fileKind=0";
 const FS = "https://www.futari-story.metro.tokyo.lg.jp";
 const ENMUSUBI_URL = `${FS}/ai-matching/`;
 const OTAMESHI_URL = `${FS}/ai-matching/otameshi/introduction.html`;
@@ -43,22 +43,22 @@ const marriages = [
   { year: "令和6年", kon: "604", rikon: "115" },
 ];
 
-// 令和2年国勢調査 第4-3表（国籍総数）。未婚率は 未婚 ÷（総数 − 配偶関係不詳）で当サイト算出
+// 令和7年国勢調査（不詳補完値・2026-12-28 確認。令和2年から更新）第4-3表（国籍総数）。未婚率は 未婚 ÷（総数 − 配偶関係不詳）で当サイト算出
 const census = [
-  { age: "25〜29歳", cM: "78.7%", cF: "65.7%", kuM: "77.0%", kuF: "69.5%", jpM: "72.9%", jpF: "62.4%" },
-  { age: "30〜34歳", cM: "49.3%", cF: "34.7%", kuM: "48.7%", kuF: "40.9%", jpM: "47.4%", jpF: "35.2%" },
-  { age: "35〜39歳", cM: "31.6%", cF: "22.4%", kuM: "34.0%", kuF: "27.6%", jpM: "34.5%", jpF: "23.6%" },
-  { age: "40〜44歳", cM: "25.8%", cF: "19.8%", kuM: "28.3%", kuF: "23.3%", jpM: "29.1%", jpF: "19.4%" },
-  { age: "45〜49歳", cM: "20.6%", cF: "20.6%", kuM: "27.5%", kuF: "22.5%", jpM: "27.2%", jpF: "17.6%" },
+  { age: "25〜29歳", cM: "86.1%", cF: "75.3%", kuM: "83.7%", kuF: "78.1%", jpM: "77.1%", jpF: "68.9%" },
+  { age: "30〜34歳", cM: "63.4%", cF: "49.3%", kuM: "61.2%", kuF: "53.2%", jpM: "53.8%", jpF: "41.9%" },
+  { age: "35〜39歳", cM: "49.0%", cF: "33.7%", kuM: "47.8%", kuF: "39.8%", jpM: "41.7%", jpF: "29.7%" },
+  { age: "40〜44歳", cM: "36.1%", cF: "25.0%", kuM: "38.9%", kuF: "31.1%", jpM: "34.4%", jpF: "23.1%" },
+  { age: "45〜49歳", cM: "31.1%", cF: "24.7%", kuM: "34.3%", kuF: "27.8%", jpM: "30.6%", jpF: "20.4%" },
 ];
 
-// 同表の千代田区の未婚者数（国籍総数・人）。差は当サイト算出（マイナスは女性が多いことを示す）
+// 同表の千代田区の未婚者数（国籍総数・人）。差は当サイト算出
 const singles = [
-  { age: "25〜29歳", m: "1,559", f: "1,235", diff: "324" },
-  { age: "30〜34歳", m: "1,049", f: "745", diff: "304" },
-  { age: "35〜39歳", m: "771", f: "544", diff: "227" },
-  { age: "40〜44歳", m: "645", f: "512", diff: "133" },
-  { age: "45〜49歳", m: "502", f: "533", diff: "−31（女性が多い）" },
+  { age: "25〜29歳", m: "2,547", f: "1,844", diff: "703" },
+  { age: "30〜34歳", m: "1,819", f: "1,218", diff: "601" },
+  { age: "35〜39歳", m: "1,298", f: "820", diff: "478" },
+  { age: "40〜44歳", m: "1,076", f: "665", diff: "411" },
+  { age: "45〜49歳", m: "913", f: "688", diff: "225" },
 ];
 
 // 千代田区「次世代育成住宅助成」家賃助成額一覧（新婚世帯＝2人世帯・親元近居、月額）
@@ -129,7 +129,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-04",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-28",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/akihabara/",
 };
 
@@ -160,7 +160,7 @@ export default function KnowledgeAkihabara() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           秋葉原で結婚相談所を探す方へ：千代田区のTOKYO縁結び登録料の全額助成、新婚世帯の住宅助成、区の婚姻件数と年代別未婚率、区内の相談所
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月4日（区の取組は同日に千代田区公式サイト、婚姻件数は東京都保健医療局の人口動態統計、未婚率は令和2年国勢調査、都の事業はTOKYOふたりSTORYと東京都の報道発表で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月28日（区の取組は2026年12月4日に千代田区公式サイト、婚姻件数は東京都保健医療局の人口動態統計、未婚率は令和7年国勢調査（2026年12月28日に更新）、都の事業はTOKYOふたりSTORYと東京都の報道発表で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -254,10 +254,10 @@ export default function KnowledgeAkihabara() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">千代田区の年代別未婚率と未婚者数（令和2年国勢調査・当サイト算出）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">千代田区の年代別未婚率と未婚者数（令和7年国勢調査・当サイト算出）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              令和2年国勢調査の配偶関係別人口から、千代田区・東京都特別区部・全国の未婚率を当サイトで算出しました。未婚率は「未婚者数 ÷（総数 − 配偶関係不詳）」で計算しています。
+              令和7年国勢調査（2025年10月1日現在・不詳補完値）の配偶関係別人口から、千代田区・東京都特別区部・全国の未婚率を当サイトで算出しました。未婚率は「未婚者数 ÷（総数 − 配偶関係不詳）」で計算しています。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
@@ -278,7 +278,7 @@ export default function KnowledgeAkihabara() {
               </table>
             </div>
             <p>
-              千代田区の男性の未婚率は、25〜34歳では特別区部をやや上回る一方、35歳以上では特別区部を下回り、45〜49歳では20.6%と特別区部（27.5%）より6.9ポイント低くなっています。女性はすべての年齢階級で特別区部を下回り、30〜34歳では34.7%と特別区部（40.9%）より6.2ポイント低い値です。
+              千代田区の男性の未婚率は、25〜39歳では特別区部を上回る一方、40〜49歳では特別区部を下回り、45〜49歳では31.1%と特別区部（34.3%）より3.2ポイント低くなっています。女性はすべての年齢階級で特別区部を下回り、30〜34歳では49.3%と特別区部（53.2%）より3.9ポイント低い値です。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[480px] text-sm border border-[#E5DCCF]">
@@ -292,14 +292,14 @@ export default function KnowledgeAkihabara() {
                       <td className={td}>{s.diff}人</td>
                     </tr>
                   ))}
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>25〜49歳 計</td><td className={td}>4,526人</td><td className={td}>3,569人</td><td className={td}>957人</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>25〜49歳 計</td><td className={td}>7,653人</td><td className={td}>5,235人</td><td className={td}>2,418人</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              千代田区の25〜49歳の未婚者は男性4,526人・女性3,569人で、未婚女性100人に対して未婚男性は126.8人です（当サイト算出）。45〜49歳のみ未婚女性が未婚男性より31人多くなっています。ただし、千代田区は配偶関係が「不詳」の方の割合が高く、25〜29歳の男性では32.9%（特別区部25.6%、全国10.3%）です。未婚率は不詳を除いて計算しているため実際の値とずれる可能性があり、2020年10月時点の値である点にもご留意ください。
+              千代田区の25〜49歳の未婚者は男性7,653人・女性5,235人で、未婚女性100人に対して未婚男性は146.2人です（当サイト算出）。25〜49歳のすべての年齢階級で、未婚男性が未婚女性より多くなっています。この集計は、配偶関係が「不詳」の方を統計局が補完した値（不詳補完値）によるものです。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CENSUS_URL} {...ext}>総務省統計局「令和2年国勢調査 人口等基本集計」第4-3表 男女，年齢（5歳階級），配偶関係別人口（e-Stat、Excel）</a>（2026年12月4日確認）。未婚率・合計・差・比率・不詳の割合は同表の国籍総数の値から当サイトが算出しました。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CENSUS_URL} {...ext}>総務省統計局「令和7年国勢調査 人口等基本集計（不詳補完値）」第4-3表 男女，年齢（5歳階級），配偶関係別人口（e-Stat、Excel）</a>（2026年12月28日確認）。未婚率・合計・差・比率は同表の国籍総数の値から当サイトが算出しました。</p>
           </div>
         </section>
 

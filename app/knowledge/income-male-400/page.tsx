@@ -9,9 +9,9 @@ import AuthorBox from "@/components/AuthorBox";
 //   fileKind=0 で xlsx を取得。fileKind=4 は「ページが見つかりません」が返った）。教育＝総数の列を使用。
 //   この表の配偶関係は「総数」と「うち未婚」の2区分のみで、有配偶・死別・離別の内訳はない。そのため本ページの「結婚経験がある割合」は（総数－未婚）÷総数で、
 //   有配偶率ではない（死別・離別を含む）。割合の分母は所得不詳を除く所得階級の合計。合計・割合はすべて当サイト算出
-// ・男性の給与階級別給与所得者数（令和2〜6年分）・男性の平均給与587万円・男性給与所得者2,925万人・400万円超500万円以下が最多（493万人・16.9%）：
-//   国税庁「令和6年分 民間給与実態統計調査」（R06_000.pdf）第1部 概要・第16表「給与階級別給与所得者数・構成割合」。400万円超の人数・割合は当サイト算出
-// ・男性の年齢階層別平均給与（25〜29歳4,376千円・30〜34歳5,116千円・35〜39歳5,738千円・40〜44歳6,295千円・45〜49歳6,630千円）：同 第10表 その3 平均給与「合計」行
+// ・男性の給与階級別給与所得者数（令和3年分・令和7年分）・男性の平均給与597万円・男性給与所得者2,934万人・400万円超500万円以下が最多（487万人・16.6%）：
+//   国税庁「令和7年分 民間給与実態統計調査」（2025_001.pdf、2026-12-28 確認。令和6年分から更新）第1部 概要・第16表「給与階級別給与所得者数・構成割合」。400万円超の人数・割合は当サイト算出
+// ・男性の年齢階層別平均給与（25〜29歳4,596千円・30〜34歳5,287千円・35〜39歳5,977千円・40〜44歳6,478千円・45〜49歳6,826千円）：同 統計表（全国計表 2025_10.xlsx）第10表 その3 平均給与「合計」行
 // ・リングベルの入会資格（男性20〜49歳・年収500万円以上かつ安定した職業・収入証明書で確認）、収入証明は1年分の書類で見込み年収は不可：公式トップ・公式FAQ
 // ・IBJメンバーズの入会資格（男性25〜44歳・年齢とエリア別の年収基準・昨年度1年間の収入が対象・資産3,000万円以上は対象・男性のパート/アルバイトは対象外、
 //   女性20〜39歳・年収250万円以上）：公式「よくあるご質問」。公式サイトは2026年12月4日にリニューアルしており、当サイトの /review/ibj-members/ も同日に新条件へ更新済み。
@@ -23,8 +23,9 @@ import AuthorBox from "@/components/AuthorBox";
 //   年収が結婚に与える因果関係（統計は同時点の分布のみ）、IBJ男性会員の年収区分「~399万円」の下限（グラフでは300万円未満の次の区分として表示）
 
 const ES_T40 = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040077301";
-const NTA_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2024/minkan.htm";
-const NTA_PDF = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2024/pdf/R06_000.pdf";
+const NTA_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/minkan.htm";
+const NTA_PDF = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/pdf/2025_001.pdf";
+const NTA_T10 = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/excel/2025_10.xlsx";
 const RINGBELL_URL = "https://ringbell-marriage.com/";
 const RINGBELL_FAQ = "https://ringbell-marriage.com/faq";
 const IBJM_FAQ = "https://www.loungemembers.com/faq";
@@ -51,24 +52,24 @@ const married = [
   { age: "40〜44歳", v: ["37.8", "47.7", "61.6", "73.6", "80.0", "85.8", "90.5"] },
 ];
 
-// 民間給与実態統計調査 第16表（男・令和6年分、千人・%）
+// 民間給与実態統計調査 第16表（男・令和7年分、千人・%）
 const ntaDist = [
-  { label: "300万円以下", n: 5225, p: "17.9" },
-  { label: "300万円超 400万円以下", n: 4175, p: "14.3" },
-  { label: "400万円超 500万円以下", n: 4931, p: "16.9" },
-  { label: "500万円超 600万円以下", n: 4290, p: "14.7" },
-  { label: "600万円超 700万円以下", n: 3019, p: "10.3" },
-  { label: "700万円超 1,000万円以下", n: 4750, p: "16.2" },
-  { label: "1,000万円超", n: 2860, p: "9.8" },
+  { label: "300万円以下", n: 5276, p: "18.0" },
+  { label: "300万円超 400万円以下", n: 3950, p: "13.5" },
+  { label: "400万円超 500万円以下", n: 4867, p: "16.6" },
+  { label: "500万円超 600万円以下", n: 4274, p: "14.6" },
+  { label: "600万円超 700万円以下", n: 3100, p: "10.6" },
+  { label: "700万円超 1,000万円以下", n: 4871, p: "16.6" },
+  { label: "1,000万円超", n: 2999, p: "10.2" },
 ];
 
 // 同 第10表 その3（男・合計、千円）
 const ntaAge = [
-  { age: "25〜29歳", avg: 4376 },
-  { age: "30〜34歳", avg: 5116 },
-  { age: "35〜39歳", avg: 5738 },
-  { age: "40〜44歳", avg: 6295 },
-  { age: "45〜49歳", avg: 6630 },
+  { age: "25〜29歳", avg: 4596 },
+  { age: "30〜34歳", avg: 5287 },
+  { age: "35〜39歳", avg: 5977 },
+  { age: "40〜44歳", avg: 6478 },
+  { age: "45〜49歳", avg: 6826 },
 ];
 
 export const metadata: Metadata = {
@@ -89,7 +90,7 @@ const faqs = [
   },
   {
     q: "男性の年収400万円は平均と比べて低いですか？",
-    a: "国税庁の令和6年分民間給与実態統計調査では、1年を通じて勤務した男性の平均給与は587万円で、年間給与400万円超500万円以下の方が493万人（16.9%）ともっとも多い層です。年齢階層別の男性の平均給与は25〜29歳が437.6万円、30〜34歳が511.6万円で、20代後半では400万円台が平均に近い水準です。",
+    a: "国税庁の令和7年分民間給与実態統計調査では、1年を通じて勤務した男性の平均給与は597万円で、年間給与400万円超500万円以下の方が487万人（16.6%）ともっとも多い層です。年齢階層別の男性の平均給与は25〜29歳が459.6万円、30〜34歳が528.7万円で、20代後半では400万円台後半が平均に近い水準です。",
   },
   {
     q: "年収400万円で入会できる結婚相談所はありますか？",
@@ -115,7 +116,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-04",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-28",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/income-male-400/",
 };
 
@@ -147,7 +148,7 @@ export default function KnowledgeIncomeMale400() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           年収400万円の男性と結婚｜未婚男性の年収分布と、年収別にみた結婚経験の割合
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月4日（統計値は同日に e-Stat の令和4年就業構造基本調査の統計表と国税庁の公表資料で確認。結婚相談所の入会条件は同日に各社の公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月28日（国税庁の民間給与実態統計調査を令和7年分に更新。就業構造基本調査は2026年12月4日に e-Stat の統計表で確認し、結婚相談所の入会条件は同日に各社の公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -156,7 +157,7 @@ export default function KnowledgeIncomeMale400() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>総務省の令和4年就業構造基本調査によると、働いている未婚男性のうち<strong>年収400万円以上の方は30〜34歳で39.7%（約56万人）</strong>、25〜44歳の合計で37.5%（約215万人）でした（当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>年収400〜499万円の男性有業者のうち、<strong>結婚経験がある方は30〜34歳で58.3%、35〜39歳で67.0%</strong>です。年収400万円台で結婚している男性は多く、年収が高い階級ほど割合は高くなります（当サイト算出。因果関係を示すものではありません）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>国税庁の令和6年分民間給与実態統計調査では、1年を通じて勤務した<strong>男性の67.9%が年間給与400万円超</strong>、平均給与は587万円でした（割合は当サイト算出）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>国税庁の令和7年分民間給与実態統計調査では、1年を通じて勤務した<strong>男性の68.6%が年間給与400万円超</strong>、平均給与は597万円でした（割合は当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚相談所の男性の年収条件は、<strong>金額基準なし（定職・安定した収入）から500万円以上まで</strong>相談所によって異なります。年収400万円前後の方は、入会資格を先に確認することをおすすめします。</span></li>
           </ul>
         </div>
@@ -240,11 +241,11 @@ export default function KnowledgeIncomeMale400() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">男性の給与の分布と平均（国税庁 民間給与実態統計調査）</h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            国税庁の令和6年分民間給与実態統計調査は、民間の事業所に1年を通じて勤務した給与所得者（男性2,925万人）の年間給与の集計です。既婚・未婚の区別はなく、自営業の方は含まれません。
+            国税庁の令和7年分民間給与実態統計調査は、民間の事業所に1年を通じて勤務した給与所得者（男性2,934万人）の年間給与の集計です。既婚・未婚の区別はなく、自営業の方は含まれません。
           </p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full min-w-[480px] text-sm border border-[#E5DCCF]">
-              <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>年間給与額（男性・令和6年分）</th><th className={th}>人数</th><th className={th}>構成比</th></tr></thead>
+              <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>年間給与額（男性・令和7年分）</th><th className={th}>人数</th><th className={th}>構成比</th></tr></thead>
               <tbody>
                 {ntaDist.map((r) => (
                   <tr key={r.label} className="border-t border-[#E5DCCF]"><td className={td}>{r.label}</td><td className={td}>{fmt(r.n)}千人</td><td className={td}>{r.p}%</td></tr>
@@ -254,7 +255,7 @@ export default function KnowledgeIncomeMale400() {
           </div>
           <div className="overflow-x-auto mb-4">
             <table className="w-full min-w-[420px] text-sm border border-[#E5DCCF]">
-              <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>年齢（男性）</th><th className={th}>平均給与（令和6年分）</th></tr></thead>
+              <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>年齢（男性）</th><th className={th}>平均給与（令和7年分）</th></tr></thead>
               <tbody>
                 {ntaAge.map((r) => (
                   <tr key={r.age} className="border-t border-[#E5DCCF]"><td className={td}>{r.age}</td><td className={td}>{man(r.avg)}万円</td></tr>
@@ -263,11 +264,11 @@ export default function KnowledgeIncomeMale400() {
             </table>
           </div>
           <div className="space-y-3 text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            <p>男性で年間給与400万円超の方は1,985万人で、男性給与所得者の<strong>67.9%</strong>です。令和2年分の60.9%から上がっています（いずれも第16表の人数から当サイト算出）。男性で最も多いのは400万円超500万円以下の層（493万人・16.9%）で、男性の平均給与は587万円でした。</p>
-            <p>年齢階層別の男性の平均給与は、25〜29歳が437.6万円、30〜34歳が511.6万円、35〜39歳が573.8万円です。年収400万円は、20代後半では平均に近い水準、30代では平均を下回る水準といえます。お相手の年収を考える際は、年齢とあわせてみることが目安になります。</p>
+            <p>男性で年間給与400万円超の方は2,011万人で、男性給与所得者の<strong>68.6%</strong>です。令和3年分の63.3%から上がっています（いずれも第16表の人数から当サイト算出）。男性で最も多いのは400万円超500万円以下の層（487万人・16.6%）で、男性の平均給与は597万円でした。</p>
+            <p>年齢階層別の男性の平均給与は、25〜29歳が459.6万円、30〜34歳が528.7万円、35〜39歳が597.7万円です。年収400万円は、20代後半の平均を約60万円、30代前半の平均を約130万円下回る水準です（当サイト算出）。お相手の年収を考える際は、年齢とあわせてみることが目安になります。</p>
           </div>
           <p className="text-xs text-[#2C2C2C]/55">
-            出典：<a href={NTA_URL} {...ext}>国税庁「令和6年分 民間給与実態統計調査」</a>（<a href={NTA_PDF} {...ext}>調査結果報告 PDF</a>）第1部 概要、第16表「給与階級別給与所得者数・構成割合」、第10表 その3 平均給与（合計・男）。2026年12月4日確認。表の階級は当サイトが一部を合算しています（300万円以下＝100万円以下〜200万円超300万円以下、700万円超1,000万円以下＝700万円超〜900万円超1,000万円以下、1,000万円超＝1,000万円超1,500万円以下以上の合計）。合算した構成比は人数から当サイト算出です。
+            出典：<a href={NTA_URL} {...ext}>国税庁「令和7年分 民間給与実態統計調査」</a>（<a href={NTA_PDF} {...ext}>調査結果報告 PDF</a>）第1部 概要、第16表「給与階級別給与所得者数・構成割合」、同調査の統計表<a href={NTA_T10} {...ext}>第10表 その3 平均給与</a>（合計・男、Excel）。2026年12月28日確認。表の階級は当サイトが一部を合算しています（300万円以下＝100万円以下〜200万円超300万円以下、700万円超1,000万円以下＝700万円超〜900万円超1,000万円以下、1,000万円超＝1,000万円超1,500万円以下以上の合計）。合算した構成比は人数から当サイト算出です。
           </p>
         </section>
 

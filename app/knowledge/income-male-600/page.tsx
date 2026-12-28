@@ -8,15 +8,15 @@ import AuthorBox from "@/components/AuthorBox";
 //   「男女、配偶関係、年齢、従業上の地位・雇用形態・起業の有無、所得（主な仕事からの年間収入・収益）、教育別人口（有業者）－全国」
 //   （e-Stat statInfId=000040077301、fileKind=0 の xlsx）。男・従業上の地位総数・教育総数の列。配偶関係は「総数」「うち未婚」の2区分のみ。
 //   割合の分母は所得階級の合計＝所得不詳を除く。600万円以上＝600〜699万円以上の合計。割合・合計・結婚経験がある割合はすべて当サイト算出
-// ・男性の給与階級別給与所得者数（令和2年分・令和6年分）、男性の平均給与587万円：国税庁「令和6年分 民間給与実態統計調査」（R06_000.pdf）第1部 概要・第16表。
+// ・男性の給与階級別給与所得者数（令和3年分・令和7年分）、男性の平均給与597万円：国税庁「令和7年分 民間給与実態統計調査」（2025_001.pdf、2026-12-28 確認。令和6年分から更新）第1部 概要・第16表。
 //   600万円超の合計と構成比は人数から当サイト算出
 // ・IBJの男性会員の年収分布（2026年9月時点）：IBJ「数字でIBJチェック！」男女別の年収。600万円以上（〜799万円・〜999万円・1,000万円以上）の合計は当サイト算出
 // ・IBJメンバーズの男性の年収基準（40〜44歳はエリア①650万円以上・エリア②600万円以上・福岡店550万円以上）：公式「よくあるご質問」
 // ・確認できなかったこと：所得階級別の有配偶率、結婚相談所の成婚者の年収分布、2022年10月以降の未婚男性の所得分布
 
 const ES_T40 = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040077301";
-const NTA_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2024/minkan.htm";
-const NTA_PDF = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2024/pdf/R06_000.pdf";
+const NTA_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/minkan.htm";
+const NTA_PDF = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/pdf/2025_001.pdf";
 const IBJ_DATA_URL = "https://www.ibjapan.com/ibj/data/";
 const IBJM_FAQ = "https://www.loungemembers.com/faq";
 
@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: "男性の年収600万円は平均より高いですか？",
-    a: "国税庁の令和6年分民間給与実態統計調査では、1年を通じて勤務した男性の平均給与は587万円で、年間給与600万円超の男性は36.3%でした（当サイト算出）。既婚・未婚を合わせた値です。未婚男性に限ると、年収600万円以上の割合は30代で1割前後に下がります。",
+    a: "国税庁の令和7年分民間給与実態統計調査では、1年を通じて勤務した男性の平均給与は597万円で、年間給与600万円超の男性は37.4%でした（当サイト算出）。既婚・未婚を合わせた値です。未婚男性に限ると、年収600万円以上の割合は30代で1割前後に下がります。",
   },
   {
     q: "年収600万円の条件がある結婚相談所はありますか？",
@@ -84,7 +84,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-07",
-  dateModified: "2026-12-07",
+  dateModified: "2026-12-28",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/income-male-600/",
 };
 
@@ -115,7 +115,7 @@ export default function KnowledgeIncomeMale600() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           年収600万円の男性と婚活｜未婚男性で該当する割合と、年収600万円台の男性の結婚経験
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月7日（統計値は同日に e-Stat の令和4年就業構造基本調査の統計表、国税庁の公表資料、IBJ の公開データで確認。相談所の年収基準は同日に公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月28日（国税庁の民間給与実態統計調査を令和7年分に更新。就業構造基本調査と IBJ の公開データは2026年12月7日に確認し、相談所の年収基準は同日に公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -124,7 +124,7 @@ export default function KnowledgeIncomeMale600() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>総務省の令和4年就業構造基本調査によると、働いている未婚男性のうち<strong>年収600万円以上の方は30〜39歳の合計で約28.7万人（11.2%）</strong>でした。25〜44歳では9.5%です（当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>年収600〜699万円の男性のうち、<strong>結婚経験がある方は30〜34歳で73.5%、35〜39歳で80.4%</strong>です（当サイト算出。因果関係を示すものではありません）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>国税庁の令和6年分民間給与実態統計調査では、男性の平均給与は587万円で、<strong>年間給与600万円超の男性は36.3%</strong>でした。既婚の方を含む値のため、未婚男性に限った割合より高くなります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>国税庁の令和7年分民間給与実態統計調査では、男性の平均給与は597万円で、<strong>年間給与600万円超の男性は37.4%</strong>でした。既婚の方を含む値のため、未婚男性に限った割合より高くなります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚相談所の年収基準は相談所ごとに異なり、IBJメンバーズでは<strong>40〜44歳の基準が600万円以上〜650万円以上</strong>（エリアによる。福岡店は550万円以上）です。</span></li>
           </ul>
         </div>
@@ -200,11 +200,11 @@ export default function KnowledgeIncomeMale600() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">男性の平均給与と年収600万円の位置（国税庁）</h2>
           <div className="space-y-3 text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            <p>国税庁の令和6年分民間給与実態統計調査によると、1年を通じて勤務した男性の給与所得者2,925万人の平均給与は<strong>587万円</strong>です。年間給与600万円超の男性は10,629千人で<strong>36.3%</strong>、令和2年分の30.5%から上がっています（合計と構成比は第16表の人数から当サイト算出）。600万円超700万円以下の区分は3,019千人（10.3%）でした。</p>
+            <p>国税庁の令和7年分民間給与実態統計調査によると、1年を通じて勤務した男性の給与所得者2,934万人の平均給与は<strong>597万円</strong>です。年間給与600万円超の男性は10,970千人で<strong>37.4%</strong>、令和3年分の31.9%から上がっています（合計と構成比は第16表の人数から当サイト算出）。600万円超700万円以下の区分は3,100千人（10.6%）でした。</p>
             <p>この値は既婚の方を含む全体の分布で、自営業の方は含まれません。上の就業構造基本調査のとおり、未婚男性に限ると年収600万円以上の割合は30代で1割前後です。「平均程度の年収」という感覚で条件を決めると、未婚の方の中では該当する方が少なくなる点にご留意ください。</p>
           </div>
           <p className="text-xs text-[#2C2C2C]/55">
-            出典：<a href={NTA_URL} {...ext}>国税庁「令和6年分 民間給与実態統計調査」</a>（<a href={NTA_PDF} {...ext}>調査結果報告 PDF</a>）第1部 概要、第16表「給与階級別給与所得者数・構成割合」（男）。2026年12月7日確認。
+            出典：<a href={NTA_URL} {...ext}>国税庁「令和7年分 民間給与実態統計調査」</a>（<a href={NTA_PDF} {...ext}>調査結果報告 PDF</a>）第1部 概要、第16表「給与階級別給与所得者数・構成割合」（男）。2026年12月28日確認。
           </p>
         </section>
 

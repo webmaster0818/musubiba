@@ -384,6 +384,8 @@ for (const r of ["/knowledge/nagoya-40dai", "/knowledge/omiai-50dai", "/knowledg
 for (const r of ["/knowledge/35sai-dansei", "/knowledge/fukuoka-20dai", "/compare/sunmarie-vs-ibj-members"]) UPDATED[r] = "2026-12-27";
 // 2026-12-28 深夜2時の回: 競合参考ページ拡張（kwexp）で4本追加
 for (const r of ["/knowledge/shika-ishi", "/knowledge/seikonryou", "/knowledge/kudanshita", "/review/yumi-bridal", "/knowledge"]) UPDATED[r] = "2026-12-28";
+// 2026-12-28 朝③: 国税庁 民間給与実態統計調査を令和7年分に（年収の5ページ）、千代田区の未婚率を令和7年国勢調査に、青森・出雲の締切、フィオーレのキャンペーン終了日、島根・三重の停止告知に年末年始の休み
+for (const r of ["/knowledge/income-male-400", "/knowledge/income-male-600", "/knowledge/income-male-700", "/knowledge/income-male-800", "/knowledge/income-female-500", "/knowledge/akihabara", "/knowledge/aomori", "/knowledge/izumo", "/knowledge/shimane", "/knowledge/mie", "/review/fiore"]) UPDATED[r] = "2026-12-28";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",

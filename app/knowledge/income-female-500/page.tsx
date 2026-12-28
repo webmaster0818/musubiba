@@ -9,8 +9,8 @@ import AuthorBox from "@/components/AuthorBox";
 //   （e-Stat statInfId=000040077301、xlsx を取得して「教育＝総数」列を集計。2023-07-21公開）。年収500万円以上＝「500～599万円」以上の階級の合計。割合・合計は当サイト算出
 // ・未婚女性の人口（15歳以上・有業者と無業者の合計、年齢5歳階級別）：同 地域結果 第1-1表「男女、配偶関係、就業状態・仕事の主従、年齢別人口（15歳以上人口）」の全国行
 //   （e-Stat statInfId=000040077221、xlsx。未婚の有業者数は第40表と一致することを確認）。人口に対する割合は当サイト算出
-// ・女性の給与階級別の給与所得者数・構成比（令和2〜6年分）、男女別の平均給与（女性333万円・男性587万円）、正社員（正職員）の女性の平均給与430万円、
-//   年齢階層別の平均給与（第10表その3「合計」行）：国税庁「令和6年分 民間給与実態統計調査」（R06_000.pdf の結果の概要 第16表・本文、第10表）。500万円超の合計・割合は当サイト算出
+// ・女性の給与階級別の給与所得者数・構成比（令和3・5〜7年分）、男女別の平均給与（女性342万円・男性597万円）、正社員（正職員）の女性の平均給与444万円、
+//   年齢階層別の平均給与（第10表その3「合計」行）：国税庁「令和7年分 民間給与実態統計調査」（2025_001.pdf の結果の概要 第16表・第8表・本文、統計表 2025_10.xlsx。2026-12-28 確認。令和6年分から更新）。500万円超の合計・割合は当サイト算出
 // ・女性の入会資格・収入証明の扱い：リングベル「よくある質問」、婚活サロン marriage pro「入会の流れ」、エン婚活エージェント「よくある質問」（Q17・Q26）、ムスベル「よくある質問」
 //   （いずれも2026-12-04に公式サイトを curl で取得して確認）
 // ・IBJ会員の男女別の年収（2026年9月時点）：IBJ「数字でIBJチェック！」（2026-12-04確認）。階級は「〜399万円」「〜599万円」で500万円の境目がない
@@ -20,8 +20,9 @@ import AuthorBox from "@/components/AuthorBox";
 
 const ESS_T40_URL = "https://www.e-stat.go.jp/stat-search/files?layout=dataset&stat_infid=000040077301";
 const ESS_B1_URL = "https://www.e-stat.go.jp/stat-search/files?layout=dataset&stat_infid=000040077221";
-const NTA_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2024/minkan.htm";
-const NTA_PDF_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2024/pdf/R06_000.pdf";
+const NTA_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/minkan.htm";
+const NTA_PDF_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/pdf/2025_001.pdf";
+const NTA_T10 = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/excel/2025_10.xlsx";
 const RINGBELL_FAQ_URL = "https://ringbell-marriage.com/faq";
 const MPRO_FLOW_URL = "https://prop-p.com/flow/";
 const EN_FAQ_URL = "https://en-konkatsu.com/faq/";
@@ -41,30 +42,31 @@ const rows = [
   { age: "45〜49歳", worker: 718400, o500: 137500, o400: 222600, pop: 867100, sWorker: 437800, sO500: 128900, mWorker: 1117600, mO500: 305500, allWorker: 3792900, allO500: 514700 },
 ];
 
-// 令和6年分 民間給与実態統計調査 第16表（女性・1年を通じて勤務した給与所得者、千人）
+// 令和7年分 民間給与実態統計調査 第16表（女性・1年を通じて勤務した給与所得者、千人）
 const ntaFemale = [
-  { cls: "300万円超 400万円以下", n: 4082, p: "18.5" },
-  { cls: "400万円超 500万円以下", n: 2939, p: "13.3" },
-  { cls: "500万円超 600万円以下", n: 1770, p: "8.0" },
-  { cls: "600万円超 700万円以下", n: 888, p: "4.0" },
-  { cls: "700万円超 800万円以下", n: 478, p: "2.2" },
-  { cls: "800万円超 1,000万円以下", n: 432, p: "1.9" },
-  { cls: "1,000万円超", n: 343, p: "1.6" },
+  { cls: "300万円超 400万円以下", n: 4036, p: "18.1" },
+  { cls: "400万円超 500万円以下", n: 3051, p: "13.7" },
+  { cls: "500万円超 600万円以下", n: 1871, p: "8.4" },
+  { cls: "600万円超 700万円以下", n: 936, p: "4.2" },
+  { cls: "700万円超 800万円以下", n: 537, p: "2.4" },
+  { cls: "800万円超 1,000万円以下", n: 468, p: "2.1" },
+  { cls: "1,000万円超", n: 398, p: "1.8" },
 ];
-const NTA_FEMALE_TOTAL = 22116;
-const NTA_FEMALE_OVER500 = 3911; // 500万円超の合計（千人）
+const NTA_FEMALE_TOTAL = 22294;
+const NTA_FEMALE_OVER500 = 4210; // 500万円超の合計（千人）
 const ntaTrend = [
-  { year: "令和2年分（2020年）", over: 2574, total: 20762 },
+  { year: "令和3年分（2021年）", over: 2828, total: 21541 },
   { year: "令和5年分（2023年）", over: 3286, total: 21887 },
-  { year: "令和6年分（2024年）", over: NTA_FEMALE_OVER500, total: NTA_FEMALE_TOTAL },
+  { year: "令和6年分（2024年）", over: 3911, total: 22116 },
+  { year: "令和7年分（2025年）", over: NTA_FEMALE_OVER500, total: NTA_FEMALE_TOTAL },
 ];
 // 第10表その3 年齢階層別の平均給与（千円）
 const ntaByAge = [
-  { age: "25〜29歳", f: 3701, m: 4376 },
-  { age: "30〜34歳", f: 3615, m: 5116 },
-  { age: "35〜39歳", f: 3513, m: 5738 },
-  { age: "40〜44歳", f: 3593, m: 6295 },
-  { age: "45〜49歳", f: 3686, m: 6630 },
+  { age: "25〜29歳", f: 3827, m: 4596 },
+  { age: "30〜34歳", f: 3756, m: 5287 },
+  { age: "35〜39歳", f: 3623, m: 5977 },
+  { age: "40〜44歳", f: 3701, m: 6478 },
+  { age: "45〜49歳", f: 3770, m: 6826 },
 ];
 
 const fmt = (n: number) => n.toLocaleString("ja-JP");
@@ -89,7 +91,7 @@ const faqs = [
   },
   {
     q: "女性の平均年収はいくらですか？",
-    a: "国税庁「令和6年分 民間給与実態統計調査」では、1年を通じて勤務した女性の給与所得者の平均給与は333万円（男性は587万円）で、正社員（正職員）の女性に限ると430万円でした。年齢階層別では25〜29歳が370.1万円でもっとも高く、30代・40代も350万〜370万円程度で推移しています。年収が500万円を超える女性は給与所得者の17.7%でした（当サイト算出）。",
+    a: "国税庁「令和7年分 民間給与実態統計調査」では、1年を通じて勤務した女性の給与所得者の平均給与は342万円（男性は597万円）で、正社員（正職員）の女性に限ると444万円でした。年齢階層別では25〜29歳が382.7万円でもっとも高く、30代・40代も360万〜380万円程度で推移しています。年収が500万円を超える女性は給与所得者の18.9%でした（当サイト算出）。",
   },
   {
     q: "結婚相談所に女性の年収条件はありますか？",
@@ -115,7 +117,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-04",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-28",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/income-female-500/",
 };
 
@@ -148,7 +150,7 @@ export default function KnowledgeIncomeFemale500() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           年収500万円以上の女性と結婚するには｜未婚女性の年齢別の該当割合と、結婚相談所での女性の年収の扱い
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月4日（統計値は同日に e-Stat・国税庁の公表資料を取得して当サイトが集計。相談所の入会資格は同日に各社の公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月28日（国税庁の民間給与実態統計調査を令和7年分に更新。就業構造基本調査は2026年12月4日に e-Stat の統計表を取得して当サイトが集計し、相談所の入会資格は同日に各社の公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -242,9 +244,9 @@ export default function KnowledgeIncomeFemale500() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">国税庁の統計でみる女性の年収分布（2024年）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">国税庁の統計でみる女性の年収分布（2025年）</h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            国税庁「令和6年分 民間給与実態統計調査」は、民間の事業所で<strong>1年を通じて勤務した給与所得者</strong>の年間の給与（賞与を含む）を集計しています。配偶関係別の集計はないため、未婚・既婚を合わせた女性全体の値です。
+            国税庁「令和7年分 民間給与実態統計調査」は、民間の事業所で<strong>1年を通じて勤務した給与所得者</strong>の年間の給与（賞与を含む）を集計しています。配偶関係別の集計はないため、未婚・既婚を合わせた女性全体の値です。
           </p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full min-w-[480px] text-sm border border-[#E5DCCF]">
@@ -258,7 +260,7 @@ export default function KnowledgeIncomeFemale500() {
             </table>
           </div>
           <div className="space-y-3 text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            <p>女性の給与所得者{fmt(NTA_FEMALE_TOTAL)}千人のうち、年間給与が500万円を超える人は{pct(NTA_FEMALE_OVER500, NTA_FEMALE_TOTAL)}%でした（当サイト算出。800万円超の階級は当サイトで合算）。もっとも多いのは200万円超300万円以下（19.0%）で、平均給与は<strong>女性333万円・男性587万円</strong>、正社員（正職員）の女性に限ると430万円です。</p>
+            <p>女性の給与所得者{fmt(NTA_FEMALE_TOTAL)}千人のうち、年間給与が500万円を超える人は{pct(NTA_FEMALE_OVER500, NTA_FEMALE_TOTAL)}%でした（当サイト算出。800万円超の階級は当サイトで合算）。もっとも多いのは200万円超300万円以下（18.7%）で、平均給与は<strong>女性342万円・男性597万円</strong>、正社員（正職員）の女性に限ると444万円です。</p>
             <p>500万円を超える女性の割合は、{ntaTrend.map((t) => `${t.year} ${pct(t.over, t.total)}%`).join("、")}と上昇しています（当サイト算出）。</p>
           </div>
           <div className="overflow-x-auto mb-4">
@@ -272,9 +274,9 @@ export default function KnowledgeIncomeFemale500() {
             </table>
           </div>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            女性の平均給与は25〜29歳の370.1万円がもっとも高く、30代・40代も350万〜370万円程度で、男性のように年齢とともに上がる傾向はみられません。年収500万円は、女性全体の平均給与（333万円）を約170万円上回る水準です。
+            女性の平均給与は25〜29歳の382.7万円がもっとも高く、30代・40代も360万〜380万円程度で、男性のように年齢とともに上がる傾向はみられません。年収500万円は、女性全体の平均給与（342万円）を約160万円上回る水準です。
           </p>
-          <p className="text-xs text-[#2C2C2C]/55">出典：<a href={NTA_URL} {...ext}>国税庁「令和6年分 民間給与実態統計調査」</a>（<a href={NTA_PDF_URL} {...ext}>報告書PDF</a>の結果の概要 第16表・本文、第10表その3。2026年12月4日確認）。就業構造基本調査は「500万円以上」、民間給与実態統計調査は「500万円超」で区切っており、対象者（有業者全体と、1年を通じて勤務した給与所得者）や調査年も異なるため、両者の数値は直接比較できません。</p>
+          <p className="text-xs text-[#2C2C2C]/55">出典：<a href={NTA_URL} {...ext}>国税庁「令和7年分 民間給与実態統計調査」</a>（<a href={NTA_PDF_URL} {...ext}>報告書PDF</a>の結果の概要 第16表・第8表と、統計表の<a href={NTA_T10} {...ext}>第10表その3</a>〈Excel〉。2026年12月28日確認）。就業構造基本調査は「500万円以上」、民間給与実態統計調査は「500万円超」で区切っており、対象者（有業者全体と、1年を通じて勤務した給与所得者）や調査年も異なるため、両者の数値は直接比較できません。</p>
         </section>
 
         <section className="mb-12">

@@ -15,7 +15,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・20代の未婚率：総務省統計局「令和7年国勢調査 人口等基本集計」不詳補完値 第4-1表（e-Stat statInfId=000040506664）。全国・国籍総数。
 //   未婚÷（総数－配偶関係「不詳」）。男性20〜24歳 3,076,748÷(3,180,541−25)=96.7%、25〜29歳 2,566,911÷(3,330,331−20)=77.1%、
 //   25歳 599,980÷(674,948−4)=88.9%、29歳 429,328÷(657,996−3)=65.3%。/knowledge/20s-dansei/ の値と一致。
-// ・男性20〜24歳295万円・25〜29歳438万円の平均給与：国税庁「令和6年分 民間給与実態統計調査」（R06_000.pdf）第14図 年齢階層別の平均給与（p.21、図中の数値）。
+// ・男性20〜24歳2,938千円・25〜29歳4,596千円・30〜34歳5,287千円の平均給与：国税庁「令和7年分 民間給与実態統計調査」統計表 第10表 その3（2025_10.xlsx、2026-12-28 確認。令和6年分から更新）。
 // ・IBJの〜29歳男性の年収別成婚率：IBJ「成婚白書 2024年度版」（2024IBJseikon_hakusyo.pdf）p.21 図2_11（図の数値を転記）。成婚率＝成婚者÷（成婚者＋退会者）。
 // ・入会資格：IBJメンバーズ「よくあるご質問」（男性25〜44歳、25〜29歳はエリア①450万円以上・エリア②400万円以上）、
 //   リングベル「よくある質問」（男性満20〜49歳・年収500万円以上かつ安定した職業）。いずれも 2026-12-26 確認。
@@ -24,8 +24,8 @@ import AuthorBox from "@/components/AuthorBox";
 
 const ES_T40 = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040077301";
 const ES_R7_41 = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040506664";
-const NTA_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2024/minkan.htm";
-const NTA_PDF = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2024/pdf/R06_000.pdf";
+const NTA_URL = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/minkan.htm";
+const NTA_T10 = "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/excel/2025_10.xlsx";
 const HAKUSHO24_PDF_URL = "https://www.ibjapan.jp/information/wp-content/uploads/2025/04/2024IBJseikon_hakusyo.pdf";
 const IBJM_FAQ = "https://www.loungemembers.com/faq";
 const RB_FAQ = "https://ringbell-marriage.com/faq";
@@ -96,7 +96,7 @@ const faqs = [
   },
   {
     q: "20代男性の平均年収はいくらですか？",
-    a: "国税庁の令和6年分民間給与実態統計調査では、1年を通じて勤務した男性の平均給与は20〜24歳で295万円、25〜29歳で438万円でした。年収700万円は、25〜29歳の男性の平均給与の約1.6倍にあたります（当サイト算出）。既婚・未婚を合わせた値です。",
+    a: "国税庁の令和7年分民間給与実態統計調査では、1年を通じて勤務した男性の平均給与は20〜24歳で294万円、25〜29歳で460万円でした。年収700万円は、25〜29歳の男性の平均給与の約1.5倍にあたります（当サイト算出）。既婚・未婚を合わせた値です。",
   },
   {
     q: "結婚相談所では、年収700万円台の20代男性は成婚しやすいですか？",
@@ -122,7 +122,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-26",
-  dateModified: "2026-12-26",
+  dateModified: "2026-12-28",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/income-male-700/",
 };
 
@@ -155,7 +155,7 @@ export default function KnowledgeIncomeMale700() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           20代・年収700万円の男性の婚活｜20代の未婚男性で該当する割合と、年収700万円以上の20代男性の未婚割合
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月26日（統計値は同日に e-Stat の統計表、国税庁の公表資料、IBJ の公開資料で確認。相談所の入会資格は同日に公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月28日（国税庁の民間給与実態統計調査を令和7年分に更新。そのほかの統計値は2026年12月26日に e-Stat の統計表、IBJ の公開資料で確認。相談所の入会資格は同日に公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -164,7 +164,7 @@ export default function KnowledgeIncomeMale700() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>総務省の令和4年就業構造基本調査によると、25〜29歳の働いている未婚男性のうち<strong>年収700万円以上の方は44,400人（2.1%）</strong>で、約49人に1人の割合です。20〜24歳を合わせた20代全体では49,500人（1.2%）、20〜24歳だけでは0.26%でした（当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>25〜29歳で年収700万円以上の男性73,900人のうち、<strong>未婚の方は60.1%</strong>です。30〜34歳の同じ年収層（25.9%）と比べると、未婚の方の割合が2倍以上高い年代です（当サイト算出）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和7年国勢調査では、<strong>25〜29歳の男性の77.1%が未婚</strong>です。国税庁の統計による25〜29歳の男性の平均給与は438万円で、年収700万円はその約1.6倍にあたります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和7年国勢調査では、<strong>25〜29歳の男性の77.1%が未婚</strong>です。国税庁の統計による25〜29歳の男性の平均給与は460万円で、年収700万円はその約1.5倍にあたります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの成婚白書では、<strong>29歳以下・年収700〜800万円の男性の成婚率は65%</strong>で、29歳以下の年収区分の中で最も高い値でした。</span></li>
           </ul>
         </div>
@@ -272,11 +272,11 @@ export default function KnowledgeIncomeMale700() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">20代の未婚率と平均給与</h2>
           <div className="space-y-3 text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
             <p>令和7年（2025年）国勢調査の不詳補完値では、男性の未婚率は20〜24歳で<strong>96.7%</strong>、25〜29歳で<strong>77.1%</strong>でした。各歳では25歳の88.9%から29歳の65.3%まで、20代後半の5年間で約24ポイント下がります（未婚率は配偶関係が不詳の方を除いて当サイト算出）。</p>
-            <p>国税庁の令和6年分民間給与実態統計調査では、1年を通じて勤務した男性の平均給与は20〜24歳で295万円、25〜29歳で438万円、30〜34歳で512万円です。年収700万円は25〜29歳の男性の平均給与の約1.6倍（700÷438）にあたります（当サイト算出）。平均給与は既婚・未婚を合わせた値で、調査の対象と年次は就業構造基本調査と異なります。</p>
+            <p>国税庁の令和7年分民間給与実態統計調査では、1年を通じて勤務した男性の平均給与は20〜24歳で294万円、25〜29歳で460万円、30〜34歳で529万円です。年収700万円は25〜29歳の男性の平均給与の約1.5倍（700÷460）にあたります（当サイト算出）。平均給与は既婚・未婚を合わせた値で、調査の対象と年次は就業構造基本調査と異なります。</p>
             <p>20代男性の初婚の年齢や結婚の意思は<Link href="/knowledge/20s-dansei/" className={lk}>20代男性の婚活</Link>、年齢別の平均初婚年齢は<Link href="/knowledge/tekireiki/" className={lk}>結婚適齢期と平均初婚年齢</Link>のページで整理しています。</p>
           </div>
           <p className="text-xs text-[#2C2C2C]/55">
-            出典：総務省統計局「令和7年国勢調査 人口等基本集計」不詳補完値 <a href={ES_R7_41} {...ext}>第4-1表「男女、年齢（各歳）、配偶関係、国籍総数か日本人別人口及び平均年齢（15歳以上）」</a>（全国・国籍総数、e-Stat、{CHECKED}確認）。未婚率＝未婚÷（総数－配偶関係「不詳」）で当サイト算出です。平均給与は<a href={NTA_URL} {...ext}>国税庁「令和6年分 民間給与実態統計調査」</a>（<a href={NTA_PDF} {...ext}>調査結果報告 PDF</a>）第14図「年齢階層別の平均給与」の図中の数値（{CHECKED}確認）。
+            出典：総務省統計局「令和7年国勢調査 人口等基本集計」不詳補完値 <a href={ES_R7_41} {...ext}>第4-1表「男女、年齢（各歳）、配偶関係、国籍総数か日本人別人口及び平均年齢（15歳以上）」</a>（全国・国籍総数、e-Stat、{CHECKED}確認）。未婚率＝未婚÷（総数－配偶関係「不詳」）で当サイト算出です。平均給与は<a href={NTA_URL} {...ext}>国税庁「令和7年分 民間給与実態統計調査」</a>の統計表<a href={NTA_T10} {...ext}>第10表 その3 平均給与</a>（合計・男、Excel、2026年12月28日確認。千円単位の値を万円に四捨五入）。
           </p>
         </section>
 

@@ -296,7 +296,7 @@ export default function KnowledgeKudanshita() {
             <p>
               千代田区の25〜39歳の未婚者は、男性5,664人、女性3,882人です（同表から当サイト集計）。35〜39歳の女性の未婚率は33.7%で、特別区部（39.8%）より6.1ポイント低くなっています。区の人口は少ないため、統計上の差は年ごとに変わりやすい点にご留意ください。
             </p>
-            <p className={note}>出典：<a href={CENSUS_URL} {...ext}>総務省統計局「令和7年国勢調査 人口等基本集計（不詳補完値）」第4-3表</a>（e-Stat、{CENSUS_CHECKED}取得）。国籍総数。未婚率は「未婚 ÷（総数 − 配偶関係不詳）」で当サイトが算出しました。千代田区の該当年齢では配偶関係「不詳」は0人です。令和2年国勢調査による値は<Link href="/knowledge/akihabara/" className="underline">秋葉原（千代田区）のページ</Link>に掲載しています。</p>
+            <p className={note}>出典：<a href={CENSUS_URL} {...ext}>総務省統計局「令和7年国勢調査 人口等基本集計（不詳補完値）」第4-3表</a>（e-Stat、{CENSUS_CHECKED}取得）。国籍総数。未婚率は「未婚 ÷（総数 − 配偶関係不詳）」で当サイトが算出しました。千代田区の該当年齢では配偶関係「不詳」は0人です。同じ表による千代田区の未婚者数と男女差は<Link href="/knowledge/akihabara/" className="underline">秋葉原（千代田区）のページ</Link>に掲載しています。</p>
           </div>
         </section>
 
