@@ -3,18 +3,18 @@ import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
 
-// 数値・条文はすべて一次情報から転記（2026-11-15 確認）。
+// 数値・条文はすべて一次情報から転記（2026-11-15 確認。再婚の割合・婚姻件数・離婚件数は 2026-12-28 に2025年の値へ更新）。
 // ・再婚禁止期間の廃止・嫡出推定の見直し：法務省「民法等の一部を改正する法律（令和4年法律第102号）について」
 // ・条文：民法 第772条・第798条（e-Gov法令検索）。第733条（再婚禁止期間）は「削除」
-// ・再婚件数の割合：厚生労働省「令和6年(2024)人口動態統計月報年計（概数）の概況」表11・結果の概要
-// ・2024年の婚姻件数485,092・離婚件数185,904：同「令和6年（2024）人口動態統計（確定数）の概況」結果の概要（2026-12-26 確認。概数 485,063・185,895 から是正）
+// ・再婚件数の割合：厚生労働省「令和7年(2025)人口動態統計月報年計（概数）の概況」（2026年6月3日公表）結果の概要 図表4-6（2026-12-28 確認。2024年以前の値も同図表と一致、2021年は前回確認値）
+// ・2025年の婚姻件数489,158・離婚件数179,073：同「令和7年（2025）人口動態統計（確定数）の概況」（2026年9月30日公表）結果の概要（2026-12-28 確認。旧記載は2024年確定数 485,092・185,904）
 // ・年齢別の離別割合：国立社会保障・人口問題研究所「人口統計資料集（2024年版）」表6-24（国勢調査2020年・不詳補完値）
 // ・相談所の再婚の扱い：当サイトのレビューページの実査記録（各行に確認日）。オリコン再婚目的部門のサンマリエの得点は 2026-11-15 に再確認
 
 const MOJ_URL = "https://www.moj.go.jp/MINJI/minji07_00315.html";
 const MINPO_URL = "https://laws.e-gov.go.jp/law/129AC0000000089";
-const MHLW_URL = "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai24/index.html";
-const MHLW_KAKUTEI_URL = "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei24/index.html";
+const MHLW_URL = "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai25/index.html";
+const MHLW_KAKUTEI_URL = "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/index.html";
 const IPSS_URL = "https://www.ipss.go.jp/syoushika/tohkei/Popular/Popular2024.asp?chap=6";
 
 const remarriageShare = [
@@ -25,6 +25,7 @@ const remarriageShare = [
   { year: "2022年", h: "18.6", w: "16.0" },
   { year: "2023年", h: "18.5", w: "16.0" },
   { year: "2024年", h: "17.9", w: "15.6" },
+  { year: "2025年", h: "17.5", w: "15.4" },
 ];
 
 const divorced = [
@@ -37,9 +38,9 @@ const divorced = [
 ];
 
 export const metadata: Metadata = {
-  title: "離婚後の再婚｜女性の再婚禁止期間は2024年4月に廃止・婚姻の夫17.9%、妻15.6%が再婚【人口動態統計】",
+  title: "離婚後の再婚｜女性の再婚禁止期間は2024年4月に廃止・婚姻の夫17.5%、妻15.4%が再婚【人口動態統計】",
   description:
-    "女性の再婚禁止期間は民法改正により2024年4月1日に廃止され、離婚後すぐに再婚できるようになりました。2024年の婚姻のうち夫の17.9%・妻の15.6%が再婚です。法改正の内容、年齢別の離別割合、子連れ再婚の養子縁組のルール、再婚の扱いを公表している結婚相談所を一次情報にもとづいて整理しています。",
+    "女性の再婚禁止期間は民法改正により2024年4月1日に廃止され、離婚後すぐに再婚できるようになりました。2025年の婚姻のうち夫の17.5%・妻の15.4%が再婚です。法改正の内容、年齢別の離別割合、子連れ再婚の養子縁組のルール、再婚の扱いを公表している結婚相談所を一次情報にもとづいて整理しています。",
   alternates: { canonical: "/knowledge/saikon/" },
 };
 
@@ -50,7 +51,7 @@ const faqs = [
   },
   {
     q: "再婚する人はどのくらいいますか？",
-    a: "厚生労働省の人口動態統計（2024年・概数）では、全婚姻件数に占める再婚の割合は夫が17.9%、妻が15.6%でした。1995年（夫13.2%・妻11.6%）より高い水準ですが、2015年（夫19.7%・妻16.8%）をピークに緩やかに下がっています。",
+    a: "厚生労働省の人口動態統計（2025年・概数）では、全婚姻件数に占める再婚の割合は夫が17.5%、妻が15.4%でした。1995年（夫13.2%・妻11.6%）より高い水準ですが、2015年（夫19.7%・妻16.8%）をピークに緩やかに下がっています。",
   },
   {
     q: "再婚相手の子どもと養子縁組をするには、家庭裁判所の許可が必要ですか？",
@@ -76,7 +77,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-15",
-  dateModified: "2026-11-15",
+  dateModified: "2026-12-28",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/saikon/",
 };
 
@@ -105,7 +106,7 @@ export default function KnowledgeSaikon() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           離婚後の再婚｜再婚禁止期間の廃止と、再婚の統計・結婚相談所での扱い
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月15日（法令・統計値は同日に法務省・厚生労働省・e-Gov法令検索で確認。相談所の情報は各行に公式確認日を併記）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月28日（再婚の割合・婚姻件数・離婚件数は同日に厚生労働省の公表資料で確認。法令は2026年11月15日に法務省・e-Gov法令検索で確認。相談所の情報は各行に公式確認日を併記）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -113,7 +114,7 @@ export default function KnowledgeSaikon() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>女性の再婚禁止期間は2024年4月1日に廃止</strong>されました。離婚後に待機期間を置く必要はありません（法務省）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2024年の婚姻のうち、<strong>夫の17.9%・妻の15.6%が再婚</strong>でした（厚生労働省 人口動態統計・概数）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の婚姻のうち、<strong>夫の17.5%・妻の15.4%が再婚</strong>でした（厚生労働省 人口動態統計・概数）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>配偶者の子（連れ子）を養子にする場合、<strong>未成年でも家庭裁判所の許可は不要</strong>です（民法第798条ただし書）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚相談所では、<strong>再婚の方の入会可を明記</strong>している相談所や、<strong>再婚向けのコース</strong>を設けている相談所があります。</span></li>
           </ul>
@@ -142,7 +143,7 @@ export default function KnowledgeSaikon() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">再婚の割合の推移</h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            全婚姻件数のうち、夫・妻がそれぞれ再婚である割合です。2024年の婚姻件数は48万5,092組、離婚件数は18万5,904組でした（確定数）。表の再婚の割合は、月報年計（概数）の値です。
+            全婚姻件数のうち、夫・妻がそれぞれ再婚である割合です。2025年の婚姻件数は48万9,158組、離婚件数は17万9,073組でした（確定数）。表の再婚の割合は、月報年計（概数）の値です。
           </p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full min-w-[420px] text-sm border border-[#E5DCCF]">
@@ -154,7 +155,7 @@ export default function KnowledgeSaikon() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-[#2C2C2C]/55">出典：<a href={MHLW_URL} target="_blank" rel="noopener noreferrer" className="underline">厚生労働省「令和6年(2024)人口動態統計月報年計（概数）の概況」</a> 表11・結果の概要（2026年11月15日確認）、婚姻件数・離婚件数は<a href={MHLW_KAKUTEI_URL} target="_blank" rel="noopener noreferrer" className="underline">「令和6年（2024）人口動態統計（確定数）の概況」</a>結果の概要（2026年12月26日確認）。</p>
+          <p className="text-xs text-[#2C2C2C]/55">出典：<a href={MHLW_URL} target="_blank" rel="noopener noreferrer" className="underline">厚生労働省「令和7年(2025)人口動態統計月報年計（概数）の概況」</a> 結果の概要 図表4-6（2026年6月3日公表・2026年12月28日確認）、婚姻件数・離婚件数は<a href={MHLW_KAKUTEI_URL} target="_blank" rel="noopener noreferrer" className="underline">「令和7年（2025）人口動態統計（確定数）の概況」</a>結果の概要（2026年9月30日公表・2026年12月28日確認）。</p>
         </section>
 
         <section className="mb-12">

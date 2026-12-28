@@ -4,8 +4,9 @@ import A8Banner from "@/components/A8Banner";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
 
-// 数値はすべて一次統計・公式公表値から転記（2026-12-01 確認）。
+// 数値はすべて一次統計・公式公表値から転記（2026-12-01 確認。2025年の未婚割合は 2026-12-28 に追加）。
 // ・20〜24歳・25〜29歳・30〜34歳女性の未婚割合と推移（1980〜2020年）：国立社会保障・人口問題研究所「人口統計資料集（2026年版）」表6-24（総務省統計局『国勢調査報告』。2015年・2020年は不詳補完値）
+// ・2025年の20〜24歳・25〜29歳・30〜34歳女性の未婚割合：総務省統計局「令和7年国勢調査 人口等基本集計結果 結果の概要」（2026年9月29日公表）表Ⅲ－２（不詳補完値。2026-12-28 確認）
 // ・未婚女性に対する初婚率（20〜24歳・25〜29歳・30〜34歳、1990〜2020年）：同 表6-9（2020年は不詳補完値にもとづく）
 // ・初婚の妻の平均年齢の推移（1990年25.9歳→2024年29.8歳、同居または挙式時の年齢）：同 表6-12
 // ・各歳別の妻の初婚・再婚件数、届出時の妻の平均初婚年齢29.6歳：厚生労働省「人口動態統計（確定数）」保管統計表 婚姻 第1表「婚姻件数，届出時の年齢（各歳）・夫－妻・初婚－再婚別」
@@ -19,6 +20,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・民間の費用：当サイト /knowledge/cost/ の24社実査値
 // ・確認できなかったこと：第16回出生動向基本調査の報告書・概要に、未婚者の「希望する結婚年齢」の集計は見当たらなかった（本文に記載）
 
+const CENSUS2025_URL = "https://www.stat.go.jp/data/kokusei/2025/kekka/pdf/outline_01.pdf";
 const IPSS_URL = "https://www.ipss.go.jp/syoushika/tohkei/Popular/Popular2026.asp?chap=6";
 const ESTAT_2025_URL = "https://www.e-stat.go.jp/stat-search/files?layout=dataset&stat_infid=000040503822";
 const ESTAT_2024_URL = "https://www.e-stat.go.jp/stat-search/files?layout=dataset&stat_infid=000040320546";
@@ -37,7 +39,7 @@ const YAMANASHI_URL = "https://www.pref.yamanashi.jp/kekkon-portal/jigyo/oshiras
 
 const ext = { target: "_blank", rel: "noopener noreferrer", className: "underline" } as const;
 
-// 表6-24 女性の未婚割合（%）
+// 表6-24 女性の未婚割合（%）。2025年は総務省統計局 令和7年国勢調査 人口等基本集計 結果の概要 表Ⅲ－２
 const mikonTrend = [
   { year: "1980年", a: "77.8", b: "24.0", c: "9.1" },
   { year: "1990年", a: "86.0", b: "40.4", c: "13.9" },
@@ -45,6 +47,7 @@ const mikonTrend = [
   { year: "2010年", a: "89.6", b: "60.3", c: "34.5" },
   { year: "2015年", a: "91.8", b: "63.2", c: "36.6" },
   { year: "2020年", a: "93.0", b: "65.8", c: "38.5" },
+  { year: "2025年", a: "94.9", b: "68.9", c: "41.9" },
 ];
 
 // 表6-9 未婚女性に対する初婚率（‰）
@@ -76,16 +79,16 @@ const fmt = (n: number) => n.toLocaleString("ja-JP");
 const pct = (a: number, b: number) => ((a / b) * 100).toFixed(1);
 
 export const metadata: Metadata = {
-  title: "20代女性の婚活｜25〜29歳の未婚は65.8%、2025年に20代で初婚した女性は26万405人",
+  title: "20代女性の婚活｜25〜29歳の未婚は68.9%、2025年に20代で初婚した女性は26万405人",
   description:
-    "2020年国勢調査では25〜29歳女性の65.8%が未婚でした。2025年の人口動態統計では、初婚の妻の62.9%が20代です。出生動向基本調査の結婚意思、結婚相談所の20代女性のデータ、20代向けの割引と県の登録料無料化を公式情報で整理しています。",
+    "2025年国勢調査では25〜29歳女性の68.9%が未婚でした。2025年の人口動態統計では、初婚の妻の62.9%が20代です。出生動向基本調査の結婚意思、結婚相談所の20代女性のデータ、20代向けの割引と県の登録料無料化を公式情報で整理しています。",
   alternates: { canonical: "/knowledge/20s/" },
 };
 
 const faqs = [
   {
     q: "20代後半の女性で独身の人はどのくらいいますか？",
-    a: "国立社会保障・人口問題研究所が国勢調査（2020年）から算出した値では、25〜29歳女性の未婚割合は65.8%、20〜24歳女性は93.0%でした。1990年の25〜29歳女性は40.4%で、30年間で25.4ポイント上昇しています（差は当サイト算出）。5歳幅の値のため、各歳の目安としてご覧ください。",
+    a: "総務省統計局の令和7年（2025年）国勢調査では、25〜29歳女性の未婚割合は68.9%、20〜24歳女性は94.9%でした（不詳補完値）。1990年の25〜29歳女性は40.4%（国立社会保障・人口問題研究所「人口統計資料集」）で、35年間で28.5ポイント上昇しています（差は当サイト算出）。5歳幅の値のため、各歳の目安としてご覧ください。",
   },
   {
     q: "20代で初婚する女性は1年に何人いますか？",
@@ -119,7 +122,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-01",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-28",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/20s/",
 };
 
@@ -153,14 +156,14 @@ export default function Knowledge20s() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           20代女性の婚活｜未婚割合・各歳別の初婚件数・結婚意思と、結婚相談所の20代向け制度
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月1日（統計値・相談所の公表値・自治体の制度は、いずれも同日に国立社会保障・人口問題研究所、e-Stat、各社・各センターの公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月28日（2025年国勢調査の未婚割合は同日に総務省統計局の公表資料で確認。その他の統計値・相談所の公表値・自治体の制度は、いずれも2026年12月1日に国立社会保障・人口問題研究所、e-Stat、各社・各センターの公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />結論：初婚する女性の6割強は20代で、20代後半は未婚の人がもっとも結婚する年齢層です
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2020年国勢調査では、<strong>25〜29歳女性の65.8%、20〜24歳女性の93.0%が未婚</strong>でした。25〜29歳は1990年（40.4%）から25.4ポイント上昇しています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年国勢調査では、<strong>25〜29歳女性の68.9%、20〜24歳女性の94.9%が未婚</strong>でした。25〜29歳は1990年（40.4%）から28.5ポイント上昇しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年に<strong>20代で初婚の婚姻届を出した女性は{fmt(first20s)}人</strong>で、初婚の妻全体の{pct(first20s, WIFE_FIRST_TOTAL_2025)}%でした。各歳では27歳（{fmt(44471)}人）が最多です（人口動態統計・確定数。構成比は当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>未婚女性1,000人あたりの1年間の初婚数は、<strong>25〜29歳が69.34人</strong>で、年齢層別ではもっとも高い値でした（2020年）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの会員では、20代は<strong>女性会員の16.5%・男性会員の8.3%</strong>です（2026年9月時点）。4社の相談所が20代向けの割引を、富山県・石川県・山梨県が20代向けの無料化や補助を設けています（2026年12月1日確認）。</span></li>
@@ -183,9 +186,9 @@ export default function Knowledge20s() {
             </table>
           </div>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            25〜29歳女性の未婚割合は、1980年の24.0%から2020年の65.8%へと約2.7倍になりました（当サイト算出）。1980年には25〜29歳女性で未婚の人は約4人に1人でしたが、2020年には約3人に2人です。20〜24歳は1990年以降、8割台後半から9割台で推移しています。
+            25〜29歳女性の未婚割合は、1980年の24.0%から2025年の68.9%へと約2.9倍になりました（当サイト算出）。1980年には25〜29歳女性で未婚の人は約4人に1人でしたが、2025年には3人に2人を超えています。20〜24歳は1990年以降、8割台後半から9割台で推移しています。
           </p>
-          <p className="text-xs text-[#2C2C2C]/55">出典：<a href={IPSS_URL} {...ext}>国立社会保障・人口問題研究所「人口統計資料集（2026年版）」</a> 表6-24（総務省統計局『国勢調査報告』。2015年・2020年は不詳補完値。2026年12月1日確認）。倍率は当サイト算出。</p>
+          <p className="text-xs text-[#2C2C2C]/55">出典：<a href={IPSS_URL} {...ext}>国立社会保障・人口問題研究所「人口統計資料集（2026年版）」</a> 表6-24（総務省統計局『国勢調査報告』。2015年・2020年は不詳補完値。2026年12月1日確認）、2025年は<a href={CENSUS2025_URL} {...ext}>総務省統計局「令和7年国勢調査 人口等基本集計結果 結果の概要」</a> 表Ⅲ－２（不詳補完値。2026年9月29日公表・2026年12月28日確認）。倍率は当サイト算出。</p>
         </section>
 
         <section className="mb-12">
