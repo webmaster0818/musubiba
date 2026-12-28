@@ -129,6 +129,7 @@
  *   オーネット（https://onet.co.jp/service/entry/ ・ /service/entry/prestige/ ）・マリッジプロ（https://prop-p.com/price/ ・5プランと中途解約の規定）・
  *   ベルロード（https://online.bell-road.com/plan/ の料金表画像2枚）・P!っと縁結び（https://pi-enmusubi.pipjapan.co.jp/plan/ ・ /faq ・ /news ）を公式で照合し、
  *   FEES・PLAN_FEES・各レビューの料金表の値はすべて一致（金額の変更なし）。6社の FEE_CHECKED を 2026-12-22 に更新。
+ * 2026-12-28: エン婚活エージェントは公式サイトの再開を確認し、https://en-konkatsu.com/price/ ・ /faq/ Q57・Q58 で照合。FEES の値は一致（金額の変更なし）。FEE_CHECKED を 2026-12-28 に更新。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -201,7 +202,7 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   pitto: { date: "2026-12-22" },
   wellsma: { date: "2026-12-16" },
   "niko-bridal": { date: "2026-12-21" },
-  "en-konkatsu": { date: "2026-12-14" },
+  "en-konkatsu": { date: "2026-12-28" },
   "hero-marriage": { date: "2026-12-22" },
   musbell: { date: "2026-12-17" },
   zwei: { date: "2026-12-22" },
@@ -240,7 +241,8 @@ export function feeCheckedOn(slug: string) {
  * 規約を再照合したら、ここを更新すればレビュー本文の確認日表記が追従する。
  */
 export const RULE_CHECKED: Record<string, string> = {
-  "en-konkatsu": "2026-11-26",
+  // 2026-12-28: 公式の復旧後に /repayment-rule/（2026年7月1日改定）・/faq/ を再照合し一致
+  "en-konkatsu": "2026-12-28",
   // 2026-11-26: ムスベル https://www.musbell.co.jp/faq/〈途中で解約できますか？〉（クーリング・オフ 通常8日・プラスコース14日）と /price/ の中途解約の注記で照合し一致
   // 2026-11-30: 同FAQ〈途中で解約できますか？〉（契約期間内の休会可・クーリング・オフ 通常コース8日以内／プラスコース14日以内）で再照合し一致
   musbell: "2026-11-30",
@@ -261,7 +263,8 @@ export const RATE_CHECKED: Record<string, string> = {
   // 2026-11-27: 公式トップ・/price/・/faq/ に成婚率の記載なし。公式ドメイン内の旧ページ2件に表記が残る
   // （/top2/：noindex・旧料金の記載あり「6ヵ月以上活動を続けたお客様の成婚率は30％」、/difference_marriage-agency/：料金比較は2022年1月現在
   //  「6ヵ月未満活動を続けたお客様の成婚率は27%」。算出式はいずれも「年間成婚退会者数÷毎月の平均活動会員数×100」）。
-  "en-konkatsu": "2026-11-27",
+  // 2026-12-28: 公式の復旧後に再照合し、上記の旧ページ2件の表記も変更なし。/faq/ Q38 に「成婚者のうち約80％の方が、活動開始1年以内に成婚」（成婚率ではない）。
+  "en-konkatsu": "2026-12-28",
   // 2026-11-28: 公式「成婚率へのこだわり」（https://www.p-a.jp/visitor/method/）の画像内グラフで 21.7%
   //  （注記※1 年間成婚退会者÷年間平均在籍会員数×100／※3 2023年4月～2024年3月の成婚退会者実績）。
   //  「会員プロフィールと活動実績」（https://www.p-a.jp/introduce/data/）の画像では 49.8%
