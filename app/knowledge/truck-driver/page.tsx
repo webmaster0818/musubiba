@@ -388,6 +388,7 @@ export default function KnowledgeTruckDriver() {
             <Link href="/knowledge/batsuichi/" className={pill}>バツイチの婚活</Link>
             <Link href="/knowledge/omiai-enkyori/" className={pill}>遠距離のお見合い</Link>
             <Link href="/compare/online/" className={pill}>オンライン対応の比較</Link>
+            <Link href="/knowledge/birumen/" className={pill}>ビルメン（ビル設備管理）の未婚率</Link>
             <Link href="/knowledge/cost/" className={pill}>結婚相談所の料金</Link>
           </div>
         </section>
