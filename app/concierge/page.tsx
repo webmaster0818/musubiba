@@ -226,7 +226,7 @@ const agencies: Agency[] = [
     area: ['北海道', '東北', '関東', '中部', '関西', '中国', '四国', '九州'],
     ageRange: ['20代', '30代前半', '30代後半', '40代'],
     budgetCategory: 'mid',
-    features: ['エン・ジャパングループ', '全額返金保証', 'オンライン完結', 'IBJ Online利用可'],
+    features: ['エングループ', '全額返金保証', 'オンライン完結', 'IBJ Online利用可'],
     priority: ['オンライン対応', 'データマッチング', '返金保証'],
     style: ['自分のペースでゆっくり', 'オンライン中心'],
     screenshotSlug: 'en-konkatsu',

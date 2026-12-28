@@ -11,7 +11,7 @@ import { feeOf, yen } from "@/data/fees";
 // ・flags：refund＝破談・破局後の成婚料の返金に言及／own＝自社の再入会の可否・費用・条件を記載／hadan＝そのうち成婚退会後・破談後の再入会に言及／
 //   limit＝再入会の優遇の期限を記載／case＝再入会の例だけを紹介／consult＝成婚退会後の相談を案内／life＝新生活の特典・紹介／none＝いずれも確認できず
 // ・title・本文の社数は flags から計算。社名を直書きしている箇所は、行を変えたら直す。
-// ・エン婚活エージェントは公式サイトが 12-17 にメンテナンス表示（503）のため、Wayback Machine の 2026-11-17 保存版で確認。
+// ・エン婚活エージェントは2026-12-28 に公式のよくあるご質問 Q20 で再確認。
 // ・スマリッジはサービス一時停止中。利用規約のみ確認。naco-do・Code For Marriage の規約は JavaScript 描画のため headless で取得。
 // ・naco-do の利用規約第15条7項：成婚お祝い金の返還を請求する場合として、申告内容の虚偽、架空の成婚などを規定。破談の場合の記載はない。
 //
@@ -52,7 +52,7 @@ const rows: Row[] = [
   {"slug": "excellence-aoyama", "refund": "", "reentry": "成婚退会後の再入会について、「ほぼ半額に近いお値段、または半額」で登録できる再入会コースがあると説明（2023年4月のブログ。料金ページには案内なし）", "support": "", "flags": ["own", "hadan"], "docs": [{"label": "公式ブログ", "url": "https://www.excellence-aoyama.jp/blog/re-enrollment.html"}, {"label": "料金プラン", "url": "https://www.excellence-aoyama.jp/price.html"}]},
   {"slug": "wellsma", "refund": "支払った成婚料は、原則として返金されないと説明（公式コラム）", "reentry": "再入会は可能で、新規入会扱い。必要書類は再提出。公式コラムでは一般的な説明として、破談による再入会でも入会金が再度必要と記載", "support": "新居・家計管理など新生活の準備を支援", "flags": ["refund", "own", "hadan", "life"], "docs": [{"label": "よくある質問", "url": "https://www.wealsma.com/faq/"}, {"label": "成婚料と破談の解説", "url": "https://www.wealsma.com/basic/14572/"}, {"label": "退会の解説", "url": "https://www.wealsma.com/basic/5062/"}]},
   {"slug": "zwei", "refund": "", "reentry": "再入会割：入会料金118,800円が59,400円（50%OFF）、月会費15,950円。一度退会した方が対象で、破談に限定した記載や期限の記載はなし。写真・独身証明などは再提出", "support": "", "flags": ["own"], "docs": [{"label": "再入会割", "url": "https://www.zwei.com/price/reentry/"}, {"label": "よくあるご質問", "url": "https://www.zwei.com/qa/"}]},
-  {"slug": "en-konkatsu", "refund": "", "reentry": "再入会は可能。登録料が再度かかり、各種証明書も再提出（破談に限定した記載はなし）", "support": "", "flags": ["own"], "docs": [{"label": "よくあるご質問 Q20（2026年11月17日の保存版）", "url": "https://web.archive.org/web/20261117185129/https://en-konkatsu.com/faq/"}]},
+  {"slug": "en-konkatsu", "refund": "", "reentry": "再入会は可能。登録料が再度かかり、各種証明書も再提出（破談に限定した記載はなし）", "support": "", "flags": ["own"], "docs": [{"label": "よくあるご質問 Q20（2026年12月28日確認）", "url": "https://en-konkatsu.com/faq/"}]},
   {"slug": "seven", "refund": "一度成婚退会すると、破談になっても成婚料は返金されないと説明（2021年の公式コラム）", "reentry": "別れた後に再度入会する方もいると紹介。費用・条件の記載はなし", "support": "", "flags": ["refund", "case"], "docs": [{"label": "料金の解説", "url": "https://seven-007.net/column/%E7%B5%90%E5%A9%9A%E7%9B%B8%E8%AB%87%E6%89%80%E3%81%AE%E6%96%99%E9%87%91%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/"}, {"label": "スタッフブログ", "url": "https://seven-007.net/blog/1945/"}]},
   {"slug": "ringbell", "refund": "成婚退会後に破局しても、成婚料は原則として返金されないと説明（公式コラム）", "reentry": "", "support": "結婚指輪・住まい探しの特典", "flags": ["refund", "life"], "docs": [{"label": "成婚料の解説", "url": "https://ringbell-marriage.com/column/konkatsu_column/39"}, {"label": "利用規約", "url": "https://ringbell-marriage.com/terms"}, {"label": "成婚後のサポート", "url": "https://ringbell-marriage.com/after-support"}]},
   {"slug": "mars-cafe", "refund": "退会後に破局や婚約解消に至っても、通常は返金されない場合がほとんどと説明（公式ブログ）", "reentry": "", "support": "", "flags": ["refund"], "docs": [{"label": "成婚料の解説", "url": "https://marzcafe.com/blog/kekkonsoudanzyo-seikonryoutoha/"}, {"label": "料金", "url": "https://marzcafe.com/price/"}]},
@@ -307,7 +307,7 @@ export default function KnowledgeSeikonHadan() {
               ))}
             </ul>
             <p className={src}>
-              出典：各社の公式サイト（{CHECKED}確認）。エン婚活エージェントは、同日に公式サイトがメンテナンス中だったため、Wayback Machineに保存された2026年11月17日時点のページで確認しました。スマリッジはサービスを一時停止しています。
+              出典：各社の公式サイト（{CHECKED}確認）。エン婚活エージェントは2026年12月28日に公式の「よくあるご質問」で確認しました。スマリッジはサービスを一時停止しています。
             </p>
           </div>
         </section>
@@ -489,7 +489,6 @@ export default function KnowledgeSeikonHadan() {
               <li>会員だけに交付される契約書面・概要書面の、破談時の成婚料と再入会に関する条項</li>
               <li>エクセレンス青山の再入会コースの現在の金額と条件（確認できた記載は2023年4月のブログのみ）</li>
               <li>ツヴァイの再入会割に、退会からの期限や退会理由の条件があるか</li>
-              <li>エン婚活エージェントの{CHECKED}時点の記載（公式サイトがメンテナンス中）</li>
               <li>婚約破棄に限った調停・訴訟の件数と、慰謝料の平均額</li>
             </ul>
           </div>

@@ -487,6 +487,8 @@ for (const p of ["/review/wellsma", "/review/seven", "/review/ibj-matching"]) UP
 for (const p of ["/review/en-konkatsu", "/review/happy-comecome", "/review/kekkon-hikaku-net", "/review/minaoshi-madoguchi"]) UPDATED[p] = "2026-12-28";
 // 2026-12-28 12:00成長（再対策）: マーズカフェ（成婚STORY集計）、エクセレンス青山（入会条件・ドクターコース）
 for (const p of ["/review/mars-cafe", "/review/excellence-aoyama"]) UPDATED[p] = "2026-12-28";
+// 2026-12-28 12:00成長: エン婚活の公式再開を受け、保存版で引用していた規約・FAQ・コラムを公式で再確認
+for (const p of ["/knowledge/kakemochi", "/knowledge/kinshi-jikou", "/knowledge/seikon-hadan"]) UPDATED[p] = "2026-12-28";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。

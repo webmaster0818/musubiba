@@ -14,10 +14,10 @@ import { feeOf, yen } from "@/data/fees";
 //   naco-do https://naco-do.com/blog/marriage_agency/hanging-out-with-a-marriage-counselor/ （最終更新 2026年2月4日）、Bridalチューリップ https://bridal-tulip.info/wp/?p=12578 （2022-04-16）
 // ・入会の条件に関する記載（condRows 2社）：ベルロード https://online.bell-road.com/sitsu/ 、セブン https://seven-007.net/price/ 〈入会資格〉
 // ・注意点の案内のみ（guideRows 3社）：P!っと縁結び https://pi-enmusubi.pipjapan.co.jp/column/421 、FIORE https://www.total-marriage.com/column/10602/ （2025年2月3日）、
-//   エン婚活エージェント https://en-konkatsu.com/column/35574/ （公式は 503 メンテナンス中。Internet Archive 2026-06-10 保存版で確認）
+//   エン婚活エージェント https://en-konkatsu.com/column/35574/ （2026-12-28 公式で再確認）
 // ・確認できず（noneRows 11社）
 // ・naco-do 利用規約 https://naco-do.com/tos 第2条(3)・第13条・第22条4項（2026年10月22日改定。JavaScript描画のため headless で取得）
-// ・エン婚活エージェント 会員規約 https://en-konkatsu.com/rule/ 第25条（2026年7月1日改定。2026-11-17 保存版で確認）
+// ・エン婚活エージェント 会員規約 https://en-konkatsu.com/rule/ 第25条（2026年7月1日改定。2026-12-28 公式で再確認）
 // ■ 連盟
 // ・IBJ コラム https://www.ibjapan.com/marriage/p_6093/ （投稿日 2019/04/24）、https://www.ibjapan.com/marriage/p_7720/ 、ルール＆マナー https://www.ibjapan.com/success/manners
 // ・日本仲人協会 https://omiaink.com/member/faq/ 、NNR 手引き https://nnrs.nakodo.co.jp/member/document/file/guidance_female.pdf
@@ -45,8 +45,8 @@ const BELL_URL = "https://online.bell-road.com/sitsu/";
 const SEVEN_URL = "https://seven-007.net/price/";
 const PITTO_URL = "https://pi-enmusubi.pipjapan.co.jp/column/421";
 const FIORE_URL = "https://www.total-marriage.com/column/10602/";
-const EN_COLUMN_ARCHIVE = "https://web.archive.org/web/20260610223142/https://en-konkatsu.com/column/35574/";
-const EN_RULE_ARCHIVE = "https://web.archive.org/web/20261117171223/https://en-konkatsu.com/rule/";
+const EN_COLUMN_URL = "https://en-konkatsu.com/column/35574/";
+const EN_RULE_URL = "https://en-konkatsu.com/rule/";
 const IBJ_HEIYOU_URL = "https://www.ibjapan.com/marriage/p_6093/";
 const IBJ_SHINKEN_URL = "https://www.ibjapan.com/marriage/p_7720/";
 const IBJ_MANNERS_URL = "https://www.ibjapan.com/success/manners";
@@ -81,7 +81,7 @@ const condRows: Row[] = [
 const guideRows: Row[] = [
   { name: "P!っと縁結び", quote: "「両方の結婚相談所に掛け持ちすることを伝えましょう」", doc: "公式コラム（2024年9月）", url: PITTO_URL },
   { name: "FIORE（フィオーレ）", quote: "契約書や利用規約に「“掛け持ち禁止”の文言がないかを確認しましょう」", doc: "公式コラム（2025年2月3日）", url: FIORE_URL },
-  { name: "エン婚活エージェント", quote: "加盟連盟が重ならないようにすることと、両方の相談所へ事前に伝えることを案内", doc: "公式コラム（2026年6月10日の保存版）", url: EN_COLUMN_ARCHIVE },
+  { name: "エン婚活エージェント", quote: "加盟連盟が重ならないようにすることと、両方の相談所へ事前に伝えることを案内", doc: "公式コラム（2026年12月28日確認）", url: EN_COLUMN_URL },
 ];
 
 const noneNames = [
@@ -104,7 +104,7 @@ const stopRows: Row[] = [
   { name: "東京フォリパートナー", quote: "お見合い成立中・申込中・返答待ちの間は休会不可。その状態での休会は1件10,000円。休会中は月2,200円", doc: "よくある質問", url: FOLLI_FAQ_URL },
   { name: "nikoブライダル", quote: "申込中・お見合い予定あり・交際進行中は原則休会不可。休会中は月2,200円", doc: "よくあるご質問", url: NIKO_FAQ_URL },
   { name: "流山おおたかの森の相談所", quote: "お見合いの予定がある場合・交際中・申込中の案件が未確定の場合は休会不可。休会は1か月で1,100円", doc: "料金", url: OTAKA_URL },
-  { name: "エン婚活エージェント", quote: "交際中・真剣交際中の場合は交際中止または終了、進行中のお見合いは全てキャンセル扱い。休会中は月7,150円", doc: "会員規約 第25条（2026年11月17日の保存版）", url: EN_RULE_ARCHIVE },
+  { name: "エン婚活エージェント", quote: "交際中・真剣交際中の場合は交際中止または終了、進行中のお見合いは全てキャンセル扱い。休会中は月7,150円", doc: "会員規約 第25条（2026年12月28日確認）", url: EN_RULE_URL },
   { name: "naco-do", quote: "コネクトシップ経由で申し込み、相手の回答を待っている案件は、休会・退会時に1件2,000円", doc: "利用規約 第13条", url: NACO_TOS_URL },
   { name: "セブン結婚相談所", quote: "休会制度なし。進行中の案件がなくなれば退会可。退会・成婚退会の手数料1,800円", doc: "料金", url: SEVEN_URL },
 ];
@@ -267,7 +267,7 @@ export default function KnowledgeKakemochi() {
             <p>
               naco-doの利用規約 第22条4項は、「会員が外部サービスにアカウントを作成していた場合、重複での登録はできないものとします」と定めています。第2条では「外部サービス等」を「当社以外が提供するSNS等のサービス」と定義しており、ほかの結婚相談所の会員登録が含まれるかどうかは条文からは判断できません。公式コラムでは掛け持ちを可能と説明しているため、ほかの相談所に入会中の場合は、申し込み前に確認することをおすすめします。
             </p>
-            <p className={NOTE}>出典：表内の各公式ページ、<a href={NACO_TOS_URL} {...ext}>naco-do 利用規約</a>（2026年10月22日改定）。いずれも{CHECKED}確認。エン婚活エージェントは公式サイトがメンテナンス中のため、Internet Archiveの保存版で確認しました。</p>
+            <p className={NOTE}>出典：表内の各公式ページ、<a href={NACO_TOS_URL} {...ext}>naco-do 利用規約</a>（2026年10月22日改定）。エン婚活エージェントは2026年12月28日、ほかは{CHECKED}に確認しました。</p>
           </div>
         </section>
 
@@ -410,7 +410,6 @@ export default function KnowledgeKakemochi() {
               <li>IBJ・TMS・BIU・NNRの、会員の重複登録に関する規約。TMSとNNRのよくある質問、BIUの公式トップページ、<a href={NNR_PDF_URL} {...ext}>NNRの会員向け手引き</a>、<a href={IBJ_MANNERS_URL} {...ext}>IBJのルール＆マナー</a>には、記載を確認できませんでした。</li>
               <li>日本仲人協会の会員が、ほかの相談所に同時に入会できるかどうか。</li>
               <li>ツヴァイの記載。公式サイトを閲覧できませんでした。</li>
-              <li>エン婚活エージェントの現在の公式ページ。メンテナンス中のため、保存版で確認しています。</li>
               <li>掛け持ちをしている会員の割合と、掛け持ちによって成婚しやすくなるかを示す公的な統計。</li>
             </ul>
             <p>

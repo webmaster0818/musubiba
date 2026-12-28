@@ -12,7 +12,7 @@ import AuthorBox from "@/components/AuthorBox";
 // ・naco-do 利用規約 https://naco-do.com/tos 第6条・第8条・第9条・第11条（2026年10月22日改定。headless で取得）
 // ・リングベル 利用規約 https://ringbell-marriage.com/terms 第2条・第4条・第11条・第12条・第18条（改定日の表示なし）
 // ・スマリッジ 利用規約 https://s-marriage.jp/userpolicy/ 第3条・第11条・第20条（2026年10月13日改定。サービスは不正アクセスにより一時停止中）
-// ・エン婚活エージェント 会員規約 第16条・第24条（2026年7月1日改定）・よくあるご質問 Q47・Q51・Q52。公式は 503 のため Internet Archive 2026-11-17 保存版
+// ・エン婚活エージェント 会員規約 第16条・第24条（2026年7月1日改定）・よくあるご質問 Q47・Q51・Q52。2026-12-28 公式で再確認
 // ・補足：東京フォリパートナー https://folli.jp/faq/ 、オーネット https://onet.co.jp/service/qa/ 、IBJメンバーズ https://www.loungemembers.com/faq 、
 //   パートナーエージェント https://www.p-a.jp/policy/rule/ 、サンマリエ https://www.sunmarie.co.jp/qa/ 、TMS https://www.nakoudonet.com/faq/ 、良縁ネット https://www.yoi-en.com/faq
 // ・件数（7件・9項目・各項目の「禁止と明記」の数）は sources・items・cells から計算している。行を変えると表示も変わる。title の数も合わせて直す。
@@ -28,8 +28,8 @@ const NAKOUDO_FAQ_URL = "https://omiaink.com/member/faq/";
 const NACODO_TOS_URL = "https://naco-do.com/tos";
 const RINGBELL_TERMS_URL = "https://ringbell-marriage.com/terms";
 const SMARRIAGE_TERMS_URL = "https://s-marriage.jp/userpolicy/";
-const EN_RULE_ARCHIVE = "https://web.archive.org/web/20261117171223/https://en-konkatsu.com/rule/";
-const EN_FAQ_ARCHIVE = "https://web.archive.org/web/20261117185129/https://en-konkatsu.com/faq/";
+const EN_RULE_URL = "https://en-konkatsu.com/rule/";
+const EN_FAQ_URL = "https://en-konkatsu.com/faq/";
 const FOLLI_FAQ_URL = "https://folli.jp/faq/";
 const ONET_QA_URL = "https://onet.co.jp/service/qa/";
 const MEMBERS_FAQ_URL = "https://www.loungemembers.com/faq";
@@ -105,8 +105,8 @@ const sources: Source[] = [
     short: "エン婚活",
     kind: "相談所",
     docs: [
-      { label: "会員規約（2026年11月17日の保存版）", url: EN_RULE_ARCHIVE },
-      { label: "よくあるご質問（同）", url: EN_FAQ_ARCHIVE },
+      { label: "会員規約（2026年12月28日確認）", url: EN_RULE_URL },
+      { label: "よくあるご質問（同）", url: EN_FAQ_URL },
     ],
     date: "会員規約は2026年7月1日改定",
   },
@@ -269,8 +269,8 @@ const penaltyRows: PenaltyRow[] = [
   {
     name: "エン婚活エージェント",
     text: "規約や会員の義務に違反した場合、事前の通知なく利用の一時停止または契約の解除。解約された場合は、解約日の属する月の1か月分の利用料金を一括で支払う",
-    at: "会員規約 第24条（2026年11月17日の保存版）",
-    url: EN_RULE_ARCHIVE,
+    at: "会員規約 第24条（2026年12月28日確認）",
+    url: EN_RULE_URL,
   },
 ];
 
@@ -459,7 +459,7 @@ export default function KnowledgeKinshiJikou() {
               </table>
             </div>
             <p className={note}>
-              出典：表内の各公式文書（いずれも{CHECKED}確認）。naco-doの利用規約はブラウザで表示した内容を確認しました。エン婚活エージェントの公式サイトは{CHECKED}時点でメンテナンス中のため、Internet Archiveの2026年11月17日の保存版で確認しています。スマリッジは、公式サイトで不正アクセスによるサービスの一時停止が告知されていますが、利用規約は閲覧できました。件数は当サイトが数えたものです。
+              出典：表内の各公式文書（エン婚活エージェントを除き{CHECKED}確認）。naco-doの利用規約はブラウザで表示した内容を確認しました。エン婚活エージェントは2026年12月28日に公式の会員規約とよくあるご質問で確認しました。スマリッジは、公式サイトで不正アクセスによるサービスの一時停止が告知されていますが、利用規約は閲覧できました。件数は当サイトが数えたものです。
             </p>
           </div>
         </section>
@@ -508,7 +508,7 @@ export default function KnowledgeKinshiJikou() {
               </div>
             ))}
             <p className={note}>
-              出典：<a href={IBJ_MANNERS_URL} {...ext}>IBJ「お見合いと交際のルール＆マナー」</a>・<a href={IBJ_FAQ_URL} {...ext}>同「よくある質問」</a>・<a href={IBJ_SHINKEN_URL} {...ext}>同「結婚相談所の真剣交際とは？」</a>、<a href={NNR_URL} {...ext}>NNR「お見合い・交際～ご成婚までの手引き」男性用</a>、<a href={NAKOUDO_FAQ_URL} {...ext}>日本仲人協会「よくあるご質問」</a>、<a href={NACODO_TOS_URL} {...ext}>naco-do 利用規約</a>、<a href={RINGBELL_TERMS_URL} {...ext}>リングベル 利用規約</a>、<a href={SMARRIAGE_TERMS_URL} {...ext}>スマリッジ 利用規約</a>、エン婚活エージェント <a href={EN_RULE_ARCHIVE} {...ext}>会員規約</a>・<a href={EN_FAQ_ARCHIVE} {...ext}>よくあるご質問</a>（保存版）（いずれも{CHECKED}確認）。
+              出典：<a href={IBJ_MANNERS_URL} {...ext}>IBJ「お見合いと交際のルール＆マナー」</a>・<a href={IBJ_FAQ_URL} {...ext}>同「よくある質問」</a>・<a href={IBJ_SHINKEN_URL} {...ext}>同「結婚相談所の真剣交際とは？」</a>、<a href={NNR_URL} {...ext}>NNR「お見合い・交際～ご成婚までの手引き」男性用</a>、<a href={NAKOUDO_FAQ_URL} {...ext}>日本仲人協会「よくあるご質問」</a>、<a href={NACODO_TOS_URL} {...ext}>naco-do 利用規約</a>、<a href={RINGBELL_TERMS_URL} {...ext}>リングベル 利用規約</a>、<a href={SMARRIAGE_TERMS_URL} {...ext}>スマリッジ 利用規約</a>、エン婚活エージェント <a href={EN_RULE_URL} {...ext}>会員規約</a>・<a href={EN_FAQ_URL} {...ext}>よくあるご質問</a>（エン婚活エージェントは2026年12月28日、ほかは{CHECKED}確認）。
             </p>
           </div>
         </section>
