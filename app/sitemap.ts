@@ -544,6 +544,9 @@ for (const p of [
 for (const p of ["/knowledge/miai-renai", "/knowledge/kousai-kikan"]) UPDATED[p] = "2026-12-29";
 for (const p of ["/knowledge/omiai-oya"]) UPDATED[p] = "2026-12-29";
 
+// 2026-12-30 0:00受け皿強化: P!っと縁結び（違約金の内訳・入会審査・成婚事例6件）とベルロード（お見合いキャンセルの違約金・必要書類・退会時の条件）
+for (const r of ["/review/pitto", "/review/bellroad"]) UPDATED[r] = "2026-12-30";
+
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。
 function agencySlugs(): string[] {
