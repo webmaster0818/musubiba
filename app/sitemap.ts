@@ -540,6 +540,8 @@ for (const p of [
   "/knowledge/truck-driver",
   "/review/naresome",
 ]) UPDATED[p] = "2026-12-29";
+// 12/29 第17回出生動向基本調査の値に更新（tomomi-2・mi26rock 12/28 承認）
+for (const p of ["/knowledge/miai-renai", "/knowledge/kousai-kikan"]) UPDATED[p] = "2026-12-29";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。
