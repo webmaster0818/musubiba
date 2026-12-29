@@ -36,6 +36,7 @@ const ENM_HAPICO_URL = `${ENM}/hapico`;
 const ENM_HAPICO_CITY_PDF_URL = `${ENM}/wp/wp-content/uploads/2026/12/11月末_市町村別相談者登録数.pdf`;
 const ENM_STATUS_PDF_URL = `${ENM}/wp/wp-content/uploads/2026/10/しまコ稼働状況R8.9.30.pdf`;
 const ENM_RAPITA_URL = `${ENM}/archives/4670`;
+const ENM_FLAT_URL = `${ENM}/archives/4764`;
 const ENM_VALENTINE_URL = `${ENM}/archives/4668`;
 const ENM_DOSEDAI_URL = `${ENM}/archives/4730`;
 const PREF_ENMUSUBI_URL = "https://www.pref.shimane.lg.jp/kodomo_kosodate/enmusubi/";
@@ -67,7 +68,8 @@ const plans = [
 // 出雲市内と県内の日程（2026-12-18 時点）
 const schedule = [
   { date: "毎月第2土曜・第4日曜 10:30〜12:30", name: "はぴこ交流サロン 出雲会場（結婚相談会）", place: "出雲市男女共同参画センター（くすのきプラーザ）", cond: "相談・登録は無料。前半1時間は女性限定、後半1時間は男性限定。事前予約制", state: "12月17日時点で通常どおり開催", href: ENM_HAPICO_URL },
-  { date: "2027年1月23日（土）16:00〜18:00", name: "ラピタで婚活（JAしまね出雲地区本部主催）", place: "出雲市今市町（ラピタ本店3階）", cond: "20〜39歳・男女各10名。女性1,000円・男性2,000円", state: "申込締切 2026年12月29日（以降は申込み不可）", href: ENM_RAPITA_URL },
+  { date: "2027年1月23日（土）16:00〜18:00", name: "ラピタで婚活（JAしまね出雲地区本部主催）", place: "出雲市今市町（ラピタ本店3階）", cond: "20〜39歳・男女各10名。女性1,000円・男性2,000円", state: "申込締切 2026年12月29日（12月30日以降は申込み不可）", href: ENM_RAPITA_URL },
+  { date: "2027年1月24日（日）14:00〜16:00", name: "ふらっとカフェ（センター主催）", place: "松江市殿町（しまね縁結びサポートセンター松江センター）", cond: "20〜35歳・男女各6名程度。500円（友達同士での参加は300円）。抽選", state: "申込締切 1月16日17時", href: ENM_FLAT_URL },
   { date: "2027年2月6日（土）13:30〜17:30", name: "しまね恋結び～スイーツ Valentine Party～（島根県主催）", place: "安来市伯太町（別邸母里）", cond: "35〜44歳・男女各15名。1,000円。抽選", state: "申込締切 1月26日", href: ENM_VALENTINE_URL },
   { date: "2027年2月6日（土）", name: "同世代トーク～お友達からはじめよう～（センター主催）", place: "浜田市（いわみーる）", cond: "第1部40〜49歳・第2部50〜59歳、各部男女各5名。はぴこ・しまコ登録者は無料、未登録者500円", state: "申込締切 1月28日", href: ENM_DOSEDAI_URL },
 ];
@@ -121,7 +123,7 @@ const faqs = [
   },
   {
     q: "出雲市内で近く開かれる婚活イベントはありますか？",
-    a: "2027年1月23日（土）に、JAしまね出雲地区本部が主催し、しまね縁結びサポートセンターが後援する「ラピタで婚活」が出雲市今市町のラピタ本店で開かれます。対象は20〜39歳の独身男女（男女各10名）で、参加費は女性1,000円・男性2,000円、申込締切は2026年12月29日で、12月30日以降は申し込めません（2026年12月28日確認）。",
+    a: "2027年1月23日（土）に、JAしまね出雲地区本部が主催し、しまね縁結びサポートセンターが後援する「ラピタで婚活」が出雲市今市町のラピタ本店で開かれます。対象は20〜39歳の独身男女（男女各10名）で、参加費は女性1,000円・男性2,000円、申込締切は2026年12月29日で、12月30日以降は申し込めません（2026年12月29日確認）。松江市では1月24日（日）に、同センター主催の「ふらっとカフェ」（20〜35歳・参加費500円・抽選）が開かれ、申込締切は1月16日17時です。",
   },
 ];
 
@@ -187,7 +189,7 @@ export default function KnowledgeIzumo() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           出雲市で婚活をする方へ：しまコの停止状況、はぴこ出雲会場の日程、市内の結婚相談所3件の料金と市の支援
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月18日（停止・再開の状況、催しの日程、料金、市と県の制度は、同日に各公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（催しの日程と締切、停止・再開の状況は同日、料金、市と県の制度は12月18日に各公式サイトで確認）</p>
 
         <CenterStopNotice center="shimane" />
 
@@ -272,7 +274,7 @@ export default function KnowledgeIzumo() {
           <div className={body}>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[720px] text-sm border border-[#E5DCCF]">
-                <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>日時</th><th className={th}>催し</th><th className={th}>会場</th><th className={th}>対象・費用</th><th className={th}>受付（12月18日時点）</th></tr></thead>
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>日時</th><th className={th}>催し</th><th className={th}>会場</th><th className={th}>対象・費用</th><th className={th}>受付（12月29日時点）</th></tr></thead>
                 <tbody>
                   {schedule.map((s) => (
                     <tr key={s.name} className={tr}><td className={td}>{s.date}</td><td className={td}><a href={s.href} {...ext}>{s.name}</a></td><td className={td}>{s.place}</td><td className={td}>{s.cond}</td><td className={td}>{s.state}</td></tr>
@@ -281,12 +283,12 @@ export default function KnowledgeIzumo() {
               </table>
             </div>
             <p>
-              出雲市内で募集中の催しは、1月23日の「ラピタで婚活」です。食事と飲み物を楽しみながら交流する形式で、申込みは男女別のフォームで受け付けています。県主催のバレンタインパーティーは先着ではなく抽選で、問い合わせ先は株式会社IBJ（IBJMatchingの公式LINE）と案内されています。
+              出雲市内で開催予定の催しは、1月23日の「ラピタで婚活」です（申込締切は2026年12月29日）。食事と飲み物を楽しみながら交流する形式で、申込みは男女別のフォームで受け付けています。県主催のバレンタインパーティーは先着ではなく抽選で、問い合わせ先は株式会社IBJ（IBJMatchingの公式LINE）と案内されています。
             </p>
             <p>
               出雲市は、雲南市・奥出雲町・飯南町と共催で、2026年10月4日に20〜30代の独身男女（各50人）を対象としたオンライン婚活イベント「おうちで恋活～出雲の國えんむすび Fes～」を開く計画を発表し、参加者を募集しました。音声通話アプリを使う形式で、参加者全員に圏域内の提携店舗で使える2,000円分のクーポン（有効期限は2026年12月31日）を配ると説明されています。次回の開催は、12月18日時点で発表されていません。
             </p>
-            <p className={note}>出典：しまね縁結びサポートセンター<a href={ENM_HAPICO_URL} {...ext}>「はぴこ」</a>・<a href={ENM_RAPITA_URL} {...ext}>「ラピタで婚活（2027.1.23）」</a>・<a href={ENM_VALENTINE_URL} {...ext}>「しまね恋結び～スイーツ Valentine Party～（2027.2.6）」</a>・<a href={ENM_DOSEDAI_URL} {...ext}>「同世代トーク～お友達からはじめよう～」</a>、<a href={CITY_PRESS_URL} {...ext}>出雲市「市長記者会見資料（令和8年8月24日）」</a>（いずれも2026年12月18日確認）。</p>
+            <p className={note}>出典：しまね縁結びサポートセンター<a href={ENM_HAPICO_URL} {...ext}>「はぴこ」</a>・<a href={ENM_RAPITA_URL} {...ext}>「ラピタで婚活（2027.1.23）」</a>・<a href={ENM_FLAT_URL} {...ext}>「ふらっとカフェ（2027.1.24）」</a>・<a href={ENM_VALENTINE_URL} {...ext}>「しまね恋結び～スイーツ Valentine Party～（2027.2.6）」</a>・<a href={ENM_DOSEDAI_URL} {...ext}>「同世代トーク～お友達からはじめよう～」</a>、<a href={CITY_PRESS_URL} {...ext}>出雲市「市長記者会見資料（令和8年8月24日）」</a>（催しの日程・締切は2026年12月29日、そのほかは12月18日確認）。</p>
           </div>
         </section>
 

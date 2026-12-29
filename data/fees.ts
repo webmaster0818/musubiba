@@ -130,6 +130,8 @@
  *   ベルロード（https://online.bell-road.com/plan/ の料金表画像2枚）・P!っと縁結び（https://pi-enmusubi.pipjapan.co.jp/plan/ ・ /faq ・ /news ）を公式で照合し、
  *   FEES・PLAN_FEES・各レビューの料金表の値はすべて一致（金額の変更なし）。6社の FEE_CHECKED を 2026-12-22 に更新。
  * 2026-12-28: エン婚活エージェントは公式サイトの再開を確認し、https://en-konkatsu.com/price/ ・ /faq/ Q57・Q58 で照合。FEES の値は一致（金額の変更なし）。FEE_CHECKED を 2026-12-28 に更新。
+ * 2026-12-29: フィオーレ（https://www.total-marriage.com/pricing/ ・6プラン、公式サイト割、中途解約の条件、店舗案内の16店舗）を公式で照合し、FEES・レビューの料金表は一致（金額の変更なし）。
+ *   登録費0円のキャンペーンは12/28で終了。12/29〜1/4 予約分の「お年玉キャンペーン」（フィオーレコースの初期費用20％オフ）は期間限定のため基準の金額に入れない。FEE_CHECKED を 2026-12-29 に更新。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -211,7 +213,7 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   "folli-partner": { date: "2026-12-17" },
   "ibj-members": { date: "2026-12-17" },
   "partner-agent": { date: "2026-12-27" },
-  fiore: { date: "2026-12-16" },
+  fiore: { date: "2026-12-29" },
   "marriage-pro": { date: "2026-12-22" },
   ringbell: { date: "2026-12-21" },
 };

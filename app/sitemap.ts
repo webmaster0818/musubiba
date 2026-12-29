@@ -388,6 +388,8 @@ for (const r of ["/knowledge/shika-ishi", "/knowledge/seikonryou", "/knowledge/k
 for (const r of ["/knowledge/income-male-400", "/knowledge/income-male-600", "/knowledge/income-male-700", "/knowledge/income-male-800", "/knowledge/income-female-500", "/knowledge/akihabara", "/knowledge/aomori", "/knowledge/izumo", "/knowledge/shimane", "/knowledge/mie", "/review/fiore"]) UPDATED[r] = "2026-12-28";
 // 2026-12-28 20:00の回: 競合参考ページ拡張（kwexp）で4本追加
 for (const r of ["/knowledge/birumen", "/knowledge/nenmatsu-nenshi", "/knowledge/omiai-oya", "/review/ritomari", "/knowledge"]) UPDATED[r] = "2026-12-28";
+// 2026-12-29 朝③: フィオーレのキャンペーン（12/28終了→お年玉）、青森（12/29の回を外す）・出雲（ふらっとカフェ追加）、停止告知（熊本・石川）、成婚料ページの注記
+for (const r of ["/review/fiore", "/knowledge/aomori", "/knowledge/izumo", "/knowledge/kumamoto", "/knowledge/ishikawa", "/knowledge/kanazawa", "/knowledge/kaga", "/knowledge/seikonryou", "/knowledge/20s-dansei"]) UPDATED[r] = "2026-12-29";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",

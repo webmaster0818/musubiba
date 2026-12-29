@@ -7,9 +7,12 @@
 // 2026-12-26：20か所の公式を再確認し、再開は0。石川（告知が /notice/263/ に移り 12-25 更新・予防措置で早期再開は難しい見込み）・熊本（市 12-25更新・親向け説明会）・岐阜（県 12-25更新）を反映。
 // 2026-12-27：20か所の公式を再確認し、再開は0。鳥取（12-26 仮入会申込みフォームの設置）・山形（お知らせの日付が 12-24 に）・宮崎（入会希望者の事前受付）を反映。
 // 2026-12-28：20か所の公式を再確認し、再開は0（msc-niigata・toyama・kagoshima は停止中の告知画面のみ）。島根（12-24 閉所日のお知らせ）・三重（12-25 年末年始休業）の休みを反映。
-const CHECKED = "2026年12月28日";
+// 2026-12-29：19か所の公式を再確認し、再開は0。熊本（市 12-28更新・2/13 KumarryコンVol.15 の受付）・石川（12-28更新）を反映。
+// 富山は公式（msc-toyama.jp）の robots.txt が 403 で読めず本文を取得していないため、確認日は 12-28 のまま（checked で個別に指定）。
+// 新潟・鹿児島は県の公式ページで確認（センターの公式サイトは robots.txt が 403 のため取得していない）。
+const CHECKED = "2026年12月29日";
 
-type Notice = { title: string; body: string[]; links: { label: string; url: string }[] };
+type Notice = { checked?: string; title: string; body: string[]; links: { label: string; url: string }[] };
 
 const NOTICES = {
   okayama: {
@@ -31,9 +34,9 @@ const NOTICES = {
       "再開の見通しについては、管理委託先から令和8年度内（令和9年3月末まで）の再開を目指しているとの報告を受けているものの、具体的な時期は確定していないとされています。成立済みのお見合いは予定どおり実施されますが、予約済みの入会面談はシステムの復旧後に延期されています。"
         + "入会・更新を希望する方は、センター（096-326-3378）への問い合わせが必要で、システム再開後に順次案内されます。",
       "専用サイトが復旧するまでは、熊本市のページで各種サービスの状況やイベント情報が案内されます。"
-        + "2027年1月16日のセンター主催イベント「KumarryコンVol.14」と、1月17日・21日・23日の「親御さん向けKumarryまるわかり説明会＆内覧会」は、申込みを受け付けています。",
+        + "センター主催の「KumarryコンVol.14」（2027年1月16日）・「KumarryコンVol.15」（2月13日）と、「親御さん向けKumarryまるわかり説明会＆内覧会」（1月17日・21日・23日）は、申込みを受け付けています。センターは2026年12月29日〜2027年1月3日が年末年始の休みです。",
     ],
-    links: [{ label: "熊本市「くまもと出会いサポートセンター“Kumarry（クマリー）”について」（2026年12月25日更新）", url: "https://www.city.kumamoto.jp/kiji00358895/index.html" },
+    links: [{ label: "熊本市「くまもと出会いサポートセンター“Kumarry（クマリー）”について」（2026年12月28日更新）", url: "https://www.city.kumamoto.jp/kiji00358895/index.html" },
       { label: "同「システム停止に関するよくあるご質問」（2026年12月24日時点・PDF）", url: "https://www.city.kumamoto.jp/kiji00358895/3_58895_529767_up_5rluv8u1.pdf" }],
   },
   kagawa: {
@@ -54,7 +57,7 @@ const NOTICES = {
       "停止中のイベント・セミナーは、各主催団体へ直接申し込みます（2027年1月末までの開催分。2月末以降の開催分は専用の申込フォームが案内されています）。問い合わせ先はセンター（076-255-1535）です。2026年12月29日〜2027年1月3日は休業します。",
     ],
     links: [
-      { label: "いしかわ結婚支援センター「あいきゅんシステムの停止について」（2026年12月25日更新）", url: "https://kekkon.i-oyacomi.net/notice/263/" },
+      { label: "いしかわ結婚支援センター「あいきゅんシステムの停止について」（2026年12月28日更新）", url: "https://kekkon.i-oyacomi.net/notice/263/" },
       { label: "同「システム停止期間中のあいきゅんイベント・セミナーへの申込について」（2026年12月11日）", url: "https://kekkon.i-oyacomi.net/news/2026/12/11/260/" },
     ],
   },
@@ -70,6 +73,7 @@ const NOTICES = {
     ],
   },
   toyama: {
+    checked: "2026年12月28日",
     title: "「adoor」はマッチングシステムとホームページを停止しています",
     body: [
       "とやまマリッジサポートセンターの発表によると、管理委託先のシステムメンテナンス作業により、2026年12月8日17時から停止しています。12月23日の第4報では、再開にはなお時間を要する見込みで、時期は未定とされています。本システムへの不正アクセスや個人情報の漏えいは確認されていないと説明されています。",
@@ -251,7 +255,7 @@ export default function CenterStopNotice({ center }: { center: keyof typeof NOTI
   const n: Notice = NOTICES[center];
   return (
     <div className="border border-[#C9A36A] bg-[#FFF9EE] rounded-2xl p-5 sm:p-6 mb-8 text-sm text-[#2C2C2C]/85 leading-relaxed">
-      <p className="font-medium text-[#2C2C2C] mb-2">【重要】{n.title}（{CHECKED}確認）</p>
+      <p className="font-medium text-[#2C2C2C] mb-2">【重要】{n.title}（{n.checked ?? CHECKED}確認）</p>
       {n.body.map((t) => (
         <p key={t} className="mb-2">{t}</p>
       ))}
