@@ -112,7 +112,7 @@ const faqs = [
   },
   {
     q: "あいマリの窓口は一宮市内にありますか？",
-    a: "あいマリはオンライン上のセンターで、入会申込はWEBのみ、本人確認の面談はオンラインまたは出張登録会で行います。2026年11月27日時点でイベント情報に掲載されている出張登録会は、12月13日（名古屋市青少年交流プラザ本館ユースクエア）と12月19日（東浦町）で、一宮市内での開催は掲載されていませんでした。問い合わせは電話（052-898-4224）またはメールで受け付けています。",
+    a: "あいマリはオンライン上のセンターで、入会申込はWEBのみ、本人確認の面談はオンラインまたは出張登録会で行います。2026年12月29日時点で受付中の出張登録会は、2027年1月9日（豊川市）、1月16日・2月21日（名古屋市橘コミュニティセンター）、2月7日（小牧市まなび創造館）で、一宮市内での開催は受付中の一覧にありません。問い合わせは電話（052-898-4224）またはメールで受け付けています。",
   },
   {
     q: "一宮市に結婚新生活支援の補助金はありますか？",
@@ -135,7 +135,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-27",
-  dateModified: "2026-11-27",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/ichinomiya/",
 };
 
@@ -167,7 +167,7 @@ export default function KnowledgeIchinomiya() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           一宮市で結婚相談所を探す方へ：市の婚活イベント「いち婚」、ユースプラスセミナー、あいち結婚サポートセンターの条件と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月27日（市の事業は同日に一宮市公式サイトといち婚イベントポータルサイト、県のセンターはあいち結婚サポートセンター公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（あいマリ出張登録会の日程を公式サイトで確認）。前回更新: 2026年11月27日（市の事業は同日に一宮市公式サイトといち婚イベントポータルサイト、県のセンターはあいち結婚サポートセンター公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

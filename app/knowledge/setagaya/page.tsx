@@ -52,7 +52,7 @@ const singles = [
 export const metadata: Metadata = {
   title: "世田谷区の結婚相談所・婚活支援｜区の「せた婚」、若者夫婦の定住応援金30万円、TOKYO縁結びと年代別未婚率",
   description:
-    "世田谷区は区の婚活イベント「せた婚」（2026年12月5日・各回3,000円）を開催し、住宅を取得した若者夫婦世帯には現金30万円とせたがやPay10万ポイントの定住応援金があります。東京都のTOKYO縁結び、国勢調査から算出した世田谷区の未婚率、民間22社の費用を整理しています。",
+    "世田谷区は区の婚活イベント「せた婚」（令和8年度は2026年12月5日・各回3,000円、終了）を開いており、住宅を取得した若者夫婦世帯には現金30万円とせたがやPay10万ポイントの定住応援金があります。東京都のTOKYO縁結び、国勢調査から算出した世田谷区の未婚率、民間22社の費用を整理しています。",
   alternates: { canonical: "/knowledge/setagaya/" },
 };
 
@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "せた婚の参加条件と費用を教えてください。",
-    a: "令和8年度のせた婚は2026年12月5日（土）に世田谷区太子堂のキャロットタワー26階のレストランで2部制で開かれます。第1部は30〜39歳、第2部は20〜39歳の、結婚を希望する東京都内在住・在勤・在学の方が対象です（年齢は開催日当日時点）。定員は各回先着32名（男女各16名）、参加料は各回3,000円です。申込期間は2026年11月1日〜11月28日で、Peatixからの申し込み・決済のみ受け付けています。第1部・第2部のどちらか一方にのみ申し込めます。",
+    a: "令和8年度のせた婚は2026年12月5日（土）に世田谷区太子堂のキャロットタワー26階のレストランでの2部制で募集されました（終了）。第1部は30〜39歳、第2部は20〜39歳の、結婚を希望する東京都内在住・在勤・在学の方が対象で、定員は各回先着32名（男女各16名）、参加料は各回3,000円でした。申込期間は2026年11月1日〜11月28日でした。次回の日程は、2026年12月29日時点で区のページに掲載されていません。",
   },
   {
     q: "世田谷区に新婚世帯向けの補助はありますか？",
@@ -94,7 +94,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-26",
-  dateModified: "2026-11-26",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/setagaya/",
 };
 
@@ -124,14 +124,14 @@ export default function KnowledgeSetagaya() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           世田谷区で結婚相談所を探す方へ：区の婚活イベント「せた婚」、若者夫婦世帯の定住・住み替え応援金、TOKYO縁結び、世田谷区の年代別未婚率と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月26日（区の事業は同日に世田谷区公式サイトと東京都福祉局、都の事業はTOKYOふたりSTORYと東京都の報道発表、未婚率は令和2年国勢調査で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（令和8年度のせた婚の終了を反映。世田谷区公式サイトの案内を同日に確認）。前回更新: 2026年11月26日（区の事業は同日に世田谷区公式サイトと東京都福祉局、都の事業はTOKYOふたりSTORYと東京都の報道発表、未婚率は令和2年国勢調査で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />世田谷区は区の婚活イベントと、若者夫婦世帯への応援金を実施しています
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>世田谷区は婚活イベント<strong>「せたがや婚活イベント（せた婚）」を2026年12月5日に開催</strong>します。参加料は各回3,000円、定員は各回先着32名（男女各16名）で、申込期間は11月28日までです。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>世田谷区は婚活イベント<strong>「せたがや婚活イベント（せた婚）」を開いています。令和8年度の回（2026年12月5日）は終了</strong>しました。参加料は各回3,000円、定員は各回先着32名（男女各16名）でした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和8年度から、夫婦のいずれかが39歳以下の若者夫婦世帯などが区内で住宅を取得した場合に<strong>現金30万円とせたがやPay10万ポイント</strong>、区内の民間賃貸住宅に住み替えた場合にせたがやPay10万ポイントの応援金が交付されます（区内の居住期間などの条件があります）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和2年国勢調査から当サイトが算出した世田谷区の男性の未婚率は、<strong>40〜44歳で21.5%</strong>と特別区部（28.3%）・全国（29.1%）を下回ります。一方、25〜49歳の未婚者数は<strong>女性54,362人・男性46,966人</strong>で、すべての年齢階級で女性が男性を上回っています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>継続的にお相手の紹介を受ける公的な仕組みとしては、東京都の<strong>「TOKYO縁結び」（登録料11,000円・2年間）</strong>があります。担当者による支援を求める場合、当サイトが料金を確認した民間22社の1年総額は125,400円〜807,400円です。</span></li>
@@ -148,7 +148,7 @@ export default function KnowledgeSetagaya() {
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>内容</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時</td><td className={td}>2026年12月5日（土）第1部 11時30分〜14時30分（受付11時〜）／第2部 16時30分〜19時30分（受付16時〜）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時</td><td className={td}>2026年12月5日（土）・終了。第1部 11時30分〜14時30分（受付11時〜）／第2部 16時30分〜19時30分（受付16時〜）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会場</td><td className={td}>オークラレストランスカイキャロット（世田谷区太子堂4-1-1 キャロットタワー26階）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象</td><td className={td}>結婚を希望する東京都内在住・在勤・在学の方。第1部は30〜39歳、第2部は20〜39歳（開催日当日時点の年齢）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>定員</td><td className={td}>各回先着32名（男性16名・女性16名）。最小催行人数は男女各8名</td></tr>
@@ -160,7 +160,7 @@ export default function KnowledgeSetagaya() {
               </table>
             </div>
             <p>
-              参加者同士の連絡先交換も可能と案内されています。参加条件は都内在住・在勤・在学のため、世田谷区民以外の方も対象です。申込締切日の翌日以降のキャンセルは原則として返金されない点にご注意ください。2026年11月26日時点の情報のため、空き状況は区のページと申し込みフォームでご確認ください。
+              参加者同士の連絡先交換も可能と案内されています。参加条件は都内在住・在勤・在学のため、世田谷区民以外の方も対象です。申込締切日の翌日以降のキャンセルは原則として返金されない点にご注意ください。令和8年度の回は終了しているため、次回の日程は区のページでご確認ください。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={SETAKON_URL} {...ext}>世田谷区「令和8年度『せたがや婚活イベント（せた婚）』の開催」（2026年11月1日更新）</a>・<a href={FUKUSHI_R8_URL} {...ext}>東京都福祉局「令和8年度 区市町村実施事業」</a>（いずれも2026年11月26日確認）。</p>
           </div>

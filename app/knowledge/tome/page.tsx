@@ -81,7 +81,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-26",
-  dateModified: "2026-11-26",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/tome/",
 };
 
@@ -113,7 +113,7 @@ export default function KnowledgeTome() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           登米市の婚活支援：市主催の婚活イベント「とめ婚」、4市町合同婚活イベント、結婚新生活支援とみやマリ！・民間の結婚相談所の比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月26日（市の事業は同日に登米市公式サイトと市の実施計画書、県のセンターはみやぎ結婚支援センター「みやマリ！」公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した催しの表記を更新。「とめ婚2027～winter～」の募集内容は同日にみやマリ！の公式サイトで再確認）。前回更新: 2026年11月26日（市の事業は同日に登米市公式サイトと市の実施計画書、県のセンターはみやぎ結婚支援センター「みやマリ！」公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -121,7 +121,7 @@ export default function KnowledgeTome() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登米市は令和7年度から市単独の婚活イベントを開いています。次回は<strong>「とめ婚2027～Winter～」（2027年1月23日、参加費3,500円、申込締切1月6日）</strong>です。対象は25〜45歳の独身男女で、<strong>男性は登米市在住者に限られ、女性は居住地の制限がありません</strong>。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>栗原市・一関市・平泉町と合同の<strong>「お見合いトラベルin一関・平泉」（2026年12月12〜13日、参加費11,000円、申込締切12月2日）</strong>も募集中です（2026年11月26日時点）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>栗原市・一関市・平泉町と合同の<strong>「お見合いトラベルin一関・平泉」（2026年12月12〜13日、参加費11,000円、申込締切12月2日）</strong>は、開催日を過ぎ終了しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市内で新生活を始める新婚世帯には、住居費・引越費用を<strong>最大40万円</strong>（夫婦双方が29歳以下の場合。それ以外の39歳以下の世帯は30万円）補助しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県のみやマリ！の入会登録料は11,000円（2年間有効、20代は5,500円）です。<strong>登米市はみやマリ！の登録料助成実施市町村一覧に掲載されていません</strong>。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
@@ -204,10 +204,10 @@ export default function KnowledgeTome() {
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>お見合いトラベルin一関・平泉（令和8年度）</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>開催日程</td><td className={td}>2026年12月12日（土）・13日（日）の2日間（貸切バスツアー）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>開催日程</td><td className={td}>2026年12月12日（土）・13日（日）の2日間（貸切バスツアー）・終了</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象者・定員</td><td className={td}>25歳から45歳（開催日時点）の独身男女各25人。男性は4市町在住者に限る、女性は居住地制限なし。応募者多数の場合は抽選</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>参加費</td><td className={td}>11,000円（食事・アクティビティ代・現地移動費込み。宿泊費、集合場所までの往復交通費、個人的な飲食・お土産代などは含まない）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込方法・締切</td><td className={td}>「お見合いトラベル」公式LINEから申し込み。締切は2026年12月2日（水）。12月4日（金）に参加の可否を通知</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込方法・締切</td><td className={td}>「お見合いトラベル」公式LINEから申し込み。2026年12月2日（水）に締切（終了）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>問い合わせ</td><td className={td}>お見合いトラベル事務局（070-8999-4468）</td></tr>
                 </tbody>
               </table>

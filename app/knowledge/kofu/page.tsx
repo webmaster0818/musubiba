@@ -129,7 +129,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-01",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/kofu/",
 };
 
@@ -172,7 +172,7 @@ export default function KnowledgeKofu() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           甲府市で結婚相談所を探す方へ｜市の結婚新生活支援事業補助金、県央ネットやまなし12市町の婚活イベント、甲府市の婚姻件数・未婚率と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月1日（甲府市の結婚支援・補助金・実施計画、県央ネットやまなしのイベント、山梨県の市町村結婚支援事業一覧・人口動態統計、婚活やまなしの掲載は、同日に各公式サイトで確認。未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（甲府市内の開催予定を婚活やまなしで確認）。前回更新: 2026年12月1日（甲府市の結婚支援・補助金・実施計画、県央ネットやまなしのイベント、山梨県の市町村結婚支援事業一覧・人口動態統計、婚活やまなしの掲載は、同日に各公式サイトで確認。未婚率は令和2年国勢調査から算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -264,7 +264,7 @@ export default function KnowledgeKofu() {
               甲府市の就農支援課が担当する農業婚活ツアーは、圏域内で農業に従事する男性と、農業や移住に関心のある女性（県内外を問わない）を対象とする企画です。令和7年度は2026年2月14日に「いちご狩り＆豪華ランチde婚活」（男女各15名・参加料金 男女とも5,000円・甲州市役所集合）として開かれました。実施計画には、令和7年度の参加者が23人、令和6年度のマッチングが4組だったことが記載されています。令和8年度の開催日は、2026年12月1日時点で確認できませんでした。
             </p>
             <p>
-              このほか、山梨県の婚活サイト「婚活やまなし」で地域を「甲府市」に絞ると、2026年11月21日から12月27日までに開催される民間団体などのイベントが11件掲載されており、うち8件が12月1日以降の開催です（2026年12月1日閲覧時点）。県主催の「やまなし恋フェス」も掲載されています。
+              このほか、山梨県の婚活サイト「婚活やまなし」で地域を「甲府市」に絞ると、2027年の開催分として、1月9日（土）の「ラペ婚」と1月17日（日）の「明日をになう若人の会 新春マッチングイベント」の2件が掲載されています（2026年12月29日閲覧時点）。県主催の「やまなし恋フェス in 峡中エリア」（12月13日）は終了しています。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={KENOU_EVENT_URL} {...ext}>県央ネットやまなし「大規模婚活イベント『12市町特産品de婚活』」（2026年11月24日更新）</a>・<a href={KENOU_ENTRY_URL} {...ext}>同ページの申込専用フォーム（運営事業者の告知ページ。対象・募集人数）</a>・<a href={KENOU_SWEETS_URL} {...ext}>「結婚式場の豪華スイーツ婚活」</a>・<a href={KENOU_KOIKATSU_URL} {...ext}>「美味しい料理ビュッフェ恋活」</a>・<a href={KENOU_LIFEDESIGN_URL} {...ext}>「ライフデザインセミナー」</a>・<a href={PORTAL_AGRI_URL} {...ext}>婚活やまなし「農業婚活ツアー（いちご狩り＆豪華ランチde婚活）」（2026年2月20日更新）</a>・<a href={PORTAL_KOFU_URL} {...ext}>婚活やまなし「甲府市」のイベント一覧</a>・<a href={CITY_KEKKON_URL} {...ext}>甲府市「『結婚への支援』事業」（2026年11月24日更新）</a>・<a href={CITY_PLAN_PDF} {...ext}>甲府市「令和8年度地域少子化対策重点推進交付金事業実施計画」（PDF）</a>（いずれも2026年12月1日確認）。</p>
           </div>

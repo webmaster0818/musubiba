@@ -201,7 +201,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-25",
-  dateModified: "2026-12-27",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/nagoya-40dai/",
 };
 
@@ -239,7 +239,7 @@ export default function KnowledgeNagoya40dai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           名古屋の結婚相談所と40代の婚活：名古屋市の40代の未婚率、IBJ加盟143件の1年総額と年齢による料金差、40代が対象になる公的支援
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月27日（Sweet Suiteの割引の対象コースを同日に公式サイトで確認して修正。そのほかは{CHECKED}に確認。IBJの相談所検索の名古屋市・16区のページと143件の相談所ページ、あいち結婚サポートセンター、名古屋市の結婚支援のページを使用。未婚率は令和7年国勢調査から当サイトが算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（大規模婚活の第1回の終了を反映）。前回更新: 2026年12月27日（Sweet Suiteの割引の対象コースを同日に公式サイトで確認して修正。そのほかは{CHECKED}に確認。IBJの相談所検索の名古屋市・16区のページと143件の相談所ページ、あいち結婚サポートセンター、名古屋市の結婚支援のページを使用。未婚率は令和7年国勢調査から当サイトが算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -403,7 +403,7 @@ export default function KnowledgeNagoya40dai() {
                   <tr className={tr}><td className={tdName}><a href={AM_TOP_URL} {...ext}>あいち結婚サポートセンター（あいマリ）</a><br />愛知県</td><td className={td}>18歳から概ね49歳までの独身で、県内在住・在勤・在学または移住の意思がある方</td><td className={`${td} font-medium`}>対象</td><td className={td}>入会金・月会費・紹介料・成婚料なし。会員数4,890名（2026年11月30日時点）</td></tr>
                   <tr className={tr}><td className={tdName}><a href={AM_NAGOYA_URL} {...ext}>あいマリ出張登録会（名古屋市内）</a></td><td className={td}>あいマリの入会面談（本人確認）</td><td className={`${td} font-medium`}>対象</td><td className={td}>2027年1月16日（土）・2月21日（日）、名古屋市橘コミュニティセンター</td></tr>
                   <tr className={tr}><td className={tdName}><a href={NC_BBQ_PDF} {...ext}>緑区恋活BBQin大高緑地</a><br />名古屋市緑区役所</td><td className={td}>名古屋市在住・在学・在勤の25〜44歳の独身の方</td><td className={td}>44歳まで</td><td className={td}>2,500円。2026年11月1日開催（終了）</td></tr>
-                  <tr className={tr}><td className={tdName}><a href={NC_DAIKIBO_URL} {...ext}>名古屋de大規模婚活2026</a><br />名古屋市</td><td className={td}>20歳以上39歳以下の独身で、市内在住・在勤・在学の方</td><td className={td}>対象外</td><td className={td}>500円。2026年12月5日・2027年1月11日（第2回の申込期限は12月14日）</td></tr>
+                  <tr className={tr}><td className={tdName}><a href={NC_DAIKIBO_URL} {...ext}>名古屋de大規模婚活2026</a><br />名古屋市</td><td className={td}>20歳以上39歳以下の独身で、市内在住・在勤・在学の方</td><td className={td}>対象外</td><td className={td}>500円。2026年12月5日（終了）・2027年1月11日（申込みは12月14日で締切）</td></tr>
                   <tr className={tr}><td className={tdName}><a href={NC_ANNAI_URL} {...ext}>未来に繋がる出会い応援イベント</a><br />名古屋市</td><td className={td}>市内在住・在勤・在学の20歳から39歳までの独身の方</td><td className={td}>対象外</td><td className={td}>無料。2026年11月8日開催（終了）</td></tr>
                   <tr className={tr}><td className={tdName}><a href={NC_SHINSEIKATSU_URL} {...ext}>名古屋市結婚新生活支援事業</a><br />名古屋市</td><td className={td}>婚姻日等における年齢が夫婦等ともに39歳以下、令和7年の夫婦の合計所得500万円未満など</td><td className={td}>対象外</td><td className={td}>上限60万円（夫婦ともに29歳以下）・30万円（それ以外）。申請は2027年3月31日まで</td></tr>
                 </tbody>

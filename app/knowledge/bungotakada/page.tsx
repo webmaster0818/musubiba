@@ -92,7 +92,7 @@ const faqs = [
   },
   {
     q: "親や知人が豊後高田市の婚活を手伝う方法はありますか？",
-    a: "市は、独身者の親御さんや「縁結びお世話人」などが婚活や縁結びについて話せる「婚活サロン」を、原則として毎月第2金曜日の18時〜19時に中央公民館で開いています（次回は2026年12月11日）。また、養成講座の受講などを経て市から認定を受けた縁結びお世話人が引き合わせた独身者が結婚して市内に定住した場合、お世話人に縁結び奨励金10万円が支給されます。",
+    a: "市は、独身者の親御さんや「縁結びお世話人」などが婚活や縁結びについて話せる「婚活サロン」を、原則として毎月第2金曜日の18時〜19時に中央公民館で開いています（次回は2027年1月8日）。また、養成講座の受講などを経て市から認定を受けた縁結びお世話人が引き合わせた独身者が結婚して市内に定住した場合、お世話人に縁結び奨励金10万円が支給されます。",
   },
   {
     q: "豊後高田市の婚姻件数はどのくらいですか？",
@@ -115,7 +115,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-03",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/bungotakada/",
 };
 
@@ -155,7 +155,7 @@ export default function KnowledgeBungotakada() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           豊後高田市で婚活する方へ：OITAえんむす部の登録料助成と市の婚活イベント、縁結びお世話人、新婚生活応援金、婚姻件数と未婚率、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月3日（豊後高田市の各ページとOITAえんむす部「会員向け費用補助のご案内」は同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（婚活サロンの次回日程を豊後高田市公式サイトで確認）。前回更新: 2026年12月3日（豊後高田市の各ページとOITAえんむす部「会員向け費用補助のご案内」は同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -218,7 +218,7 @@ export default function KnowledgeBungotakada() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">市の婚活イベントと婚活サロン（2026年12月3日時点）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">市の婚活イベントと婚活サロン（2026年12月29日時点）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
@@ -237,7 +237,7 @@ export default function KnowledgeBungotakada() {
               市外にお住まいの方の参加可否は明記されていませんが、応募者が多い場合は市内在住者が優先されます。定員は男女各6名と少人数のため、参加を検討している方は早めの申込みが目安です。
             </p>
             <p>
-              婚活サロンは、縁結びお世話人や独身者の親御さんをはじめ、豊後高田市に住む意思のある独身者であればどなたでも参加できる相談の場です。原則として毎月第2金曜日の18時〜19時に中央公民館 研修室1で開かれ、次回は2026年12月11日（金）です（日程は変更になる場合があります）。独身者の身上書を持参すると話がしやすいと案内されていますが、その場合は本人の了承を得るよう求められています。
+              婚活サロンは、縁結びお世話人や独身者の親御さんをはじめ、豊後高田市に住む意思のある独身者であればどなたでも参加できる相談の場です。原則として毎月第2金曜日の18時〜19時に中央公民館 研修室1で開かれ、次回は2027年1月8日（金）です（日程は変更になる場合があります）。独身者の身上書を持参すると話がしやすいと案内されていますが、その場合は本人の了承を得るよう求められています。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={DEAI_URL} {...ext}>豊後高田市「出会い応援（婚活促進）事業【1月24日イベント開催】」（2026年11月24日更新）</a>（2026年12月3日確認）。応募フォーム（<a href={EVENT_FORM_URL} {...ext}>logoform.jp</a>）は市のページから案内されている外部サービスです。</p>
           </div>

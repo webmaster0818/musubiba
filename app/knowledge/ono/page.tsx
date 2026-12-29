@@ -42,9 +42,8 @@ const EV = "https://habatan-hyogo.jp/blogs/event/";
 const EV_KASAI_0719 = `${EV}%E5%8A%A0%E8%A5%BF%E5%B8%82-%E3%81%B2%E3%82%87%E3%81%86%E3%81%94%E5%87%BA%E4%BC%9A%E3%81%84%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%87%BA%E5%BC%B5%E7%99%BB%E9%8C%B2%E7%9B%B8%E8%AB%87%E4%BC%9A-7-19-%E6%97%A5`;
 const EV_NISHIWAKI_0809 = `${EV}%E8%A5%BF%E8%84%87%E5%B8%82-%E3%81%B2%E3%82%87%E3%81%86%E3%81%94%E5%87%BA%E4%BC%9A%E3%81%84%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%87%BA%E5%BC%B5%E7%99%BB%E9%8C%B2%E7%9B%B8%E8%AB%87%E4%BC%9A-8-9-%E6%97%A5`;
 const EV_MIKI_1025 = `${EV}%E4%B8%89%E6%9C%A8%E5%B8%82-%E3%81%B2%E3%82%87%E3%81%86%E3%81%94%E5%87%BA%E4%BC%9A%E3%81%84%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%87%BA%E5%BC%B5%E7%99%BB%E9%8C%B2%E4%BC%9A-10-25-%E6%97%A5`;
-const EV_MIKI_1211 = `${EV}%E4%B8%89%E6%9C%A8%E5%B8%82%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-12-12-%E5%9C%9F-%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85`;
-const EV_MIKI_1219 = `${EV}%E4%B8%89%E6%9C%A8%E5%B8%82%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-12-19-%E5%9C%9F-%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85`;
-const EV_MIKI_1227 = `${EV}%E4%B8%89%E6%9C%A8%E5%B8%82%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-12-27-%E6%97%A5-%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85`;
+const EV_NISHIWAKI_0206 = `${EV}%E8%A5%BF%E8%84%87%E5%B8%82%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-2-6-%E5%9C%9F-%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85`;
+const EV_NISHIWAKI_0207 = `${EV}%E8%A5%BF%E8%84%87%E5%B8%82%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-2-7-%E6%97%A5-%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85`;
 
 // 「令和7年版小野市統計書」2 人口動態（資料 市民課、単位：件、年度）から当サイトで抜粋
 const marriages: { fy: string; count: number }[] = [
@@ -116,7 +115,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-27",
-  dateModified: "2026-11-27",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/ono/",
 };
 
@@ -146,7 +145,7 @@ export default function KnowledgeOno() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           小野市で結婚相談所を探す方へ：市の結婚支援の状況、ひょうご出会いサポートセンターの利用、北播磨の婚活イベント、婚姻件数の推移と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月27日（市の事業と統計は同日に小野市公式サイト、県の事業は兵庫県公式サイト、県のセンターとイベントはひょうご出会いサポートセンター公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（三木市内の3件の終了と、2027年2月の西脇市の募集を反映。ひょうご出会いサポートセンターのイベント情報を同日に確認）。前回更新: 2026年11月27日（市の事業と統計は同日に小野市公式サイト、県の事業は兵庫県公式サイト、県のセンターとイベントはひょうご出会いサポートセンター公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -262,22 +261,21 @@ export default function KnowledgeOno() {
               </table>
             </div>
             <p>
-              掲載の8割（{KITA_TOTAL}件中24件）が三木市内の開催で、小野市内を会場とするものはありませんでした。2026年11月27日時点で申込締切前だった三木市内のイベントは次の3件で、いずれも12月21日までに申込締切を過ぎています。三木市の窓口・イベントの全体像は、当サイトの<Link href="/knowledge/miki/" className="text-[#A08447] underline">三木市の婚活（みきで愛サポートセンター）</Link>で整理しています。
+              掲載の8割（{KITA_TOTAL}件中24件）が三木市内の開催で、小野市内を会場とするものはありませんでした。2026年12月に三木市内で予定されていた3件は終了しました。2026年12月29日時点で受付中の北播磨のイベントは、西脇市で開かれる次の2件です（1月開催分の掲載はありません）。三木市の窓口・イベントの全体像は、当サイトの<Link href="/knowledge/miki/" className="text-[#A08447] underline">三木市の婚活（みきで愛サポートセンター）</Link>で整理しています。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
-                <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>開催日（2026年）</th><th className={th}>名称・主催</th><th className={th}>対象・参加費</th><th className={th}>申込締切</th></tr></thead>
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>開催日（2027年）</th><th className={th}>名称・主催</th><th className={th}>対象・参加費</th><th className={th}>申込締切</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>12月11日（金）</td><td className={td}><a href={EV_MIKI_1211} {...ext}>金曜夜のクリスマス婚活</a><br />みきで愛サポートセンター サポーター部会</td><td className={td}>結婚後三木市に住む意思のある、独身で30〜40歳の方・合計10名（抽選）。2,500円（軽食付き）</td><td className={td}>12月3日17時</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>12月19日（土）</td><td className={td}><a href={EV_MIKI_1219} {...ext}>Christmas Night 恋活Dinner Party IN みき 2026</a></td><td className={td}>28〜70歳の独身男女を4グループに分けて実施・最大96名。男性6,500円・女性3,500円</td><td className={td}>12月17日17時</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>12月27日（日）</td><td className={td}><a href={EV_MIKI_1227} {...ext}>三木市で恋活</a><br />はりま縁結び委員会（みきで愛婚活応援団）</td><td className={td}>独身の30〜48歳・男女各12名（先着順）。男性4,000円・女性500円</td><td className={td}>12月21日</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2月6日（土）17時〜20時</td><td className={td}><a href={EV_NISHIWAKI_0206} {...ext}>わくわく！出会いのパーティー♪</a><br />西脇商工会議所青年部</td><td className={td}>概ね25〜40歳の独身男女・男女各20人程度（申込多数の場合は抽選）。男女とも3,000円</td><td className={td}>2027年1月17日</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2月7日（日）13時〜17時30分</td><td className={td}><a href={EV_NISHIWAKI_0207} {...ext}>第21回出会いのパーティー（いちご狩り）</a><br />西脇未来予想図の会・西脇市</td><td className={td}>概ね25〜45歳くらいの独身男女・男女各13名。男性は西脇市在住・在勤または多可町在住の方に限る（女性は居住地の制限なし）。男女とも1,000円</td><td className={td}>2027年1月3日</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              12月11日の回は、参加対象が「結婚後三木市に住む意思のある」方に限られています。12月19日・12月27日の回は、掲載ページの参加資格に居住地の条件が記載されていません。なお、三木市の「みきで愛（出会い）サポートセンター」の結婚相談は、市外の方の場合、三木市内に勤務している、三木市出身であるなど三木市に縁がある方か、三木市に住んでみたい方が対象です。
+              2月7日の回は、男性の参加者が西脇市在住・在勤または多可町在住の方に限られるため、小野市在住で西脇市にお勤めでない男性は対象外です。2月6日の回は、掲載ページの対象に居住地の条件が記載されていません。なお、三木市の「みきで愛（出会い）サポートセンター」の結婚相談は、市外の方の場合、三木市内に勤務している、三木市出身であるなど三木市に縁がある方か、三木市に住んでみたい方が対象です。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={HABATAN_KITA_URL} {...ext}>ひょうご出会いサポートセンター イベント情報（北播磨）</a>と上表の各ページ・<a href={MD_FAQ_URL} {...ext}>みきで愛（出会い）サポートセンター「よくある質問」</a>（いずれも2026年11月27日確認）。件数はフィードに掲載されていた記事を当サイトが数えたもので、センターに掲載されていない催しは含まれません。募集状況は変わることがあるため、申込みの前に各イベントページでご確認ください。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={HABATAN_KITA_URL} {...ext}>ひょうご出会いサポートセンター イベント情報（北播磨）</a>と上表の各ページ・<a href={MD_FAQ_URL} {...ext}>みきで愛（出会い）サポートセンター「よくある質問」</a>（件数とよくある質問は2026年11月27日、上表の2件は12月29日確認）。件数はフィードに掲載されていた記事を当サイトが数えたもので、センターに掲載されていない催しは含まれません。募集状況は変わることがあるため、申込みの前に各イベントページでご確認ください。</p>
           </div>
         </section>
 
@@ -289,7 +287,7 @@ export default function KnowledgeOno() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>サービス</th><th className={th}>料金</th><th className={th}>お相手の探し方</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/knowledge/hyogo-deai/" className="text-[#A08447] underline">ひょうご出会いサポートセンター（はばタン会員）</Link>・小野市民</td><td className={td}>5,000円/年（小野市の補助なし）。本籍が小野市の方は独身証明書300円を加えて初年度5,300円が目安</td><td className={td}>会員自身の検索・AIによる紹介</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>近隣（三木市内）の婚活イベント</td><td className={td}>1回ごとの参加費（2026年12月の受付中3件は500円〜6,500円）</td><td className={td}>イベントでのマッチング</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>近隣（北播磨）の婚活イベント</td><td className={td}>1回ごとの参加費（2027年2月の西脇市の2件は1,000円・3,000円）</td><td className={td}>イベントでのマッチング</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td></tr>
                 </tbody>
               </table>

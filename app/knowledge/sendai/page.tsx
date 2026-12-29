@@ -53,14 +53,14 @@ const VITAL_2024_URL = "https://www.e-stat.go.jp/stat-search/files?stat_infid=00
 const VITAL_2019_URL = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000031981460";
 const CENSUS_URL = "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032142476&fileKind=0";
 
-// みやマリ！トップページの実績（2026年10月31日現在）
-const mm = { members: 1265, marriages: 264, omiai: 10029 };
+// みやマリ！トップページの実績（2026年11月30日現在）
+const mm = { members: 1273, marriages: 267, omiai: 10143 };
 
 // 宮城県 個票③（結婚支援センターの運営）
 const mmPlan = { budget: 42605508, membersR6: 1427, membersTargetR8: 1770, membersTargetR9: 2200, marriagesR6: 200, marriagesTargetR9: 370 };
 
 // 仙台市 個票（結婚新生活支援事業・結婚支援イベント）
-const shinPlan = { budget: 140920000, households: 553, under29: 363, other: 190, appliedR7: 359, actualR7Dec: 325, rate: 24.1 };
+const shinPlan = { budget: 140920000, households: 553, under29: 363, other: 190, appliedR7: 359, actualR7Dec: 325, rate: 46.3 };
 const eventPlan = { budget: 2030000, participantsR7: 112, participantsTarget: 160, satisfactionR7: 66, pushR7: 64 };
 
 // 人口動態統計（確定数）中巻 総覧 第2表（04宮城県）から転記
@@ -87,12 +87,15 @@ const census = [
 const unmarriedMale = [17874, 12772, 10190];
 const unmarriedFemale = [17590, 11555, 9042];
 
-// みやマリ！「イベント・パーティー情報」に掲載された、仙台市内で開催されるイベント（2026年12月6日確認）
+// みやマリ！「イベント・パーティー情報」に掲載された、仙台市内で開催されるイベント（2026年12月29日確認）
 const events = [
-  { name: "みやマリ！主催 リアル婚活パーティー", date: "2026年12月12日（土）17時", org: "みやぎ結婚支援センター", place: "パートナーエージェント 仙台店（青葉区本町）", target: "28〜35歳位の独身男女（宮城県在住の方限定）・男女各8名", fee: "500円", deadline: "抽選締切 12月5日（締切済み）" },
-  { name: "みやマリ！主催 リアル婚活パーティー（動物好き編）", date: "2026年12月19日（土）11時45分", org: "みやぎ結婚支援センター", place: "同上", target: "30〜37歳位の独身男女（宮城県在住の方限定）・男女各8名", fee: "500円", deadline: "抽選締切 12月12日 15時" },
-  { name: "【宮城県主催】和菓子づくりが紡ぐ縁結び", date: "2026年12月20日（日）13時〜16時15分", org: "宮城県（運営 みやマリ！）", place: "トークネットホール仙台（仙台市民会館）", target: "宮城県在住・在勤の20〜39歳の独身男女・男女各20名", fee: "500円（和菓子・お茶付き、当日現金）", deadline: "募集締切 12月7日" },
-  { name: "JOY ふるパーティー12月", date: "2026年12月20日（日）13時〜16時", org: "みやぎ青年婚活サポートセンター", place: "エスポールみやぎ（宮城県青年会館・宮城野区）", target: "40〜49歳の独身男女・男女各18名", fee: "男性4,000円・女性3,000円（事前決済）", deadline: "申込締切 12月13日 正午" },
+  { name: "みやマリ！主催 リアル婚活パーティー（ウィンタースポーツ編）", date: "2027年1月16日（土）11時45分", org: "みやぎ結婚支援センター", place: "パートナーエージェント 仙台店（青葉区本町）", target: "32〜40歳位の独身男女（宮城県在住の方限定）・男女各8名", fee: "500円", deadline: "抽選締切 1月9日 15時" },
+  { name: "スピードデートin仙台", date: "2027年1月24日（日）10時20分〜12時30分", org: "一般社団法人日本結婚支援協会", place: "AER（アエル）6階 仙台市中小企業活性化センター（青葉区中央）", target: "男性は満25〜39歳、女性は満25歳以上の独身の方・男女各10名", fee: "男性4,500円・女性1,000円", deadline: "申込締切 1月15日 17時" },
+  { name: "大人のしゃべり場コンin仙台", date: "2027年1月24日（日）13時30分〜16時40分", org: "一般社団法人日本結婚支援協会", place: "AER（アエル）6階 仙台市中小企業活性化センター（青葉区中央）", target: "男性は満40歳以上、女性は満37歳以上の独身の方・男女各10名", fee: "男性4,500円・女性1,000円", deadline: "申込締切 1月15日 17時" },
+  { name: "鍋婚", date: "2027年1月24日（日）12時〜14時", org: "婚活サロン Sweet Flower", place: "お食事処 かおる（太白区諏訪町）", target: "45歳〜50代の独身男女・男女各8名", fee: "5,000円（事前振込）", deadline: "締切日の記載なし" },
+  { name: "みやマリ！主催 リアル婚活パーティー", date: "2027年1月30日（土）17時", org: "みやぎ結婚支援センター", place: "パートナーエージェント 仙台店（青葉区本町）", target: "30〜37歳位の独身男女（宮城県在住の方限定）・男女各8名", fee: "500円", deadline: "抽選締切 1月23日 15時" },
+  { name: "JOYふるパーティー1月", date: "2027年1月31日（日）13時〜16時", org: "みやぎ青年婚活サポートセンター", place: "エスポールみやぎ（宮城県青年会館・宮城野区）", target: "30〜39歳の独身男女・男女各18名", fee: "男性4,000円・女性3,000円（事前決済）", deadline: "申込締切 1月24日 正午" },
+  { name: "恋するナゾコンin MIYAGI～王国の謎解きクエスト～", date: "2027年2月11日（木・祝）14時〜18時", org: "みやマリ！の公式サイトで「センター主催」と表示", place: "仙台駅前アエル5階 多目的ホール（青葉区中央）", target: "宮城県在住・在勤の20〜39歳の独身男女・男女各100名", fee: "1,000円（当日支払い）", deadline: "応募期間 1月31日まで" },
 ];
 
 export const metadata: Metadata = {
@@ -117,7 +120,7 @@ const faqs = [
   },
   {
     q: "仙台市の結婚新生活支援事業はいくら補助されますか？",
-    a: "令和8年度は、夫婦ともに婚姻日の年齢が29歳以下の世帯は上限60万円、それ以外の世帯は上限30万円です。令和8年1月1日から12月31日までに婚姻届が受理され、夫婦ともに39歳以下、令和7年の夫婦の所得の合計が500万円未満、夫婦の双方または一方が仙台市に住民登録していること、夫婦の双方が市指定の講座の受講などを行っていることが主な要件です。申請受付は令和8年12月31日まで（12月に婚姻した世帯は令和9年1月31日まで）で、予算の上限に達し次第終了します。令和8年10月31日時点の予算執行率は24.1%と公表されています。",
+    a: "令和8年度は、夫婦ともに婚姻日の年齢が29歳以下の世帯は上限60万円、それ以外の世帯は上限30万円です。令和8年1月1日から12月31日までに婚姻届が受理され、夫婦ともに39歳以下、令和7年の夫婦の所得の合計が500万円未満、夫婦の双方または一方が仙台市に住民登録していること、夫婦の双方が市指定の講座の受講などを行っていることが主な要件です。申請受付は令和8年12月31日まで（12月に婚姻した世帯は令和9年1月31日まで）で、予算の上限に達し次第終了します。令和8年12月21日時点の予算執行率は46.3%と公表されています。",
   },
   {
     q: "仙台市の婚姻件数はどのくらいですか？",
@@ -144,7 +147,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-06",
-  dateModified: "2026-12-06",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/sendai/",
 };
 
@@ -184,15 +187,15 @@ export default function KnowledgeSendai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           仙台で婚活をする方へ：県の結婚支援センター「みやマリ！」の料金と実績、仙台市の出会いイベントと結婚新生活支援、婚姻件数と未婚率
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月6日（みやぎ結婚支援センター「みやマリ！」の公式サイト、宮城県の結婚・婚活支援情報と交付金の個票、仙台市の結婚新生活支援事業・出会いイベント・交付金の個票・少子化の状況のページは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（開催日を過ぎた4件を外し、2027年1〜2月の募集に差し替え。みやマリ！の実績、仙台市の補助の申請期限と予算執行率も同日に各公式サイトで再確認）。前回更新: 2026年12月6日（みやぎ結婚支援センター「みやマリ！」の公式サイト、宮城県の結婚・婚活支援情報と交付金の個票、仙台市の結婚新生活支援事業・出会いイベント・交付金の個票・少子化の状況のページは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />仙台の公的な婚活支援は、県の「みやマリ！」によるAIマッチングと、仙台市の出会いイベント・新婚世帯への補助が中心です
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>1対1のお見合いを公的な仕組みで探す場合は、仙台市青葉区にある宮城県の<strong>みやぎ結婚支援センター「みやマリ！」</strong>が窓口です。入会登録料は<strong>11,000円で2年間有効（20歳代は5,500円）</strong>、月会費・成婚料はかかりません。会員数は<strong>{mm.members.toLocaleString("ja-JP")}名</strong>、2021年11月のマッチング開始からの成婚退会は<strong>{mm.marriages}組</strong>と掲載されています（2026年10月31日現在）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月6日時点で、<strong>仙台市が運営する結婚相談所の案内や、みやマリ！の登録料に対する仙台市の助成は確認できませんでした</strong>。市の出会いイベント「杜の都の縁結び」は、2026年12月12日の回が定員に達し受付を終了しています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>1対1のお見合いを公的な仕組みで探す場合は、仙台市青葉区にある宮城県の<strong>みやぎ結婚支援センター「みやマリ！」</strong>が窓口です。入会登録料は<strong>11,000円で2年間有効（20歳代は5,500円）</strong>、月会費・成婚料はかかりません。会員数は<strong>{mm.members.toLocaleString("ja-JP")}名</strong>、2021年11月のマッチング開始からの成婚退会は<strong>{mm.marriages}組</strong>と掲載されています（2026年11月30日現在）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月6日時点で、<strong>仙台市が運営する結婚相談所の案内や、みやマリ！の登録料に対する仙台市の助成は確認できませんでした</strong>。市の出会いイベント「杜の都の縁結び」は、2026年12月12日の回が終了しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>仙台市の<strong>令和8年度結婚新生活支援事業</strong>は、令和8年中に婚姻した39歳以下の夫婦に住居費・引越費用などを補助し、上限は<strong>夫婦ともに29歳以下なら60万円、それ以外は30万円</strong>です。申請受付は<strong>令和8年12月31日まで</strong>（12月婚姻の世帯は令和9年1月31日まで）です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>仙台市の婚姻件数は2019年の<strong>{sendai.m2019.toLocaleString("ja-JP")}件から2024年は{sendai.m2024.toLocaleString("ja-JP")}件</strong>（約{sendaiDrop}%減）です。民間の結婚相談所を探している方は<Link href="/area/sendai/" className="underline">仙台・宮城の結婚相談所一覧</Link>をご覧ください。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
@@ -209,7 +212,7 @@ export default function KnowledgeSendai() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>名称・運営</th><th className={th}>内容</th><th className={th}>費用</th><th className={th}>主な条件</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={MM_TOP_URL} {...ext}>みやぎ結婚支援センター「みやマリ！」</a><br />宮城県</td><td className={td}>AIマッチングシステムによる会員制のお相手紹介・お見合い・交際サポート、婚活イベント・セミナー、県内の婚活イベント情報の発信</td><td className={td}>入会登録料11,000円（2年間有効）。20歳代は5,500円。月会費・紹介料・成婚料なし</td><td className={td}>登録時20〜49歳で、県内在住・在勤または近い将来宮城県に移住予定の独身の方。スマートフォン必須</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={CITY_NIGHTMUSEUM_URL} {...ext}>出会いのイベント「杜の都の縁結び」</a><br />仙台市</td><td className={td}>市が民間事業者に委託して開く出会いのイベント。令和8年度は「ナイトミュージアム恋活」（2026年12月12日）</td><td className={td}>2,000円（ナイトミュージアム恋活の場合）</td><td className={td}>20〜39歳の独身で、仙台市内在住または市内に通勤・通学している方</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={CITY_NIGHTMUSEUM_URL} {...ext}>出会いのイベント「杜の都の縁結び」</a><br />仙台市</td><td className={td}>市が民間事業者に委託して開く出会いのイベント。令和8年度は「ナイトミュージアム恋活」（2026年12月12日・終了）</td><td className={td}>2,000円（ナイトミュージアム恋活の場合）</td><td className={td}>20〜39歳の独身で、仙台市内在住または市内に通勤・通学している方</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={CITY_SHINSEIKATSU_URL} {...ext}>令和8年度仙台市結婚新生活支援事業</a><br />仙台市</td><td className={td}>新婚世帯の家賃・住宅購入・リフォーム・引越費用の一部を補助</td><td className={td}>上限60万円（夫婦ともに29歳以下）・30万円（その他）を受け取れる</td><td className={td}>令和8年中に婚姻、夫婦ともに39歳以下、夫婦の所得の合計が500万円未満、市指定の講座の受講など</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={CITY_SEMINAR_URL} {...ext}>ふたりの未来デザインセミナー</a><br />仙台市</td><td className={td}>結婚やお金、プレコンセプションケア、共家事・共育てについての講座。動画視聴とアンケート回答で結婚新生活支援の講座要件を満たせる</td><td className={td}>費用の記載なし</td><td className={td}>主に市内在住・在勤または市内に転居予定の18〜39歳</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>みやぎ青年婚活サポートセンター<br />一般財団法人宮城県青年会館</td><td className={td}>県の委託は令和3年5月31日で終了し、同法人の独自事業として対面の結婚相談、会員制のパートナー紹介、婚活イベントを実施（県のページの記載）</td><td className={td}>会員制度の料金は当サイトでは確認していません</td><td className={td}>宮城野区幸町（宮城県青年会館）。電話 022-293-4638</td></tr>
@@ -240,7 +243,7 @@ export default function KnowledgeSendai() {
               </table>
             </div>
             <p>
-              みやマリ！の公式サイトには、2021年11月のマッチング開始からの実績として、<strong>成婚退会{mm.marriages}組、お見合い{mm.omiai.toLocaleString("ja-JP")}組、会員数{mm.members.toLocaleString("ja-JP")}名</strong>（2026年10月31日現在）が掲載されています。宮城県が国の交付金の申請に用いた個票では、登録会員数の現状値を{mmPlan.membersR6.toLocaleString("ja-JP")}人（令和6年度）とし、令和8年度に{mmPlan.membersTargetR8.toLocaleString("ja-JP")}人、令和9年度に{mmPlan.membersTargetR9.toLocaleString("ja-JP")}人を目標としています。同じ個票には「会員数の減少傾向が続いている」と記載され、広報に力を入れて会員数の純増を図る方針が示されています。成婚退会者数は現状値{mmPlan.marriagesR6}組（令和6年度）・目標{mmPlan.marriagesTargetR9}組（令和9年度）と記載されていますが、この値が単年度か累計かは個票から確認できませんでした。センター運営の令和8年度の総事業費は{mmPlan.budget.toLocaleString("ja-JP")}円です。
+              みやマリ！の公式サイトには、2021年11月のマッチング開始からの実績として、<strong>成婚退会{mm.marriages}組、お見合い{mm.omiai.toLocaleString("ja-JP")}組、会員数{mm.members.toLocaleString("ja-JP")}名</strong>（2026年11月30日現在）が掲載されています。宮城県が国の交付金の申請に用いた個票では、登録会員数の現状値を{mmPlan.membersR6.toLocaleString("ja-JP")}人（令和6年度）とし、令和8年度に{mmPlan.membersTargetR8.toLocaleString("ja-JP")}人、令和9年度に{mmPlan.membersTargetR9.toLocaleString("ja-JP")}人を目標としています。同じ個票には「会員数の減少傾向が続いている」と記載され、広報に力を入れて会員数の純増を図る方針が示されています。成婚退会者数は現状値{mmPlan.marriagesR6}組（令和6年度）・目標{mmPlan.marriagesTargetR9}組（令和9年度）と記載されていますが、この値が単年度か累計かは個票から確認できませんでした。センター運営の令和8年度の総事業費は{mmPlan.budget.toLocaleString("ja-JP")}円です。
             </p>
             <p>
               仙台市民の場合は登録料の助成がないため、登録料は1年あたり5,500円（20歳代は2,750円）の負担になります（当サイト算出）。なお、2026年9月に実施された開設5周年のお試し入会キャンペーン（1か月無料）は、申込期間が終了しています。
@@ -250,10 +253,10 @@ export default function KnowledgeSendai() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">仙台市内で開かれる公的な婚活イベント（2026年12月）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">仙台市内で開かれる公的な婚活イベント（2027年1月〜2月）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              みやマリ！の「イベント・パーティー情報」に掲載されたイベントのうち、仙台市内を会場とするものを転記しました（2026年12月6日確認）。表の4件は、いずれも開催日を過ぎています。今後の日程は同ページでご確認ください。みやマリ！主催のイベントは会員以外の方も参加できると案内されています。
+              みやマリ！の「イベント・パーティー情報」に掲載されたイベントのうち、仙台市内を会場とするものを転記しました（2026年12月29日確認）。2026年12月に開かれた4件は終了したため、表から外しています。今後の日程は同ページでご確認ください。みやマリ！主催のイベントは会員以外の方も参加できると案内されています。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[720px] text-sm border border-[#E5DCCF]">
@@ -273,7 +276,7 @@ export default function KnowledgeSendai() {
             <p>
               宮城県の個票によると、県主催の婚活イベントは令和8年度に対面イベント（男女各8人）を11回、体験型イベント（男女各20人）を3回開く計画です。令和6年度の参加者は244人で、募集定員に対する参加者の割合は63%でした。いずれのイベントも応募多数の場合は抽選とされているため、日程が合うものに早めに申し込むのが目安です。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={MM_EVENT_URL} {...ext}>みやぎ結婚支援センター「イベント・パーティー情報」</a>と各イベントの詳細ページ・<a href={PREF_EVENT_PDF} {...ext}>宮城県 個票④「結婚支援事業（婚活イベント・スキルアップセミナーの開催）」（PDF）</a>（いずれも2026年12月6日確認）。会場が仙台市外のイベント（大和町主催の「たいわで紡ぐクリスマス恋活」など）は表から除いています。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={MM_EVENT_URL} {...ext}>みやぎ結婚支援センター「イベント・パーティー情報」</a>と各イベントの詳細ページ・<a href={PREF_EVENT_PDF} {...ext}>宮城県 個票④「結婚支援事業（婚活イベント・スキルアップセミナーの開催）」（PDF）</a>（イベントは2026年12月29日、個票は12月6日確認）。会場が仙台市外のイベント（登米市主催の「とめ婚2027～winter～」など）は表から除いています。表には民間団体が主催し、みやマリ！の公式サイトに掲載されているものも含みます。</p>
           </div>
         </section>
 
@@ -324,7 +327,7 @@ export default function KnowledgeSendai() {
               </table>
             </div>
             <p>
-              仙台市は令和8年10月31日時点の予算執行率を{shinPlan.rate}%と公表しています。市の個票によると、この事業は令和6年度に始まり、令和6年度の実績は申請{shinPlan.households}件・支出1億4,092万円でした。令和8年度は同じ実績をもとに総事業費{shinPlan.budget.toLocaleString("ja-JP")}円・新規{shinPlan.households}世帯（夫婦ともに29歳以下{shinPlan.under29}世帯・その他{shinPlan.other}世帯）を見込んでいます。令和7年度の申請は{shinPlan.appliedR7}世帯の見込み（12月までの実績{shinPlan.actualR7Dec}世帯）です。令和6年度の支出を申請件数で割ると、1世帯あたり約{perHousehold.toLocaleString("ja-JP")}円です（当サイト算出。実際の交付件数とは異なる可能性があります）。
+              仙台市は令和8年12月21日時点の予算執行率を{shinPlan.rate}%と公表しています。市の個票によると、この事業は令和6年度に始まり、令和6年度の実績は申請{shinPlan.households}件・支出1億4,092万円でした。令和8年度は同じ実績をもとに総事業費{shinPlan.budget.toLocaleString("ja-JP")}円・新規{shinPlan.households}世帯（夫婦ともに29歳以下{shinPlan.under29}世帯・その他{shinPlan.other}世帯）を見込んでいます。令和7年度の申請は{shinPlan.appliedR7}世帯の見込み（12月までの実績{shinPlan.actualR7Dec}世帯）です。令和6年度の支出を申請件数で割ると、1世帯あたり約{perHousehold.toLocaleString("ja-JP")}円です（当サイト算出。実際の交付件数とは異なる可能性があります）。
             </p>
             <p>
               宮城県のページでは、県内19市町が同様の結婚新生活支援を実施していると案内されています。年度ごとに要件が見直されており、令和8年度から夫婦ともに講座の受講などが要件に加わりました。2026年中に婚姻した方は、講座要件を早めに満たし、申請期限の12月31日（12月婚姻の場合は1月31日）までに書類をそろえるのが目安です。

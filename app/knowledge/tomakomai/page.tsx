@@ -88,7 +88,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-28",
-  dateModified: "2026-12-16",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/tomakomai/",
 };
 
@@ -127,7 +127,7 @@ export default function KnowledgeTomakomai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           苫小牧の婚活パーティー：市主催パーティーの参加条件・参加費と開催結果、マッチングアプリ利用料の助成、北海道の婚活支援と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月16日（受付を終えたイベントの表示を更新）。前回更新: 2026年11月28日（苫小牧市の婚活パーティー・助成金・結婚支援事業・統計書、北海道の結婚支援事業、北海道コンカツ情報コンシェルのイベントは、同日に苫小牧市・北海道・同センターの公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年11月28日（苫小牧市の婚活パーティー・助成金・結婚支援事業・統計書、北海道の結婚支援事業、北海道コンカツ情報コンシェルのイベントは、同日に苫小牧市・北海道・同センターの公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -252,7 +252,7 @@ export default function KnowledgeTomakomai() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>開催日・名称</th><th className={th}>対象・定員</th><th className={th}>会場</th><th className={th}>参加費・募集状況</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_DEC11_URL} {...ext}>2026年12月11日（金）19:30〜「イヤーエンド・ダイアリーde縁結び」</a>（北海道主催）</td><td className={td}>30〜45歳の独身で、北海道在住または北海道への移住を希望する方。男女最大各8名</td><td className={td}>オンライン</td><td className={td}>無料（通信費は自己負担）。申込期限は12月6日（受付終了・開催日を過ぎています）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_CHITOSE_URL} {...ext}>2026年12月19日（土）15:00〜18:00「北海道 陸上自衛隊婚活パーティin千歳」</a>（主催：第7警備地区曹友会連合、運営：民間の結婚相談所）</td><td className={td}>日本国籍を有する30〜53歳の女性20名（独身男性陸上自衛官との交流）</td><td className={td}>千歳市錦町4丁目</td><td className={td}>女性6,000円。12月4日17:00締切（申込多数の場合は抽選）。参加決定後のキャンセルは全額負担</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_CHITOSE_URL} {...ext}>2026年12月19日（土）15:00〜18:00「北海道 陸上自衛隊婚活パーティin千歳」</a>（主催：第7警備地区曹友会連合、運営：民間の結婚相談所）</td><td className={td}>日本国籍を有する30〜53歳の女性20名（独身男性陸上自衛官との交流）</td><td className={td}>千歳市錦町4丁目</td><td className={td}>女性6,000円。12月4日に締切（終了）</td></tr>
                 </tbody>
               </table>
             </div>

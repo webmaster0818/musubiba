@@ -103,7 +103,7 @@ const dbAgencies = [
 export const metadata: Metadata = {
   title: "岡崎市の婚活｜市主催の街コン「恋結びin宵まいり」は12月19日に岡崎城で開催、県のあいマリは登録無料",
   description:
-    "岡崎市の婚活支援を公式情報で整理しています。市主催の街コン「恋結びin宵まいり」（2026年12月19日・岡崎城二の丸能楽堂）、無料の県の結婚支援センター「あいマリ」、結婚新生活支援補助金の状況、婚姻件数の推移と未婚率をまとめています。",
+    "岡崎市の婚活支援を公式情報で整理しています。市主催の街コン「恋結びin宵まいり」（2026年12月19日・終了）、無料の県の結婚支援センター「あいマリ」、結婚新生活支援補助金の状況、婚姻件数の推移と未婚率をまとめています。",
   alternates: { canonical: "/knowledge/okazaki/" },
 };
 
@@ -114,7 +114,7 @@ const faqs = [
   },
   {
     q: "岡崎市主催の婚活イベントはありますか？",
-    a: "岡崎市は、家康公生誕月間の企画として街コン「恋結びin宵まいり」を2026年12月19日（土）に岡崎城二の丸能楽堂で開催します。第1部（13時〜15時）は28〜39歳、第2部（16時〜19時）は20〜29歳が対象で、参加費は第1部が男性5,000円・女性2,000円、第2部が男性7,000円・女性1,000円です（いずれも食事チケット1,000円分を含む）。申込期間は12月18日までで、先着順です。市長定例記者会見（令和7年11月19日開催）では、前年の2025年12月13日に初めて実施すると説明されていました。",
+    a: "岡崎市は、家康公生誕月間の企画として街コン「恋結びin宵まいり」を2026年12月19日（土）に岡崎城二の丸能楽堂で開催する企画を案内していました。この回は終了しています。第1部（13時〜15時）は28〜39歳、第2部（16時〜19時）は20〜29歳が対象で、参加費は第1部が男性5,000円・女性2,000円、第2部が男性7,000円・女性1,000円でした（いずれも食事チケット1,000円分を含む）。2026年12月29日時点で、岡崎市公式観光サイト「岡崎おでかけナビ」のイベントページに次回の日程は掲載されていません。市長定例記者会見（令和7年11月19日開催）では、前年の2025年12月13日に初めて実施すると説明されていました。",
   },
   {
     q: "岡崎市の結婚新生活支援補助金は今も申請できますか？",
@@ -149,7 +149,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-08",
-  dateModified: "2026-12-08",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/okazaki/",
 };
 
@@ -189,14 +189,14 @@ export default function KnowledgeOkazaki() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           岡崎市で婚活をする方へ：市主催の街コン「恋結びin宵まいり」、あいち結婚サポートセンター（あいマリ）、結婚新生活支援補助金の状況、婚姻件数と未婚率
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月8日（岡崎市の報道発表・補助金等の一覧・市政だより、愛知県の結婚支援事業のページ、あいマリのトップページ・初めての方へ・よくあるご質問・お知らせ・イベント情報は、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（「恋結びin宵まいり」の終了と、あいマリの2027年の出張登録会を反映。岡崎おでかけナビ・あいマリの公式サイトで確認）。前回更新: 2026年12月8日（岡崎市の報道発表・補助金等の一覧・市政だより、愛知県の結婚支援事業のページ、あいマリのトップページ・初めての方へ・よくあるご質問・お知らせ・イベント情報は、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />岡崎市の婚活支援は、市主催の街コンと、県の無料の結婚支援センター「あいマリ」が中心です
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>岡崎市は、家康公生誕月間の企画として<strong>街コン「恋結びin宵まいり」を2026年12月19日（土）に岡崎城二の丸能楽堂で開催</strong>します。第1部は28〜39歳、第2部は20〜29歳が対象で、申込期間は12月18日まで（先着順）です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>岡崎市は、家康公生誕月間の企画として<strong>街コン「恋結びin宵まいり」（2026年12月19日・岡崎城二の丸能楽堂）</strong>を案内していましたが、この回は終了しました。第1部は28〜39歳、第2部は20〜29歳が対象でした。次回の日程は、2026年12月29日時点で確認できませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員登録してお相手を探す公的な窓口は、愛知県の<strong>あいち結婚サポートセンター（あいマリ）</strong>です。<strong>入会料・登録更新料・成婚料はかかりません</strong>。岡崎市独自の結婚相談窓口は、公式サイトでは確認できませんでした（2026年12月8日時点）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新婚世帯向けの<strong>「岡崎市結婚等新生活支援補助金」は、市の補助金等の一覧表で令和6年度まで記載があり、令和7年度・令和8年度には記載がありません</strong>。現在受付中であることは確認できませんでした（2026年12月8日時点）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>岡崎市の婚姻件数は2019年の<strong>{first.okazaki.toLocaleString("ja-JP")}件から2025年は{last.okazaki.toLocaleString("ja-JP")}件</strong>（約{okazakiDrop}%減）で、県全体（約{aichiDrop}%減）とほぼ同じ減り方です。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
@@ -213,7 +213,7 @@ export default function KnowledgeOkazaki() {
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>名称・運営</th><th className={th}>内容</th><th className={th}>費用・補助額</th><th className={th}>主な条件</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KOIMUSUBI_URL} {...ext}>恋結びin宵まいり</a><br />岡崎市（観光推進課）</td><td className={td}>男女グループで謎解きや特別ミッションに挑戦してビンゴを完成させる街コン企画</td><td className={td}>第1部 男性5,000円・女性2,000円、第2部 男性7,000円・女性1,000円（食事チケット1,000円分を含む）</td><td className={td}>2026年12月19日時点で第1部28〜39歳・第2部20〜29歳。申込は12月18日まで・先着順</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KOIMUSUBI_URL} {...ext}>恋結びin宵まいり</a><br />岡崎市（観光推進課）</td><td className={td}>男女グループで謎解きや特別ミッションに挑戦してビンゴを完成させる街コン企画</td><td className={td}>第1部 男性5,000円・女性2,000円、第2部 男性7,000円・女性1,000円（食事チケット1,000円分を含む）</td><td className={td}>2026年12月19日時点で第1部28〜39歳・第2部20〜29歳。2026年の回は終了</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={AIMARI_TOP_URL} {...ext}>あいち結婚サポートセンター（あいマリ）</a><br />愛知県</td><td className={td}>AIマッチングシステムによる紹介と検索、相談員によるオンラインでの伴走型の支援</td><td className={td}>入会料・登録更新料・成婚料なし（登録期間は2年間）</td><td className={td}>18歳から概ね49歳までの独身で、県内在住・在勤・在学または今後愛知県に移住する意思のある方</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={AIMARI_SOUDAN_URL} {...ext}>婚活サポート相談会</a><br />あいち結婚サポートセンター</td><td className={td}>婚活の進め方などを相談員と1対1で相談する個別相談会（あいマリ非会員が対象）</td><td className={td}>無料</td><td className={td}>あいマリの入会条件と同じ年齢・居住要件。開催地は県内の6市（岡崎市は含まれていない）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={HOJO_LIST_URL} {...ext}>岡崎市結婚等新生活支援補助金</a><br />岡崎市（住宅計画課）</td><td className={td}>新婚世帯の住宅取得・リフォーム・引越しの費用を補助（令和6年度まで）</td><td className={td}>令和6年度の募集時は29歳以下 上限60万円・30歳以上 上限30万円</td><td className={td}>令和7年度・令和8年度の補助金等一覧表には記載がなく、現在の受付は確認できず</td></tr>
@@ -228,10 +228,10 @@ export default function KnowledgeOkazaki() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">岡崎市主催の街コン「恋結びin宵まいり」（2026年12月19日）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">岡崎市主催の街コン「恋結びin宵まいり」（2026年12月19日・終了）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              岡崎市は、徳川家康公の生誕日（12月26日）にちなんで12月を「家康公生誕月間」としており、その若者への周知を目的として街コン企画「恋結びin宵まいり」を開催します。担当は経済振興部 観光推進課で、婚活支援を専門とする部署の事業ではなく、観光イベントの一つとして位置づけられています。
+              岡崎市は、徳川家康公の生誕日（12月26日）にちなんで12月を「家康公生誕月間」としており、その若者への周知を目的として街コン企画「恋結びin宵まいり」を開いています。2026年の回は12月19日で終了しており、次の表は募集時の内容です。担当は経済振興部 観光推進課で、婚活支援を専門とする部署の事業ではなく、観光イベントの一つとして位置づけられています。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
@@ -242,17 +242,17 @@ export default function KnowledgeOkazaki() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>参加費（食事チケット1,000円分を含む）</td><td className={td}>男性5,000円・女性2,000円</td><td className={td}>男性7,000円・女性1,000円</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>募集人数</td><td className={td}>50人（先着順）</td><td className={td}>110人（先着順）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会場</td><td className={td} colSpan={2}>岡崎城二の丸能楽堂（康生町）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込み</td><td className={td} colSpan={2}>2026年11月13日（金）〜12月18日（金）。岡崎市公式観光サイト「岡崎おでかけナビ」のイベントページから、販売委託先（街コンジャパン）の前売券を購入する事前申込制。当日は身分証で年齢確認あり</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込み</td><td className={td} colSpan={2}>2026年11月13日（金）〜12月18日（金・終了）。岡崎市公式観光サイト「岡崎おでかけナビ」のイベントページから、販売委託先（街コンジャパン）の前売券を購入する事前申込制でした</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>キャンセル</td><td className={td} colSpan={2}>開催4日以上前までは無料、3日前から当日は前売券の料金の全額</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>問い合わせ</td><td className={td} colSpan={2}>岡崎市 経済振興部 観光推進課（0564-23-6384）、（一社）岡崎市観光協会（0564-64-1637）</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              市長定例記者会見（令和7年11月19日開催）の記録によると、「恋結び in 宵まいり」は、おかざき宵まいりへの若者の誘客と認知度の向上を目的に、2025年12月13日に20歳から35歳までを対象とした街コンとして初めて実施すると説明されていました。2026年は対象年齢を2つの部に分けて開催されます。
+              市長定例記者会見（令和7年11月19日開催）の記録によると、「恋結び in 宵まいり」は、おかざき宵まいりへの若者の誘客と認知度の向上を目的に、2025年12月13日に20歳から35歳までを対象とした街コンとして初めて実施すると説明されていました。2026年は対象年齢を2つの部に分けて募集されました。
             </p>
             <p>
-              市の報道発表ページには、岡崎おでかけナビを脆弱性への対応のため一時停止している旨の記載があります。当サイトでは2026年12月8日にイベントページが閲覧できることを確認しましたが、申込みができない場合は観光推進課へお問い合わせください。残り枠は、同日時点で公式サイトでは確認できませんでした。
+              市の報道発表ページには、岡崎おでかけナビを脆弱性への対応のため一時停止している旨の記載があります。当サイトでは2026年12月29日にイベントページが閲覧できることを確認しましたが、次回の日程は掲載されていませんでした。次回の開催については観光推進課へお問い合わせください。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={KOIMUSUBI_URL} {...ext}>岡崎市「家康公生誕月間 街コン企画『恋結びin宵まいり』を開催します。」（報道発表日 2026年10月27日）</a>・<a href={ODEKAKE_URL} {...ext}>岡崎おでかけナビ「恋結びin宵まいり」</a>・<a href={KAIKEN_R7_URL} {...ext}>岡崎市「市長定例記者会見（令和7年11月19日開催）」（2026年1月28日更新）</a>（いずれも2026年12月8日確認）。</p>
           </div>
@@ -282,7 +282,7 @@ export default function KnowledgeOkazaki() {
               2026年12月1日から2027年3月31日までは「あいマリWINTERマッチングキャンペーン」として、条件検索でお見合いを申し込める人数が月4名から最大6名に拡大されています。対象は既存の会員と、2027年1月31日までに入会を申し込んだ方です。
             </p>
             <p>
-              入会時の面談を対面で受けたい方のために出張登録会も開かれており、2026年12月は13日（日）に名古屋市青少年交流プラザ本館ユースクエア、19日（土）に東浦町勤労福祉会館で予定されています。非会員向けの婚活サポート相談会は2026年度、碧南市（8月2日）・大府市（8月8日）・知立市（9月12日）・豊田市（10月4日）・豊橋市（12月5日）・名古屋市（冬頃）で開かれ、岡崎市での開催は掲載されていません（2026年12月8日時点）。
+              入会時の面談を対面で受けたい方のために出張登録会も開かれており、2026年12月29日時点で受付中の回は、2027年1月9日（土）の豊川市プリオ生涯学習センター、1月16日（土）・2月21日（日）の名古屋市橘コミュニティセンター、2月7日（日）の小牧市まなび創造館です（参加無料と明記されているのは豊川市・小牧市の回。面談は要予約）。岡崎市内の回は受付中の一覧にありません。非会員向けの婚活サポート相談会は2026年度、碧南市（8月2日）・大府市（8月8日）・知立市（9月12日）・豊田市（10月4日）・豊橋市（12月5日）・名古屋市（冬頃）で開かれ、岡崎市での開催は掲載されていません（2026年12月8日時点）。
             </p>
             <p>
               独身証明書は本籍地の市区町村で発行されます。岡崎市に本籍がある方は、市役所市民課・7か所の支所・市民サービスコーナー（イオンモール岡崎3階）で申請でき、手数料は1通200円です。本籍が他の市区町村にある場合は、本籍地へ郵送で申請します。あいマリの詳しい活動の流れは、<Link href="/knowledge/ichinomiya/" className="text-[#A08447] underline">一宮市の婚活支援（いち婚・あいマリ）</Link>でも整理しています。

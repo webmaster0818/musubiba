@@ -55,21 +55,21 @@ const upcomingEvents = [
     date: "2026年11月29日（日）16:00〜18:30",
     name: "りんご飴づくり恋活",
     detail: "旭市内（会場は参加決定後に案内）。20〜39歳の独身の方、男女各8名。参加費は男性1,500円・女性1,000円（当日現金払い）。申込締切は2026年11月16日",
-    status: "満席・受付終了",
+    status: "終了しました",
   },
   {
     d: "20261218",
     date: "2026年12月18日（金）19:00〜21:30",
     name: "恋するクリスマス（市内企業で構成する雇用対策協議会と合同）",
     detail: "旭市内（会場は参加決定後に案内）。20歳以上の独身の方、男女各16名（出会いコンシェルジュ・雇用対策協議会から男女各8名ずつの予定）。参加費は男性3,000円・女性2,000円（当日現金払い）。申込締切は2026年12月8日",
-    status: "受付中（2026年11月23日時点）",
+    status: "終了しました",
   },
 ];
 
 export const metadata: Metadata = {
   title: "旭市で婚活する方へ｜市の「旭市出会いコンシェルジュ」は登録無料・参加費のみ、2025年7月以降の開催10回・参加174名を集計",
   description:
-    "旭市の婚活支援「旭市出会いコンシェルジュ」は登録料が無料で、費用はイベントの参加費のみです。男性の登録条件、イベントをきっかけに結婚した場合の商品券、2025年7月以降に開かれた10回の参加人数、受付中のイベント、千葉県の取組、民間の結婚相談所との費用の違いを公式情報で整理しています。",
+    "旭市の婚活支援「旭市出会いコンシェルジュ」は登録料が無料で、費用はイベントの参加費のみです。男性の登録条件、イベントをきっかけに結婚した場合の商品券、2025年7月以降に開かれた10回の参加人数、直近のイベント、千葉県の取組、民間の結婚相談所との費用の違いを公式情報で整理しています。",
   alternates: { canonical: "/knowledge/asahi/" },
 };
 
@@ -110,11 +110,11 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "旭市で婚活する方へ：市の「旭市出会いコンシェルジュ」の費用・登録条件と開催実績、千葉県の取組、民間の結婚相談所との比較",
-  description: "旭市の婚活支援「旭市出会いコンシェルジュ」の費用・登録条件・結婚祝いと、2025年7月以降に開かれた婚活イベント10回の参加人数、受付中のイベント、千葉県の結婚支援、民間の結婚相談所との費用の違いを整理しています。",
+  description: "旭市の婚活支援「旭市出会いコンシェルジュ」の費用・登録条件・結婚祝いと、2025年7月以降に開かれた婚活イベント10回の参加人数、直近のイベント、千葉県の結婚支援、民間の結婚相談所との費用の違いを整理しています。",
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-23",
-  dateModified: "2026-11-23",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/asahi/",
 };
 
@@ -144,7 +144,7 @@ export default function KnowledgeAsahi() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           旭市で婚活する方へ：市の「旭市出会いコンシェルジュ」の費用・登録条件と開催実績、千葉県の取組、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月23日（費用・登録条件・イベント情報は同日に旭市出会いコンシェルジュ公式サイト、市の事業計画は旭市公式サイト、県の取組は千葉県公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（2026年11月・12月のイベントの終了を旭市出会いコンシェルジュ公式サイトで確認）。前回更新: 2026年11月23日（費用・登録条件・イベント情報は同日に旭市出会いコンシェルジュ公式サイト、市の事業計画は旭市公式サイト、県の取組は千葉県公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -153,7 +153,7 @@ export default function KnowledgeAsahi() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>旭市出会いコンシェルジュは、旭市が設置する旭市後継者対策協議会の通称で、事務局は旭市役所市民生活課にあります。<strong>会員登録料は無料</strong>で、費用はイベントの参加費のみです（2026年秋冬のイベントは1,000円〜3,000円）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>男性は旭市に在住・在勤・在住予定の方</strong>が登録でき、イベントへの参加は会員に限られます。<strong>女性は市外在住でも登録でき、登録しなくても申し込めます。</strong></span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが公式サイトの開催報告を集計したところ、2025年7月〜2026年9月に開かれた<strong>10回の参加者は合計{totalMen + totalWomen}名（男性{totalMen}名・女性{totalWomen}名）</strong>で、10回のうち8回は14〜17名の少人数でした。2026年12月18日のイベントが受付中です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが公式サイトの開催報告を集計したところ、2025年7月〜2026年9月に開かれた<strong>10回の参加者は合計{totalMen + totalWomen}名（男性{totalMen}名・女性{totalWomen}名）</strong>で、10回のうち8回は14〜17名の少人数でした。2026年11月29日と12月18日のイベントは終了し、2026年12月29日時点で次回の募集は掲載されていません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。費用を抑えて地元で出会いの機会を持ちたい方は市のイベント、担当者による紹介や継続的なサポートを重視する方は民間、という比べ方が目安になります。</span></li>
           </ul>
         </div>
@@ -183,7 +183,7 @@ export default function KnowledgeAsahi() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">受付中・直近のイベント（2026年11月23日時点）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">直近のイベント（2026年12月29日時点・いずれも終了）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <div className="overflow-x-auto">
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
@@ -230,7 +230,7 @@ export default function KnowledgeAsahi() {
               10回のうち8回は参加者14〜17名で、ほかは2025年8月のレザークラフト恋活が11名、旭市雇用対策協議会と合同で開いた2025年12月のクリスマスイベントが37名でした。内容は、ボードゲームやレザークラフト、うどん作り、金魚釣りなどの体験の後に1対1で話す形式が多く、旭市役所の展望階や市内のカフェも会場になっています。男女の人数がほぼ同数にそろっている点も、開催報告から読み取れる特徴です。
             </p>
             <p>
-              旭市が公表している令和8年度の実施計画では、婚活イベントを年7回程度（延べ110人程度の参加）予定しています。2026年4月以降は、上表の3回と受付中・直近の2回の計5回が公式サイトに掲載されています。
+              旭市が公表している令和8年度の実施計画では、婚活イベントを年7回程度（延べ110人程度の参加）予定しています。2026年4月以降は、上表の3回と直近の2回の計5回が公式サイトに掲載されています。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={DC_EVENTS_URL} {...ext}>旭市出会いコンシェルジュ「イベント情報」</a>・各イベント報告ページ（上表のリンク先）・<a href={CITY_PLAN_PDF_URL} {...ext}>旭市「旭市出会いの場創出事業」実施計画（令和8年度）</a>（いずれも2026年11月23日確認）。参加人数の合計は当サイトの集計です。</p>
           </div>

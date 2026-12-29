@@ -110,7 +110,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-05",
-  dateModified: "2026-12-05",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/inabe/",
 };
 
@@ -150,7 +150,7 @@ export default function KnowledgeInabe() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           いなべ市で婚活する方へ：市主催の婚活イベント、結婚新生活支援事業補助金（最大30万円）、婚姻件数と未婚率、県のみえむすびと民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月5日（いなべ市の結婚応援事業の各ページと補助金のQ&A、みえ出逢いサポートセンターの市町紹介ページは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した催しの表記を更新。次回の掲載がないことをいなべ市公式サイトで確認）。前回更新: 2026年12月5日（いなべ市の結婚応援事業の各ページと補助金のQ&A、みえ出逢いサポートセンターの市町紹介ページは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
 
         <CenterStopNotice center="mie" />
 
@@ -160,7 +160,7 @@ export default function KnowledgeInabe() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚支援の窓口は<strong>健康こども部 こども政策課（電話 0594-86-7821）</strong>です。市の「結婚応援事業」のページには、市主催の婚活イベントのほか、県の「みえ結婚支援プロジェクト」や「みえむすび」のイベントが掲載されています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市主催の<strong>「古民家カフェで逢いましょう」</strong>は2026年12月5日に開催されます（25歳〜33歳程度・男女各8名・参加費2,000円。申込みは11月23日で終了）。次回の予定は、2026年12月5日時点では掲載されていません。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市主催の<strong>「古民家カフェで逢いましょう」</strong>は2026年12月5日の開催分が終了しました（25歳〜33歳程度・男女各8名・参加費2,000円）。次回の予定は、2026年12月29日時点で市の結婚応援事業のページに掲載されていません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和8年度の<strong>結婚新生活支援事業補助金は1夫婦30万円が上限</strong>です。夫婦ともに婚姻日の年齢が40歳未満で、所得の合算が500万円未満であることなどが条件です（申請期限は令和9年3月31日必着。予算に達した時点で終了）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>いなべ市の婚姻件数は2025年が<strong>{last.inabe}件</strong>で、2019年の{first.inabe}件から<strong>約{inabeDrop}%減少</strong>しました（三重県全体は約{mieDrop}%減・当サイト算出）。30〜34歳男性の未婚率は52.1%で、県（47.1%）より高い水準です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の<Link href="/knowledge/mie/" className="underline">マッチングシステム「みえむすび」</Link>は登録無料で利用できます。担当者による紹介や交際中の助言を重視する場合は民間の結婚相談所が選択肢で、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
@@ -202,7 +202,7 @@ export default function KnowledgeInabe() {
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>イベント</th><th className={th}>日程・会場</th><th className={th}>対象・定員</th><th className={th}>参加費・申込み</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>いなべ市主催「古民家カフェで逢いましょう」</td><td className={td}>2026年12月5日（土）11時15分〜12時45分／北勢のコーヒー屋 MSSN（いなべ市北勢町阿下喜）</td><td className={td}>25歳〜33歳程度の未婚者・男女各8名（応募多数は抽選）</td><td className={td}>男女ともに2,000円／申込みは11月23日で終了</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>いなべ市主催「古民家カフェで逢いましょう」</td><td className={td}>2026年12月5日（土）11時15分〜12時45分／北勢のコーヒー屋 MSSN（いなべ市北勢町阿下喜）。終了</td><td className={td}>25歳〜33歳程度の未婚者・男女各8名（応募多数は抽選）</td><td className={td}>男女ともに2,000円／申込みは11月23日で終了</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>みえむすび1周年記念イベント「大規模交流FESinなばなの里」</td><td className={td}>2027年2月14日（日）13時45分〜17時40分頃／なばなの里 長島ビール園（桑名市）</td><td className={td}>三重県に在住・在勤の20〜39歳の独身の方・最大200名程度（応募多数は抽選）</td><td className={td}>2,000円（なばなの里入村とベゴニアガーデン入館付きチケット込み）／締切 2027年1月17日</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>みえ結婚支援プロジェクト「Candle Time Matching」</td><td className={td}>2026年11月21日（土）／関宿 旧落合家（亀山市）</td><td className={td}>30〜39歳程度の独身の方で、北勢エリアを中心とした三重県に在住・在勤またはこの地域での出逢いに興味のある方・最大20名程度</td><td className={td}>無料／開催済み（申込みは11月15日で終了）</td></tr>
                 </tbody>
@@ -214,7 +214,7 @@ export default function KnowledgeInabe() {
             <p>
               みえむすび1周年記念イベントは三重県とみえ出逢いサポートセンターの主催で、インターネットに接続できるスマートフォンの持参が必要です（会場にWi-Fiはありません）。県のイベントは市外の会場で開かれることが多いため、日程と会場をあわせてご確認ください。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={EVENT_URL} {...ext}>いなべ市「【申込期限11/23】いなべ市主催婚活イベント『古民家カフェで逢いましょう』」（令和8年10月21日更新）</a>・<a href={FES_URL} {...ext}>「【申込〆切1/17】みえむすび1周年記念イベント『花咲く出会いがここからはじまる！ 大規模交流FESinなばなの里』」（令和8年12月4日更新）</a>・<a href={CANDLE_URL} {...ext}>「【申込〆切11/15】みえ結婚支援プロジェクト『特別な出会いのひととき Candle Time Matching』」（令和8年10月15日更新）</a>（いずれも2026年12月5日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：いなべ市「【申込期限11/23】いなべ市主催婚活イベント『古民家カフェで逢いましょう』」（令和8年10月21日更新・現在は公開終了）・<a href={FES_URL} {...ext}>「【申込〆切1/17】みえむすび1周年記念イベント『花咲く出会いがここからはじまる！ 大規模交流FESinなばなの里』」（令和8年12月4日更新）</a>・<a href={CANDLE_URL} {...ext}>「【申込〆切11/15】みえ結婚支援プロジェクト『特別な出会いのひととき Candle Time Matching』」（令和8年10月15日更新）</a>（いずれも2026年12月5日確認）。</p>
           </div>
         </section>
 
@@ -318,7 +318,7 @@ export default function KnowledgeInabe() {
             <p>
               費用を抑えたい場合は、まず市のイベントとみえむすびを利用する方法があります。みえむすびの登録要件、必要書類、申込み数の上限は、当サイトの<Link href="/knowledge/mie/" className="text-[#A08447] underline">三重県の結婚支援（みえむすび）</Link>で整理しています。担当者との定期的な面談や交際中の助言を重視する場合は、<Link href="/compare/" className="text-[#A08447] underline">結婚相談所の料金比較</Link>や<Link href="/knowledge/how-to-choose/" className="text-[#A08447] underline">結婚相談所の選び方</Link>を参考に、民間の結婚相談所と比べて検討するのが目安です。近隣の四日市市の取り組みは<Link href="/knowledge/yokkaichi/" className="text-[#A08447] underline">四日市市の婚活支援</Link>をご覧ください。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">※民間相談所の1年総額は、当サイトが公式サイトで初期費用・月会費・成婚料を確認した22社の計算値です（<Link href="/knowledge/cost/" className="underline">結婚相談所の料金</Link>）。公的な支援の費用は、<a href={EVENT_URL} {...ext}>いなべ市の婚活イベントのページ</a>・<a href={MIEMUSUBI_CITY_URL} {...ext}>いなべ市「AIマッチングシステム『みえむすび』」（令和7年12月1日更新）</a>で2026年12月5日に確認した内容です。</p>
+            <p className="text-xs text-[#2C2C2C]/55">※民間相談所の1年総額は、当サイトが公式サイトで初期費用・月会費・成婚料を確認した22社の計算値です（<Link href="/knowledge/cost/" className="underline">結婚相談所の料金</Link>）。公的な支援の費用は、いなべ市の婚活イベントのページ（現在は公開終了）・<a href={MIEMUSUBI_CITY_URL} {...ext}>いなべ市「AIマッチングシステム『みえむすび』」（令和7年12月1日更新）</a>で2026年12月5日に確認した内容です。</p>
           </div>
         </section>
 

@@ -96,7 +96,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-22",
-  dateModified: "2026-11-22",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/fukui/",
 };
 
@@ -128,7 +128,7 @@ export default function KnowledgeFukui() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           福井県の結婚相談所選び：県の「ふく恋」の料金・入会条件、市町の登録料助成・福井県結婚相談所と、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月22日（料金・入会条件・拠点・実績・相談会場は同日にふく恋 ふくい結婚応援ポータル、福井県公式サイトで、登録料の助成は勝山市・敦賀市・越前市・鯖江市・池田町の公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した相談会の表記を更新）。前回更新: 2026年11月22日（料金・入会条件・拠点・実績・相談会場は同日にふく恋 ふくい結婚応援ポータル、福井県公式サイトで、登録料の助成は勝山市・敦賀市・越前市・鯖江市・池田町の公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -260,7 +260,7 @@ export default function KnowledgeFukui() {
               福井県結婚相談所の相談会場一覧には、福井市役所本館（毎週水曜日、第5週は休み）、AOSSA（第3土曜日・要予約）、坂井市・あわら市・大野市・勝山市・鯖江市・越前市・越前町・敦賀市・美浜町・高浜町・おおい町・若狭町・永平寺町の会場など、{venues}か所が掲載されています（当サイトが数えた値）。嶺南の一部の会場は奇数月または偶数月のみの開催です。越前市は、越前市婦人福祉協議会に委託して毎月第1・第3水曜日と第4土曜日に市民プラザたけふで結婚相談を行っており、持ち物は独身証明書・写真2枚・申込金1,000円です（予約不要）。
             </p>
             <p>
-              地域の縁結びさんは、理美容業やブライダル関連業の方、民生児童委員などが務めるボランティアで、県内17市町に在住して活動しています。福井県は縁結びさんの定例相談会も開催しており、ふく恋のイベント情報には2026年11月29日に嶺南で開催される相談会（20歳以上の独身男女・無料）が掲載されています。
+              地域の縁結びさんは、理美容業やブライダル関連業の方、民生児童委員などが務めるボランティアで、県内17市町に在住して活動しています。福井県は縁結びさんの定例相談会も開催しており、ふく恋のイベント情報には2026年11月29日に嶺南で開催された相談会（20歳以上の独身男女・無料）が掲載されていました。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={SOUDANJO_URL} {...ext}>ふく恋「福井県結婚相談所」</a>・<a href={SOUDANJO_LIST_URL} {...ext}>「福井県結婚相談所の一覧」</a>・<a href={CUPID_URL} {...ext}>「地域の縁結びさん」</a>・<a href={PORTAL_URL} {...ext}>ふく恋 トップページ（イベント情報）</a>・<a href={PREF_CUPID_URL} {...ext}>福井県「地域の縁結びさんにご相談ください」</a>・<a href={ECHIZEN_SOUDAN_URL} {...ext}>越前市「結婚相談について（11月開催）」</a>（いずれも2026年11月22日確認）。</p>
           </div>

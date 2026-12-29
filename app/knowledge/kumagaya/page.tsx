@@ -98,14 +98,14 @@ const dbAgencies = [{ name: "県民結婚相談埼玉", town: "中央", href: "/
 export const metadata: Metadata = {
   title: "熊谷市の婚活｜恋たまの登録料は熊谷市民11,000円・12月18日に市内で出張登録会、新婚補助は最大30万円",
   description:
-    "熊谷市の婚活支援を公式情報で整理しています。県の「恋たま」は熊谷市在住の方の登録料が11,000円（通常16,000円）で、2026年12月18日に熊谷市立商工会館で出張登録会があります。新婚補助（最大30万円）と婚姻件数の推移（2019年833件→2025年691件）もまとめています。",
+    "熊谷市の婚活支援を公式情報で整理しています。県の「恋たま」は熊谷市在住の方の登録料が11,000円（通常16,000円）で、2026年12月18日の市内での出張登録会は終了しました。新婚補助（最大30万円）と婚姻件数の推移（2019年833件→2025年691件）もまとめています。",
   alternates: { canonical: "/knowledge/kumagaya/" },
 };
 
 const faqs = [
   {
     q: "熊谷市に公的な結婚相談所はありますか？",
-    a: "熊谷市の公式サイトでは、埼玉県・市町村・民間企業等が一体となって運営する「SAITAMA出会いサポートセンター（恋たま）」を、市民向けの結婚支援として案内しています。恋たまの常設のセンターはさいたま市（大宮）・本庄市・坂戸市の3か所で、熊谷市内にはありません。ただし、入会に必要な本人確認の面談は、センターへの来所のほか、WEB面談や出張登録会でも受けられます。熊谷市では2026年12月18日（金）に熊谷市立商工会館で出張登録会が開かれます（事前予約制・12月15日までに仮登録と来所予約が必要）。熊谷市が独自に運営する結婚相談窓口は、公式サイトでは確認できませんでした（2026年12月8日時点）。",
+    a: "熊谷市の公式サイトでは、埼玉県・市町村・民間企業等が一体となって運営する「SAITAMA出会いサポートセンター（恋たま）」を、市民向けの結婚支援として案内しています。恋たまの常設のセンターはさいたま市（大宮）・本庄市・坂戸市の3か所で、熊谷市内にはありません。ただし、入会に必要な本人確認の面談は、センターへの来所のほか、WEB面談や出張登録会でも受けられます。熊谷市立商工会館での出張登録会は2026年12月18日（金）で終了しており、2027年1月の開催地に熊谷市は含まれていません。熊谷市が独自に運営する結婚相談窓口は、公式サイトでは確認できませんでした（2026年12月8日時点）。",
   },
   {
     q: "熊谷市在住だと恋たまの登録料はいくらですか？",
@@ -144,7 +144,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-08",
-  dateModified: "2026-12-08",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/kumagaya/",
 };
 
@@ -184,7 +184,7 @@ export default function KnowledgeKumagaya() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           熊谷市で婚活をする方へ：恋たま（SAITAMA出会いサポートセンター）の市民割引と出張登録会、結婚新生活支援補助金、婚姻件数と未婚率
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月8日（熊谷市の「結婚」カテゴリの各ページ、恋たまの入会条件・よくあるご質問・ご利用の流れ・センターへのアクセス・お知らせ・イベント情報は、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（12月18日の出張登録会の終了を反映。熊谷市公式サイトの案内を同日に確認）。前回更新: 2026年12月8日（熊谷市の「結婚」カテゴリの各ページ、恋たまの入会条件・よくあるご質問・ご利用の流れ・センターへのアクセス・お知らせ・イベント情報は、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -192,7 +192,7 @@ export default function KnowledgeKumagaya() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>熊谷市は、埼玉県の公的な結婚支援センター<strong>「SAITAMA出会いサポートセンター（恋たま）」</strong>を案内しています。利用登録料（2年間有効）は通常16,000円のところ、<strong>熊谷市在住の方は11,000円</strong>です。月会費・紹介料・成婚料はかかりません。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>恋たまの常設センターは大宮・本庄・坂戸の3か所ですが、<strong>2026年12月18日（金）に熊谷市立商工会館で出張登録会</strong>が開かれます（事前予約制・12月15日までに仮登録と来所予約）。20〜29歳の方は<strong>2027年1月31日まで登録料が無料</strong>のキャンペーンの対象です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>恋たまの常設センターは大宮・本庄・坂戸の3か所ですが、<strong>2026年12月18日（金）の熊谷市立商工会館での出張登録会は終了</strong>しました。面談はセンターへの来所かWEBで受けられます。20〜29歳の方は<strong>2027年1月31日まで登録料が無料</strong>のキャンペーンの対象です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新婚世帯には<strong>熊谷市結婚新生活支援補助金（上限30万円・夫婦ともに39歳以下）</strong>があります。令和8年度の申請期間は2027年3月31日までで、予算額に達した時点で受付を終了します。市主催の婚活イベントは、公式サイトでは確認できませんでした（2026年12月8日時点）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>熊谷市の婚姻件数は2019年の<strong>{first.kumagaya}件から2025年は{last.kumagaya}件</strong>（約{kumagayaDrop}%減）で、県全体（約{saitamaDrop}%減）より減り方がやや大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
@@ -210,7 +210,7 @@ export default function KnowledgeKumagaya() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={CITY_KOITAMA_URL} {...ext}>SAITAMA出会いサポートセンター（恋たま）</a><br />埼玉県・市町村・民間企業等</td><td className={td}>AIによる自動マッチングとスマートフォンでのお相手検索・お見合い申込み、センターの相談員によるサポート</td><td className={td}>利用登録料 熊谷市在住11,000円（通常16,000円）・2年間有効。成婚料なし</td><td className={td}>20歳以上の独身で、埼玉県内に在住・在勤または近い将来埼玉県へ移住を考えている方。電話回線のあるスマートフォンが必要</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={CITY_CAMPAIGN_URL} {...ext}>恋たま 20代限定 利用登録料無料キャンペーン</a><br />SAITAMA出会いサポートセンター運営協議会</td><td className={td}>成婚700組（1,400人）突破の記念キャンペーン</td><td className={td}>利用登録料 無料（2年間有効）</td><td className={td}>登録時点で20〜29歳の独身の方。登録期間は2027年1月31日まで（予算上限で終了）・登録人数700人（予定）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={CITY_SHUCCHO_URL} {...ext}>恋たま 出張登録会（熊谷市）</a><br />SAITAMA出会いサポートセンター</td><td className={td}>恋たまへの登録に必要な面談（本人確認）を熊谷市内で受けられる</td><td className={td}>記載なし（利用登録料は上記のとおり）</td><td className={td}>2026年12月15日までに恋たまのサイトで仮登録と来所予約。事前予約制・定員に達し次第締切</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={CITY_SHUCCHO_URL} {...ext}>恋たま 出張登録会（熊谷市）</a><br />SAITAMA出会いサポートセンター</td><td className={td}>恋たまへの登録に必要な面談（本人確認）を熊谷市内で受けられる</td><td className={td}>記載なし（利用登録料は上記のとおり）</td><td className={td}>2026年12月18日の回は終了。次回の熊谷市での開催は掲載なし</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={SHINSEIKATSU_URL} {...ext}>熊谷市結婚新生活支援補助金</a><br />熊谷市</td><td className={td}>新婚世帯の住居費（取得費・賃借費・リフォーム工事費）と引っ越し費用を補助</td><td className={td}>1世帯あたり上限30万円</td><td className={td}>夫婦ともに39歳以下、令和7年分の夫婦の所得500万円未満、2年以上の居住の意思、対象講座の受講など</td></tr>
                 </tbody>
               </table>
@@ -259,22 +259,22 @@ export default function KnowledgeKumagaya() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">熊谷市での出張登録会と20代限定の登録料無料キャンペーン</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">熊谷市での出張登録会（終了）と20代限定の登録料無料キャンペーン</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>熊谷市での出張登録会</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時</td><td className={td}>2026年12月18日（金）10時〜16時（12時〜13時を除く）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時</td><td className={td}>2026年12月18日（金）10時〜16時（12時〜13時を除く）・終了</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会場</td><td className={td}>熊谷市立商工会館 2階1号室</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>内容</td><td className={td}>恋たまへの登録手続きに必要な面談（本人確認）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込み</td><td className={td}>2026年12月15日（火）までに恋たまのホームページで仮登録のうえ来所予約。事前予約制で、定員に達し次第締切</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込み</td><td className={td}>2026年12月15日（火）に締切（終了）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>問い合わせ</td><td className={td}>SAITAMA出会いサポートセンター（info@koitama.jp）</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              恋たまのお知らせによると、2026年12月の出張登録会は桶川市役所（5日）、羽生市役所（8日）、八潮メセナ・アネックス（12日）、深谷市役所（13日）、熊谷市立商工会館（18日）の5か所です。2027年1月の出張登録会は川島町・三郷市・志木市・上里町・川越市・所沢市・富士見市の7か所で、熊谷市は含まれていません。熊谷市で面談を受けたい場合は、12月18日の回が候補になります。
+              恋たまのお知らせによると、2026年12月の出張登録会は桶川市役所（5日）、羽生市役所（8日）、八潮メセナ・アネックス（12日）、深谷市役所（13日）、熊谷市立商工会館（18日）の5か所です。2027年1月の出張登録会は川島町・三郷市・志木市・上里町・川越市・所沢市・富士見市の7か所で、熊谷市は含まれていません。熊谷市内の回は終了しているため、面談はセンターへの来所、WEB面談、近隣市町の出張登録会のいずれかで受けることになります。
             </p>
             <p>
               また、恋たまでは成婚700組（1,400人）の突破を記念して、20代限定の利用登録料無料キャンペーンを実施しています。対象は登録時点で20〜29歳の独身の方で、登録期間は2026年4月24日から2027年1月31日まで、登録人数は700人（予定）です。予算の上限に達し次第終了となるため、利用を検討している方は早めに恋たまの公式サイトで受付状況をご確認ください。

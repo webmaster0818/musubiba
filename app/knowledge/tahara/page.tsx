@@ -32,7 +32,7 @@ const CITY_EVENT_URL = `${CITY}/kurashi/kekkonshien/1012025.html`;
 const CITY_SHINSEIKATSU_URL = `${CITY}/kurashi/kekkonshien/1008209.html`;
 const CITY_KOFUKIN_URL = `${CITY}/kurashi/kekkonshien/1011034.html`;
 const CENTER_URL = "https://taharashi.com/";
-const CENTER_DEC_URL = "https://taharashi.com/2026-12/";
+const CENTER_DEC_URL = "https://taharashi.com/2027-01/";
 const CENTER_OYA_URL = "https://taharashi.com/post-349/";
 const EV_D6_URL = "https://d6.taharashi.com/";
 const EV_D7_URL = "https://d7.taharashi.com/";
@@ -129,7 +129,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-01",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/tahara/",
 };
 
@@ -168,7 +168,7 @@ export default function KnowledgeTahara() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           田原市で婚活する方へ：田原市結婚支援センターと婚活イベント、結婚新生活支援補助、婚姻件数と未婚率、あいマリ・民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月1日（田原市の結婚支援ページ、田原市結婚支援センターと各イベントサイト、豊橋市のハピクル、愛知県の結婚支援事業、あいち結婚サポートセンターは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（対面相談日と年末年始の休業を田原市結婚支援センターのお知らせで確認。終了した催しの表記を更新）。前回更新: 2026年12月1日（田原市の結婚支援ページ、田原市結婚支援センターと各イベントサイト、豊橋市のハピクル、愛知県の結婚支援事業、あいち結婚サポートセンターは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -229,12 +229,12 @@ export default function KnowledgeTahara() {
               </table>
             </div>
             <p>
-              2026年12月の対面相談日は、12月12日（土、第2土曜日）と12月20日（日）と告知されています。年内は12月25日（金）まで開所し、年始は2027年1月4日（月）から開所する予定です。子どもの結婚について親が相談することもでき、子ども本人の意思を確認してシステムに登録した後に、専属のカウンセラーがシステムから紹介すると案内されています。
+              2027年1月の対面相談日は、1月9日（土、第2土曜日）と1月17日（日）と告知されています。12月26日（土）〜1月3日（日）は休業で、年始は1月4日（月）から開所します。子どもの結婚について親が相談することもでき、子ども本人の意思を確認してシステムに登録した後に、専属のカウンセラーがシステムから紹介すると案内されています。
             </p>
             <p>
               なお、お見合いシステムの登録者数は、センターの公式サイトでは「全国約60,000人」、豊橋市のハピクルのページでは「登録者66,000人」と記載されており、掲載先によって数値が異なります。当サイトでは、どのシステムの数値かを2026年12月1日時点で確認できませんでした。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CENTER_URL} {...ext}>田原市結婚支援センター 公式サイト</a>・<a href={CENTER_DEC_URL} {...ext}>「【重要：12月】センター開所日および年末年始休業のお知らせ」（2026年11月10日掲載）</a>・<a href={CITY_CENTER_URL} {...ext}>田原市「田原市結婚支援センター」（2026年7月9日更新）</a>・<a href={HAPIKURU_URL} {...ext}>豊橋市「結婚支援東三河五市連携プロジェクト『ハピクル』」</a>（いずれも2026年12月1日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CENTER_URL} {...ext}>田原市結婚支援センター 公式サイト</a>・<a href={CENTER_DEC_URL} {...ext}>「【重要】1月の開所日および年末年始休業のお知らせ」（2026年12月10日掲載・12月29日確認）</a>・<a href={CITY_CENTER_URL} {...ext}>田原市「田原市結婚支援センター」（2026年7月9日更新）</a>・<a href={HAPIKURU_URL} {...ext}>豊橋市「結婚支援東三河五市連携プロジェクト『ハピクル』」</a>（いずれも2026年12月1日確認）。</p>
           </div>
         </section>
 
@@ -251,12 +251,12 @@ export default function KnowledgeTahara() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={EV_D6_URL} {...ext}>共感マッチング</a> 3月22日（日）13時30分〜16時（開催済み）</td><td className={td}>田原福祉センター</td><td className={td}>25〜39歳</td><td className={td}>男女各8名</td><td className={td}>男性1,500円／女性500円</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={EV_D7_URL} {...ext}>ドッヂビー スポーツコン</a> 6月13日（土）13時30分〜16時30分（開催済み）</td><td className={td}>田原市総合体育館</td><td className={td}>20〜35歳</td><td className={td}>男女各12名</td><td className={td}>500円</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={EV_D8_URL} {...ext}>スイーツ日和♡恋時間</a> 9月26日（土）17時30分〜20時（開催済み）</td><td className={td}>CAFE ななつやま</td><td className={td}>25〜39歳</td><td className={td}>男女各8名</td><td className={td}>男性2,800円／女性1,500円</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={EV_D9_URL} {...ext}>恋がはじまるX&apos;mas</a> 12月12日（土）17時30分〜20時（応募期間 10月1日〜11月29日・終了）</td><td className={td}>WASHAGANCHI</td><td className={td}>30〜45歳</td><td className={td}>男女各8名</td><td className={td}>男性2,500円／女性1,500円</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={EV_D9_URL} {...ext}>恋がはじまるX&apos;mas</a> 12月12日（土）17時30分〜20時（終了）</td><td className={td}>WASHAGANCHI</td><td className={td}>30〜45歳</td><td className={td}>男女各8名</td><td className={td}>男性2,500円／女性1,500円</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              参加条件は4回とも、男性は「東三河在住の独身の方」、女性は居住地を問わない独身の方で、当日は写真付きの身分証明書の提示が必要です。応募が多い場合は抽選となり、参加者の半数を田原市内在住の方とするように抽選すると案内されています。12月12日のイベントは12月1日に抽選結果がメールで送られ、同日のお知らせで女性参加者のキャンセル待ちを募集しています。
+              参加条件は4回とも、男性は「東三河在住の独身の方」、女性は居住地を問わない独身の方で、当日は写真付きの身分証明書の提示が必要です。応募が多い場合は抽選となり、参加者の半数を田原市内在住の方とするように抽選すると案内されています。4回はいずれも開催日を過ぎています。
             </p>
             <p>
               このほか、同センターは田原市在住または在勤の子どもをもつ親を対象に「親御様向け結婚支援相談会」を2026年8月と11月（11月21日）に開いています。次回以降のイベントは、センターのサイトと恋サポLINEで告知されます。
@@ -366,7 +366,7 @@ export default function KnowledgeTahara() {
               </table>
             </div>
             <p>
-              田原市結婚支援センターとあいマリは運営主体が異なります。市のセンターは男性の登録が市内在住・在勤の方に限られる一方、あいマリは県内在住・在勤・在学の方などが対象で、田原市外に勤める方も登録できます。東三河で開かれるあいマリの相談会は、12月5日の豊橋会場が2026年度の日程として案内されています。
+              田原市結婚支援センターとあいマリは運営主体が異なります。市のセンターは男性の登録が市内在住・在勤の方に限られる一方、あいマリは県内在住・在勤・在学の方などが対象で、田原市外に勤める方も登録できます。東三河で開かれるあいマリの相談会は、2026年度は12月5日の豊橋会場が案内されていました（終了）。あいマリの出張登録会は、2027年1月9日に豊川市プリオ生涯学習センターで予定されています（2026年12月29日時点）。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={AIMARI_TOP_URL} {...ext}>あいち結婚サポートセンター トップページ</a>・<a href={AIMARI_BEGINNER_URL} {...ext}>「初めての方へ」</a>・<a href={AIMARI_FAQ_URL} {...ext}>「よくあるご質問」</a>・<a href={AIMARI_SOUDAN_URL} {...ext}>「【初開催】婚活サポート相談会を開催します」</a>・<a href={AIMARI_WINTER_URL} {...ext}>「あいマリＷＩＮＴＥＲマッチングキャンペーン」のお知らせ（2026年11月24日）</a>・<a href={HAPIKURU_URL} {...ext}>豊橋市「ハピクル」</a>（いずれも2026年12月1日確認）。</p>
           </div>

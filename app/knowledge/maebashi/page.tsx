@@ -61,7 +61,7 @@ const events2026 = [
   { date: "2026年9月4日（金）", name: "縁活カフェ第4回（夜のたき火縁活カフェ）", host: "縁活プロジェクトチーム（市と協働）", detail: "はっぴーすまいる。（二之宮町）。20歳代〜おおむね30歳代の独身男女、各10人（抽選）。男性3,500円・女性2,000円", status: "開催日経過", src: "8月号" },
   { date: "2026年9月27日・10月18日・11月15日（日）", name: "まえばし出会い・自分磨き応援事業（全3回）", host: "前橋市（問合せ：共生社会推進課）", detail: "第1回は下川淵市民サービスセンター（男女別のメイク・ファッションセミナー）、第2回・第3回はアメイジンググレイス前橋。市内在住・在勤か近隣市町村在住の25〜35歳の独身男女で全3回に参加できる人、各10人（抽選）。女性4,000円・男性5,500円", status: "開催日経過", src: "9月号" },
   { date: "2026年10月3日（土）", name: "縁活カフェ第5回（カフェで楽しむ午後の縁活）", host: "縁活プロジェクトチーム（市と協働）", detail: "biko cafe karakaze（富田町）。20歳代〜おおむね30歳代の独身男女、各7人（抽選）。男性3,500円・女性2,000円", status: "開催日経過", src: "9月号" },
-  { date: "2026年12月6日（日）", name: "縁活カフェ第6回（料理を楽しむ縁活）", host: "縁活プロジェクトチーム（市と協働）", detail: "道の駅まえばし赤城。20歳代〜おおむね30歳代の独身男女、各12人（抽選）。男性3,500円・女性2,000円", status: "あいぷろの掲載では、男性は定員に達し募集終了、女性は引き続き募集中", src: "11月号・あいぷろ" },
+  { date: "2026年12月6日（日）", name: "縁活カフェ第6回（料理を楽しむ縁活）", host: "縁活プロジェクトチーム（市と協働）", detail: "道の駅まえばし赤城。20歳代〜おおむね30歳代の独身男女、各12人（抽選）。男性3,500円・女性2,000円", status: "開催日経過", src: "11月号・あいぷろ" },
   { date: "2026年12月13日（日）", name: "スポーツ婚活交流会（ソフトバレーボール）", host: "公益財団法人前橋市まちづくり公社", detail: "広瀬スポーツ・カルチャーセンター。県内在住の25〜35歳の独身の方、男女各9人（抽選）。2,000円", status: "あいぷろの掲載で「開催中止」", src: "11月号・あいぷろ" },
 ];
 
@@ -79,7 +79,7 @@ const faqs = [
   },
   {
     q: "縁活カフェの参加費と対象年齢を教えてください。",
-    a: "縁活カフェは、前橋の地域若者会議middle縁活プロジェクトチームと前橋市が協働して開く交流イベントです。年間チラシでは対象を20〜30代の独身の方（年齢は相談可）としており、参加費は多くの回で男性3,500円・女性2,000円です。2026年7月31日の結婚式場での回は男性4,500円・女性2,500円でした。2026年度は全8回で、2026年11月27日時点で残っているのは12月6日・2027年1月29日・2027年3月（日程未定）の3回です。",
+    a: "縁活カフェは、前橋の地域若者会議middle縁活プロジェクトチームと前橋市が協働して開く交流イベントです。年間チラシでは対象を20〜30代の独身の方（年齢は相談可）としており、参加費は多くの回で男性3,500円・女性2,000円です。2026年7月31日の結婚式場での回は男性4,500円・女性2,500円でした。2026年度は全8回で、2026年12月29日時点で残っているのは2027年1月29日・2027年3月（日程未定）の2回です。",
   },
   {
     q: "40歳以上でも参加できる前橋市の婚活イベントはありますか？",
@@ -110,7 +110,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-27",
-  dateModified: "2026-11-27",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/maebashi/",
 };
 
@@ -142,7 +142,7 @@ export default function KnowledgeMaebashi() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           前橋市で結婚相談所を探す方へ：市と協働の縁活カフェ、市の婚活イベント、親向け相談会、結婚新生活支援の状況と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月27日（市の事業は同日に前橋市公式サイト、2026年のイベントは広報まえばし 令和8年1月号〜11月号のテキスト版、12月のイベントは群馬県の結婚・子育て応援サイト「ぐんまスマイルライフ」で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（縁活カフェの残りの回を前橋市公式サイトで確認）。前回更新: 2026年11月27日（市の事業は同日に前橋市公式サイト、2026年のイベントは広報まえばし 令和8年1月号〜11月号のテキスト版、12月のイベントは群馬県の結婚・子育て応援サイト「ぐんまスマイルライフ」で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -151,7 +151,7 @@ export default function KnowledgeMaebashi() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月27日時点で、前橋市公式サイトに<strong>登録制でお相手を紹介する市の結婚相談の案内は見当たりません</strong>でした。市は、前橋結婚応援パートナー支援事業として地域の若者団体と<strong>「縁活カフェ」</strong>を協働で開いているほか、市（共生社会推進課）が婚活イベントを開いています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトが広報まえばし 令和8年1月号〜11月号と県のイベントサイトから数えた、2026年の前橋市内の公的な婚活イベントは<strong>{events2026.length}件</strong>（縁活プロジェクトチームの交流会{enkatsuCount}件、市の事業{cityCount}件ほか）です。縁活カフェの参加費は多くの回で<strong>男性3,500円・女性2,000円</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月27日時点で申込みを受け付けているのは、<strong>12月6日（日）の「料理を楽しむ縁活」</strong>（道の駅まえばし赤城、女性のみ募集中）です。12月13日のスポーツ婚活交流会は開催中止と掲載されています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>縁活カフェの次回は<strong>2027年1月29日（金）19時〜21時の「カフェで交流会」</strong>（HANADAN CAFE）です。12月6日の第6回は終了し、12月13日のスポーツ婚活交流会は開催中止と掲載されていました。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>前橋市は、県が掲載している結婚新生活支援事業の実施市町村（令和8年4月現在）に含まれていません。担当者によるお相手の紹介や交際中の相談を求める場合は、民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は<strong>125,400円〜807,400円</strong>です。</span></li>
           </ul>
         </div>
@@ -194,7 +194,7 @@ export default function KnowledgeMaebashi() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第3回</td><td className={td}>2026年7月31日（金）19時15分〜21時15分／アメイジンググレイス前橋</td><td className={td}>男女各12人／男性4,500円・女性2,500円</td><td className={td}>開催日経過</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第4回</td><td className={td}>2026年9月4日（金）19時〜21時／はっぴーすまいる。</td><td className={td}>男女各10人／男性3,500円・女性2,000円</td><td className={td}>開催日経過</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第5回</td><td className={td}>2026年10月3日（土）13時〜15時／biko cafe karakaze</td><td className={td}>男女各7人／男性3,500円・女性2,000円</td><td className={td}>開催日経過</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第6回</td><td className={td}>2026年12月6日（日）13時〜16時／道の駅まえばし赤城</td><td className={td}>男女各12人／男性3,500円・女性2,000円</td><td className={td}>あいぷろの掲載では男性は定員に達し募集終了、女性は引き続き募集中</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第6回</td><td className={td}>2026年12月6日（日）13時〜16時／道の駅まえばし赤城</td><td className={td}>男女各12人／男性3,500円・女性2,000円</td><td className={td}>終了</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第7回</td><td className={td}>2027年1月29日（金）19時〜21時／HANADAN CAFE</td><td className={td}>チラシでは男女各10人程度／男性3,500円・女性2,000円</td><td className={td}>2026年11月27日時点で募集の案内は未掲載</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第8回</td><td className={td}>2027年3月のいずれかの土曜日 13時〜16時／みるこのカフェ</td><td className={td}>チラシでは男女各7人程度／男性3,500円・女性2,000円</td><td className={td}>日程未定</td></tr>
                 </tbody>
@@ -245,7 +245,7 @@ export default function KnowledgeMaebashi() {
               群馬県には会員登録制の県営お見合いセンターがなく、県の出会い支援は、協賛団体や市町村が開くイベントの情報を発信する「ぐんま赤い糸プロジェクト（あいぷろ）」が中心です。参加は主催者へ直接申し込み、参加費用は個人負担です。県全体の仕組みや、館林市・桐生市社会福祉協議会の結婚相談は、<Link href="/knowledge/gunma/" className="underline">群馬県の結婚支援のページ</Link>で整理しています。
             </p>
             <p>
-              2026年11月27日にあいぷろのイベント情報を確認したところ、12月開催分は10件で、うち<strong>前橋市内の会場は3件</strong>でした（当サイトが数えた値）。12月6日の縁活カフェ第6回、12月13日のスポーツ婚活交流会（開催中止）のほか、12月18日（金）にお野菜食堂そら（総社町）主催の婚活パーティーが掲載されています。この回は35〜50歳の独身の方が対象で、男女各7名、参加費は男性4,500円・女性2,500円、募集期間は11月28日から12月17日正午までです。
+              2026年11月27日にあいぷろのイベント情報を確認したところ、12月開催分は10件で、うち<strong>前橋市内の会場は3件</strong>でした（当サイトが数えた値）。12月6日の縁活カフェ第6回、12月13日のスポーツ婚活交流会（開催中止）のほか、12月18日（金）にお野菜食堂そら（総社町）主催の婚活パーティーが掲載されていました（35〜50歳の独身の方が対象、男女各7名、男性4,500円・女性2,500円）。いずれも開催日を過ぎています。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={AIPRO_URL} {...ext}>ぐんまスマイルライフ「ぐんま赤い糸プロジェクト」イベント情報（2026年12月）</a>・<a href={AIPRO_EVENT_URL(27450)} {...ext}>「料理を楽しむ縁活」</a>・<a href={AIPRO_EVENT_URL(27725)} {...ext}>「スポーツ婚活交流会」</a>・<a href={AIPRO_EVENT_URL(27969)} {...ext}>「婚活party ちょっと早いXmas」</a>（いずれも2026年11月27日確認）。</p>
           </div>

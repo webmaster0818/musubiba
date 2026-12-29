@@ -103,7 +103,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-24",
-  dateModified: "2026-11-24",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/tsukuba/",
 };
 
@@ -135,7 +135,7 @@ export default function KnowledgeTsukuba() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           つくば市で結婚相談所を探す方へ：茨城県「であイバ」の料金・会員構成とつくば市の結婚相談会、近隣市町村の助成、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月24日（料金・会員数・出張登録会・助成制度は同日にいばらき出会いサポートセンター公式サイト、結婚相談会はつくば市公式サイト、結婚新生活支援とイベントは茨城県公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（結婚相談会の終了を反映。つくば市公式サイトの案内を同日に確認）。前回更新: 2026年11月24日（料金・会員数・出張登録会・助成制度は同日にいばらき出会いサポートセンター公式サイト、結婚相談会はつくば市公式サイト、結婚新生活支援とイベントは茨城県公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -145,7 +145,7 @@ export default function KnowledgeTsukuba() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>茨城県の「いばらき出会いサポートセンター（愛称：であイバ）」は、<strong>入会登録料11,000円で3年間</strong>利用でき、月会費・紹介料・成婚料はかかりません。つくば市から最も近い拠点は<strong>県南センター（牛久市）</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>つくば市は、センターが公表している<strong>入会登録料助成の設置市町村（23市町村）に入っていません</strong>（R8.4.1現在）。近隣ではつくばみらい市（8,000円）・龍ケ崎市（11,000円）などが助成しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>女性は<strong>2027年1月31日まで入会登録料が無料</strong>のキャンペーン中です。2026年11月1日現在の会員は3,646人で、<strong>男性が約61%</strong>を占めます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>つくば市は、マリッジサポーターが相談に応じる<strong>無料の「つくば市結婚相談会」を2026年12月22日</strong>に市役所で開きます（予約制）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>つくば市は、マリッジサポーターが相談に応じる<strong>無料の「つくば市結婚相談会」</strong>を市役所で開いています（予約制）。2026年12月22日の回は終了し、次回の日程は2026年12月29日時点で掲載されていません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。費用を抑えたい方は県のセンター、担当者の継続的なサポートを重視する方は民間、という比べ方が目安になります。</span></li>
           </ul>
         </div>
@@ -254,7 +254,7 @@ export default function KnowledgeTsukuba() {
               </table>
             </div>
             <p>
-              2026年12月は、阿見町（12月5日・本郷ふれあいセンター）、美浦村（12月12日・地域交流館みほふれ愛プラザ）、守谷市（12月19日・守谷市役所議会棟）、笠間市（12月26日）で、いずれも土曜日の10時30分〜16時に予定されています。2027年1月は古河市と高萩市です。出張登録会で面談を受ける場合は、事前にホームページから入会申込と来所予約を行い、写真付き身分証明書と入会登録料を持参します。案内には開催市町村以外の方が参加できるかの記載がないため、つくば市の方が利用する場合は事前にセンター（029-224-8888）へご確認ください。
+              2026年12月は、阿見町（12月5日・本郷ふれあいセンター）、美浦村（12月12日・地域交流館みほふれ愛プラザ）、守谷市（12月19日・守谷市役所議会棟）、笠間市（12月26日）で、いずれも土曜日の10時30分〜16時に予定されていました（開催日を過ぎています）。2027年1月は古河市と高萩市です。出張登録会で面談を受ける場合は、事前にホームページから入会申込と来所予約を行い、写真付き身分証明書と入会登録料を持参します。案内には開催市町村以外の方が参加できるかの記載がないため、つくば市の方が利用する場合は事前にセンター（029-224-8888）へご確認ください。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={TOPICS_URL} {...ext}>いばらき出会いサポートセンター トピックス一覧（1〜2ページ）</a>・<a href={DEC_TOUR_URL} {...ext}>トピックス「12月は4市町村で出張相談会・登録会を開催します」（2026年10月22日）</a>（いずれも2026年11月24日確認）。開催回数は各月の案内タイトルに記載された市町村を当サイトが集計したもので、案内が掲載されていない月（3月・4月）は含みません。</p>
           </div>
@@ -271,7 +271,7 @@ export default function KnowledgeTsukuba() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時・会場</td><td className={td}>2026年12月22日（火）10時〜15時、つくば市役所3階 会議室301・302（終了）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象</td><td className={td}>つくば市に在住または在勤で、結婚を希望する独身の方（市外在住で市内勤務の方も可）。ご家族の相談も可。年齢制限なし</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>定員・費用</td><td className={td}>10時・11時・13時・14時からの各1時間に2枠ずつ（予約制）。相談は無料</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込み</td><td className={td}>受付は2026年12月1日（火）から。電話（こども政策課 029-883-1111 内線1525、12月18日12時締切）またはいばらき電子申請・届出サービス（12月16日23時59分締切）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込み</td><td className={td}>電話（こども政策課 029-883-1111 内線1525）またはいばらき電子申請・届出サービス。12月22日の回の受付は終了</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>主催・協力</td><td className={td}>主催：つくば市、協力：いばらきマリッジサポーター県南・つくば支部</td></tr>
                 </tbody>
               </table>

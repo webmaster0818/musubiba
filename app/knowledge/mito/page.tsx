@@ -42,9 +42,8 @@ const marriages = [
   { year: "令和6年（2024年）", marriage: 1199, divorce: 446 },
 ];
 
-// マリッジサポーター県央地域活動協議会「2026年度 行事予定表」の結婚相談会のうち、2026年11月29日以降の回
+// マリッジサポーター県央地域活動協議会「2026年度 行事予定表」の結婚相談会のうち、2026年12月29日以降の回
 const kenouSoudan = [
-  { date: "2026年12月13日（日）", place: "茨城県総合福祉会館 4階 小研修室（A）" },
   { date: "2027年1月17日（日）", place: "茨城県総合福祉会館 4階 小研修室（A）" },
   { date: "2027年2月7日（日）", place: "茨城町文化センター" },
   { date: "2027年3月7日（日）", place: "茨城県総合福祉会館 4階 小研修室（A）" },
@@ -72,7 +71,7 @@ const faqs = [
   },
   {
     q: "水戸市の近くで結婚の相談を受けられる場所はありますか？",
-    a: "茨城県から委嘱されたボランティアのマリッジサポーターによる県央エリアの結婚相談会が、茨城県総合福祉会館と茨城町文化センターで開かれています。2026年度の予定表では、次回は2026年12月13日（日）13時〜16時（茨城県総合福祉会館4階 小研修室（A））で、要予約です。対象市町村は水戸市・笠間市・小美玉市・茨城町・大洗町・城里町とされています。日程は変更になる場合があるため、事前にご確認ください。",
+    a: "茨城県から委嘱されたボランティアのマリッジサポーターによる県央エリアの結婚相談会が、茨城県総合福祉会館と茨城町文化センターで開かれています。2026年度の予定表では、次回は2027年1月17日（日）13時〜16時（茨城県総合福祉会館4階 小研修室（A））で、要予約です。対象市町村は水戸市・笠間市・小美玉市・茨城町・大洗町・城里町とされています。日程は変更になる場合があるため、事前にご確認ください。",
   },
   {
     q: "であイバの入会に必要な独身証明書は、水戸市のどこで取れますか？",
@@ -95,7 +94,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-29",
-  dateModified: "2026-11-29",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/mito/",
 };
 
@@ -130,7 +129,7 @@ export default function KnowledgeMito() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           水戸市で結婚相談所を探す方へ：市の結婚新生活支援補助金、県央9市町村の婚活イベント、であイバ水戸センター、市の婚姻件数と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月29日（水戸市の結婚支援・補助金・統計年報、茨城県の結婚新生活支援、いばらき出会いサポートセンターの拠点・助成一覧・結婚相談会の日程は、同日に水戸市・茨城県・同センターの公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（結婚相談会の次回日程を行事予定表で確認）。前回更新: 2026年11月29日（水戸市の結婚支援・補助金・統計年報、茨城県の結婚新生活支援、いばらき出会いサポートセンターの拠点・助成一覧・結婚相談会の日程は、同日に水戸市・茨城県・同センターの公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -138,7 +137,7 @@ export default function KnowledgeMito() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>水戸市は、結婚を機に市内で新生活を始めた世帯に、住宅取得費・家賃・引越費などを<strong>最大60万円</strong>（夫婦ともに29歳以下。それ以外は30万円）補助しています。令和8年度の申請期限は<strong>令和9年2月28日</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>出会いの場は、水戸市を含む<strong>県央地域9市町村の合同婚活イベント</strong>です。令和8年度第2回「さとやま謎恋旅」（12月6日）の応募は11月15日で締め切られています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>出会いの場は、水戸市を含む<strong>県央地域9市町村の合同婚活イベント</strong>です。令和8年度第2回「さとやま謎恋旅」（12月6日）は終了しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>茨城県の「いばらき出会いサポートセンター（であイバ）」の<strong>水戸センター</strong>は水戸市三の丸の県三の丸庁舎3階にあります。水戸市は<strong>入会登録料助成の設置市町村に入っていません</strong>（R8.4.1現在）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>水戸市の窓口で受け付けた婚姻届は、令和2年の{first.marriage.toLocaleString()}件から令和6年の{last.marriage.toLocaleString()}件へ{diff}件（{diffPct}%）減っています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者からお相手の紹介や交際の助言を継続して受けたい場合は、民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
@@ -153,7 +152,7 @@ export default function KnowledgeMito() {
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>支援</th><th className={th}>実施主体</th><th className={th}>水戸市の方の利用</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>婚活イベント</td><td className={td}>いばらき県央地域連携中枢都市圏9市町村（水戸市・笠間市・ひたちなか市・那珂市・小美玉市・茨城町・大洗町・城里町・東海村）</td><td className={td}>9市町村にゆかりのある方が対象。令和8年度第2回は2026年12月6日（応募締切済み）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>婚活イベント</td><td className={td}>いばらき県央地域連携中枢都市圏9市町村（水戸市・笠間市・ひたちなか市・那珂市・小美玉市・茨城町・大洗町・城里町・東海村）</td><td className={td}>9市町村にゆかりのある方が対象。令和8年度第2回は2026年12月6日（終了）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会員制のお相手探し（であイバ）</td><td className={td}>いばらき出会いサポートセンター</td><td className={td}>利用可。水戸センターが市内にある。水戸市の入会登録料助成はなし</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>マリッジサポーターによる相談・お相手紹介</td><td className={td}>茨城県（県が委嘱したボランティア）</td><td className={td}>県のお問い合わせフォーム、または紹介依頼書を県少子化対策課へ郵送・Fax。県央エリアの結婚相談会もあり</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>結婚新生活支援補助金</td><td className={td}>水戸市</td><td className={td}>上限60万円または30万円。令和9年2月28日まで申請可（予算到達で終了の場合あり）</td></tr>
@@ -209,7 +208,7 @@ export default function KnowledgeMito() {
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>内容</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時</td><td className={td}>2026年12月6日（日曜日）。水戸駅集合は9時45分から、城里町（アツマーレ）集合は10時30分から</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時</td><td className={td}>2026年12月6日（日曜日・終了）。水戸駅集合は9時45分から、城里町（アツマーレ）集合は10時30分から</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象・定員</td><td className={td}>県央地域9市町村にゆかりのある25歳から40歳までの独身の男女。男女各20名</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>内容</td><td className={td}>1対1トークタイムとランチ、謎解きミッション（グループ行動）、道の駅かつらでの交流、アプリによるマッチング（カップル発表はなし）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>参加費</td><td className={td}>男性2,000円、女性1,000円</td></tr>
@@ -218,9 +217,9 @@ export default function KnowledgeMito() {
               </table>
             </div>
             <p>
-              市のページの見出しは「参加者募集中」のままですが、本文の応募締切は11月15日で、2026年11月29日時点では申込期間を過ぎています。第1回の内容と、令和8年度中の第3回以降の予定は、2026年11月29日時点で水戸市の公式サイトで確認できませんでした。次回の案内は、市の「結婚支援」の分類ページに掲載されるのが目安です。
+              この回は終了しており、2026年12月29日時点で市の募集ページは公開を終えています。第1回の内容と、令和8年度中の第3回以降の予定は、2026年11月29日時点で水戸市の公式サイトで確認できませんでした。次回の案内は、市の「結婚支援」の分類ページに掲載されるのが目安です。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CITY_EVENT_URL} {...ext}>水戸市「婚活イベント『さとやま謎恋旅』」（2026年10月19日更新）</a>・<a href={CITY_SHIEN_URL} {...ext}>水戸市「結婚支援について」</a>（いずれも2026年11月29日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：水戸市「婚活イベント『さとやま謎恋旅』」（2026年10月19日更新・現在は公開終了）・<a href={CITY_SHIEN_URL} {...ext}>水戸市「結婚支援について」</a>（いずれも2026年11月29日確認）。</p>
           </div>
         </section>
 
@@ -245,7 +244,7 @@ export default function KnowledgeMito() {
               センターは市町村での出張相談会・登録会も開いており、水戸市では2026年9月26日（土）に下入野健康増進センター（水戸市下入野町1944-1）で開催されました。2026年12月と2027年1月の出張開催地に水戸市は含まれていません。入会に必要な独身証明書は本籍地の市町村で請求するもので、本籍が水戸市の方は市民課・各出張所・パスポートセンター・各市民センター（三の丸・稲荷第一・内原を除く）で取得できます（手数料1件350円、水曜日は市民課のみ19時まで）。
             </p>
             <p>
-              県から委嘱されたボランティアのマリッジサポーターで構成する「マリッジサポーター県央地域活動協議会」は、県央エリアの結婚相談会を開いています（後援：いばらき出会いサポートセンター）。主な対象市町村は水戸市・笠間市・小美玉市・茨城町・大洗町・城里町で、時間はいずれも13時〜16時、要予約です。2026年11月29日以降の予定は次のとおりです。
+              県から委嘱されたボランティアのマリッジサポーターで構成する「マリッジサポーター県央地域活動協議会」は、県央エリアの結婚相談会を開いています（後援：いばらき出会いサポートセンター）。主な対象市町村は水戸市・笠間市・小美玉市・茨城町・大洗町・城里町で、時間はいずれも13時〜16時、要予約です。2026年12月29日以降の予定は次のとおりです。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[480px] text-sm border border-[#E5DCCF]">

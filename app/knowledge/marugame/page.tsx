@@ -68,7 +68,7 @@ const unmarriedMale = [1604, 1181, 974];
 const unmarriedFemale = [1224, 800, 617];
 
 // かがわ縁結び支援センター「特設会場のお知らせ」のマルタス会場の日程（2026年12月1日確認）
-const venueDates = ["2026年12月5日（土）", "12月12日（土）", "12月19日（土）", "12月26日（土）", "2027年1月9日（土）", "1月16日（土）", "1月23日（土）", "1月30日（土）"];
+const venueDates = ["2027年1月9日（土）", "1月16日（土）", "1月23日（土）", "1月30日（土）"];
 
 export const metadata: Metadata = {
   title: "丸亀市で結婚相談所を探す方へ｜県センターのマルタス特設会場・婚姻率4.2・民間の費用比較",
@@ -115,7 +115,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-01",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/marugame/",
 };
 
@@ -154,7 +154,7 @@ export default function KnowledgeMarugame() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           丸亀市で結婚相談所を探す方へ：県のセンターのマルタス特設会場、結婚新生活支援補助金、婚姻率と未婚率、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月1日（丸亀市の結婚関連ページと結婚新生活支援事業補助金、かがわ縁結び支援センターの特設会場とイベント一覧、香川県の市町の結婚支援の取組と保健統計年報は、同日に各公式サイトで確認。未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（過ぎた会場日程を整理）。前回更新: 2026年12月1日（丸亀市の結婚関連ページと結婚新生活支援事業補助金、かがわ縁結び支援センターの特設会場とイベント一覧、香川県の市町の結婚支援の取組と保健統計年報は、同日に各公式サイトで確認。未婚率は令和2年国勢調査から算出）</p>
 
         <CenterStopNotice center="kagawa" />
 
@@ -208,7 +208,7 @@ export default function KnowledgeMarugame() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会場</td><td className={td}>丸亀市市民交流活動センター マルタス（丸亀市大手町二丁目4-11）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>開設日・予約可能時間</td><td className={td}>毎週土曜日（丸亀市の案内）・10:00〜16:00</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2026年12月1日時点で掲載されている日程</td><td className={td}>{venueDates.join("・")}（2026年11月28日の回は終了）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2026年12月1日時点で掲載されている日程</td><td className={td}>{venueDates.join("・")}（2026年12月26日までの回は終了）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>近隣の特設会場</td><td className={td}>中讃県民センター（善通寺市生野本町・木曜日）。12月は10日・24日、1月は14日・28日に掲載</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>センター本体</td><td className={td}>高松市番町一丁目10番35号 香川県社会福祉総合センター1階／087-862-1711</td></tr>
                 </tbody>

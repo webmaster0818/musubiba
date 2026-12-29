@@ -77,7 +77,7 @@ const faqs = [
   },
   {
     q: "和歌山県の出会いイベントにはいつ申し込めますか？",
-    a: "県の「わかやま出会いのＷＡ～輪～」のページでは、2026年11月27日時点で「現在申込受付中のイベントはございません」とし、12月半ばに情報を公開する予定と案内しています。令和8年度は計5回のイベントを想定しています。同じページでは、印南町が主催する婚活交流イベント（2026年12月13日、申込締切12月1日）も紹介されています。",
+    a: "県の「わかやま出会いのＷＡ～輪～」のページでは、2026年12月29日時点で、2027年2月14日（日）13時〜16時にみなべ町立中央公民館で開くイベントの申込みを受け付けています（申込締切2月2日）。令和8年度は計5回のイベントを想定しています。印南町が主催した2026年12月13日の婚活交流イベントは終了しています。",
   },
   {
     q: "和歌山県内の市町村に、結婚相談所の登録料を補助する制度はありますか？",
@@ -104,7 +104,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-27",
-  dateModified: "2026-11-27",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/wakayama/",
 };
 
@@ -138,7 +138,7 @@ export default function KnowledgeWakayama() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           和歌山県で結婚相談所を探す方へ：県の出会いイベント、休止した和歌山市のお見合い事業、市町村の新婚補助と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月27日（県の事業は同日に和歌山県公式サイト、和歌山市の事業は和歌山市公式サイトとわかやまKoiむすび公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（県主催イベントの次回日程を和歌山県公式サイトで確認。終了した催しの表記を更新）。前回更新: 2026年11月27日（県の事業は同日に和歌山県公式サイト、和歌山市の事業は和歌山市公式サイトとわかやまKoiむすび公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -147,7 +147,7 @@ export default function KnowledgeWakayama() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月27日時点で、和歌山県の公式サイトに、会員登録をしてお相手を検索・紹介する<strong>県の結婚支援センターやマッチングシステムの案内はありません</strong>。県は令和8年度から、交流イベントを開く<strong>「わかやま出会いのＷＡ～輪～」</strong>を新たに始めています（令和8年度は計5回を想定）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>和歌山市が実施していた、世話人がお相手を紹介する無料のお見合い事業<strong>「わかやまKoiむすび」は、2026年2月18日に休止</strong>し、新規登録の受付を停止しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の出会いイベントは、11月27日時点で申込受付中のものがなく、<strong>12月半ばに情報公開予定</strong>です。県のページでは、印南町の婚活交流イベント（12月13日開催・参加費2,000円・申込締切12月1日）が紹介されています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の出会いイベントは、<strong>2027年2月14日（日）にみなべ町立中央公民館で開かれる回が申込受付中</strong>です（申込締切2月2日、2026年12月29日時点）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、和歌山市の結婚新生活支援事業で<strong>最大60万円</strong>の補助があり、県の一覧では<strong>{shinkonList.length}市町</strong>が新婚世帯の住居費などを支援しています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
@@ -162,7 +162,7 @@ export default function KnowledgeWakayama() {
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>名称・運営</th><th className={th}>内容</th><th className={th}>費用</th><th className={th}>2026年11月27日時点の状況</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={PREF_DEAI_URL} {...ext}>わかやま出会いのＷＡ～輪～</a><br />和歌山県（出会いの場創出事業）</td><td className={td}>県内各地で結婚を希望する独身者向けの交流イベントを開催。会員登録制ではなく、イベントごとに申込フォームから申し込む</td><td className={td}>イベントごとに異なる（当サイトでは県主催イベントの参加費を確認できませんでした）</td><td className={td}>申込受付中のイベントなし。12月半ばに情報公開予定</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={PREF_DEAI_URL} {...ext}>わかやま出会いのＷＡ～輪～</a><br />和歌山県（出会いの場創出事業）</td><td className={td}>県内各地で結婚を希望する独身者向けの交流イベントを開催。会員登録制ではなく、イベントごとに申込フォームから申し込む</td><td className={td}>イベントごとに異なる（当サイトでは県主催イベントの参加費を確認できませんでした）</td><td className={td}>2027年2月14日（みなべ町）の回を受付中。申込締切2月2日</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={WAKAKOI_URL} {...ext}>わかやまKoiむすび（お見合い応援プロジェクト）</a><br />和歌山市</td><td className={td}>研修を受けたボランティアの世話人が、登録した独身者の中からお相手を探して引き合わせる</td><td className={td}>登録・紹介は無料（飲食代・交通費は自己負担）</td><td className={td}>2026年2月18日に休止。新規登録の受付を停止</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={CITY_SHINKON_URL} {...ext}>和歌山市結婚新生活支援事業</a><br />和歌山市</td><td className={td}>婚姻に伴う住宅の購入費・建築費、賃借費、引越費用を補助</td><td className={td}>上限30万円（夫婦とも29歳以下は60万円）</td><td className={td}>令和8年度分を受付中（2027年3月31日まで）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={PREF_SHINKON_URL} {...ext}>県内市町村の新婚世帯支援</a><br />和歌山市を含む{shinkonList.length}市町</td><td className={td}>家賃・引越費用・住宅購入費用などを補助</td><td className={td}>市町ごとに異なる（下の表を参照）</td><td className={td}>各市町の公式サイトで確認が必要</td></tr>
@@ -187,7 +187,7 @@ export default function KnowledgeWakayama() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>イベントの規模</td><td className={td}>記者発表（2026年5月26日）では、大規模イベント（100名規模）を1回、小規模イベント（30名規模）を4回。婚活パーティーの形態に限らず、気軽に参加できる交流機会とする</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>記者発表時点の予定</td><td className={td}>9月：海南市（30名規模・梅酒づくり体験等）、10月：和歌山市（100名規模・ホテルで開催）。10月以降は場所・内容とも調整中とされていた</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>参加対象（実施計画書）</td><td className={td}>県内在住・在勤・在学、および県内に移住意思のある独身の男女</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>現在の募集</td><td className={td}>2026年11月27日時点で申込受付中のイベントなし。12月半ばに情報公開予定</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>現在の募集</td><td className={td}>2027年2月14日（みなべ町）の回を受付中。申込締切2月2日</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>企画・運営の委託先</td><td className={td}>タメニー株式会社（プロポーザルの評価点316点／390点満点）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>問い合わせ</td><td className={td}>和歌山県 共生社会推進部 こども家庭局 こども未来課（政策班 073-441-2492）</td></tr>
                 </tbody>
@@ -204,18 +204,19 @@ export default function KnowledgeWakayama() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">県内で受付中の婚活イベント（2026年11月27日時点）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">県内の婚活イベント（2026年12月29日時点）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>開催日</th><th className={th}>名称・会場</th><th className={th}>対象・定員・参加費</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2026年12月13日（日）13時〜16時30分</td><td className={td}><a href={INAMI_EVENT_URL} {...ext}>恋していなみ〜ここから始まる、新しいご縁〜 第2回婚活交流イベント</a>（印南町防災福祉センター）</td><td className={td}>男性は印南町在住または勤務する概ね25〜45歳の独身者、女性は概ね25〜45歳の独身者。男女各15名（応募多数の場合は抽選）。参加費2,000円。申込締切は12月1日（火）。主催は印南町役場企画産業課</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2027年2月14日（日）13時〜16時</td><td className={td}><a href={PREF_DEAI_URL} {...ext}>わかやま出会いのＷＡ～輪～ 県主催イベント</a>（みなべ町立中央公民館）</td><td className={td}>申込受付中。申込締切は2027年2月2日（火）。主催は和歌山県</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2026年12月13日（日）13時〜16時30分</td><td className={td}><a href={INAMI_EVENT_URL} {...ext}>恋していなみ〜ここから始まる、新しいご縁〜 第2回婚活交流イベント</a>（印南町防災福祉センター）</td><td className={td}>男性は印南町在住または勤務する概ね25〜45歳の独身者、女性は概ね25〜45歳の独身者。男女各15名（応募多数の場合は抽選）。参加費2,000円。終了。主催は印南町役場企画産業課</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              上表は、和歌山県の「わかやま出会いのＷＡ～輪～」のページに「県内市町村イベント」として2026年11月27日時点で掲載されていたものです。女性は町外在住の方も対象です。県主催イベントの次回の日程は、12月半ばに県のページで公開される予定です。
+              上表のうち、みなべ町の回は和歌山県の「わかやま出会いのＷＡ～輪～」のページで受付中と掲載されている県主催イベントです。対象年齢・定員・参加費はチラシ（画像）で案内されているため、申込みの前に県のページでご確認ください。印南町の回は、同ページに「県内市町村イベント」として掲載されていたもので、終了しています。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={PREF_DEAI_URL} {...ext}>和歌山県「わかやま出会いのＷＡ～輪～」</a>・<a href={INAMI_EVENT_URL} {...ext}>テレビ和歌山「恋していなみ〜ここから始まる、新しいご縁〜」</a>（いずれも2026年11月27日確認）。</p>
           </div>
@@ -320,8 +321,8 @@ export default function KnowledgeWakayama() {
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>サービス</th><th className={th}>料金</th><th className={th}>お相手の探し方</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>県の出会いイベント（わかやま出会いのＷＡ～輪～）</td><td className={td}>イベントごとに異なる（次回は12月半ばに公開予定）</td><td className={td}>イベントでの交流</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>市町村の婚活イベント（例：印南町 12月13日）</td><td className={td}>参加費2,000円</td><td className={td}>イベントでの交流</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>県の出会いイベント（わかやま出会いのＷＡ～輪～）</td><td className={td}>イベントごとに異なる（次回は2027年2月14日・みなべ町）</td><td className={td}>イベントでの交流</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>市町村の婚活イベント（例：印南町 2026年12月13日・終了）</td><td className={td}>参加費2,000円</td><td className={td}>イベントでの交流</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>和歌山市のわかやまKoiむすび</td><td className={td}>登録・紹介無料（2026年2月18日に休止）</td><td className={td}>世話人による紹介（休止中）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>民間の結婚相談所（当サイト実査22社）</td><td className={td}>1年で成婚退会した場合の総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の方式による（担当者の紹介・会員検索など）</td></tr>
                 </tbody>

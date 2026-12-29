@@ -54,7 +54,7 @@ const ORGANIZER_LABEL: Record<Organizer, string> = {
 };
 
 // みきで愛（出会い）サポートセンター「イベント情報」1〜5ページに掲載の2026年4〜12月開催分（2026-11-24 確認）
-const events: { date: string; name: string; org: Organizer; fee: string; target: string; href: string; open?: boolean }[] = [
+const events: { date: string; name: string; org: Organizer; fee: string; target: string; href: string; }[] = [
   { date: "4月11日（土）", name: "三木市で恋活", org: "harima", fee: "男性4,000円・女性500円", target: "30〜48歳", href: MD_EVENT_P5 },
   { date: "4月25日（土）", name: "恋するおとなのBBQ恋活 in エオの森", org: "dei", fee: "男性5,500円・女性3,500円", target: "30代〜40代", href: MD_EVENT_P4 },
   { date: "5月10日（日）", name: "独身者のためのスプリング婚活パーティ", org: "center", fee: "2,000円", target: "50歳未満・合計10名", href: MD_EVENT_P4 },
@@ -71,10 +71,10 @@ const events: { date: string; name: string; org: Organizer; fee: string; target:
   { date: "9月20日（日）", name: "恋するおとなのBBQ恋活", org: "dei", fee: "男性5,500円・女性3,500円", target: "30〜49歳", href: MD_EVENT_P2 },
   { date: "10月24日（土）", name: "秋のときめきナイト 恋活パーティ in みき", org: "dei", fee: "男性7,000円・女性4,500円", target: "30代・40代を中心に50代前半まで", href: MD_EVENT_P2 },
   { date: "11月7日（土）", name: "三木市で恋活", org: "harima", fee: "男性4,000円・女性500円", target: "30〜48歳", href: MD_EVENT_URL },
-  { date: "11月29日（日）", name: "恋するおとなのBBQ＆フィッシング恋活", org: "dei", fee: "男性7,500円・女性4,500円", target: "25〜59歳", href: MD_EVENT_URL, open: true },
-  { date: "12月11日（金）", name: "金曜夜のクリスマス婚活", org: "center", fee: "2,500円（夕食代）", target: "30〜40歳・合計10名", href: MD_EVENT_URL, open: true },
-  { date: "12月19日（土）", name: "クリスマスナイト恋活ディナーパーティー in みき 2026", org: "dei", fee: "男性6,500円・女性3,500円", target: "28〜70歳", href: MD_EVENT_URL, open: true },
-  { date: "12月27日（日）", name: "三木市で恋活", org: "harima", fee: "男性4,000円・女性500円", target: "30〜48歳", href: MD_EVENT_URL, open: true },
+  { date: "11月29日（日）", name: "恋するおとなのBBQ＆フィッシング恋活", org: "dei", fee: "男性7,500円・女性4,500円", target: "25〜59歳", href: MD_EVENT_URL },
+  { date: "12月11日（金）", name: "金曜夜のクリスマス婚活", org: "center", fee: "2,500円（夕食代）", target: "30〜40歳・合計10名", href: MD_EVENT_URL },
+  { date: "12月19日（土）", name: "クリスマスナイト恋活ディナーパーティー in みき 2026", org: "dei", fee: "男性6,500円・女性3,500円", target: "28〜70歳", href: MD_EVENT_URL },
+  { date: "12月27日（日）", name: "三木市で恋活", org: "harima", fee: "男性4,000円・女性500円", target: "30〜48歳", href: MD_EVENT_URL },
 ];
 
 const EVENT_TOTAL = events.length;
@@ -124,7 +124,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-24",
-  dateModified: "2026-11-24",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/miki/",
 };
 
@@ -154,7 +154,7 @@ export default function KnowledgeMiki() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           三木市で婚活する方へ：市の「みきで愛（出会い）サポートセンター」と婚活応援団のイベント、新生活の補助、県センター・民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月24日（市の事業は同日に三木市公式サイトとみきで愛（出会い）サポートセンター公式サイト、県のセンターはひょうご出会いサポートセンター公式サイトと兵庫県公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（掲載イベントの開催状況を更新。みきで愛（出会い）サポートセンターとひょうご出会いサポートセンターのイベント情報を同日に確認）。前回更新: 2026年11月24日（市の事業は同日に三木市公式サイトとみきで愛（出会い）サポートセンター公式サイト、県のセンターはひょうご出会いサポートセンター公式サイトと兵庫県公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -163,7 +163,7 @@ export default function KnowledgeMiki() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>三木市の婚活支援の中心は、市の委託で三木市役所 縁結び課内に置かれている<strong>「みきで愛（出会い）サポートセンター」</strong>です。ボランティアの「出会いサポーター」が相談を受けてお相手を紹介する仕組みで、<strong>相談・紹介の費用は無料</strong>です（飲食代やパーティー参加費は自己負担）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>対象は未成年者を除く<strong>50歳未満</strong>の独身の方で、市外の方も三木市に縁がある方や三木市に住んでみたい方であれば相談できます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターのイベント情報には、2026年4〜12月開催分として<strong>{EVENT_TOTAL}件</strong>が掲載されています（センター主催{countBy("center")}件・センターに登録した「婚活応援団」の主催{countBy("harima") + countBy("dei")}件、当サイト集計）。<strong>11月29日・12月11日・12月19日・12月27日の4件</strong>は、いずれも申込締切を過ぎています。2027年以降の日程は、センターのイベント情報でご確認ください。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>センターのイベント情報には、2026年4〜12月開催分として<strong>{EVENT_TOTAL}件</strong>が掲載されています（センター主催{countBy("center")}件・センターに登録した「婚活応援団」の主催{countBy("harima") + countBy("dei")}件、当サイト集計）。<strong>20件はいずれも終了</strong>しており、2026年12月29日時点で2027年の日程はセンターのイベント情報に掲載されていません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後は、市の「トカイナカ三木新生活応援事業」で、39歳以下の新婚世帯に住居費・引越費用などを<strong>上限30万円</strong>（夫婦ともに29歳以下は60万円、空き家バンク利用で最大100万円）補助しています。県の「ひょうご出会いサポートセンター」は年5,000円で、三木市は登録料の補助対象に入っていません。</span></li>
           </ul>
         </div>
@@ -227,7 +227,7 @@ export default function KnowledgeMiki() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">2026年4〜12月に三木市内で開かれる・開かれた婚活イベント（{EVENT_TOTAL}件）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">2026年4〜12月に三木市内で開かれた婚活イベント（{EVENT_TOTAL}件）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
               みきで愛（出会い）サポートセンターの「イベント情報」に掲載されている、2026年4月〜12月開催分を当サイトで一覧にしました。センター主催のほか、センターに登録した「みきで愛婚活応援団」（非営利目的で出会いイベントを企画・実施する企業・団体）の主催分も掲載されています。
@@ -238,7 +238,7 @@ export default function KnowledgeMiki() {
                 <tbody>
                   {events.map((e) => (
                     <tr key={e.date + e.name} className="border-t border-[#E5DCCF] align-top">
-                      <td className={td}>{e.date}{e.open ? "（申込締切済み）" : "（終了）"}</td>
+                      <td className={td}>{e.date}（終了）</td>
                       <td className={td}><a href={e.href} {...ext}>{e.name}</a></td>
                       <td className={td}>{ORGANIZER_LABEL[e.org]}</td>
                       <td className={td}>{e.fee}</td>
@@ -260,12 +260,12 @@ export default function KnowledgeMiki() {
               </table>
             </div>
             <p>
-              9か月で{EVENT_TOTAL}件、月平均で約2.2件です（当サイト計算）。センター主催の回は定員が合計10名前後の少人数制で、平日（金曜日）夜の開催が多く、男女同額です。婚活応援団の回は土日開催が中心で、男女別の料金設定になっています。対象年齢は回によって異なり、30代〜40代を想定した回が多い一方、60歳以上のグループを設けた回（7月4日）や28〜70歳を対象とする回（12月19日）もあります。申込締切前の4件の締切は、11月29日の回が11月26日17時、12月11日の回が12月3日17時、12月19日の回が12月17日17時、12月27日の回が12月21日です。
+              9か月で{EVENT_TOTAL}件、月平均で約2.2件です（当サイト計算）。センター主催の回は定員が合計10名前後の少人数制で、平日（金曜日）夜の開催が多く、男女同額です。婚活応援団の回は土日開催が中心で、男女別の料金設定になっています。対象年齢は回によって異なり、30代〜40代を想定した回が多い一方、60歳以上のグループを設けた回（7月4日）や28〜70歳を対象とする回（12月19日）もあります。なお、11月29日以降の4件の申込締切は開催日の2日〜8日前に設定されていました。2027年の日程が掲載された場合は、早めに締切日を確認するのが目安です。
             </p>
             <p>
               このほか、市民ボランティア団体「みきハート」（現在はセンターのみきハート部会）が平成13年から婚活パーティーを開いてきました。同部会のページに掲載されている直近の開催は2025年2月9日のバレンタインパーティーで、男女各10名が参加し、2組のカップルが誕生しています。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：みきで愛（出会い）サポートセンター「イベント情報」<a href={MD_EVENT_URL} {...ext}>1ページ</a>・<a href={MD_EVENT_P2} {...ext}>2ページ</a>・<a href={MD_EVENT_P3} {...ext}>3ページ</a>・<a href={MD_EVENT_P4} {...ext}>4ページ</a>・<a href={MD_EVENT_P5} {...ext}>5ページ</a>・<a href={MD_NEWS_URL} {...ext}>お知らせ「みきで愛婚活応援団を募集」</a>・<a href={MD_HEART_URL} {...ext}>「みきハート事業」</a>（いずれも2026年11月24日確認）。件数・参加費の幅・月平均は当サイトが掲載内容から集計しています。12月27日の回は、一覧の見出しが「2026/12/12」、本文の開催日が「令和8年12月27日（日）」（応募締切12月21日）となっているため、本文の日付で掲載しています。募集状況は変わることがあるため、申込みの前に各イベントページでご確認ください。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：みきで愛（出会い）サポートセンター「イベント情報」<a href={MD_EVENT_URL} {...ext}>1ページ</a>・<a href={MD_EVENT_P2} {...ext}>2ページ</a>・<a href={MD_EVENT_P3} {...ext}>3ページ</a>・<a href={MD_EVENT_P4} {...ext}>4ページ</a>・<a href={MD_EVENT_P5} {...ext}>5ページ</a>・<a href={MD_NEWS_URL} {...ext}>お知らせ「みきで愛婚活応援団を募集」</a>・<a href={MD_HEART_URL} {...ext}>「みきハート事業」</a>（いずれも2026年11月24日確認）。件数・参加費の幅・月平均は当サイトが掲載内容から集計しています。12月27日の回は、一覧の見出しが「2026/12/12」、本文の開催日が「令和8年12月27日（日）」（応募締切12月21日）となっているため、本文の日付で掲載しています。2026年12月29日に「イベント情報」1ページを再確認し、新しい募集が掲載されていないことを確かめました。</p>
           </div>
         </section>
 

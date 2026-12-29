@@ -67,7 +67,7 @@ const faqs = [
   },
   {
     q: "倉敷市主催の婚活イベントは、これからどの回に申し込めますか？",
-    a: "2026年11月26日時点で日程が残っているのは、くら婚Light（12月12日・2027年1月31日、参加費500円）、くら婚応援プロジェクト Winter Party 2027（2027年1月24日、無料）、くら婚の第4回「酒蔵見学＆甘酒体験」（2027年2月6日、参加費1,000円）です。締切はそれぞれ12月5日、1月24日、1月17日、1月30日です。申込みは各イベントの専用サイトからのみ受け付けており、電話・郵送・FAXでは申し込めません。",
+    a: "2026年12月29日時点で日程が残っているのは、くら婚Light（2027年1月31日、参加費500円）、くら婚応援プロジェクト Winter Party 2027（2027年1月24日、無料）、くら婚の第4回「酒蔵見学＆甘酒体験」（2027年2月6日、参加費1,000円）です。締切はそれぞれ1月24日、1月17日、1月30日です。申込みは各イベントの専用サイトからのみ受け付けており、電話・郵送・FAXでは申し込めません。",
   },
   {
     q: "倉敷市民でなくても参加できますか？",
@@ -102,7 +102,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-26",
-  dateModified: "2026-11-26",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/kurashiki/",
 };
 
@@ -137,7 +137,7 @@ export default function KnowledgeKurashiki() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           倉敷市の婚活支援：市主催の婚活イベント（くら婚・くら婚Light・Winter Party）、同窓会開催支援補助金、婚姻件数の推移と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月26日（市の事業と統計は同日に倉敷市公式サイト、県のセンターはおかやま出会い・結婚サポートセンター公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（募集中のイベントを倉敷市公式サイトで確認）。前回更新: 2026年11月26日（市の事業と統計は同日に倉敷市公式サイト、県のセンターはおかやま出会い・結婚サポートセンター公式サイトで確認）</p>
 
         <CenterStopNotice center="okayama" />
 
@@ -146,7 +146,7 @@ export default function KnowledgeKurashiki() {
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />倉敷市の婚活支援は「市主催の婚活イベント」と「同窓会開催支援補助金」が中心です
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>倉敷市は令和8年度、高梁川流域圏の独身の方を対象に婚活イベントを主催しています。2026年11月26日時点で申し込める回は、<strong>くら婚Light（参加費500円）</strong>が12月12日と2027年1月31日、<strong>Winter Party 2027（無料・定員200名）</strong>が1月24日、<strong>くら婚 第4回（参加費1,000円）</strong>が2月6日です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>倉敷市は令和8年度、高梁川流域圏の独身の方を対象に婚活イベントを主催しています。2026年12月29日時点で日程が残っている回は、<strong>くら婚Light（参加費500円）</strong>が2027年1月31日、<strong>Winter Party 2027（無料・定員200名）</strong>が1月24日、<strong>くら婚 第4回（参加費1,000円）</strong>が2月6日です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>23〜35歳の同窓生の交流を促すため、市内で開く同窓会に<strong>参加者1人につき1,000円（上限5万円）</strong>を補助しています。令和8年度の申請期限は<strong>2027年3月12日</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>倉敷市の婚姻数は令和6年に<strong>{marriages.city[last].toLocaleString()}件</strong>で、岡山県全体の<strong>{share}%</strong>を占めます。平成29年からの減少率は{cityDropPct}%で、県全体（{prefDropPct}%）より小さくなっています（当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市営の結婚相談所と結婚新生活支援事業の案内は、市の公式サイトで確認できませんでした。1対1のお見合いは県の「おかやま縁むすびネット」（倉敷センターあり）が受け皿です。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
@@ -189,7 +189,7 @@ export default function KnowledgeKurashiki() {
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>開催日</th><th className={th}>イベント</th><th className={th}>会場・定員</th><th className={th}>参加費</th><th className={th}>申込締切</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2026年12月12日（土）</td><td className={td}>くら婚Light「インドアまったりデート派」13時〜（35〜45歳）／15時〜（22〜34歳）</td><td className={td}>Cafe&amp;Bar KAG（倉敷市阿知3丁目1-2）・各回男女各6名</td><td className={td}>500円</td><td className={td}>12月5日</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2026年12月12日（土）</td><td className={td}>くら婚Light「インドアまったりデート派」13時〜（35〜45歳）／15時〜（22〜34歳）</td><td className={td}>Cafe&amp;Bar KAG（倉敷市阿知3丁目1-2）・各回男女各6名</td><td className={td}>500円</td><td className={td}>12月5日（終了）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2027年1月24日（日）</td><td className={td}>くら婚応援プロジェクト Winter Party 2027（14時〜18時）</td><td className={td}>倉敷アイビースクエア エメラルドホール・定員200名（先着）</td><td className={td}>無料</td><td className={td}>1月17日</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2027年1月31日（日）</td><td className={td}>くら婚Light「プチボードゲームで交流」13時〜（35〜45歳）／15時〜（22〜34歳）</td><td className={td}>Cafe&amp;Bar KAG・各回男女各6名</td><td className={td}>500円</td><td className={td}>1月24日</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2027年2月6日（土）</td><td className={td}>くら婚 第4回「酒蔵見学＆甘酒体験」</td><td className={td}>菊池酒造</td><td className={td}>1,000円</td><td className={td}>1月30日</td></tr>

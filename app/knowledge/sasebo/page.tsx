@@ -104,7 +104,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-29",
-  dateModified: "2026-11-29",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/sasebo/",
 };
 
@@ -139,7 +139,7 @@ export default function KnowledgeSasebo() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           佐世保市で結婚相談所を探す方へ：させぼ婚活サポートプラザ、市内の婚活イベント、市の婚姻件数・未婚率と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月29日（させぼ婚活サポートプラザの開所日・婚活イベント・統計書・結婚新生活支援・戸籍の手続きは同日に佐世保市の公式サイトで、未婚率は同日に総務省統計局の国勢調査の表で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（12月12日のイベントの終了を反映。佐世保市公式サイトの婚活サポートのページを同日に確認）。前回更新: 2026年11月29日（させぼ婚活サポートプラザの開所日・婚活イベント・統計書・結婚新生活支援・戸籍の手続きは同日に佐世保市の公式サイトで、未婚率は同日に総務省統計局の国勢調査の表で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -201,21 +201,21 @@ export default function KnowledgeSasebo() {
               半額プラン2026の対象期間の終わりと、2つの割引を併用できるかどうかは、2026年11月29日時点で公式サイトで確認できませんでした。登録の前に、プラザまたは県のセンターへご確認ください。
             </p>
             <p>
-              市の公式サイトでは、佐世保市内で開かれる次の婚活イベントが案内されています。県・市町主催のイベントではないため、半額プラン2026の対象になるかどうかは申込みの際にご確認ください。
+              市の公式サイトでは、佐世保市内での次の婚活イベントが案内されていました。この回は終了しており、2026年12月29日時点で、市の「婚活サポート」のページに次のイベントの案内は掲載されていません。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>内容</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>名称・主催</td><td className={td}>婚活・恋活パーティー（陸上自衛隊水陸機動団主催・今回で7回目）。参加する男性は全員、水陸機動団の男性自衛官</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時</td><td className={td}>2026年12月12日（土）10時30分〜15時（10時受付開始）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時</td><td className={td}>2026年12月12日（土）10時30分〜15時（10時受付開始）・終了</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>場所</td><td className={td}>陸上自衛隊相浦駐屯地（佐世保市大潟町678番地）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象・定員・参加費</td><td className={td}>20歳から40歳までの独身女性・定員20名・3,500円（税込・飲食代含む）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込み</td><td className={td}>長崎県婚活サポートセンター「あいたか」のホームページから。締切は2026年12月3日（木）。応募多数の場合は抽選で、結果は12月4日（金）までに連絡</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込み</td><td className={td}>長崎県婚活サポートセンター「あいたか」のホームページから。2026年12月3日（木）に締切（終了）</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={PREF_JIGYO_URL} {...ext}>佐世保市「長崎県婚活事業」（2026年11月26日更新）</a>・<a href={HALF_PLAN_URL} {...ext}>長崎県婚活サポートセンター あいたか お知らせ「応募者限定のシステム登録料 半額プラン2026！」</a>・<a href={EVENT_URL} {...ext}>佐世保市「＜令和8年12月12日イベント＞婚活・恋活パーティー」（2026年11月12日更新）</a>・<a href={KONKATSU_INDEX_URL} {...ext}>佐世保市「婚活サポート」</a>（いずれも2026年11月29日確認）。イベントの申込締切は2026年12月3日です。締切後は次回以降の案内をご確認ください。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={PREF_JIGYO_URL} {...ext}>佐世保市「長崎県婚活事業」（2026年11月26日更新）</a>・<a href={HALF_PLAN_URL} {...ext}>長崎県婚活サポートセンター あいたか お知らせ「応募者限定のシステム登録料 半額プラン2026！」</a>・<a href={EVENT_URL} {...ext}>佐世保市「＜令和8年12月12日イベント＞婚活・恋活パーティー」（2026年11月12日更新）</a>・<a href={KONKATSU_INDEX_URL} {...ext}>佐世保市「婚活サポート」</a>（いずれも2026年11月29日確認）。</p>
           </div>
         </section>
 

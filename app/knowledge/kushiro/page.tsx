@@ -137,7 +137,7 @@ const faqs = [
   },
   {
     q: "釧路市内で参加できる婚活イベントはありますか？",
-    a: "北海道コンカツ情報コンシェルの「道東のイベント情報」には、2027年1月30日〜31日に釧路市の阿寒湖温泉で開かれる「冬の婚活 in 阿寒」（主催：公益財団法人幕別町農業振興公社）が掲載されています。対象は概ね35歳までの独身女性8名で、参加する男性は幕別町の20〜35歳の農業者です。女性の参加費は5,000円、募集締切は2026年12月11日です（応募者多数の場合は抽選）。このほか、北海道主催の無料のオンライン婚活イベントが2027年1月29日（25〜39歳）と2月26日（35〜49歳）に予定されています。",
+    a: "北海道コンカツ情報コンシェルの「道東のイベント情報」には、2027年1月30日〜31日に釧路市の阿寒湖温泉で開かれる「冬の婚活 in 阿寒」（主催：公益財団法人幕別町農業振興公社）が掲載されています。対象は概ね35歳までの独身女性8名で、参加する男性は幕別町の20〜35歳の農業者です。女性の参加費は5,000円、募集は2026年12月11日で締め切られています。このほか、北海道主催の無料のオンライン婚活イベントが2027年1月29日（25〜39歳）と2月26日（35〜49歳）に予定されています。",
   },
   {
     q: "北海道の結婚サポートセンターは釧路から利用できますか？",
@@ -164,7 +164,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-08",
-  dateModified: "2026-12-08",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/kushiro/",
 };
 
@@ -205,7 +205,7 @@ export default function KnowledgeKushiro() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           釧路市で婚活をする方へ：市の結婚支援の位置付け、阿寒湖温泉の婚活交流会、道のオンライン婚活、釧路管内の町の支援、婚姻件数と未婚率
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月8日（釧路市の総合戦略・公式サイト、北海道の結婚支援のページ、釧路管内の町の公式サイト、北海道コンカツ情報コンシェルのイベント情報は、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（「冬の婚活 in 阿寒」の募集終了と、道主催オンライン婚活の受付状況を各公式サイトで確認）。前回更新: 2026年12月8日（釧路市の総合戦略・公式サイト、北海道の結婚支援のページ、釧路管内の町の公式サイト、北海道コンカツ情報コンシェルのイベント情報は、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -213,7 +213,7 @@ export default function KnowledgeKushiro() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月8日時点で、<strong>釧路市が運営する結婚相談所や市主催の婚活イベント、市の結婚新生活支援の案内は確認できませんでした</strong>。市の総合戦略（令和7〜11年度）は、講座等の開催や、道のセミナー・民間の事業への参加促進と支援を掲げています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>釧路市の<strong>阿寒湖温泉で2027年1月30日〜31日に「冬の婚活 in 阿寒」</strong>が開かれます（幕別町の農業青年との交流会・概ね35歳までの独身女性8名・<strong>女性5,000円・締切12月11日</strong>）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>釧路市の<strong>阿寒湖温泉で2027年1月30日〜31日に「冬の婚活 in 阿寒」</strong>が開かれます（幕別町の農業青年との交流会・概ね35歳までの独身女性8名・<strong>女性5,000円</strong>。募集は12月11日で締切済み）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>北海道の結婚サポートセンター「北海道コンカツ情報コンシェル」の<strong>無料オンライン相談</strong>と、<strong>道主催の無料オンライン婚活イベント</strong>（残り2回）が利用できます。結婚新生活支援は、釧路管内では<strong>厚岸町・浜中町・白糠町（最大60万円）</strong>が実施しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>釧路市の婚姻件数は2019年の<strong>{first.kushiro}件から2025年は{last.kushiro}件</strong>（約{kushiroDrop}%減）で、北海道全体（約{hokkaidoDrop}%減）より減り方が大きくなっています。民間の結婚相談所は、<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額が125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
@@ -264,10 +264,10 @@ export default function KnowledgeKushiro() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">釧路市内で開かれる婚活イベントと道のオンライン婚活（2026年12月8日時点）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">釧路市内で開かれる婚活イベントと道のオンライン婚活（2026年12月29日時点）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              北海道コンカツ情報コンシェルの「道東のイベント情報」に掲載されている開催前のイベントは、釧路市の阿寒湖温泉で開かれる次の1件です。
+              北海道コンカツ情報コンシェルの「道東のイベント情報」に掲載されている開催前のイベントのうち、釧路市内で開かれるのは阿寒湖温泉の次の1件です。参加者の募集は12月11日で締め切られています。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
@@ -278,7 +278,7 @@ export default function KnowledgeKushiro() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会場</td><td className={td}>阿寒湖温泉（宿泊先：ホテル御前水・釧路市阿寒町阿寒湖温泉4丁目5番1号）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象・定員</td><td className={td}>概ね35歳までの独身女性8名（応募者多数の場合は抽選）。参加する男性は幕別町の20〜35歳の農業者</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>参加費</td><td className={td}>女性5,000円</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>募集締切</td><td className={td}>2026年12月11日（金）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>募集締切</td><td className={td}>2026年12月11日（金・受付終了）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>主催・問い合わせ</td><td className={td}>クラブアップル（公益財団法人幕別町農業振興公社）0155-57-2711</td></tr>
                 </tbody>
               </table>
@@ -287,7 +287,7 @@ export default function KnowledgeKushiro() {
               このイベントは十勝の幕別町の団体が主催するもので、男性側の参加者は幕別町の農業者に限られます。釧路市在住の男性が参加できるイベントではない点にご注意ください。
             </p>
             <p>
-              道主催のオンライン婚活イベントは、令和8年度は全8回の予定で、各回の定員は男性8名程度・女性8名程度です。北海道在住の方と、道外在住で北海道への移住に関心のある方の組み合わせで開かれます（募集状況により道内同士となる場合があります）。2026年12月11日（金）の回（30〜45歳）は募集締切の12月6日を過ぎており、残りは2027年1月29日（金）「新年の出会いde縁結び」（25〜39歳）と2月26日（金）「冬レジャー＆スポーツde縁結び」（35〜49歳）の2回です。2026年12月8日時点で、2回とも「申込準備中」と掲載されています。
+              道主催のオンライン婚活イベントは、令和8年度は全8回の予定で、各回の定員は男性8名程度・女性8名程度です。北海道在住の方と、道外在住で北海道への移住に関心のある方の組み合わせで開かれます（募集状況により道内同士となる場合があります）。2026年12月11日（金）の回（30〜45歳）は終了しており、残りは2027年1月29日（金）「新年の出会いde縁結び」（25〜39歳）と2月26日（金）「冬レジャー＆スポーツde縁結び」（35〜49歳）の2回です。2026年12月29日時点で、1月29日の回は1月24日まで申込みを受け付けており、2月26日の回は「申込準備中」と掲載されています。
             </p>
             <p>
               過去の例としては、北海道が取りまとめた十勝管内の令和7年開催計画に、陸別町・足寄町・本別町の三町合同農業青年交流会（2026年2月上旬・釧路市内で釧路圏在住の20〜50歳の未婚女性と交流・男性は5,000円）が掲載されていました。開催の結果と令和8年度の予定は、公式サイトでは確認できませんでした。

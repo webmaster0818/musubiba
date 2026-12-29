@@ -116,7 +116,7 @@ const faqs = [
   },
   {
     q: "「お見合いトラベルin一関・平泉」には誰が参加できますか？",
-    a: "栗原市・登米市・一関市・平泉町の4市町合同婚活イベントで、2026年12月12日（土）〜13日（日）に開かれます。対象は25〜45歳の独身男女各25名で、男性は4市町に在住の方に限られ、女性の居住地は問いません。応募者が多い場合は抽選です。参加費は男女とも11,000円（税込。食事・アクティビティ代・現地移動費込み、宿泊費や集合場所までの往復交通費などは含まない）です。申込期限は2026年12月2日（水）で、株式会社Hyattの公式LINEから申し込みます。",
+    a: "栗原市・登米市・一関市・平泉町の4市町合同婚活イベントで、2026年12月12日（土）〜13日（日）の日程で募集されました（終了）。対象は25〜45歳の独身男女各25名で、男性は4市町に在住の方に限られ、女性の居住地は問いません。応募者が多い場合は抽選とされていました。参加費は男女とも11,000円（税込。食事・アクティビティ代・現地移動費込み、宿泊費や集合場所までの往復交通費などは含まない）でした。申込みは2026年12月2日（水）に締め切られています。",
   },
   {
     q: "一関市の新婚夫婦生活支援補助金はいくらもらえますか？",
@@ -147,7 +147,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-30",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/ichinoseki/",
 };
 
@@ -195,7 +195,7 @@ export default function KnowledgeIchinoseki() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           一関市で婚活する方へ：市の縁結び支援事業、i-サポ登録料の助成、4市町合同婚活イベント、新婚夫婦生活支援補助金と民間の結婚相談所の比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月30日（市の事業は同日に一関市公式サイト、県の事業とi-サポの情報は岩手県公式サイト、みやマリ！はみやぎ結婚支援センター公式サイト、未婚率は総務省統計局の国勢調査の表で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年11月30日（市の事業は同日に一関市公式サイト、県の事業とi-サポの情報は岩手県公式サイト、みやマリ！はみやぎ結婚支援センター公式サイト、未婚率は総務省統計局の国勢調査の表で確認）</p>
 
         <CenterStopNotice center="iwate" />
 
@@ -206,7 +206,7 @@ export default function KnowledgeIchinoseki() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>一関市は、市の<strong>縁結び支援員（仲人）がお相手を探してお見合いを仲立ちする「縁結び支援事業」</strong>を行っています。18歳以上の独身の方が対象で、<strong>会員登録料は無料</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>岩手県の結婚サポートセンター「i-サポ」の登録料（通常1万円・2年間有効）は、<strong>一関市が全額を負担</strong>すると市のページ（2025年6月12日更新）に記載されています。一関市民センター「なのはなプラザ」では出張窓口「おでかけi-サポ」が開かれています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>栗原市・登米市・平泉町と合同の<strong>「お見合いトラベルin一関・平泉」（2026年12月12〜13日、参加費11,000円、申込期限12月2日）</strong>が募集中です（2026年11月30日時点）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>栗原市・登米市・平泉町と合同の<strong>「お見合いトラベルin一関・平泉」（2026年12月12〜13日、参加費11,000円、申込期限12月2日）</strong>は、開催日を過ぎ終了しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新婚世帯には、新居の購入費・家賃・リフォーム費用・引越費用を<strong>最大70万円</strong>（夫婦ともに29歳以下、県独自上乗せ10万円を含む。それ以外の39歳以下の世帯は最大30万円）補助しています。</span></li>
           </ul>
         </div>
@@ -320,7 +320,7 @@ export default function KnowledgeIchinoseki() {
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>お見合いトラベルin一関・平泉</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日程</td><td className={td}>2026年12月12日（土）〜13日（日）の1泊2日</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日程</td><td className={td}>2026年12月12日（土）〜13日（日）の1泊2日（終了）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>場所・内容</td><td className={td}>1日目は世嬉の一酒造、2日目は毛越寺ほか。自己紹介、餅つき体験、毛越寺散策など</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象・定員</td><td className={td}>25〜45歳の独身男女各25名。男性は栗原市・登米市・一関市・平泉町に在住の方、女性は居住地を問わない。応募者多数の場合は抽選</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>参加費</td><td className={td}>男女とも11,000円（税込）。食事・アクティビティ代・現地移動費込み。宿泊費、集合場所までの往復交通費、個人的な飲食、お土産代などは含まない</td></tr>

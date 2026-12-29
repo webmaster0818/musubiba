@@ -94,7 +94,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-21",
-  dateModified: "2026-11-21",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/gunma/",
 };
 
@@ -125,7 +125,7 @@ export default function KnowledgeGunma() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           群馬県の結婚相談所選び：県の出会いイベント「あいぷろ」・市町村の無料の結婚相談と、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月21日（県の事業内容・協賛団体一覧・市町村の結婚相談の条件は同日に群馬県公式サイト、ぐんまスマイルライフ、館林市公式サイト、桐生市・伊勢崎市の社会福祉協議会の公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年11月21日（県の事業内容・協賛団体一覧・市町村の結婚相談の条件は同日に群馬県公式サイト、ぐんまスマイルライフ、館林市公式サイト、桐生市・伊勢崎市の社会福祉協議会の公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -195,7 +195,7 @@ export default function KnowledgeGunma() {
               </table>
             </div>
             <p>
-              桐生市社会福祉協議会は、第2・第4水曜日の相談を一時中止していましたが、令和8年3月11日から再開しています。同会は、2026年12月13日にクリスマスミニ婚活パーティー（55歳以下の独身者・男女各5名・参加費500円、申込期限11月27日）も開催します。桐生市社協の結婚相談は、あいぷろと連携していると案内されています。
+              桐生市社会福祉協議会は、第2・第4水曜日の相談を一時中止していましたが、令和8年3月11日から再開しています。同会は、2026年12月13日にクリスマスミニ婚活パーティー（55歳以下の独身者・男女各5名・参加費500円、申込期限11月27日）も案内していました（開催日を過ぎています）。桐生市社協の結婚相談は、あいぷろと連携していると案内されています。
             </p>
             <p>
               伊勢崎市社会福祉協議会の結婚相談所は、新たな登録者が増えずに減少・固定化したこと、若い世代ではマッチングアプリの活用が主流になっていることを理由に、<strong>令和8年4月から当面の間、相談業務を休止</strong>しています。令和7年11月10日以降、新規登録は受け付けていません。問い合わせ先は同会の地域福祉推進課（0270-25-4546）です。

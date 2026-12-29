@@ -163,7 +163,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-04",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/shimanto/",
 };
 
@@ -205,7 +205,7 @@ export default function KnowledgeShimanto() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           四万十市の婚活：市の結婚支援センター「しまんとマリッジ」、出会いサポート事業と婚活イベント、婚姻件数と未婚率、県のセンター・民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月4日（四万十市の各ページ・実施計画書、しまんとマリッジ公式サイト、こうち出会いサポートセンター公式サイトは同日に確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年12月4日（四万十市の各ページ・実施計画書、しまんとマリッジ公式サイト、こうち出会いサポートセンター公式サイトは同日に確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
 
         <CenterStopNotice center="kochi" />
 
@@ -278,7 +278,7 @@ export default function KnowledgeShimanto() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">市の婚活イベント（2025〜2026年度）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              四万十市としまんとマリッジが告知した、2025年度・2026年度の主な婚活イベントは次のとおりです。12月12日の女性限定交流会を除き、申込みの受付は終了しています（2026年12月4日時点）。
+              四万十市としまんとマリッジが告知した、2025年度・2026年度の主な婚活イベントは次のとおりです。いずれも開催日を過ぎています。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[680px] text-sm border border-[#E5DCCF]">

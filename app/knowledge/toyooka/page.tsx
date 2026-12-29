@@ -149,7 +149,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-23",
-  dateModified: "2026-11-23",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/toyooka/",
 };
 
@@ -179,7 +179,7 @@ export default function KnowledgeToyooka() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           豊岡市で婚活する方へ：市のomiai事業・はーとピー、社会福祉協議会のHapimari、但馬の合同イベントと、県センター・民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月23日（市の事業・実績は同日に豊岡市公式サイトとハートリーフとよおか、Hapimariは豊岡市社会福祉協議会の公式サイト、県のセンターはひょうご出会いサポートセンター公式サイトと兵庫県公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（受付中のイベントをハートリーフとよおか公式サイトで確認）。前回更新: 2026年11月23日（市の事業・実績は同日に豊岡市公式サイトとハートリーフとよおか、Hapimariは豊岡市社会福祉協議会の公式サイト、県のセンターはひょうご出会いサポートセンター公式サイトと兵庫県公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -188,7 +188,7 @@ export default function KnowledgeToyooka() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の<strong>「omiai事業」</strong>（旧：縁むすびさん事業）は、事務局が希望条件に合うお相手を紹介する1対1のお見合いで、<strong>費用は無料</strong>（喫茶代のみ自己負担）です。相談窓口はアイティ4階で、平日に加えて第2・第4日曜日も予約制で開いています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>豊岡市社会福祉協議会の結婚相談所<strong>「Hapimari」</strong>も、登録料・紹介料は無料です。市の集計では、2016〜2025年度の10年間に市の結婚支援事業等で<strong>178組</strong>が成婚し、うちomiai事業とHapimariが各51組、婚活イベント「はーとピー」が68組です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年度は、但馬全域の合同イベント（5月）や北但1市2町の合同イベント（10月・カップル11組）を含め、<strong>市内で7件</strong>の婚活イベントが開かれました。<strong>12月12日には京丹後市と合同の40〜50歳向けイベント</strong>が受付中です（2026年11月23日時点）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年度は、但馬全域の合同イベント（5月）や北但1市2町の合同イベント（10月・カップル11組）を含め、<strong>市内で7件</strong>の婚活イベントが開かれました。次回は<strong>2027年1月24日の「第157回 Hello,Love！」（20代向け・男女各15名）</strong>で、1月11日まで募集しています（2026年12月29日時点）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>兵庫県の「ひょうご出会いサポートセンター」は年5,000円で、豊岡市は登録料の補助対象に入っていません。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
           </ul>
         </div>
@@ -304,20 +304,20 @@ export default function KnowledgeToyooka() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">受付中のイベント（2026年11月23日時点）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">受付中のイベント（2026年12月29日時点）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <div className="overflow-x-auto">
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>開催日・会場</th><th className={th}>名称</th><th className={th}>募集条件・参加費</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2026年12月12日（土）12:30〜14:30・ぽっぽや（豊岡市日撫、コウノトリの郷駅）</td><td className={td}><a href={HR_KOIEKI_URL} {...ext}>特別イベント「恋駅きっぷ」（京丹後市と合同）</a></td><td className={td}>40〜50歳の独身男女・男女各9名（応募多数の場合は抽選）。男女とも豊岡市または京丹後市に在住・在勤の方を優先。参加費2,000円。募集は2026年12月6日まで</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>2027年1月24日（日）13:00〜15:30・豊岡市稽古堂 交流室3-1（豊岡市中央町2-4）</td><td className={td}><a href={HR_EVENTS_URL} {...ext}>第157回 Hello,Love！</a></td><td className={td}>20代の独身男女・男女各15名（応募多数の場合は抽選）。募集は2027年1月11日まで。参加費は一覧ページに記載がないため、申込みの前にご確認ください</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
               はーとピーの抽選結果やイベントの案内は、市公式LINEの「はーとピー」メニューを通じて届きます。募集状況は変わることがあるため、申込みの前にハートリーフとよおかのイベントページで最新の情報をご確認ください。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={HR_EVENTS_URL} {...ext}>ハートリーフとよおか イベント一覧</a>・各イベントページ（上表のリンク先）・<a href={AKIKO_URL} {...ext}>豊岡市「あきことあきお」</a>（いずれも2026年11月23日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={HR_EVENTS_URL} {...ext}>ハートリーフとよおか イベント一覧</a>（2026年12月29日確認）。</p>
           </div>
         </section>
 

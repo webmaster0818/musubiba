@@ -91,7 +91,7 @@ const faqs = [
   },
   {
     q: "大潟村の婚活イベントには村外の女性も参加できますか？",
-    a: "2026年12月12日に予定されている「シュワっと☆シャンパンナイトinおおがた」の募集では、対象を20〜39歳の独身男女とし、男性は大潟村在住または勤務の方を優先、女性は地域による制限なしとしています。宿泊を希望する女性は別途3,000円で素泊まりができると案内されています。条件は回ごとに異なる可能性があるため、各回の募集内容をご確認ください。",
+    a: "2026年12月12日の「シュワっと☆シャンパンナイトinおおがた」（終了）の募集では、対象を20〜39歳の独身男女とし、男性は大潟村在住または勤務の方を優先、女性は地域による制限なしとしています。宿泊を希望する女性は別途3,000円で素泊まりができると案内されています。条件は回ごとに異なる可能性があるため、各回の募集内容をご確認ください。",
   },
   {
     q: "マッチングアプリや他の婚活イベントの費用に補助はありますか？",
@@ -122,7 +122,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-04",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/oogata/",
 };
 
@@ -164,7 +164,7 @@ export default function KnowledgeOogata() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           大潟村の婚活：村のポルダー結婚支援センターのイベントとお引き合わせ、結婚祝金と結婚新生活応援事業、婚姻件数と未婚率、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月4日（大潟村の各ページ・実施計画書・要綱は、同日に大潟村公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年12月4日（大潟村の各ページ・実施計画書・要綱は、同日に大潟村公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -211,7 +211,7 @@ export default function KnowledgeOogata() {
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>シュワっと☆シャンパンナイトinおおがた（募集内容）</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時</td><td className={td}>2026年（令和8年）12月12日（土）17:00〜19:00（受付16:30〜16:55）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時</td><td className={td}>2026年（令和8年）12月12日（土）17:00〜19:00（受付16:30〜16:55）・終了</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象</td><td className={td}>20〜39歳の独身男女。男性は大潟村在住または勤務の方を優先、女性は地域による制限なし</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>参加費・定員</td><td className={td}>3,000円。男女各15名（応募者多数の場合は抽選）。宿泊を希望する女性は別途3,000円で素泊まり可</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会場</td><td className={td}>ホテルサンルーラル大潟 ゲストハウス縁JOY</td></tr>

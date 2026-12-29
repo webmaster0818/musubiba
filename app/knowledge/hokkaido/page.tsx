@@ -94,7 +94,7 @@ const faqs = [
   },
   {
     q: "道主催のオンライン婚活イベントには誰が参加できますか？費用はかかりますか？",
-    a: "参加費は無料で、インターネットの通信料等は参加者の負担です。北海道在住の方、北海道に移住したい方、北海道に住んでいる方と出会いたい方が対象で、回ごとに対象年齢が決まっています。令和8年度の残りの回は、2026年12月11日（30〜45歳）、2027年1月29日（25〜39歳）、2月26日（35〜49歳）で、各回の定員は男性8名程度・女性8名程度です。12月11日の回の募集締切は12月6日で、応募多数の場合は抽選です。",
+    a: "参加費は無料で、インターネットの通信料等は参加者の負担です。北海道在住の方、北海道に移住したい方、北海道に住んでいる方と出会いたい方が対象で、回ごとに対象年齢が決まっています。令和8年度の残りの回は、2027年1月29日（25〜39歳）、2月26日（35〜49歳）で、各回の定員は男性8名程度・女性8名程度です。1月29日の回は1月24日まで申込みを受け付けており、応募多数の場合は抽選です（2026年12月29日時点）。",
   },
   {
     q: "住んでいる市町村が婚活イベントを開いているかは、どこで調べられますか？",
@@ -120,7 +120,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-03",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-29",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/hokkaido/",
 };
 
@@ -156,7 +156,7 @@ export default function KnowledgeHokkaido() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           北海道の婚活支援：道の結婚サポートセンターと無料のオンライン婚活イベント、札幌市の結婚支援センター、市町村の婚活事業と新生活支援
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月3日（道の結婚支援事業・オンライン婚活イベント・市町村の取組状況・交付金の実施計画は北海道公式サイト、センターの支援内容は各センターの公式サイト、婚姻件数・未婚率は厚生労働省・総務省の統計で同日に確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（道主催オンライン婚活イベントの開催状況を北海道公式サイトと北海道コンカツ情報コンシェルで確認）。前回更新: 2026年12月3日（道の結婚支援事業・オンライン婚活イベント・市町村の取組状況・交付金の実施計画は北海道公式サイト、センターの支援内容は各センターの公式サイト、婚姻件数・未婚率は厚生労働省・総務省の統計で同日に確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -164,7 +164,7 @@ export default function KnowledgeHokkaido() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>道の結婚サポートセンター「<strong>北海道コンカツ情報コンシェル</strong>」（2015年開設・タメニー株式会社に委託）は、無料の個別オンライン相談会とイベントの開催が中心で、<strong>お相手の紹介・マッチングは行っていません</strong>。令和5年度から完全オンライン化しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>道主催のオンライン婚活イベントは<strong>参加費無料</strong>で、令和8年度の残りは<strong>2026年12月11日（30〜45歳）・2027年1月29日（25〜39歳）・2月26日（35〜49歳）</strong>の3回です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>道主催のオンライン婚活イベントは<strong>参加費無料</strong>で、令和8年度の残りは<strong>2027年1月29日（25〜39歳）・2月26日（35〜49歳）</strong>の2回です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>会員登録制でお相手の紹介を受けられる公的な窓口は、札幌市の「<strong>さっぽろ結婚支援センター</strong>」です。<strong>登録料15,000円・2年有効</strong>で月会費・成婚料はかからず、札幌市と近隣11市町村に在住・在勤・移住希望の18歳以上が対象です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>道の取りまとめでは、婚活事業を掲載している市町村が<strong>{konkatsuTotal}市町村</strong>（令和7年5月時点）、結婚新生活支援を行う市町村が<strong>61市町村</strong>（令和8年度）です。令和6年の道の婚姻率は<strong>人口千対{marriage.r6.hokkaidoRate}</strong>で、全国の{marriage.r6.japanRate.toFixed(1)}を下回っています。</span></li>
           </ul>
@@ -214,17 +214,17 @@ export default function KnowledgeHokkaido() {
             </div>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
-                <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>道主催オンライン婚活イベント（令和8年度）</th><th className={th}>対象年齢</th><th className={th}>状況（2026年12月3日時点）</th></tr></thead>
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>道主催オンライン婚活イベント（令和8年度）</th><th className={th}>対象年齢</th><th className={th}>状況（2026年12月29日時点）</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第1回〜第5回（7月24日〜11月21日）</td><td className={td}>回ごとに設定</td><td className={td}>終了</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第6回 2026年12月11日（金）19:30〜「イヤーエンド・ダイアリーde縁結び」</td><td className={td}>30〜45歳</td><td className={td}>募集中（締切12月6日・応募多数の場合は抽選）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第7回 2027年1月29日（金）19:30〜「新年の出会いde縁結び」</td><td className={td}>25〜39歳</td><td className={td}>申込準備中</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第6回 2026年12月11日（金）19:30〜「イヤーエンド・ダイアリーde縁結び」</td><td className={td}>30〜45歳</td><td className={td}>終了</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第7回 2027年1月29日（金）19:30〜「新年の出会いde縁結び」</td><td className={td}>25〜39歳</td><td className={td}>募集中（締切2027年1月24日・応募多数の場合は抽選）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>第8回 2027年2月26日（金）19:30〜「冬レジャー＆スポーツde縁結び」</td><td className={td}>35〜49歳</td><td className={td}>申込準備中</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              各回の定員は男性8名程度・女性8名程度で、参加費は無料です（通信料は自己負担）。道は募集対象を、北海道在住で今後も道内に定住予定の方と、北海道への移住に関心のある道外在住の方としており、募集状況によっては道内在住者同士の回になる場合があるとしています。12月11日の回は、最小催行人数が男女各2名で、カップルになった方のみ連絡先を交換できる形式です。
+              各回の定員は男性8名程度・女性8名程度で、参加費は無料です（通信料は自己負担）。道は募集対象を、北海道在住で今後も道内に定住予定の方と、北海道への移住に関心のある道外在住の方としており、募集状況によっては道内在住者同士の回になる場合があるとしています。1月29日の回は、最小催行人数が男女各2名で、カップルになった方のみ連絡先を交換できる形式です。
             </p>
             <p>
               道の結婚サポートセンターの公式サイトには、道内の市町村や団体が開く婚活イベントの情報も掲載されています。十勝・オホーツク・胆振の各地域で掲載されていたイベントは、<Link href="/knowledge/obihiro/" className="text-[#A08447] underline">帯広市・十勝</Link>、<Link href="/knowledge/kitami/" className="text-[#A08447] underline">北見市</Link>、<Link href="/knowledge/tomakomai/" className="text-[#A08447] underline">苫小牧市</Link>のページで整理しています。
