@@ -26,7 +26,7 @@ const nyukai: Row[] = [
   { slug: "seven", name: "セブン結婚相談所", min: "20歳", max: "59歳", note: "入会資格（男女共通）は20歳〜59歳の独身の方", url: "https://seven-007.net/price/" },
   { slug: "bridal-tulip", name: "Bridalチューリップ", min: "20歳", max: "記載なし（下限のみ記載）", note: "20歳以上で未婚、結婚に前向きな方が対象。入会審査あり", url: "https://bridal-tulip.info/" },
   { slug: "excellence-aoyama", name: "エクセレンス青山", min: "女性21歳・男性23歳", max: "上限なしと明記", note: "心身ともに健康で社会的良識のある、21歳以上の女性・23歳以上の男性であれば上限はないと記載", url: "https://www.excellence-aoyama.jp/question.html" },
-  { slug: "smartread", name: "スマリッジ", min: "確認できず", max: "確認できず", note: "公式サイトがメンテナンス表示のため、当日は入会資格のページを確認できませんでした（当サイトの2026年11月3日の確認時点では「満20歳以上65歳未満」）", url: "https://s-marriage.jp/join/" },
+  { slug: "smartread", name: "スマリッジ", min: "確認できず", max: "確認できず", note: "公式サイトがメンテナンス表示のため、当日は入会資格のページを確認できませんでした。2026年12月29日に確認したところ「満20歳以上65歳未満の独身者」で、男性は定職と一定の安定した収入が条件です", url: "https://s-marriage.jp/join/" },
   { slug: "bellroad", name: "ベルロード縁結びサポート", min: "公式に記載なし", max: "公式に記載なし", note: "よくある質問・料金・入会時に必要な書類・ご利用ガイドの各ページに入会年齢の記載は見つかりませんでした（2026年12月10日時点）", url: "https://online.bell-road.com/sitsu/" },
   { slug: "nagareyama-otakanomori", name: "流山おおたかの森の相談所", min: "公式に記載なし", max: "公式に記載なし", note: "よくある質問に入会年齢の条件の記載はなく、在籍者は「20代半ばから70代の方まで」で30代が最も多いと記載（2026年12月10日時点）", url: "https://n-otakanomori.com/faq/" },
   { slug: "mars-cafe", name: "マーズカフェ", min: "20歳", max: "記載なし（下限のみ記載）", note: "20歳以上で定職をお持ちの方。独自の基準により断る場合があると記載", url: "https://marzcafe.com/qa/" },
@@ -214,7 +214,7 @@ export default function KnowledgeNyukaiNenrei() {
             <p>
               なお、入会できる年齢と、実際に結婚する人が多い年齢は別の話です。年齢別の初婚の状況は<Link href="/knowledge/tekireiki/" className="text-[#A08447] underline">結婚適齢期は何歳？平均初婚年齢と年齢別の初婚率</Link>で、20代の婚活については<Link href="/knowledge/20s/" className="text-[#A08447] underline">20代女性の婚活</Link>で整理しています。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">※集計は当サイトによるもので、表の{total}行と一致します。「確認できず」の1社（スマリッジ）は、公式サイトを確認でき次第、更新します。ツヴァイは2026年12月24日に確認できたため、集計に反映しました。</p>
+            <p className="text-xs text-[#2C2C2C]/55">※集計は当サイトによるもので、表の{total}行と一致します。「確認できず」の1社（スマリッジ）は、2026年12月29日に入会資格（満20歳以上65歳未満）を確認しましたが、集計は{CHECKED}時点の結果のため含めていません。ツヴァイは2026年12月24日に確認できたため、集計に反映しました。</p>
           </div>
         </section>
 

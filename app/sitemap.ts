@@ -495,6 +495,51 @@ for (const p of ["/review/en-konkatsu", "/review/happy-comecome", "/review/kekko
 for (const p of ["/review/mars-cafe", "/review/excellence-aoyama"]) UPDATED[p] = "2026-12-28";
 // 2026-12-28 12:00成長: エン婚活の公式再開を受け、保存版で引用していた規約・FAQ・コラムを公式で再確認
 for (const p of ["/knowledge/kakemochi", "/knowledge/kinshi-jikou", "/knowledge/seikon-hadan"]) UPDATED[p] = "2026-12-28";
+// 2026-12-29 12:00成長: スマリッジ（12/28 再開告知・最終報・公式値の再照合・キャンセル料）、サンマリエ（公式再確認・jm-h 29件・悪い口コミの傾向の出典を追加）
+for (const p of ["/review/smartread", "/review/sunmarie"]) UPDATED[p] = "2026-12-29";
+// 2026-12-29: スマリッジの再開告知（12/28）を受け、「停止中」の現在形の記載を是正
+for (const p of [
+  "/compare",
+  "/knowledge/asahi-toyama",
+  "/knowledge/birumen",
+  "/knowledge/chiba-station",
+  "/knowledge/chokin",
+  "/knowledge/cost",
+  "/knowledge/heijitsu-yasumi",
+  "/knowledge/hiseiki-40dai-josei",
+  "/knowledge/income-female-500",
+  "/knowledge/income-male-300",
+  "/knowledge/income-male-400",
+  "/knowledge/iryou-jujisha",
+  "/knowledge/kansai",
+  "/knowledge/kanto",
+  "/knowledge/kari-kousai-shuryo",
+  "/knowledge/kekkon-aseri-josei",
+  "/knowledge/kekkon-fuan-dansei",
+  "/knowledge/kekkonsoudanjo-toha",
+  "/knowledge/kichijoji",
+  "/knowledge/kinshi-jikou",
+  "/knowledge/kitasenju",
+  "/knowledge/kojinjouhou",
+  "/knowledge/konkatsu-tettai-dansei",
+  "/knowledge/koujou",
+  "/knowledge/kyabajou",
+  "/knowledge/mishima",
+  "/knowledge/nakano",
+  "/knowledge/nenmatsu-nenshi",
+  "/knowledge/nobeoka",
+  "/knowledge/nyukai-nenrei",
+  "/knowledge/omiai-cancel",
+  "/knowledge/omiai-kekka",
+  "/knowledge/omotesando",
+  "/knowledge/onet-superior",
+  "/knowledge/renmei",
+  "/knowledge/seikon-hadan",
+  "/knowledge/seikonryou",
+  "/knowledge/suginami",
+  "/knowledge/truck-driver",
+  "/review/naresome",
+]) UPDATED[p] = "2026-12-29";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。

@@ -308,7 +308,7 @@ export default function KnowledgeIncomeFemale500() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">3.</span><span><strong>相談所では年収の公開状況を確認する</strong>：当サイトが確認した相談所では女性の年収公開を任意としているところがあるため、年収で絞り込んだ人数と、年収を公開していない会員の扱いを無料相談で確認することをおすすめします。</span></li>
           </ol>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mt-4">
-            民間の結婚相談所の費用は、当サイトが料金を確認した22社で、1年で成婚退会した場合の総額が125,400円〜807,400円（中央値399,200円）でした（最低額の相談所は2026年11月19日からサービスを一時停止しています）。詳しくは<Link href="/knowledge/cost/" className="text-[#A08447] underline">結婚相談所の料金比較</Link>をご覧ください。
+            民間の結婚相談所の費用は、当サイトが料金を確認した22社で、1年で成婚退会した場合の総額が125,400円〜807,400円（中央値399,200円）でした（最低額の相談所は2026年11月19日から不正アクセスへの対応でサービスを停止していましたが、12月28日に公式サイトで再開を告知しています・12月29日確認）。詳しくは<Link href="/knowledge/cost/" className="text-[#A08447] underline">結婚相談所の料金比較</Link>をご覧ください。
           </p>
         </section>
 

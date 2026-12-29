@@ -421,7 +421,7 @@ export default function KnowledgeOmotesando() {
               </table>
             </div>
             <p>
-              {marketN}社は、初期費用・月会費・成婚料の3項目を公表している社です。範囲で示されている項目は下限の金額で計算しています。2026年11月19日からサービスを停止しているスマリッジは除外しました。来店にこだわらない場合は、{marketN}社に含まれる<Link href="/compare/online/" className="underline">オンライン型の相談所</Link>も比較の対象になります。
+              {marketN}社は、初期費用・月会費・成婚料の3項目を公表している社です。範囲で示されている項目は下限の金額で計算しています。スマリッジは、集計時点でサービスを停止していたため除外しました（12月28日に公式サイトで再開を告知）。来店にこだわらない場合は、{marketN}社に含まれる<Link href="/compare/online/" className="underline">オンライン型の相談所</Link>も比較の対象になります。
             </p>
             <p className={note}>※いずれもお見合いごとの費用は含みません。各社の料金は<Link href="/compare/" className="underline">料金比較</Link>、費用の内訳は<Link href="/knowledge/cost/" className="underline">結婚相談所の料金</Link>で整理しています。</p>
           </div>

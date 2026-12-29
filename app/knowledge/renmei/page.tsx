@@ -58,7 +58,7 @@ const otherRows: Row[] = [
   { slug: "onet", name: "オーネット", federation: "独自会員システム＋IBJ加盟ネットワークの2系統", monthly: "13,200円〜", success: "IBJ会員と成婚時220,000円（オーネット会員同士は0円）" },
   { slug: "partner-agent", name: "パートナーエージェント", federation: "CONNECT-ship・SCRUM・IBJのネットワークを利用（3つの合計192,000人・2025年9月18日時点・2026年12月25日公式確認）", monthly: "14,300円〜26,400円", success: "220,000円" },
   { slug: "fiore", name: "FIORE（フィオーレ）", federation: "SCRUM・CONNECT-ship（登録会員数75,048名・2026年7月時点）。TMSへのプロフィール掲載もあり（2026年12月25日公式確認）", monthly: "5,830円〜17,600円", success: "0円〜220,000円（コース別）" },
-  { slug: "smartread", name: "スマリッジ", federation: "IBJ online・CONNECT-shipから活動先を選択（2026年11月3日確認。11月19日からサービス停止中のため、最新の内容は未確認）", monthly: "9,900円", success: "0円" },
+  { slug: "smartread", name: "スマリッジ", federation: "IBJ online・CONNECT-shipの2つのプラットフォームを標準で利用できる（2026年12月29日確認）", monthly: "9,900円", success: "0円" },
 ];
 
 const ibjCount = ibjRows.length;

@@ -26,7 +26,7 @@ const JMIC_GUIDE_URL = "https://www.jmic.gr.jp/guide.html";
 const JMIC_REPORT_URL = "https://www.jmic.gr.jp/pdf/advice_240327.pdf";
 const JMIC_SHISHIN_URL = "https://www.jmic.gr.jp/pdf/shishin_221226.pdf";
 const CMS_URL = "https://www.counselors.jp/cms/";
-const SMARRIAGE_URL = "https://s-marriage.jp/";
+const SMARRIAGE_URL = "https://s-marriage.jp/maintenance/";
 
 type Stage = { stage: string; items: string; to: string };
 
@@ -311,9 +311,9 @@ export default function KnowledgeKojinjouhou() {
               いずれも「発生したおそれがある事態」を含みます。ただし、本人への通知が困難な場合で、本人の権利利益を保護するために必要な代替措置をとるときは、この限りではないとされています。
             </p>
             <p>
-              実際の例として、オンライン結婚相談所「スマリッジ」を運営するSEモバイル・アンド・オンライン株式会社は、2026年11月19日付の第一報で、外部から不正アクセスを受けたことが判明し、サービスを一時停止したと公表しています。同社は、個人情報の流出の有無を含め、影響の範囲や原因を調査中としています。{CHECKED}時点でも公式サイトにこの告知が表示されており、当サイトでは流出の有無を確認できていません。
+              実際の例として、オンライン結婚相談所「スマリッジ」を運営するSEモバイル・アンド・オンライン株式会社は、2026年11月19日付の第一報で、外部から不正アクセスを受けたことが判明し、サービスを一時停止したと公表しました。同社は12月15日付の最終報で、会員・退会者・資料請求者等の氏名・生年月日・住所・電話番号・メールアドレス・会員情報等が、最大3,810人分漏えいしたおそれがあると公表しています。この人数は、実際に漏えいした人数を示すものではないとしています。対象の方には個別に案内しており、12月28日には公式サイトでサービスの再開を告知しています（2026年12月29日確認）。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={LAW_URL} target="_blank" rel="noopener noreferrer" className="underline">個人情報の保護に関する法律</a> 第26条、<a href={RULE_URL} target="_blank" rel="noopener noreferrer" className="underline">個人情報の保護に関する法律施行規則</a> 第7条（e-Gov法令検索）、<a href={SMARRIAGE_URL} target="_blank" rel="noopener noreferrer" className="underline">スマリッジ公式サイト「【重要】不正アクセスの発生およびサービスの一時停止について（第一報）」</a>（いずれも{CHECKED}確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={LAW_URL} target="_blank" rel="noopener noreferrer" className="underline">個人情報の保護に関する法律</a> 第26条、<a href={RULE_URL} target="_blank" rel="noopener noreferrer" className="underline">個人情報の保護に関する法律施行規則</a> 第7条（e-Gov法令検索）（いずれも{CHECKED}確認）、<a href={SMARRIAGE_URL} target="_blank" rel="noopener noreferrer" className="underline">スマリッジ公式サイト「不正アクセスに関するお知らせ」</a>、<a href="https://www.semo.co.jp/" target="_blank" rel="noopener noreferrer" className="underline">SEモバイル・アンド・オンライン「不正アクセスに関するご報告（最終報）」</a>（いずれも2026年12月29日確認）。</p>
           </div>
         </section>
 

@@ -249,7 +249,7 @@ export default function KnowledgeOmiaiKekka() {
             <p>
               日本仲人協会は「仮交際」の仕組みがなく、交際が成立した時点で成婚に向けた真剣な交際が始まると案内しています。連盟ごとの仕組みの違いは、<Link href="/knowledge/renmei/" className="text-[#A08447] underline">結婚相談所の連盟</Link>のページで整理しています。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：表内の各公式ページ（いずれも{CHECKED}確認）。スマリッジの公式トップには、不正アクセスへの対応のためサービスを一時停止している旨の告知が表示されています（同日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：表内の各公式ページ（いずれも{CHECKED}確認）。スマリッジの公式トップには、不正アクセスへの対応のためサービスを一時停止する旨の告知が同日時点で表示されていましたが、12月28日に公式サイトで再開を告知しています（12月29日確認）。</p>
           </div>
         </section>
 

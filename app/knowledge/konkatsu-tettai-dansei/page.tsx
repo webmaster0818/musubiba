@@ -320,7 +320,7 @@ export default function KnowledgeKonkatsuTettaiDansei() {
             <p>
               休会に近い別の制度を設けている相談所もあります。フィオーレは、活動開始日から6ヶ月を経過した後に月額1,100円で活動を一部制限できます（リミテッドコースを除く）。制限した月数分の会員期間は延長されます。オーネットの「会員間交際休止」は、オーネット会員同士で交際に進んだ場合の制度です。結婚相談所セブンは、休会制度がないと明記しています。
             </p>
-            <p className={src}>出典：表内の各公式ページ、<a href="https://www.total-marriage.com/pricing/" {...ext}>フィオーレ「料金・コース」</a>、<a href="https://onet.co.jp/service/qa/" {...ext}>オーネット「よくある質問」</a>、<a href="https://seven-007.net/qa/" {...ext}>結婚相談所セブン「よくあるご質問」</a>（いずれも{CHECKED}確認）。通常の月会費は当サイトの料金調査の値で、確認日は<Link href="/compare/" className="underline">料金比較</Link>に記載しています。スマリッジは2026年11月19日からサービスを一時停止しているため、対象に含めていません。</p>
+            <p className={src}>出典：表内の各公式ページ、<a href="https://www.total-marriage.com/pricing/" {...ext}>フィオーレ「料金・コース」</a>、<a href="https://onet.co.jp/service/qa/" {...ext}>オーネット「よくある質問」</a>、<a href="https://seven-007.net/qa/" {...ext}>結婚相談所セブン「よくあるご質問」</a>（いずれも{CHECKED}確認）。通常の月会費は当サイトの料金調査の値で、確認日は<Link href="/compare/" className="underline">料金比較</Link>に記載しています。スマリッジは、確認時点でサービスを停止していたため、対象に含めていません（12月28日に公式サイトで再開を告知）。</p>
           </div>
         </section>
 

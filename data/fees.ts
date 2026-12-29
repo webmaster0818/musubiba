@@ -196,7 +196,8 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   "excellence-aoyama": { date: "2026-12-17" },
   // 2026-11-22: スマリッジは /compare/online/ で 2026-11-15 に公式料金を再照合済み（一致）。11/19 からサービス一時停止中で、
   // 11/22 時点は公式サイトがメンテナンス表示のため料金ページを確認できない。最後に確認できた 11-15 を記録する。
-  smartread: { date: "2026-11-15" },
+  // 2026-12-29: 12/28 の再開告知後、公式の料金案内が表示されるようになり照合（6,600円・9,900円・0円で一致）。
+  smartread: { date: "2026-12-29" },
   bellroad: { date: "2026-12-22" },
   "nagareyama-otakanomori": { date: "2026-12-21" },
   "mars-cafe": { date: "2026-12-22" },

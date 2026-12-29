@@ -140,7 +140,7 @@ const rows: Row[] = [
 
 const notFound: { name: string; note: string; url: string; label: string }[] = [
   { name: "naco-do（ナコード）", note: "お知らせ欄を確認できず、トップページにも記載なし", url: "https://naco-do.com/", label: "公式トップ" },
-  { name: "スマリッジ", note: "2026年11月19日の不正アクセスに伴い、緊急システムメンテナンス中（サービス停止中）", url: "https://s-marriage.jp/", label: "公式トップ" },
+  { name: "スマリッジ", note: "トップページの「重要なお知らせ」（2026年12月28日のサービス再開の告知まで）に記載なし（12月29日確認）", url: "https://s-marriage.jp/", label: "公式トップ" },
   { name: "ベルロード縁結びサポート", note: "お知らせ欄の最新の掲載は2026年1月21日", url: "https://online.bell-road.com/news/", label: "お知らせ" },
   { name: "マーズカフェ", note: "トップページの新着情報（2026年12月25日まで）に記載なし", url: "https://marzcafe.com/", label: "公式トップ" },
   { name: "Code For Marriage", note: "ニュース欄の最新の掲載は2025年12月17日", url: "https://cf-m.jp/news", label: "ニュース" },

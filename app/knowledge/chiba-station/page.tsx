@@ -417,7 +417,7 @@ export default function KnowledgeChibaStation() {
             <p>
               千葉市では、市がお相手を紹介する公的な仕組みが確認できないため、千葉駅周辺で担当者の支援を受けながら活動する場合は、民間の結婚相談所が主な選択肢になります。料金体系は各社で大きく異なります。入会前に初期費用・月会費・お見合い料・成婚料を合わせた1年間の総額を確認し、複数社を比較することをおすすめします。店舗に通わずに活動したい場合は<Link href="/compare/online/" className="underline">オンライン結婚相談所の比較</Link>もご覧ください。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">※民間相談所の1年総額は、当サイトが公式サイトで初期費用・月会費・成婚料を確認した22社の計算値です（<Link href="/knowledge/cost/" className="underline">結婚相談所の料金</Link>）。最も低い額の相談所は2026年11月19日からサービスを一時停止しています。各社の料金は<Link href="/compare/" className="underline">料金比較</Link>で整理しています。千葉市の補助の内容は、本ページの各出典（2026年12月3日確認）によります。</p>
+            <p className="text-xs text-[#2C2C2C]/55">※民間相談所の1年総額は、当サイトが公式サイトで初期費用・月会費・成婚料を確認した22社の計算値です（<Link href="/knowledge/cost/" className="underline">結婚相談所の料金</Link>）。最も低い額の相談所は2026年11月19日から不正アクセスへの対応でサービスを停止していましたが、12月28日に公式サイトで再開を告知しています（12月29日確認）。各社の料金は<Link href="/compare/" className="underline">料金比較</Link>で整理しています。千葉市の補助の内容は、本ページの各出典（2026年12月3日確認）によります。</p>
           </div>
         </section>
 
