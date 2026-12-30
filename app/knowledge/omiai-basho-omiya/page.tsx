@@ -25,9 +25,18 @@ import AuthorBox from "@/components/AuthorBox";
 // ・ホテルブリランテ武蔵野：https://www.hotel-brillante.com/restaurant に掲載の飲食店は朝食・ランチ・ディナーの2店のみで、喫茶のみで利用できるラウンジの掲載なし
 // ・カフェ・ベローチェ 大宮店（西口徒歩6分）・大宮大門町店（東口徒歩3分）：公式店舗ページ https://c-united.co.jp/store/detail/000371/ ・/000422/ で営業を確認したが、IBJの「コーヒーチェーン店は避け」を踏まえ掲載せず
 // ・口コミ・★・Google の評価・雰囲気の評価は掲載しない。期間限定のプラン・キャンペーンも掲載しない。
+// ■ 2026-12-30 再確認（公開前の見直し）
+//   cafe_01.html〈営業時間 10：00〜18：00〉〈テーブル席：18テーブル 55席〉〈ご予約を承っておりません〉は変更なし。
+//   https://www.palace-omiya.co.jp/p1789624709/ （2026.09.18）とPDF「1階フロアリニューアル工事実施のお知らせ」〈工事期間（予定）2027年1月18日（月）～2027年6月上旬〉
+//   〈フランス料理 クラウンレストラン/カフェレストラン パルテール/ラウンジ サロン ドゥ カフェ（1階）：2027年1月11日（月・祝）営業終了〉〈工事期間中も…宿泊・宴会・和食堂 欅・中国料理 瑞麟は通常通り営業〉
+//   2027-2-1-2 のPDF〈全館停電日 2027年2月1日（月）11:00～2月2日（火）11:00〉〈和食堂 欅・中国料理 瑞麟 2月1日 臨時休業・2月2日 通常営業〉（サロン ドゥ カフェの記載なし）
+//   年末年始の休業・営業時間の変更：パレスホテル大宮（cafe_01・レストラン・新着情報）、C-United（店舗詳細・ニュース）とも掲載なし
+//   珈琲館 大宮東口店 店舗詳細〈大門町1-26 アイ大宮東ビル 2F〉〈東口徒歩1分〉〈8:00～22:00〉〈全席禁煙〉は変更なし
 // ■ 本文の「2,420円」は ブレンドコーヒー1,100円×2杯＋サービス料10％ を当サイトが計算した目安。
 
 const CHECKED = "2026年12月28日";
+// 営業時間・席数・予約・お知らせ・珈琲館の店舗詳細を見直した日
+const RECHECKED = "2026年12月30日";
 const PALACE_CAFE_URL = "https://www.palace-omiya.co.jp/restaurant/cafe_01.html";
 const PALACE_LIST_URL = "https://www.palace-omiya.co.jp/restaurant/list.html";
 const PALACE_MENU_URL = "https://www.palace-omiya.co.jp/img/restaurant/menu/cafe_menu.pdf";
@@ -37,6 +46,7 @@ const PALACE_KEYAKI_URL = "https://www.palace-omiya.co.jp/restaurant/keyaki_01.h
 const PALACE_ZUIRIN_URL = "https://www.palace-omiya.co.jp/restaurant/zuirin_01.html";
 const PALACE_PARTERRE_URL = "https://www.palace-omiya.co.jp/restaurant/parterre_01.html";
 const PALACE_NOTICE_URL = "https://www.palace-omiya.co.jp/2027-2-1-2/";
+const PALACE_RENEWAL_URL = "https://www.palace-omiya.co.jp/p1789624709/";
 const KHK_URL = "https://c-united.co.jp/store/detail/066083/";
 const KHK_PR_URL = "https://c-united.co.jp/upload/news/0906_1.pdf";
 const IBJ_MANNERS_URL = "https://www.ibjapan.com/success/manners/";
@@ -49,7 +59,7 @@ type VenueRow = { item: string; value: string; url: string; doc: string };
 const palaceRows: VenueRow[] = [
   { item: "所在地", value: "埼玉県さいたま市大宮区桜木町1-7-5（大宮ソニックシティ内）。ラウンジは1階", url: PALACE_ACCESS_URL, doc: "アクセスのご案内・レストラン一覧" },
   { item: "最寄り駅・出口", value: "JR大宮駅 西口から歩行者デッキを経由して徒歩3分", url: PALACE_ACCESS_URL, doc: "アクセスのご案内" },
-  { item: "営業時間", value: "10:00～18:00", url: PALACE_CAFE_URL, doc: "サロン ドゥ カフェ 基本情報" },
+  { item: "営業時間", value: "10:00～18:00。1階の改装工事に伴い、2027年1月11日（月・祝）で現店舗での営業を終了（工事は2027年1月18日～6月上旬の予定）", url: PALACE_RENEWAL_URL, doc: "サロン ドゥ カフェ 基本情報・1階フロアリニューアル工事実施のお知らせ" },
   { item: "席数", value: "テーブル席 18テーブル・55席", url: PALACE_CAFE_URL, doc: "サロン ドゥ カフェ 基本情報" },
   { item: "予約", value: "受け付けていない（「ご予約を承っておりません」と記載）", url: PALACE_CAFE_URL, doc: "サロン ドゥ カフェ 基本情報" },
   { item: "飲み物の料金", value: "ブレンドコーヒー・アメリカンコーヒー・ブレンドティー 各1,100円、カフェオレ・カフェラテ 各1,210円、アールグレイ 1,320円（税込。別途サービス料10％）", url: PALACE_MENU_URL, doc: "サロン ドゥ カフェ メニュー（PDF）" },
@@ -90,7 +100,11 @@ const faqs = [
   },
   {
     q: "パレスホテル大宮のラウンジは予約できますか？",
-    a: "できません。パレスホテル大宮の公式サイトは、ラウンジ サロン ドゥ カフェについて「ご予約を承っておりません」と記載しています（2026年12月28日確認）。席数はテーブル席18テーブル・55席です。満席の場合の代わりの会場を、事前にカウンセラーと決めておくことをおすすめします。",
+    a: "できません。パレスホテル大宮の公式サイトは、ラウンジ サロン ドゥ カフェについて「ご予約を承っておりません」と記載しています（2026年12月30日確認）。席数はテーブル席18テーブル・55席です。満席の場合の代わりの会場を、事前にカウンセラーと決めておくことをおすすめします。",
+  },
+  {
+    q: "パレスホテル大宮のラウンジはいつまで使えますか？",
+    a: "パレスホテル大宮は、1階の改装工事（2027年1月18日～6月上旬の予定）に伴い、ラウンジ サロン ドゥ カフェの現店舗での営業を2027年1月11日（月・祝）で終了すると告知しています（2026年12月30日確認）。改装後の営業については、同日時点で案内がありません。1月12日以降に大宮でお見合いをする場合は、担当のカウンセラーにほかの会場をご確認ください。",
   },
   {
     q: "パレスホテル大宮のラウンジでのお茶代はいくらですか？",
@@ -120,7 +134,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-28",
-  dateModified: "2026-12-28",
+  dateModified: "2026-12-30",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/omiai-basho-omiya/",
 };
 
@@ -162,7 +176,7 @@ export default function KnowledgeOmiaiBashoOmiya() {
 
       <article className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">{TITLE}</h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CHECKED}（所在地・最寄り駅・営業時間・席数・予約の可否・料金は、同日に各施設の公式サイトで確認。お茶代の合計額は当サイトによる計算）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: {RECHECKED}（パレスホテル大宮の1階改装工事に伴うサロン ドゥ カフェの営業終了〈2027年1月11日〉と、2027年2月1日・2日の全館停電の内容を公式のお知らせで確認して追記。営業時間・席数・予約の可否と珈琲館の店舗詳細は同日に再確認し変更なし）。{CHECKED}（所在地・最寄り駅・営業時間・席数・予約の可否・料金は、同日に各施設の公式サイトで確認。お茶代の合計額は当サイトによる計算）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -170,6 +184,7 @@ export default function KnowledgeOmiaiBashoOmiya() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>パレスホテル大宮のラウンジ「サロン ドゥ カフェ」は、<strong>JR大宮駅西口から歩行者デッキを経由して徒歩3分</strong>、大宮ソニックシティ内のホテル1階にあります。営業時間は<strong>10時～18時</strong>、席数は<strong>テーブル席18テーブル・55席</strong>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>同ホテルは1階の改装工事（2027年1月18日～6月上旬の予定）に伴い、<strong>サロン ドゥ カフェの現店舗での営業を2027年1月11日（月・祝）で終了</strong>すると告知しています。1月12日以降のお見合いには使えません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>同ラウンジは<strong>予約を受け付けていません</strong>。お茶代はブレンドコーヒー1杯1,100円（税込）に別途サービス料10％がかかり、2人分で<strong>2,420円</strong>が目安です（当サイトによる計算）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>同ホテルのレストランの個室は<strong>5名以上</strong>（パルテールの半個室は11名以上）からの案内で、2名で使える個室の案内はありませんでした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>18時以降は、東口側の<strong>珈琲館 大宮東口店</strong>（東口徒歩1分・8時～22時・全席禁煙）の営業を確認しました。ただし、IBJはお見合いでコーヒーチェーン店を避けるよう案内しているため、利用の可否は担当のカウンセラーにご確認ください。</span></li>
@@ -186,12 +201,12 @@ export default function KnowledgeOmiaiBashoOmiya() {
               <table className="w-full min-w-[720px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>会場</th><th className={th}>出口・徒歩</th><th className={th}>営業時間</th><th className={th}>席数</th><th className={th}>予約</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={PALACE_CAFE_URL} target="_blank" rel="noopener noreferrer" className="underline">パレスホテル大宮 サロン ドゥ カフェ</a></td><td className={td}>西口・歩行者デッキ経由で徒歩3分</td><td className={td}>10:00～18:00</td><td className={td}>18テーブル・55席</td><td className={td}>受け付けていない</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={PALACE_CAFE_URL} target="_blank" rel="noopener noreferrer" className="underline">パレスホテル大宮 サロン ドゥ カフェ</a></td><td className={td}>西口・歩行者デッキ経由で徒歩3分</td><td className={td}>10:00～18:00（2027年1月11日で現店舗での営業を終了）</td><td className={td}>18テーブル・55席</td><td className={td}>受け付けていない</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KHK_URL} target="_blank" rel="noopener noreferrer" className="underline">珈琲館 大宮東口店</a></td><td className={td}>東口・徒歩1分</td><td className={td}>8:00～22:00</td><td className={td}>73席（2023年9月開店時）</td><td className={td}>店舗詳細に記載なし</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-[#2C2C2C]/55">出典：各施設の公式サイト（いずれも{CHECKED}確認）。珈琲館の席数は<a href={KHK_PR_URL} target="_blank" rel="noopener noreferrer" className="underline">開店時のプレスリリース</a>（2023年9月6日）の値です。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：各施設の公式サイト（{CHECKED}確認。営業時間・席数・予約の可否・パレスホテル大宮のお知らせは{RECHECKED}に再確認）。年末年始の休業や営業時間の変更は、{RECHECKED}時点で両施設の公式サイトに掲載がありません。珈琲館の席数は<a href={KHK_PR_URL} target="_blank" rel="noopener noreferrer" className="underline">開店時のプレスリリース</a>（2023年9月6日）の値です。</p>
           </div>
         </section>
 
@@ -211,8 +226,9 @@ export default function KnowledgeOmiaiBashoOmiya() {
               <li><strong>予約ができません。</strong>公式サイトは「ご予約を承っておりません」と記載しています。満席の場合に移る会場を、あらかじめ担当のカウンセラーと決めておくことをおすすめします。</li>
               <li><strong>席の間隔と個室の有無は公式サイトに記載がありません。</strong>IBJは「隣の席とある程度離れていると、周りの目を気にすることなくお見合いに集中できます」としていますが、当ラウンジの席の配置は公式の情報では確認できませんでした。</li>
               <li><strong>料金にはサービス料10％が加わります。</strong>ブレンドコーヒーを2杯注文した場合、1,100円×2杯＋サービス料10％で2,420円が目安です（当サイトによる計算）。IBJは、女性のお茶代は男性が支払うのがルールと案内しています。</li>
-              <li>同ホテルは、受変電設備の更新作業に伴い<strong>2027年2月1日（月）・2日（火）</strong>に館内施設の営業時間を変更すると告知しています（<a href={PALACE_NOTICE_URL} target="_blank" rel="noopener noreferrer" className="underline">公式のお知らせ</a>）。この2日間に予定する場合は、事前に営業時間をご確認ください。</li>
-              <li>同ホテルのレストラン一覧では、2階のバー ロイヤル オークとパレスベーカリーが2026年11月30日に現店舗での営業を終了したと案内されています（<a href={PALACE_LIST_URL} target="_blank" rel="noopener noreferrer" className="underline">レストラン一覧</a>）。サロン ドゥ カフェは同ページで1階のラウンジとして案内されています。</li>
+              <li><strong>2027年1月11日（月・祝）で現店舗での営業を終了します。</strong>同ホテルは1階のフロント・ロビー・レストランエリアの改装工事（2027年1月18日～6月上旬の予定）に伴い、1階のクラウンレストラン・パルテール・サロン ドゥ カフェの営業を1月11日で終了すると告知しています。工事期間中も営業を続けるのは、宿泊・宴会・和食堂 欅・中国料理 瑞麟です（<a href={PALACE_RENEWAL_URL} target="_blank" rel="noopener noreferrer" className="underline">1階フロアリニューアル工事実施のお知らせ</a>・{RECHECKED}確認）。改装後の営業については、{RECHECKED}時点で案内がありません。</li>
+              <li>同ホテルは、受変電設備の更新作業に伴う全館停電のため、<strong>2027年2月1日（月）11時～2月2日（火）11時</strong>に館内施設の営業時間を変更すると告知しています。お知らせのレストランの欄では、和食堂 欅と中国料理 瑞麟が2月1日は臨時休業、2月2日は通常営業です（<a href={PALACE_NOTICE_URL} target="_blank" rel="noopener noreferrer" className="underline">公式のお知らせ</a>・{RECHECKED}確認）。サロン ドゥ カフェは、この時点で営業を終了しています。</li>
+              <li>同ホテルのレストラン一覧では、2階のバー ロイヤル オークとパレスベーカリーが2026年11月30日に現店舗での営業を終了したと案内されています（<a href={PALACE_LIST_URL} target="_blank" rel="noopener noreferrer" className="underline">レストラン一覧</a>）。サロン ドゥ カフェは同ページで1階のラウンジとして案内されていますが、上記のとおり2027年1月11日で現店舗での営業を終了します。</li>
             </ul>
             <p className="text-xs text-[#2C2C2C]/55">出典：パレスホテル大宮 <a href={PALACE_CAFE_URL} target="_blank" rel="noopener noreferrer" className="underline">サロン ドゥ カフェ</a>、<a href={PALACE_MENU_URL} target="_blank" rel="noopener noreferrer" className="underline">メニュー（PDF）</a>、<a href={PALACE_ACCESS_URL} target="_blank" rel="noopener noreferrer" className="underline">アクセスのご案内</a>、IBJ <a href={IBJ_MANNERS_URL} target="_blank" rel="noopener noreferrer" className="underline">お見合いと交際のルール＆マナー</a>・<a href={IBJ_OMIAI_URL} target="_blank" rel="noopener noreferrer" className="underline">お見合いの仕組みと流れ</a>（いずれも{CHECKED}確認）。料金は税込で、変わることがあります。</p>
           </div>

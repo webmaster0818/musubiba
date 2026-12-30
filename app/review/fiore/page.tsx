@@ -7,7 +7,7 @@ import BrandStores from "@/components/BrandStores";
 import ReviewFacts from "@/components/ReviewFacts";
 
 export const metadata = {
-  title: "結婚相談所フィオーレ（FIORE）の口コミ・評判｜オリコン18件の集計・料金3コース・割引【2026年11月】",
+  title: "結婚相談所フィオーレ（FIORE）の口コミ・評判｜オリコン18件の集計・料金3コース・割引【2026年12月】",
   description:
     "結婚相談所フィオーレ（FIORE）の口コミ・評判を、オリコン顧客満足度の利用者の声18件のテーマ別集計で整理しています。3コースの料金（月会費5,830円〜17,600円）と20代応援プラン・のりかえ割、会員数75,048名の内訳、成婚率52.0%の定義、解約・返金の条件も掲載しています。",
 };

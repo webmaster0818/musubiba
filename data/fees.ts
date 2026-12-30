@@ -132,6 +132,9 @@
  * 2026-12-28: エン婚活エージェントは公式サイトの再開を確認し、https://en-konkatsu.com/price/ ・ /faq/ Q57・Q58 で照合。FEES の値は一致（金額の変更なし）。FEE_CHECKED を 2026-12-28 に更新。
  * 2026-12-29: フィオーレ（https://www.total-marriage.com/pricing/ ・6プラン、公式サイト割、中途解約の条件、店舗案内の16店舗）を公式で照合し、FEES・レビューの料金表は一致（金額の変更なし）。
  *   登録費0円のキャンペーンは12/28で終了。12/29〜1/4 予約分の「お年玉キャンペーン」（フィオーレコースの初期費用20％オフ）は期間限定のため基準の金額に入れない。FEE_CHECKED を 2026-12-29 に更新。
+ * 2026-12-30: エン婚活エージェント（https://en-konkatsu.com/price/ ・ /faq/ Q58 ・ /repayment-rule/ ）・マーズカフェ（https://marzcafe.com/price/ ・3コース）・
+ *   エクセレンス青山（https://www.excellence-aoyama.jp/price.html ・男女別コース）の料金を公式で照合し、FEES・各レビューの料金表の値はすべて一致（金額の変更なし）。
+ *   3社の FEE_CHECKED を 2026-12-30 に、エン婚活エージェントの RULE_CHECKED を 2026-12-30 に更新。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -193,19 +196,19 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   "naco-do": { date: "2026-12-17" },
   seven: { date: "2026-12-21" },
   "bridal-tulip": { date: "2026-12-21" },
-  "excellence-aoyama": { date: "2026-12-17" },
+  "excellence-aoyama": { date: "2026-12-30" },
   // 2026-11-22: スマリッジは /compare/online/ で 2026-11-15 に公式料金を再照合済み（一致）。11/19 からサービス一時停止中で、
   // 11/22 時点は公式サイトがメンテナンス表示のため料金ページを確認できない。最後に確認できた 11-15 を記録する。
   // 2026-12-29: 12/28 の再開告知後、公式の料金案内が表示されるようになり照合（6,600円・9,900円・0円で一致）。
   smartread: { date: "2026-12-29" },
   bellroad: { date: "2026-12-22" },
   "nagareyama-otakanomori": { date: "2026-12-21" },
-  "mars-cafe": { date: "2026-12-22" },
+  "mars-cafe": { date: "2026-12-30" },
   "code-for-marriage": { date: "2026-12-17" },
   pitto: { date: "2026-12-22" },
   wellsma: { date: "2026-12-16" },
   "niko-bridal": { date: "2026-12-21" },
-  "en-konkatsu": { date: "2026-12-28" },
+  "en-konkatsu": { date: "2026-12-30" },
   "hero-marriage": { date: "2026-12-22" },
   musbell: { date: "2026-12-17" },
   zwei: { date: "2026-12-22" },
@@ -245,7 +248,8 @@ export function feeCheckedOn(slug: string) {
  */
 export const RULE_CHECKED: Record<string, string> = {
   // 2026-12-28: 公式の復旧後に /repayment-rule/（2026年7月1日改定）・/faq/ を再照合し一致
-  "en-konkatsu": "2026-12-28",
+  // 2026-12-30: /repayment-rule/（2026年7月1日改定・第5項 対象外(1)〜(7)）・/faq/ Q58 を再照合し一致
+  "en-konkatsu": "2026-12-30",
   // 2026-11-26: ムスベル https://www.musbell.co.jp/faq/〈途中で解約できますか？〉（クーリング・オフ 通常8日・プラスコース14日）と /price/ の中途解約の注記で照合し一致
   // 2026-11-30: 同FAQ〈途中で解約できますか？〉（契約期間内の休会可・クーリング・オフ 通常コース8日以内／プラスコース14日以内）で再照合し一致
   musbell: "2026-11-30",
