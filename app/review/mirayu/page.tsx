@@ -15,7 +15,8 @@ import { IBJ_MEMBERS_LABEL } from "@/data/ibj";
 // 入会を決めた方の声2件の属性、乗り換え相談、カウンセラーの自己紹介欄を追加。
 // FEES（24社の比較データ）には追加していない（/compare/ 等の「24社」表記に影響するため）。
 
-const CHECKED = "2026年12月17日";
+const CHECKED = "2026年12月17日"; // 公式とIBJの相談所ページの両方を確認した日（IBJ は 12/17 以降取得していない）
+const OFFICIAL_CHECKED = "2026年12月31日"; // 公式 / ・/plan/ ・/support/ ・/qa/ ・/flow/ を再照合した日（料金・条件の変更なし）
 const GMAP_CHECKED = "2026年12月3日"; // Googleマップの件数の取得日（12/17 は再取得していない）
 const OFFICIAL = "https://miraiyu8.com";
 const IBJ_PAGE = "https://www.ibjapan.com/area/hyogo/94426/";
@@ -70,6 +71,18 @@ const faqs = [
     a: "公式サイトの料金ページでは、他社の結婚相談所からの乗り換えを検討している方は、現在の活動状況にあわせて個別に相談できると案内されています。乗り換え専用の割引額は記載されていません（2026年12月17日確認）。今の相談所の退会の申し出期限と精算方法を確認したうえでご相談ください。",
   },
   {
+    q: "成婚料はいつ支払いますか？料金表以外の費用はかかりますか？",
+    a: "公式サイトの料金FAQでは、成婚料は成婚が決まって成婚退会するときに支払い、活動中には発生しないと案内されています。プラン料金以外にかかるのはオプション・単体メニューを利用した場合のみで、お見合い料は0円です（2026年12月31日確認）。お見合い時の飲食代や交通費の扱いは記載がないため、無料相談でご確認ください。",
+  },
+  {
+    q: "お見合いの場所は自分で手配しますか？",
+    a: "公式サイトの「活動の流れ」では、お見合いの場所のセッティングはカウンセラーが行うと案内されています。お見合い前の事前シミュレーションにも対応するとされています（2026年12月31日確認）。スマートプランとプロプランで対応に差があるかは記載がありません。",
+  },
+  {
+    q: "入会から成婚まではどのような流れですか？",
+    a: "公式サイトでは、①問い合わせ、②カウンセリング、③必要書類の提出・プロフィール写真の撮影・自己PR文の作成とシステム登録、④お見合い、⑤プレ交際（複数の方との並行が可能）、⑥真剣交際・プロポーズ、⑦成婚退会の7段階で案内されています（2026年12月31日確認）。必要書類の一覧はサイトに掲載されていないため、公式LINEまたは無料相談での確認が必要です。",
+  },
+  {
     q: "姫路市以外からでも入会できますか？",
     a: "IBJの相談所ページでは、サービス対応地域は日本全国、オンライン面談・出張面談が可能と記載されています。入会手続きから活動中の相談までオンラインで対応していると案内されています（2026年12月17日確認）。",
   },
@@ -106,7 +119,7 @@ export default function MirayuReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           みらいゆ結婚相談所の口コミ・評判と料金｜月会費5,000円のスマートプランの内容
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CHECKED}（料金・サポート内容は同日に<a href={`${OFFICIAL}/plan/`} target="_blank" rel="noopener noreferrer" className="underline">公式サイト</a>と<a href={IBJ_PAGE} target="_blank" rel="noopener noreferrer" className="underline">IBJの相談所ページ</a>で確認）／当ページは提携広告（PR）を含みます</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: {OFFICIAL_CHECKED}（料金・サポート内容・活動の流れは同日に<a href={`${OFFICIAL}/plan/`} target="_blank" rel="noopener noreferrer" className="underline">公式サイト</a>で確認。<a href={IBJ_PAGE} target="_blank" rel="noopener noreferrer" className="underline">IBJの相談所ページ</a>は{CHECKED}時点）／当ページは提携広告（PR）を含みます</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -133,7 +146,7 @@ export default function MirayuReview() {
                   ["会員数", `自社の会員数の公表なし。お相手探しはIBJの会員が対象（IBJ全体 ${IBJ_MEMBERS_LABEL}）`],
                   ["営業時間", "8:00〜23:30・年中無休（IBJの相談所ページ記載）"],
                   ["対応地域・面談", "日本全国・オンライン面談可・出張面談可"],
-                  ["支払い方法", "クレジットカード（VISA・Mastercard・JCB・AMEX・Diners）、振込、口座振替"],
+                  ["支払い方法", "公式サイトの記載はクレジットカード・銀行振込。IBJの相談所ページにはクレジットカード（VISA・Mastercard・JCB・AMEX・Diners）、振込、口座振替と記載"],
                   ["代表カウンセラー", "新屋敷祥平氏（IBJの相談所ページ記載。Webマーケティング会社を経営）。得意なサポートの欄には「レスポンスが早い」「LINEでいつでも相談OK」「男性のサポートが得意」などを挙げています（相談所の自己申告）"],
                 ].map(([k, v]) => (
                   <tr key={k}>
@@ -305,7 +318,7 @@ export default function MirayuReview() {
         <section className="mb-12">
           <h2 className={H2}>出典</h2>
           <ul className="space-y-2 text-xs text-[#2C2C2C]/65 leading-relaxed">
-            <li>・みらいゆ結婚相談所 公式サイト「トップ」「料金プラン」「サポート範囲」「よくある質問」（miraiyu8.com・{CHECKED}確認）</li>
+            <li>・みらいゆ結婚相談所 公式サイト「トップ」「料金プラン」「サポート範囲」「よくある質問」「活動の流れ」（miraiyu8.com・{OFFICIAL_CHECKED}確認）</li>
             <li>・IBJ公式サイト「みらいゆ結婚相談所」（加盟番号94426・{CHECKED}確認）</li>
             <li>・リースライフ合同会社「結婚相談所『みらいゆ』」（leaselife8.com・{CHECKED}確認）</li>
             <li>・Googleマップの口コミ件数：当サイトが Google Places API で取得（{GMAP_CHECKED}）</li>
