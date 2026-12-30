@@ -26,6 +26,8 @@ const PREF_SHINSEIKATSU_URL = "https://www.pref.hokkaido.lg.jp/hf/kms/kekkon-sin
 const KIC_EVENT_LIST_URL = "https://hokkaido-kic.com/event_list/";
 const KIC_DEC11_URL =
   "https://hokkaido-kic.com/event/%ef%bc%bc%e5%8c%97%e6%b5%b7%e9%81%93%e4%b8%bb%e5%82%ac%ef%bc%8f%e3%82%a4%e3%83%a4%e3%83%bc%e3%82%a8%e3%83%b3%e3%83%89%e3%83%bb%e3%83%80%e3%82%a4%e3%82%a2%e3%83%aa%e3%83%bcde%e7%b8%81%e7%b5%90%e3%81%b3";
+const KIC_JAN29_URL =
+  "https://hokkaido-kic.com/event/%ef%bc%bc%e5%8c%97%e6%b5%b7%e9%81%93%e4%b8%bb%e5%82%ac%ef%bc%8f%e6%96%b0%e5%b9%b4%e3%81%ae%e5%87%ba%e4%bc%9a%e3%81%84de%e7%b8%81%e7%b5%90%e3%81%b3%ef%bc%a0%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3";
 const KIC_CHITOSE_URL =
   "https://hokkaido-kic.com/event/%e5%8c%97%e6%b5%b7%e9%81%93-%e9%99%b8%e4%b8%8a%e8%87%aa%e8%a1%9b%e9%9a%8a%e5%a9%9a%e6%b4%bb%e3%83%91%e3%83%bc%e3%83%86%e3%82%a3in%e5%8d%83%e6%ad%b3-3";
 
@@ -88,7 +90,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-28",
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-30",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/tomakomai/",
 };
 
@@ -127,7 +129,7 @@ export default function KnowledgeTomakomai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           苫小牧の婚活パーティー：市主催パーティーの参加条件・参加費と開催結果、マッチングアプリ利用料の助成、北海道の婚活支援と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年11月28日（苫小牧市の婚活パーティー・助成金・結婚支援事業・統計書、北海道の結婚支援事業、北海道コンカツ情報コンシェルのイベントは、同日に苫小牧市・北海道・同センターの公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月30日（道主催オンライン婚活イベントの次回（2027年1月29日）を北海道コンカツ情報コンシェルで確認して追加）。前回更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年11月28日（苫小牧市の婚活パーティー・助成金・結婚支援事業・統計書、北海道の結婚支援事業、北海道コンカツ情報コンシェルのイベントは、同日に苫小牧市・北海道・同センターの公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -136,7 +138,7 @@ export default function KnowledgeTomakomai() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>苫小牧市（政策推進課）は<strong>2026年10月25日（日）</strong>に、苫小牧市民文化ホール ART CUBESで市主催の婚活パーティーを開催しました。対象は<strong>25〜39歳以下の就業している独身者</strong>で、市内在住の方または将来苫小牧市に住む意思のある方、<strong>参加費は1,000円</strong>、定員は男女各20名でした。当日は<strong>男女35名が参加し、8組のカップル</strong>が成立しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>この回は<strong>受付を終了し、開催済み</strong>です。2026年11月28日時点で、次回の日程は市の公式ページで確認できませんでした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>パーティー以外に、苫小牧市は<strong>マッチングアプリの利用料を一律1万円助成</strong>しています（市内在住の18〜39歳の独身者、令和8年4月1日以降の基本料金の合計が1万円に達した場合）。北海道主催のオンライン婚活イベントは<strong>参加費無料</strong>で、2026年12月11日の回（30〜45歳）の申込みは12月6日に締め切られました。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>パーティー以外に、苫小牧市は<strong>マッチングアプリの利用料を一律1万円助成</strong>しています（市内在住の18〜39歳の独身者、令和8年4月1日以降の基本料金の合計が1万円に達した場合）。北海道主催のオンライン婚活イベントは<strong>参加費無料</strong>で、次回は<strong>2027年1月29日（25〜39歳・申込みは1月24日まで）</strong>です（2026年12月30日確認）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>継続してお相手の紹介を受けたい場合は民間の結婚相談所が選択肢になります。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
@@ -245,12 +247,13 @@ export default function KnowledgeTomakomai() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">北海道の婚活イベントと、胆振管内の結婚支援</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              北海道の結婚サポートセンター「北海道コンカツ情報コンシェル」のイベント一覧には、2026年11月28日時点で苫小牧市内で開催される催しは掲載されていませんでした。苫小牧市から参加できるものとして、北海道主催のオンライン婚活イベントと、近隣の千歳市で開催される催しが掲載されています。センターの制度（無料の個別オンライン相談会など）は、当サイトの<Link href="/knowledge/obihiro/" className="text-[#A08447] underline">帯広・十勝の婚活支援</Link>と<Link href="/knowledge/kitami/" className="text-[#A08447] underline">北見市の婚活支援</Link>で整理しています。
+              北海道の結婚サポートセンター「北海道コンカツ情報コンシェル」のイベント一覧には、2026年12月30日時点で苫小牧市内で開催される催しは掲載されていませんでした。苫小牧市から参加できるものとして、北海道主催のオンライン婚活イベントと、近隣の千歳市で開催される催しが掲載されています。センターの制度（無料の個別オンライン相談会など）は、当サイトの<Link href="/knowledge/obihiro/" className="text-[#A08447] underline">帯広・十勝の婚活支援</Link>と<Link href="/knowledge/kitami/" className="text-[#A08447] underline">北見市の婚活支援</Link>で整理しています。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>開催日・名称</th><th className={th}>対象・定員</th><th className={th}>会場</th><th className={th}>参加費・募集状況</th></tr></thead>
                 <tbody>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_JAN29_URL} {...ext}>2027年1月29日（金）19:30〜「新年の出会いde縁結び」</a>（北海道主催）</td><td className={td}>25〜39歳の独身で、北海道在住または北海道への移住を希望する方。男女最大各8名</td><td className={td}>オンライン</td><td className={td}>無料（通信費は自己負担）。申込みは1月24日（日）まで。応募多数の場合は抽選</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_DEC11_URL} {...ext}>2026年12月11日（金）19:30〜「イヤーエンド・ダイアリーde縁結び」</a>（北海道主催）</td><td className={td}>30〜45歳の独身で、北海道在住または北海道への移住を希望する方。男女最大各8名</td><td className={td}>オンライン</td><td className={td}>無料（通信費は自己負担）。申込期限は12月6日（受付終了・開催日を過ぎています）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={KIC_CHITOSE_URL} {...ext}>2026年12月19日（土）15:00〜18:00「北海道 陸上自衛隊婚活パーティin千歳」</a>（主催：第7警備地区曹友会連合、運営：民間の結婚相談所）</td><td className={td}>日本国籍を有する30〜53歳の女性20名（独身男性陸上自衛官との交流）</td><td className={td}>千歳市錦町4丁目</td><td className={td}>女性6,000円。12月4日に締切（終了）</td></tr>
                 </tbody>
@@ -262,7 +265,7 @@ export default function KnowledgeTomakomai() {
             <p>
               結婚後の新生活については、北海道の一覧（2026年9月3日更新）で、令和8年度に結婚新生活支援（新居の購入費・家賃・リフォーム費用・引越費用等の支援）を実施する市町村は61市町村です。胆振管内では登別市・伊達市・壮瞥町・白老町・厚真町・むかわ町の6市町が掲載されており、苫小牧市は含まれていません。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={KIC_EVENT_LIST_URL} {...ext}>北海道コンカツ情報コンシェル「イベント・パーティー情報」</a>と表内の各イベントページ・<a href={PREF_MUNI_URL} {...ext}>北海道「道内市町村の結婚支援に係る取組みについて」（2025年6月12日更新）</a>・<a href={PREF_IBURI_PDF} {...ext}>同 胆振管内（PDF・令和7年5月時点）</a>・<a href={PREF_SHINSEIKATSU_URL} {...ext}>北海道「結婚･妊娠･共育ての相談機会提供･支援プログラム（旧結婚新生活支援事業）について」（2026年9月3日更新）</a>（いずれも2026年11月28日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={KIC_EVENT_LIST_URL} {...ext}>北海道コンカツ情報コンシェル「イベント・パーティー情報」</a>と表内の各イベントページ・<a href={PREF_MUNI_URL} {...ext}>北海道「道内市町村の結婚支援に係る取組みについて」（2025年6月12日更新）</a>・<a href={PREF_IBURI_PDF} {...ext}>同 胆振管内（PDF・令和7年5月時点）</a>・<a href={PREF_SHINSEIKATSU_URL} {...ext}>北海道「結婚･妊娠･共育ての相談機会提供･支援プログラム（旧結婚新生活支援事業）について」（2026年9月3日更新）</a>（いずれも2026年11月28日確認。イベント一覧と2027年1月29日の回は2026年12月30日確認）。</p>
           </div>
         </section>
 

@@ -39,8 +39,10 @@ const SHIENIN_URL = `${CITY}/archive/contents-144247`;
 const JOSEI_URL = `${CITY}/archive/contents-144387`;
 const ODEKAKE_URL = `${CITY}/archive/contents-124736`;
 const YONSHI_REPORT_URL = `${CITY}/archive/contents-124893`;
-const OMIAI_TRAVEL_URL = `${CITY}/archive/p20261005115642`;
+// 募集ページ（/archive/p20261005115642）は 2026-12-30 時点で 404（掲載終了）。リンクはチラシPDFに変更
 const OMIAI_TRAVEL_PDF = `${CITY}/uploads/public/archive_0000006437_00/%E3%80%90%E5%AE%8C%E6%88%90%E7%89%88%E3%80%91%E3%81%8A%E8%A6%8B%E5%90%88%E3%81%84%E3%83%88%E3%83%A9%E3%83%99%E3%83%ABin%E4%B8%80%E9%96%A2%E3%83%BB%E5%B9%B3%E6%B3%89.pdf`;
+const PIKA_URL = `${CITY}/archive/p20261214171734`;
+const SODANKAI_URL = `${CITY}/archive/p20260611130625`;
 const SHINKON_URL = `${CITY}/archive/contents-124733`;
 const SHINKON_PDF = `${CITY}/uploads/public/archive_0000000851_00/%E3%83%81%E3%83%A9%E3%82%B7%E5%AE%8C%E6%88%90%E3%83%87%E3%83%BC%E3%82%BF.pdf`;
 const DEAI_HOJO_URL = `${CITY}/archive/contents-144285`;
@@ -116,7 +118,7 @@ const faqs = [
   },
   {
     q: "「お見合いトラベルin一関・平泉」には誰が参加できますか？",
-    a: "栗原市・登米市・一関市・平泉町の4市町合同婚活イベントで、2026年12月12日（土）〜13日（日）の日程で募集されました（終了）。対象は25〜45歳の独身男女各25名で、男性は4市町に在住の方に限られ、女性の居住地は問いません。応募者が多い場合は抽選とされていました。参加費は男女とも11,000円（税込。食事・アクティビティ代・現地移動費込み、宿泊費や集合場所までの往復交通費などは含まない）でした。申込みは2026年12月2日（水）に締め切られています。",
+    a: "栗原市・登米市・一関市・平泉町の4市町合同婚活イベントで、2026年12月12日（土）〜13日（日）の日程で募集されました（終了）。募集時の対象は25〜45歳の独身男女各25名で、男性は4市町に在住の方に限られ、女性の居住地は問いません。応募者が多い場合は抽選とされていました。参加費は男女とも11,000円（税込。食事・アクティビティ代・現地移動費込み、宿泊費や集合場所までの往復交通費などは含まない）でした。申込みは2026年12月2日（水）に締め切られています。",
   },
   {
     q: "一関市の新婚夫婦生活支援補助金はいくらもらえますか？",
@@ -128,7 +130,7 @@ const faqs = [
   },
   {
     q: "46歳以上でも利用できる一関市の結婚支援はありますか？",
-    a: "4市町合同婚活イベントは近年の対象が25〜45歳です。一方、市の縁結び支援事業は「18歳以上の独身の方」、i-サポは「20歳以上の独身の方」が対象で、いずれも公式ページに年齢の上限の記載はありません（2026年11月30日時点）。民間の結婚相談所を検討する場合は、入会できる年齢を各社の規定でご確認ください。",
+    a: "4市町合同婚活イベントは近年の対象が25〜45歳で、市が募集している「ピカいちコン」（2027年1月31日）も満25〜45歳が対象です。一方、市の縁結び支援事業は「18歳以上の独身の方」、i-サポは「20歳以上の独身の方」が対象で、いずれも公式ページに年齢の上限の記載はありません（2026年11月30日時点）。民間の結婚相談所を検討する場合は、入会できる年齢を各社の規定でご確認ください。",
   },
 ];
 
@@ -147,7 +149,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-30",
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-30",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/ichinoseki/",
 };
 
@@ -195,7 +197,7 @@ export default function KnowledgeIchinoseki() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           一関市で婚活する方へ：市の縁結び支援事業、i-サポ登録料の助成、4市町合同婚活イベント、新婚夫婦生活支援補助金と民間の結婚相談所の比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年11月30日（市の事業は同日に一関市公式サイト、県の事業とi-サポの情報は岩手県公式サイト、みやマリ！はみやぎ結婚支援センター公式サイト、未婚率は総務省統計局の国勢調査の表で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月30日（募集中の婚活イベント「ピカいちコン」と結婚相談会を一関市公式サイトで確認して追加）。前回更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年11月30日（市の事業は同日に一関市公式サイト、県の事業とi-サポの情報は岩手県公式サイト、みやマリ！はみやぎ結婚支援センター公式サイト、未婚率は総務省統計局の国勢調査の表で確認）</p>
 
         <CenterStopNotice center="iwate" />
 
@@ -206,7 +208,7 @@ export default function KnowledgeIchinoseki() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>一関市は、市の<strong>縁結び支援員（仲人）がお相手を探してお見合いを仲立ちする「縁結び支援事業」</strong>を行っています。18歳以上の独身の方が対象で、<strong>会員登録料は無料</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>岩手県の結婚サポートセンター「i-サポ」の登録料（通常1万円・2年間有効）は、<strong>一関市が全額を負担</strong>すると市のページ（2025年6月12日更新）に記載されています。一関市民センター「なのはなプラザ」では出張窓口「おでかけi-サポ」が開かれています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>栗原市・登米市・平泉町と合同の<strong>「お見合いトラベルin一関・平泉」（2026年12月12〜13日、参加費11,000円、申込期限12月2日）</strong>は、開催日を過ぎ終了しています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>栗原市・登米市・平泉町と合同の<strong>「お見合いトラベルin一関・平泉」（2026年12月12〜13日、参加費11,000円、申込期限12月2日）</strong>は終了しました。次の催しとして、市は<strong>婚活イベント「ピカいちコン」（2027年1月31日・男性2,500円・女性500円・申込期限1月22日16時）</strong>の参加者を募集しています（2026年12月30日確認）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>新婚世帯には、新居の購入費・家賃・リフォーム費用・引越費用を<strong>最大70万円</strong>（夫婦ともに29歳以下、県独自上乗せ10万円を含む。それ以外の39歳以下の世帯は最大30万円）補助しています。</span></li>
           </ul>
         </div>
@@ -223,17 +225,35 @@ export default function KnowledgeIchinoseki() {
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={ENMUSUBI_URL} {...ext}>縁結び支援事業</a><br />一関市</td><td className={td}>縁結び支援員（仲人）が会員のプロフィールと希望条件をもとにお相手を探し、お見合いに同席</td><td className={td}>会員登録料無料（お見合いの飲食費・会場費は自己負担）</td><td className={td}>結婚を希望し、自ら結婚に向けた活動に取り組む18歳以上の独身の方</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={PREF_ISAPO_URL} {...ext}>“いきいき岩手”結婚サポートセンター「i-サポ」</a><br />岩手県</td><td className={td}>会員登録制の1対1のお見合いの機会の提供（AIを活用したマッチングシステム）</td><td className={td}>登録料1万円（2年間有効）を一関市が全額負担（市のページの記載）</td><td className={td}>岩手県に在住・在勤、または結婚後にお相手と岩手県に居住できる20歳以上の独身の方</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={OMIAI_TRAVEL_URL} {...ext}>4市町合同婚活事業</a><br />栗原市・登米市・一関市・平泉町</td><td className={td}>4市町が合同で開く婚活イベント（平成27年度から実施）</td><td className={td}>お見合いトラベルは11,000円（宿泊費などは別）</td><td className={td}>25〜45歳の独身男女。男性は4市町在住者、女性は居住地を問わない</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={YONSHI_REPORT_URL} {...ext}>4市町合同婚活事業</a><br />栗原市・登米市・一関市・平泉町</td><td className={td}>4市町が合同で開く婚活イベント（平成27年度から実施）</td><td className={td}>お見合いトラベルは11,000円（宿泊費などは別）</td><td className={td}>25〜45歳の独身男女。男性は4市町在住者、女性は居住地を問わない</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={SHINKON_URL} {...ext}>新婚夫婦生活支援補助金</a><br />一関市</td><td className={td}>新居の購入費・賃料等・リフォーム費用・引越費用の一部を補助</td><td className={td}>最大70万円（夫婦ともに29歳以下）・最大30万円（その他）を受け取れる</td><td className={td}>婚姻日に夫婦ともに39歳以下、所得の合計が500万円未満、指定セミナーの受講など</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={MIYAMARI_GUIDE_URL} {...ext}>みやぎ結婚支援センター「みやマリ！」</a><br />宮城県</td><td className={td}>AIによる紹介・検索サービスを使った会員制のマッチング支援</td><td className={td}>入会登録料11,000円（2年間有効）。一関市が5,000円を助成</td><td className={td}>20〜49歳で宮城県内に在住・在勤、または近い将来宮城県への移住を考えている方</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={DEAI_HOJO_URL} {...ext}>出会い創出支援事業費補助金</a><br />一関市</td><td className={td}>市内で独身男女の出会いの場となるイベントや講演会を開く企業・団体・個人への補助</td><td className={td}>参加者1人あたり2,000円、1事業4万円まで（主催者向け）</td><td className={td}>市内の企業・団体または市内在住の個人で、結婚相手紹介業を営んでいないもの</td></tr>
                 </tbody>
               </table>
             </div>
+            <h3 className="font-medium text-[#2C2C2C]">募集中の催し（2026年12月30日時点）</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[640px] text-sm border border-[#E5DCCF]">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>婚活イベント「ピカいちコン」</th><th className={th}>結婚相談会</th></tr></thead>
+                <tbody>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>日時</td><td className={td}>2027年1月31日（日）13時〜16時（受付12時45分から）</td><td className={td}>2027年1月30日（土）10時〜12時（1人30分程度）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会場</td><td className={td}>SWS東日本シビックホール一関（一関文化センター）2階 多目的室</td><td className={td}>なのはなプラザ（大町4-29）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象・定員</td><td className={td}>満25〜45歳の独身男女各10名（多数の場合は抽選）。男性は市内に在住または勤務する方、女性は居住地の制限なし</td><td className={td}>結婚を希望する独身の方（本人に限る）。先着3人</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>費用</td><td className={td}>男性2,500円・女性500円（女性は友達との参加で半額）</td><td className={td}>無料</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込期限</td><td className={td}>1月22日（金）16時。市のページの二次元コードから申込み</td><td className={td}>1月20日（水）。交流推進課または市の結婚支援窓口（0191-21-8872）へ電話</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>問い合わせ</td><td className={td}>一般社団法人おせっ会（0198-29-4192）</td><td className={td}>まちづくり推進部交流推進課（0191-21-8194）</td></tr>
+                </tbody>
+              </table>
+            </div>
             <p>
-              市の令和7年度の交付金活用計画（2025年6月11日現在）には、4市町合同婚活事業（総事業費35万円）とは別に「婚活イベントの開催」（総事業費100万円）が計上されています。ただし2026年11月30日時点で、市単独の婚活イベントの募集案内は、市の「結婚支援メニュー」に掲載されているページでは確認できませんでした。
+              「ピカいちコン」は、1対1のフリートークとグループトークで交流する形式で、イベントネームで参加できます。当日のマッチング発表はなく、結果は翌日に知らされます。結婚相談会では、“いきいき岩手”結婚サポートセンターのアドバイザーが相談に応じます。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={MENU_URL} {...ext}>一関市「結婚支援メニュー」（2025年6月11日更新）</a>・<a href={PLAN_R7_PDF} {...ext}>「令和7年度地域少子化対策重点推進交付金 活用計画（予定）」（PDF）</a>・<a href={ENMUSUBI_URL} {...ext}>「縁結び支援事業」（2024年5月1日更新）</a>・<a href={JOSEI_URL} {...ext}>「『i‐サポ』および『みやマリ』の入会登録料を助成します」（2025年6月12日更新）</a>・<a href={OMIAI_TRAVEL_URL} {...ext}>「4市町合同婚活イベント『お見合いトラベルin一関・平泉』参加者募集！」（2026年10月2日更新）</a>・<a href={SHINKON_URL} {...ext}>「一関市新婚夫婦生活支援補助金について」（2026年4月1日更新）</a>・<a href={DEAI_HOJO_URL} {...ext}>「出会い創出支援事業費補助金について」（2023年7月14日更新）</a>・<a href={PREF_ISAPO_JOSEI_URL} {...ext}>岩手県「“いきいき岩手”結婚サポートセンター『i‐サポ』登録料助成について」（令和7年10月24日更新）</a>・<a href={MIYAMARI_FAQ_URL} {...ext}>みやぎ結婚支援センター「よくあるご質問」</a>（いずれも2026年11月30日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={PIKA_URL} {...ext}>一関市「婚活イベント『ピカいちコン』参加者募集！」（2026年12月18日更新）</a>・<a href={SODANKAI_URL} {...ext}>「結婚支援アドバイザーによる結婚相談会を開催します（予約制）」（2026年12月14日更新）</a>（いずれも2026年12月30日確認）。</p>
+            <p>
+              市の令和7年度の交付金活用計画（2025年6月11日現在）には、4市町合同婚活事業（総事業費35万円）とは別に「婚活イベントの開催」（総事業費100万円）が計上されています。
+            </p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={MENU_URL} {...ext}>一関市「結婚支援メニュー」（2025年6月11日更新）</a>・<a href={PLAN_R7_PDF} {...ext}>「令和7年度地域少子化対策重点推進交付金 活用計画（予定）」（PDF）</a>・<a href={ENMUSUBI_URL} {...ext}>「縁結び支援事業」（2024年5月1日更新）</a>・<a href={JOSEI_URL} {...ext}>「『i‐サポ』および『みやマリ』の入会登録料を助成します」（2025年6月12日更新）</a>・<a href={OMIAI_TRAVEL_PDF} {...ext}>「お見合いトラベルin一関・平泉」のチラシ（PDF）</a>・<a href={SHINKON_URL} {...ext}>「一関市新婚夫婦生活支援補助金について」（2026年4月1日更新）</a>・<a href={DEAI_HOJO_URL} {...ext}>「出会い創出支援事業費補助金について」（2023年7月14日更新）</a>・<a href={PREF_ISAPO_JOSEI_URL} {...ext}>岩手県「“いきいき岩手”結婚サポートセンター『i‐サポ』登録料助成について」（令和7年10月24日更新）</a>・<a href={MIYAMARI_FAQ_URL} {...ext}>みやぎ結婚支援センター「よくあるご質問」</a>（いずれも2026年11月30日確認）。</p>
           </div>
         </section>
 
@@ -346,7 +366,7 @@ export default function KnowledgeIchinoseki() {
             <p>
               掲載されている9回の合計では、男性{yTotal.men}名・女性{yTotal.women}名が参加し、{yTotal.couples}組のカップルが成立しています。令和6年度以降は対象年齢が25〜45歳で、男女とも20名を超える参加があります。カップル成立は交際の開始を示すもので、成婚の件数ではない点にご留意ください。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={OMIAI_TRAVEL_URL} {...ext}>一関市「4市町合同婚活イベント『お見合いトラベルin一関・平泉』参加者募集！」（2026年10月2日更新）</a>・<a href={OMIAI_TRAVEL_PDF} {...ext}>同 イベントのチラシ（PDF）</a>・<a href={YONSHI_REPORT_URL} {...ext}>「4市町合同婚活事業 活動報告」（2025年2月7日更新）</a>（いずれも2026年11月30日確認）。合計は当サイト算出です。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={OMIAI_TRAVEL_PDF} {...ext}>一関市「お見合いトラベルin一関・平泉」のチラシ（PDF）</a>・<a href={YONSHI_REPORT_URL} {...ext}>「4市町合同婚活事業 活動報告」（2025年2月7日更新）</a>（いずれも2026年11月30日確認）。合計は当サイト算出です。</p>
           </div>
         </section>
 

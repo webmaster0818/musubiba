@@ -47,6 +47,14 @@ const r8Events = [
   { date: "2026年12月20日（日）", name: "お見合い大作戦PART49 そば打ち体験と試食会", org: "NPO法人ふるさと再生ネットワーク", detail: "西部コミュニティセンター（吉井町長根）。25〜45歳の独身男女、男女各15名。男性2,500円・女性1,500円（開催日の5日前からキャンセル料が全額発生）。募集期間は10月6日〜12月10日", status: "終了", src: "あいぷろ", url: AIPRO_EVENT_URL(27465) },
 ];
 
+// あいぷろに掲載された、2027年1月に高崎市内で開かれるイベント（2026-12-30 確認）
+const jan2027Events = [
+  { id: 28031, date: "2027年1月9日（土）13:00〜16:00", name: "新春パーソナルカラー婚活", place: "群馬の森 多目的室（綿貫町）", target: "25歳位〜30歳代の独身男女各8名（先着順）", fee: "男性5,600円・女性2,800円", entry: "1月9日の午前11時まで" },
+  { id: 28052, date: "2027年1月17日（日）13:00〜16:30", name: "新年の神社で縁結びご祈祷付きの交流イベント", place: "群馬県護国神社（乗附町）", target: "30歳代〜40歳代の独身男女各15名（抽選）", fee: "男性6,000円・女性3,000円", entry: "1月10日まで（公式LINEで申込み）" },
+  { id: 28152, date: "2027年1月24日（日）13:00〜16:00", name: "骨格診断セラピストによる講座付き交流イベント", place: "群馬の森 多目的室（綿貫町）", target: "30歳位〜45歳中心の独身男女各8名（先着順）", fee: "男性6,000円・女性3,000円", entry: "1月24日の午前11時まで" },
+  { id: 28062, date: "2027年1月30日（土）13:00〜16:30", name: "新年の神社で縁結びご祈祷付きの交流イベント", place: "群馬県護国神社（乗附町）", target: "20歳代〜30歳代の独身男女各15名（抽選）", fee: "男性6,000円・女性3,000円", entry: "1月22日まで（公式LINEで申込み）" },
+];
+
 export const metadata: Metadata = {
   title: "高崎市の結婚相談・婚活支援｜市の結婚相談窓口は見当たらず婚活イベントを補助（令和7年度6件・参加費1,000円〜）と民間との費用比較",
   description:
@@ -69,7 +77,7 @@ const faqs = [
   },
   {
     q: "群馬県の公的なお見合い・マッチングは高崎市でも使えますか？",
-    a: "群馬県には、長野県や新潟県のような会員登録制の県営お見合いセンターやマッチングシステムの案内がありません。県は出会いイベントの情報を発信する「ぐんま赤い糸プロジェクト（あいぷろ）」を行っており、2026年11月24日時点で高崎市内を会場とするイベントが4件掲載されています。県全体の仕組みは当サイトの群馬県のページで整理しています。",
+    a: "群馬県には、長野県や新潟県のような会員登録制の県営お見合いセンターやマッチングシステムの案内がありません。県は出会いイベントの情報を発信する「ぐんま赤い糸プロジェクト（あいぷろ）」を行っており、2026年12月30日時点で、2027年1月に高崎市内を会場とするイベントが4件掲載されています。県全体の仕組みは当サイトの群馬県のページで整理しています。",
   },
   {
     q: "高崎市に結婚新生活支援事業の補助金はありますか？",
@@ -91,7 +99,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-24",
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-30",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/takasaki/",
 };
 
@@ -121,7 +129,7 @@ export default function KnowledgeTakasaki() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           高崎市の結婚相談・婚活支援：たかさき縁結び応援団補助金と婚活イベントの開催実績・参加費、あいぷろの高崎市内イベント、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年11月24日（補助金・イベント一覧・相談窓口は同日に高崎市公式サイト、2026年のイベントは広報高崎 令和8年1月号〜11月号のテキスト版、あいぷろは群馬県の結婚・子育て応援サイト「ぐんまスマイルライフ」で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月30日（2027年1月の高崎市内のイベント4件を、群馬県「あいぷろ」で確認して追加）。前回更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年11月24日（補助金・イベント一覧・相談窓口は同日に高崎市公式サイト、2026年のイベントは広報高崎 令和8年1月号〜11月号のテキスト版、あいぷろは群馬県の結婚・子育て応援サイト「ぐんまスマイルライフ」で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -130,7 +138,7 @@ export default function KnowledgeTakasaki() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月24日時点で、高崎市公式サイトと広報高崎の相談ガイドに<strong>市の結婚相談窓口（登録制のお見合い）の案内は見当たりません</strong>でした。市は、婚活イベントを開く企業・団体に<strong>最大10万円を補助する「たかさき縁結び応援団補助金」</strong>で出会いの場づくりを支援しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>令和7年度に補助を受けた婚活イベントは<strong>6件</strong>で、参加費は<strong>男性2,500円〜8,000円・女性1,500円〜5,000円</strong>（勤労青少年ホームの回は1人1,000円）でした。多くは20〜45歳の独身の方が対象です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月24日時点で申込みを受け付けていた<strong>12月20日（日）の「お見合い大作戦PART49」</strong>（吉井町・男性2,500円・女性1,500円）は終了しました。群馬県の「あいぷろ」には、ほかに民間主催の高崎市内のイベントも掲載されています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年11月24日時点で申込みを受け付けていた<strong>12月20日（日）の「お見合い大作戦PART49」</strong>（吉井町・男性2,500円・女性1,500円）は終了しました。群馬県の「あいぷろ」には、<strong>2027年1月に高崎市内で開かれる民間主催のイベントが4件</strong>掲載されています（2026年12月30日確認）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者によるお相手の紹介や交際中の相談を求める場合は、民間の結婚相談所が選択肢になります。当サイトが料金を確認した22社の1年総額は<strong>125,400円〜807,400円</strong>です。</span></li>
           </ul>
         </div>
@@ -214,6 +222,34 @@ export default function KnowledgeTakasaki() {
               2026年の5件の参加費は男性2,500円〜3,000円・女性1,500円〜2,000円で、令和7年度とほぼ同じ水準です。市の結婚相談窓口の案内がないため、高崎市で公的な出会いの場を探す場合は、毎月1日発行の広報高崎の「催し」欄と、あいぷろのイベント情報を確認することが実際的な方法になります。上記のうち、市の補助金の交付を受けているかどうかは、2026年の回については公式に一覧が公表されていないため、当サイトでは確認できていません。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={KOHO_URL} {...ext}>高崎市「広報高崎」</a>・<a href={KOHO_R8_URL} {...ext}>令和8年広報高崎（1月号〜11月号）</a>の各号テキスト版・<a href={AIPRO_EVENT_URL(27465)} {...ext}>あいぷろ「お見合い大作戦PART49」</a>（いずれも2026年11月24日確認）。</p>
+          </div>
+        </section>
+
+        <section className="mb-12">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">2027年1月に高崎市内で開かれる婚活イベント（4件・2026年12月30日時点）</h2>
+          <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <p>
+              2026年12月30日にあいぷろのイベント情報を確認したところ、2027年1月〜3月の開催分は11件（1月8件・2月3件・3月0件）で、うち高崎市内の会場は次の4件です（当サイトが数えた値）。主催はいずれも民間の株式会社アニバーサリープレゼントで、参加費は男性5,600円〜6,000円・女性2,800円〜3,000円です。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[680px] text-sm border border-[#E5DCCF]">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>開催日</th><th className={th}>名称・会場</th><th className={th}>対象・参加費</th><th className={th}>募集期間</th></tr></thead>
+                <tbody>
+                  {jan2027Events.map((e) => (
+                    <tr key={e.id} className="border-t border-[#E5DCCF] align-top">
+                      <td className={td}>{e.date}</td>
+                      <td className={td}><a href={AIPRO_EVENT_URL(e.id)} {...ext}>{e.name}</a><br />{e.place}</td>
+                      <td className={td}>{e.target}<br />{e.fee}</td>
+                      <td className={td}>{e.entry}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p>
+              参加費は当日の現金払いで、4件とも開催日の2日前からキャンセル料が全額発生すると案内されています。定員に達すると締め切られる回があるため、募集状況は各イベントのページでご確認ください。
+            </p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={AIPRO_URL} {...ext}>ぐんまスマイルライフ「ぐんま赤い糸プロジェクト」イベント情報（2027年1月〜3月）</a>と上表の各イベントページ（いずれも2026年12月30日確認）。</p>
           </div>
         </section>
 

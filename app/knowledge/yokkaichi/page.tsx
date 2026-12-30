@@ -41,6 +41,7 @@ const MS_EVENT_0124_URL = `${MS}/eventinfo/eventinfo-3147/`;
 const MS_EVENT_1129_URL = `${MS}/eventinfo/eventinfo-2941/`;
 const MS_SEMINAR_URL = `${MS}/seminarinfo/`;
 const MS_SEMINAR_1219_URL = `${MS}/seminarinfo/seminarinfo-3078/`;
+const MS_SEMINAR_0221_URL = `${MS}/seminarinfo/seminarinfo-3224/`;
 const MS_LINE_URL = `${MS}/line/`;
 const PREF_KOUFUKIN_URL = "https://www.pref.mie.lg.jp/SHOSHIKA/HP/m0329700394.htm";
 const PREF_TOUKEI_URL = "https://www.pref.mie.lg.jp/DATABOX/000223620_00009.htm";
@@ -85,7 +86,7 @@ const faqs = [
   },
   {
     q: "四日市市の出会いイベントには誰が参加できますか？",
-    a: "四日市市内に在住または在勤の独身の方が対象で、年齢は回ごとに決められています。2027年1月24日（日）の「20対10 Special Meeting Match」は27〜34歳が対象で、定員は男性20名・女性10名、参加費は1,000円です。申込期間は2027年1月18日（月）9時までで、応募多数の場合は抽選です。参加にあたっては宣誓事項への同意、当日の身分証明書の確認、事前ガイダンスの受講が求められます。",
+    a: "四日市市内に在住または在勤の独身の方が対象で、年齢は回ごとに決められています。2027年1月24日（日）の「20対10 Special Meeting Match」は27〜34歳が対象で、定員は男性20名・女性10名、参加費は1,000円です。申込期間は2027年1月18日（月）9時までで、応募多数の場合は抽選です。2月21日（日）の無料ワークショップは、20〜39歳の独身男女が対象です。参加にあたっては宣誓事項への同意、当日の身分証明書の確認、事前ガイダンスの受講が求められます。",
   },
   {
     q: "四日市市の結婚祝金はいくらで、いつまでに申請しますか？",
@@ -116,7 +117,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-01",
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-30",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/yokkaichi/",
 };
 
@@ -154,7 +155,7 @@ export default function KnowledgeYokkaichi() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           四日市市で結婚相談所を探す方へ｜市の出会いイベント・LINE相談と結婚祝金10万円、婚姻件数・未婚率と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了したセミナーの表記を更新）。前回更新: 2026年12月1日（四日市マリッジサポート事業のイベント・セミナー・LINE相談、四日市市の結婚祝金・住み替え支援、三重県の統計書と交付金採択事業は、同日に各公式サイトで確認。未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月30日（2027年2月21日のセミナーの募集内容を四日市マリッジサポート公式サイトで確認して追加）。前回更新: 2026年12月29日（終了したセミナーの表記を更新）。前回更新: 2026年12月1日（四日市マリッジサポート事業のイベント・セミナー・LINE相談、四日市市の結婚祝金・住み替え支援、三重県の統計書と交付金採択事業は、同日に各公式サイトで確認。未婚率は令和2年国勢調査から算出）</p>
 
         <CenterStopNotice center="mie" />
 
@@ -218,9 +219,12 @@ export default function KnowledgeYokkaichi() {
               セミナーは、2026年11月1日に女性限定の「パーソナルカラー×印象アップセミナー」が開かれました。2026年12月19日（土）には「婚活男子のための印象アップセミナー」（三浜文化会館）が予定されていました（開催日を過ぎています）。対象は市内在住・在勤で当日20〜39歳の独身男性で、第1部が20〜29歳、第2部が30〜39歳、定員は各部10名、参加費は無料でした。
             </p>
             <p>
+              次回のセミナーは、2027年2月21日（日）14時〜16時の<strong>「16Type×出会いワークショップ 自分を知れば出会いが変わる！」</strong>（四日市市文化会館 第3会議室）です。「16タイプ診断」を題材に、男女一緒のグループで行うワークショップで、対象は市内在住・在勤で当日20〜39歳の独身男女、定員は男性10名・女性10名、参加費は無料です。申込みは2027年2月15日（月）9時までで、応募多数の場合は抽選です（2026年12月30日確認）。
+            </p>
+            <p>
               事業の安心・安全への取組として、イベントの応募時の宣誓事項への同意、受付での身分証明書の確認、参加者への事前ガイダンスの3点が示されています。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CITY_START_URL} {...ext}>四日市市「出会い・結婚応援！四日市マリッジサポート事業が始まります」（2023年8月8日更新）</a>・<a href={CITY_R7_URL} {...ext}>「令和７年度四日市マリッジサポート事業『出会いイベント』を実施します」（2025年4月4日更新）</a>・<a href={MS_EVENT_URL} {...ext}>四日市マリッジサポート「イベント情報」</a>・<a href={MS_EVENT_0124_URL} {...ext}>「20対10 Special Meeting Match」</a>・<a href={MS_EVENT_1129_URL} {...ext}>「Day＆Night Café Party」</a>・<a href={MS_SEMINAR_URL} {...ext}>「セミナー情報」</a>・<a href={MS_SEMINAR_1219_URL} {...ext}>「婚活男子のための印象アップセミナー」</a>（いずれも2026年12月1日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CITY_START_URL} {...ext}>四日市市「出会い・結婚応援！四日市マリッジサポート事業が始まります」（2023年8月8日更新）</a>・<a href={CITY_R7_URL} {...ext}>「令和７年度四日市マリッジサポート事業『出会いイベント』を実施します」（2025年4月4日更新）</a>・<a href={MS_EVENT_URL} {...ext}>四日市マリッジサポート「イベント情報」</a>・<a href={MS_EVENT_0124_URL} {...ext}>「20対10 Special Meeting Match」</a>・<a href={MS_EVENT_1129_URL} {...ext}>「Day＆Night Café Party」</a>・<a href={MS_SEMINAR_URL} {...ext}>「セミナー情報」</a>・<a href={MS_SEMINAR_1219_URL} {...ext}>「婚活男子のための印象アップセミナー」</a>（いずれも2026年12月1日確認）・<a href={MS_SEMINAR_0221_URL} {...ext}>「16Type×出会いワークショップ」</a>（2026年12月30日確認）。</p>
           </div>
         </section>
 

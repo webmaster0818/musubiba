@@ -24,6 +24,9 @@ const PORTAL_URL = "https://www.fukui-konkatsucafe.jp/";
 const MATCHING_URL = "https://www.fukui-konkatsucafe.jp/matching_system";
 const KIYAKU_URL = "https://www.fukui-konkatsucafe.jp/files/uploads/%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf";
 const CAMPAIGN_URL = "https://www.fukui-konkatsucafe.jp/information/archives/26";
+const REINAN_URL = "https://www.fukui-konkatsucafe.jp/information/archives/28";
+const BIYOU_URL = "https://www.fukui-konkatsucafe.jp/information/archives/29";
+const TEIREI_URL = "https://www.fukui-konkatsucafe.jp/event/archives/880";
 const HOUJIN_URL = "https://www.fukui-konkatsucafe.jp/information/archives/23";
 const SEIKON_URL = "https://www.fukui-konkatsucafe.jp/information/archives/25";
 const MAINTE_URL = "https://www.fukui-konkatsucafe.jp/information/archives/27";
@@ -66,7 +69,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "ふく恋（ふくい婚活サポートセンター）の料金はいくらですか？",
-    a: "マッチングシステムの利用登録料は10,000円（税込）で、登録から2年間有効です。本人確認の面談時に現金で一括して支払います（WEB面談の場合は口座振込）。利用規約では、月会費・紹介料・成婚料はかからないとされています。一度納めた登録料は、登録期間内に一度も紹介されなかった場合を含め返還されません。2026年8月1日から2027年3月31日までは、新たに登録する独身女性の登録料が5,000円になるキャンペーンが実施されています。",
+    a: "マッチングシステムの利用登録料は10,000円（税込）で、登録から2年間有効です。本人確認の面談時に現金で一括して支払います（WEB面談の場合は口座振込）。利用規約では、月会費・紹介料・成婚料はかからないとされています。一度納めた登録料は、登録期間内に一度も紹介されなかった場合を含め返還されません。2026年8月1日から2027年3月31日までは、新たに登録する独身女性の登録料が5,000円になるキャンペーンが実施されており、嶺南にお住まいの新規の独身女性は2026年12月1日から2027年3月31日まで無料です。このほか、対象の美容室を利用した新規の方の登録料を5,000円割り引く「ふく恋美容割」も始まっています（2026年12月30日確認）。",
   },
   {
     q: "市町の登録料の助成はありますか？",
@@ -96,7 +99,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-22",
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-30",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/fukui/",
 };
 
@@ -128,7 +131,7 @@ export default function KnowledgeFukui() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           福井県の結婚相談所選び：県の「ふく恋」の料金・入会条件、市町の登録料助成・福井県結婚相談所と、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した相談会の表記を更新）。前回更新: 2026年11月22日（料金・入会条件・拠点・実績・相談会場は同日にふく恋 ふくい結婚応援ポータル、福井県公式サイトで、登録料の助成は勝山市・敦賀市・越前市・鯖江市・池田町の公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月30日（嶺南女性の無料キャンペーン、ふく恋美容割、縁結びさんの定例相談会の次回日程をふく恋公式サイトで確認して追加）。前回更新: 2026年12月29日（終了した相談会の表記を更新）。前回更新: 2026年11月22日（料金・入会条件・拠点・実績・相談会場は同日にふく恋 ふくい結婚応援ポータル、福井県公式サイトで、登録料の助成は勝山市・敦賀市・越前市・鯖江市・池田町の公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -136,7 +139,7 @@ export default function KnowledgeFukui() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>「ふく恋（ふくい婚活サポートセンター）」は、<strong>県と県内全市町で構成する「ふくい結婚応援協議会」</strong>が運営する公的な結婚支援センターです。スマートフォンでお相手を検索できるほか、AIが希望条件や価値観診断の結果をもとにお相手の紹介状を配信します。拠点は<strong>福井市中央のセンターと、若狭町の嶺南サテライト</strong>の2か所です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>利用登録料は<strong>{fee.toLocaleString()}円（登録から2年間有効）</strong>で、1年あたりに換算すると{perYear.toLocaleString()}円です（当サイト算出）。2026年8月1日〜2027年3月31日は、<strong>新たに登録する独身女性の登録料が5,000円</strong>になるキャンペーンが実施されています。「ふくい結婚応援企業」に勤務する方は男女とも5,000円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>利用登録料は<strong>{fee.toLocaleString()}円（登録から2年間有効）</strong>で、1年あたりに換算すると{perYear.toLocaleString()}円です（当サイト算出）。2026年8月1日〜2027年3月31日は、<strong>新たに登録する独身女性の登録料が5,000円</strong>になるキャンペーンが実施されています。「ふくい結婚応援企業」に勤務する方は男女とも5,000円です。2026年12月には、<strong>嶺南にお住まいの新規の独身女性を無料とするキャンペーン</strong>と、対象の美容室の利用者を5,000円割り引く<strong>「ふく恋美容割」</strong>が加わりました。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>登録料の助成は、<strong>池田町が全額、勝山市・敦賀市・越前市・鯖江市が半額</strong>です（当サイトが2026年11月22日に確認した範囲）。このほか、福井県婦人福祉協議会が運営する<strong>福井県結婚相談所（登録料1,000円・成婚時4,000円）</strong>が県内{venues}か所の会場で相談に応じています（会場数は当サイトが数えた値）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。公的な窓口は費用を大きく抑えられる一方、ふく恋に登録できるのは原則として県内在住・在勤で定住予定の方、または福井県への移住を予定している方です。</span></li>
           </ul>
@@ -152,17 +155,17 @@ export default function KnowledgeFukui() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>運営</td><td className={td}>ふくい結婚応援協議会（県と県内全市町で構成）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>料金</td><td className={td}>利用登録料10,000円（税込・登録から2年間有効）。本人確認の面談時に現金で一括払い（WEB面談の場合は口座振込）。月会費・紹介料・成婚料はかからない</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>返金・更新</td><td className={td}>納めた登録料は返還されない（登録期間内に一度も紹介されない場合も返金なし）。紹介ストップ・活動休止の期間があっても登録期間は延長されない。満期後も続ける場合は再度登録料が必要</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>割引</td><td className={td}>女性限定キャンペーン：2026年8月1日〜2027年3月31日に本人確認の面談を受けた新規の独身女性は5,000円。法人割引：「ふくい結婚応援企業」に勤務する方の新規登録料は男女とも5,000円（令和6年6月1日開始）。両方に該当する女性は0円</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>割引</td><td className={td}>女性限定キャンペーン：2026年8月1日〜2027年3月31日に本人確認の面談を受けた新規の独身女性は5,000円。法人割引：「ふくい結婚応援企業」に勤務する方の新規登録料は男女とも5,000円（令和6年6月1日開始）。両方に該当する女性は0円。嶺南女性限定キャンペーン：2026年12月1日〜2027年3月31日に本人確認の面談を受けた、嶺南にお住まいの新規の独身女性は0円。ふく恋美容割：対象の美容室を利用した新規の方は5,000円引きで、女性は半額キャンペーンとの併用で0円（法人割引との併用は不可）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会員になれる方</td><td className={td}>結婚を誠実に希望し、自ら婚活の努力をする意思のある20歳以上の独身男女で、システムを使えるスマートフォンまたはパソコンを持ち、福井県に住んでいるか勤めていて今後も定住する予定の方、または県外に住んでいても近い将来福井県に移住を予定している方</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>面談時に必要なもの</td><td className={td}>写真付きの身分証明書の原本（運転免許証、マイナンバーカード等）、利用登録料、法人割引の該当者は勤務先を証明する書類（社員証、健康保険証等）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>面談時に必要なもの</td><td className={td}>写真付きの身分証明書の原本（運転免許証、マイナンバーカード等）、利用登録料、法人割引の該当者は勤務先を証明する書類（社員証、健康保険証等）。美容割の該当者は、対象の美容室のポイントカード・領収書・レシート・名刺等</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>本登録後にアップロードする書類</td><td className={td}>写真付き身分証、本籍地の市町村が発行する独身証明書または戸籍抄本（発行から3か月以内）、所得証明書・源泉徴収票・確定申告書の控えのいずれか1つ、本人のみが写った3か月以内の写真1〜2枚（バストアップ1枚は必須）</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              ふく恋では、以前実施されていた20代限定の登録料半額キャンペーンは終了しています。現在実施されている割引は、上の表の女性限定キャンペーンと法人割引です。勤務先が「ふくい結婚応援企業」に該当するかどうかは、ふく恋のサイトに掲載された企業一覧で確認できます。
+              ふく恋では、以前実施されていた20代限定の登録料半額キャンペーンは終了しています。現在実施されている割引は、上の表の女性限定キャンペーン、嶺南女性限定キャンペーン、法人割引、ふく恋美容割です。勤務先が「ふくい結婚応援企業」に該当するかどうかは、ふく恋のサイトに掲載された企業一覧で確認できます。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={MATCHING_URL} {...ext}>ふく恋 ふくい結婚応援ポータル「マッチングシステム」</a>・<a href={KIYAKU_URL} {...ext}>「ふくい婚活サポートセンター マッチングシステム利用規約」（PDF）</a>・<a href={CAMPAIGN_URL} {...ext}>「女性限定！システム利用登録料半額キャンペーン実施中」</a>・<a href={HOUJIN_URL} {...ext}>「ふくい結婚応援企業で働く方はシステム利用登録料が5,000円になります」</a>・<a href={INFO_URL} {...ext}>「お知らせ」一覧</a>（いずれも2026年11月22日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={MATCHING_URL} {...ext}>ふく恋 ふくい結婚応援ポータル「マッチングシステム」</a>・<a href={KIYAKU_URL} {...ext}>「ふくい婚活サポートセンター マッチングシステム利用規約」（PDF）</a>・<a href={CAMPAIGN_URL} {...ext}>「女性限定！システム利用登録料半額キャンペーン実施中」</a>・<a href={HOUJIN_URL} {...ext}>「ふくい結婚応援企業で働く方はシステム利用登録料が5,000円になります」</a>・<a href={INFO_URL} {...ext}>「お知らせ」一覧</a>（いずれも2026年11月22日確認）、<a href={REINAN_URL} {...ext}>「嶺南女性限定！システム利用登録料無料キャンペーン実施中」（2026年12月2日）</a>・<a href={BIYOU_URL} {...ext}>「美容室からの紹介で『ふく恋』の登録料が半額に！『ふく恋美容割』を開始します」（2026年12月25日）</a>（いずれも2026年12月30日確認）。</p>
           </div>
         </section>
 
@@ -260,7 +263,7 @@ export default function KnowledgeFukui() {
               福井県結婚相談所の相談会場一覧には、福井市役所本館（毎週水曜日、第5週は休み）、AOSSA（第3土曜日・要予約）、坂井市・あわら市・大野市・勝山市・鯖江市・越前市・越前町・敦賀市・美浜町・高浜町・おおい町・若狭町・永平寺町の会場など、{venues}か所が掲載されています（当サイトが数えた値）。嶺南の一部の会場は奇数月または偶数月のみの開催です。越前市は、越前市婦人福祉協議会に委託して毎月第1・第3水曜日と第4土曜日に市民プラザたけふで結婚相談を行っており、持ち物は独身証明書・写真2枚・申込金1,000円です（予約不要）。
             </p>
             <p>
-              地域の縁結びさんは、理美容業やブライダル関連業の方、民生児童委員などが務めるボランティアで、県内17市町に在住して活動しています。福井県は縁結びさんの定例相談会も開催しており、ふく恋のイベント情報には2026年11月29日に嶺南で開催された相談会（20歳以上の独身男女・無料）が掲載されていました。
+              地域の縁結びさんは、理美容業やブライダル関連業の方、民生児童委員などが務めるボランティアで、県内17市町に在住して活動しています。福井県は縁結びさんの定例相談会も開催しており、ふく恋のイベント情報には2026年11月29日に嶺南で開催された相談会（20歳以上の独身男女・無料）が掲載されていました。次回は2027年1月10日（日）13時30分から、福井市の福井県生活学習館（ユー・アイふくい）で開かれます。対象は20歳以上の独身男女、相談は1人約30分・無料の先着順で、申込みは開催日の1週間前までに専用フォームで受け付けています（<a href={TEIREI_URL} {...ext} className="text-[#A08447] underline">ふく恋「地域の縁結びさん定例相談会」</a>・2026年12月30日確認）。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={SOUDANJO_URL} {...ext}>ふく恋「福井県結婚相談所」</a>・<a href={SOUDANJO_LIST_URL} {...ext}>「福井県結婚相談所の一覧」</a>・<a href={CUPID_URL} {...ext}>「地域の縁結びさん」</a>・<a href={PORTAL_URL} {...ext}>ふく恋 トップページ（イベント情報）</a>・<a href={PREF_CUPID_URL} {...ext}>福井県「地域の縁結びさんにご相談ください」</a>・<a href={ECHIZEN_SOUDAN_URL} {...ext}>越前市「結婚相談について（11月開催）」</a>（いずれも2026年11月22日確認）。</p>
           </div>

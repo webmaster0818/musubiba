@@ -126,7 +126,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-19",
-  dateModified: "2026-12-19",
+  dateModified: "2026-12-30",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/toyokawa/",
 };
 
@@ -185,14 +185,14 @@ export default function KnowledgeToyokawa() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           豊川市で婚活する方へ：市内の結婚相談所3件の料金、とよマリサポート窓口と個別結婚相談会、あいマリ、婚姻件数と未婚率
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月19日（相談所の料金、市と県の事業は同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月30日（個別結婚相談会の終了した回の表記を更新）。前回更新: 2026年12月19日（相談所の料金、市と県の事業は同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />豊川市には市の無料の婚活相談があり、市内のIBJ加盟の相談所3件の1年総額は中央値376,000円です
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>豊川市は令和8年度、登録制で相談員が伴走する<strong>「とよマリサポート窓口」（登録無料）</strong>を開いています。今後の対面相談日は<strong>2027年1月9日・2月13日・3月13日</strong>で、異性の紹介を行わない<strong>個別結婚相談会</strong>は12月26日と2月27日です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>豊川市は令和8年度、登録制で相談員が伴走する<strong>「とよマリサポート窓口」（登録無料）</strong>を開いています。今後の対面相談日は<strong>2027年1月9日・2月13日・3月13日</strong>で、異性の紹介を行わない<strong>個別結婚相談会</strong>の次回は2027年2月27日です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの豊川市のページには<strong>3件</strong>の相談所が掲載されています。条件のないプランで最も低いものの1年総額（入会時初期費用＋月会費12か月分＋成婚料）は<strong>{yen(wMin)}〜{yen(wMax)}（中央値{yen(wMed)}）</strong>で、全国22社の中央値399,200円を下回るのは3件中{under}件です。隣の豊橋市の7件の中央値は約43万円でした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県の<strong>あいマリ（入会料・成婚料なし）</strong>は、2027年1月9日に豊川市のプリオで出張登録会を予定しています。2026年12月19日時点で、あいマリの公式サイトにシステム停止の告知はありません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2025年の豊川市の婚姻件数は<strong>{num(last.city)}件</strong>で、2019年から{Math.abs(Number(pct(first.city, last.city)))}%減りました。25〜39歳の未婚者は男性が女性の約{(men / women).toFixed(2)}倍です（当サイト算出）。</span></li>
@@ -208,7 +208,7 @@ export default function KnowledgeToyokawa() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>場</th><th className={th}>費用</th><th className={th}>対象</th><th className={th}>内容</th><th className={th}>今後の日程・状況</th></tr></thead>
                 <tbody>
                   <tr className={tr}><td className={td}>とよマリサポート窓口<br />（豊川市）</td><td className={td}>登録無料</td><td className={td}>市内在住・在勤の20〜49歳の独身の方</td><td className={td}>婚活診断をもとに相談員が助言。イベント後の相談や交際の進め方の相談も対象</td><td className={td}>対面は2027年1月9日・2月13日・3月13日。オンライン・メール・電話は随時</td></tr>
-                  <tr className={tr}><td className={td}>個別結婚相談会<br />（豊川市）</td><td className={td}>無料</td><td className={td}>市内在住・在勤の20〜49歳の独身の方、またはその親</td><td className={td}>1回30分程度の相談（異性の紹介は行わない）</td><td className={td}>2026年12月26日・2027年2月27日。先着順</td></tr>
+                  <tr className={tr}><td className={td}>個別結婚相談会<br />（豊川市）</td><td className={td}>無料</td><td className={td}>市内在住・在勤の20〜49歳の独身の方、またはその親</td><td className={td}>1回30分程度の相談（異性の紹介は行わない）</td><td className={td}>次回は2027年2月27日（2026年12月26日の回は終了）。先着順</td></tr>
                   <tr className={tr}><td className={td}>とよマリマッチングイベント<br />（豊川市）</td><td className={td}>無料</td><td className={td}>男性：市内在住・在勤／女性：県内在住・在勤（20〜49歳）</td><td className={td}>婚活セミナーと交流（1対1トーク・マッチング）</td><td className={td}>2026年は7月19日・8月2日に開催済み。次回の告知は未掲載</td></tr>
                   <tr className={tr}><td className={td}>あいマリ<br />（愛知県）</td><td className={td}>入会料・登録更新料・成婚料なし</td><td className={td}>18歳〜概ね49歳の独身の方で、県内在住・在勤・在学など</td><td className={td}>AIによる紹介と会員の検索、相談員のオンライン相談</td><td className={td}>豊川市での出張登録会 2027年1月9日。停止の告知なし</td></tr>
                   <tr className={tr}><td className={td}>市内の結婚相談所<br />（IBJ掲載の3件）</td><td className={td}>1年総額 {yen(wMin)}〜{yen(wMax)}（成婚料込み）</td><td className={td}>各相談所の入会資格による</td><td className={td}>担当者の支援を受けてIBJの会員とお見合い</td><td className={td}>3件とも掲載中</td></tr>
