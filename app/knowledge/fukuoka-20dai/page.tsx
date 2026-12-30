@@ -16,9 +16,13 @@ import AuthorBox from "@/components/AuthorBox";
 //   若年向けの1年総額：中央値338,800円・最小244,000円・最大528,000円。基準プランとの差の中央値91,000円（−26,400〜165,000円）。
 // ■ JUNOALL：https://junoall.org/ （活動会員3,786人・成婚者累計1,856人・2026年12月現在）、/reserve の FAQ（20歳以上・年齢の上限なし・入会金不要・
 //   一部センターを除き原則無料・お見合い料や成婚報酬なし）、/news（最新 2026.12.12 年末年始休所）。
-// ■ 書き分け：福岡市の相談所の料金全体は fukuoka-yasui（74件・中央値447,700円）、40代は fukuoka-40dai、全国の20代は 20s・20s-dansei。
+// ■ 2026-12-30 IBJ を再取得（kw-expansion/mu-su-bi-ba/raw/ibj-fukuoka-20261230*、-agecalc.py で 12/27 と同じ判定を再計算）。73件・151プランの料金は12/27と全項目一致、
+//   若年向け25件・中央値338,800円・差の中央値91,000円などはすべて同じ。特徴欄「20代におすすめ」は3→4件（STORYSマリッジ博多が追加）。
+//   IBJ の確認日だけ IBJ_CHECKED（12/30）。JUNOALL・e-Stat は12/27のまま（CHECKED）。
+// ■ 書き分け：福岡市の相談所の料金全体は fukuoka-yasui（73件・中央値451,000円、12/30）、40代は fukuoka-40dai、全国の20代は 20s・20s-dansei。
 
 const CHECKED = "2026年12月27日";
+const IBJ_CHECKED = "2026年12月30日";
 const ESTAT = "https://www.e-stat.go.jp/stat-search/file-download?";
 const CENSUS_URL = `${ESTAT}statInfId=000040506666&fileKind=0`;
 const VITAL_M_URL = `${ESTAT}statInfId=000040503723&fileKind=1`;
@@ -98,14 +102,14 @@ const sorted = [...youth].sort((a, b) => a.y - b.y);
 export const metadata: Metadata = {
   title: "福岡の結婚相談所と20代の婚活｜福岡市の20代向けプラン25件の1年総額は中央値338,800円",
   description:
-    "IBJに掲載されている福岡市の結婚相談所73件のうち、20代・29歳以下などの若年向けプランがあるのは25件で、1年総額の中央値は338,800円でした（2026年12月27日確認）。福岡市の20代後半の未婚率（女性74.7%）、区別の値、2025年に初婚した20代の人数、無料のJUNOALLも整理しています。",
+    "IBJに掲載されている福岡市の結婚相談所73件のうち、20代・29歳以下などの若年向けプランがあるのは25件で、1年総額の中央値は338,800円でした（2026年12月30日確認）。福岡市の20代後半の未婚率（女性74.7%）、区別の値、2025年に初婚した20代の人数、無料のJUNOALLも整理しています。",
   alternates: { canonical: "/knowledge/fukuoka-20dai/" },
 };
 
 const faqs = [
   {
     q: "福岡市に20代向けの料金プランがある結婚相談所はありますか？",
-    a: "IBJの公式サイトに掲載されている福岡市内の加盟相談所73件（151プラン）を2026年12月27日に確認したところ、20代・29歳以下・35歳以下などの若年向けプランを掲載していたのは25件でした。若年向けプランで1年で成婚退会した場合の総額（初期費用＋月会費×12か月＋成婚料）は244,000円〜528,000円、中央値は338,800円です（当サイト集計）。",
+    a: "IBJの公式サイトに掲載されている福岡市内の加盟相談所73件（151プラン）を2026年12月30日に確認したところ、20代・29歳以下・35歳以下などの若年向けプランを掲載していたのは25件でした。若年向けプランで1年で成婚退会した場合の総額（初期費用＋月会費×12か月＋成婚料）は244,000円〜528,000円、中央値は338,800円です（当サイト集計）。",
   },
   {
     q: "20代向けプランは、通常のプランよりどのくらい安いですか？",
@@ -139,7 +143,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-27",
-  dateModified: "2026-12-27",
+  dateModified: "2026-12-30",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/fukuoka-20dai/",
 };
 
@@ -168,7 +172,7 @@ export default function KnowledgeFukuoka20dai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           福岡の結婚相談所と20代の婚活｜20代向けプラン25件の料金と福岡市の20代の未婚率
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CHECKED}（IBJの相談所ページ73件・JUNOALLの公式サイト・e-Statの統計表を同日に確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: {IBJ_CHECKED}（IBJの相談所ページ73件を同日に再確認。JUNOALLの公式サイト・e-Statの統計表は{CHECKED}に確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -185,7 +189,7 @@ export default function KnowledgeFukuoka20dai() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">福岡市の若年向けプラン25件の1年総額（IBJ掲載）</h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            IBJの公式サイトの福岡市のページに掲載されている加盟相談所73件の料金プラン151件を、{CHECKED}にすべて確認しました。プラン名や説明に20代・29歳以下・35歳以下などの年齢条件がある若年向けプランを掲載していた25件を、1年総額の低い順に並べています。「通常プラン」は、同じ相談所の年齢条件のないプランのうち1年総額が最も低いものです（お試し・平日・乗り換え・期間限定・ひとり親などの条件付きのプランは除きました）。
+            IBJの公式サイトの福岡市のページに掲載されている加盟相談所73件の料金プラン151件を、{IBJ_CHECKED}にすべて確認しました。プラン名や説明に20代・29歳以下・35歳以下などの年齢条件がある若年向けプランを掲載していた25件を、1年総額の低い順に並べています。「通常プラン」は、同じ相談所の年齢条件のないプランのうち1年総額が最も低いものです（お試し・平日・乗り換え・期間限定・ひとり親などの条件付きのプランは除きました）。
           </p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full min-w-[760px] text-sm border border-[#E5DCCF]">
@@ -205,9 +209,9 @@ export default function KnowledgeFukuoka20dai() {
           </div>
           <div className="space-y-3 text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
             <p>年齢の条件は、20代または29歳以下が21件、35歳以下が2件、31歳以下と27歳以下が各1件でした。25件のうち23件は若年向けプランの1年総額のほうが低く、2件（ベストパートナー・U＆C）は通常プランより高くなっています。若年向けプランは月会費や成婚料の配分が通常プランと異なる場合があるため、活動期間の見込みに合わせて総額で比べることをおすすめします。</p>
-            <p>福岡市の相談所全体の料金の分布（74件・1年総額の中央値447,700円）は<Link href="/knowledge/fukuoka-yasui/" className={lnk}>福岡の安い結婚相談所</Link>のページで整理しています。なお、IBJの相談所ページで「20代におすすめ」と表示している相談所は3件で、上の表の若年向けプランの有無とは一致しません。</p>
+            <p>福岡市の相談所全体の料金の分布（73件・1年総額の中央値451,000円）は<Link href="/knowledge/fukuoka-yasui/" className={lnk}>福岡の安い結婚相談所</Link>のページで整理しています。なお、IBJの相談所ページで「20代におすすめ」と表示している相談所は4件で、上の表の若年向けプランの有無とは一致しません。</p>
           </div>
-          <p className="text-xs text-[#2C2C2C]/55">出典：<a href={IBJ_CITY_URL} {...ext}>IBJ「福岡市の結婚相談所」</a>と区別7ページ、各相談所の紹介ページの料金プラン（{CHECKED}確認・税込）。1年総額は「入会時初期費用＋月会費×12か月＋成婚料」で当サイトが計算し、お見合い料は含みません。最新の料金・年齢の判定方法は各相談所でご確認ください。</p>
+          <p className="text-xs text-[#2C2C2C]/55">出典：<a href={IBJ_CITY_URL} {...ext}>IBJ「福岡市の結婚相談所」</a>と区別7ページ、各相談所の紹介ページの料金プラン（{IBJ_CHECKED}確認・税込）。1年総額は「入会時初期費用＋月会費×12か月＋成婚料」で当サイトが計算し、お見合い料は含みません。最新の料金・年齢の判定方法は各相談所でご確認ください。</p>
         </section>
 
         <section className="mb-12">

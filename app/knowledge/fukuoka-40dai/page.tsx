@@ -18,9 +18,14 @@ import AuthorBox from "@/components/AuthorBox";
 //   センター一覧（ふくおか出会いサポートセンター）、ニュース（最新 2026.12.12 年末年始休所）
 // ■ 福岡県出会い・結婚応援事業：トップ（成婚組数722組、2026-12-10 年末年始休み）、出会いイベント情報（検索結果54件＝/ajax/eventdata.php の応答、pref_events.csv）、
 //   市町村等における結婚支援の取組（結婚新生活支援事業の要件「ご夫婦ともに婚姻日における年齢が39歳以下」、実施24市町村、センター一覧）
-// ■ 書き分け：料金の集計は fukuoka-yasui（74件・中央値447,700円、12/19）、2020年の40代の未婚割合と各歳の婚姻件数は 40s、40代女性の成婚率は seikonritsu-40dai-josei。
+// ■ 2026-12-30 IBJ を再取得（kw-expansion/mu-su-bi-ba/raw/ibj-fukuoka-20261230*、-agecalc.py で 12/25・12/27 と同じ判定を再計算）。73件・151プランの料金と、
+//   40代向けプラン0件・若年向け25件・割引記載2件・60歳以上2件・差の中央値91,000円は同じ。特徴欄「40代におすすめ」は12→14件
+//   （Malianca婚活事務所・結びやが追加。2件の公式サイトは未確認）、「30代」24件は同じ。IBJ の確認日は IBJ_CHECKED（12/30）、
+//   統計・JUNOALL・県・12件の公式サイトは12/25のまま（CHECKED）。
+// ■ 書き分け：料金の集計は fukuoka-yasui（73件・中央値451,000円、12/30）、2020年の40代の未婚割合と各歳の婚姻件数は 40s、40代女性の成婚率は seikonritsu-40dai-josei。
 
 const CHECKED = "2026年12月25日";
+const IBJ_CHECKED = "2026年12月30日";
 const ESTAT = "https://www.e-stat.go.jp/stat-search/file-download?";
 const CENSUS_URL = `${ESTAT}statInfId=000040506666&fileKind=0`;
 const VITAL_M_URL = `${ESTAT}statInfId=000040503723&fileKind=1`;
@@ -98,7 +103,7 @@ const faqs = [
   },
   {
     q: "福岡市の結婚相談所に、40代向けの料金プランはありますか？",
-    a: "IBJの公式サイトに掲載されている福岡市内の加盟相談所73件（151プラン）を2026年12月25日に確認したところ、40代を対象にしたプランや40代の料金差を掲載している相談所はありませんでした。一方で、29歳以下・35歳以下などの若年向けプランは25件が掲載しており、40代は年齢条件のないプランを利用することになります。料金の水準は、福岡市の相談所の料金を集計したページで紹介しています。",
+    a: "IBJの公式サイトに掲載されている福岡市内の加盟相談所73件（151プラン）を2026年12月30日に確認したところ、40代を対象にしたプランや40代の料金差を掲載している相談所はありませんでした。一方で、29歳以下・35歳以下などの若年向けプランは25件が掲載しており、40代は年齢条件のないプランを利用することになります。料金の水準は、福岡市の相談所の料金を集計したページで紹介しています。",
   },
   {
     q: "40代でも利用できる福岡の公的な婚活支援はありますか？",
@@ -125,7 +130,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-25",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-30",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/fukuoka-40dai/",
 };
 
@@ -164,7 +169,7 @@ export default function KnowledgeFukuoka40dai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           福岡の結婚相談所と40代の婚活：福岡市・北九州市の40代の未婚率、相談所の年齢条件、40代が使える公的な窓口
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CHECKED}（統計・料金・制度・イベントは、同日に各公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: {IBJ_CHECKED}（IBJの相談所ページ73件を同日に再確認。統計・制度・イベントと相談所の公式サイトは{CHECKED}に確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-8">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -258,7 +263,7 @@ export default function KnowledgeFukuoka40dai() {
           <h2 className={h2}>福岡市の結婚相談所73件の年齢条件</h2>
           <div className={body}>
             <p>
-              IBJの公式サイトで福岡市の加盟相談所を調べたところ、{CHECKED}時点で73件が掲載されていました（区別のページで所在区を確認）。12月19日に当サイトが料金を集計した時点の74件から1件減っています。各相談所のページの特徴欄と料金プラン（計151プラン）から、年齢に関する記載を抽出しました。
+              IBJの公式サイトで福岡市の加盟相談所を調べたところ、{IBJ_CHECKED}時点で73件が掲載されていました（区別のページで所在区を確認）。12月19日の74件から1件減っています。各相談所のページの特徴欄と料金プラン（計151プラン）から、年齢に関する記載を抽出しました。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
@@ -268,7 +273,7 @@ export default function KnowledgeFukuoka40dai() {
                   <tr className={tr}><td className={td}>年齢の上限がある若年向けプラン</td><td className={td}>25件</td><td className={td}>上限は27〜35歳。29歳以下・20代が中心</td></tr>
                   <tr className={tr}><td className={td}>プラン説明に若年向けの割引を記載</td><td className={td}>2件</td><td className={td}>「20代・30代割」「U39割」</td></tr>
                   <tr className={tr}><td className={td}>60歳以上・65歳以上のプラン</td><td className={td}>2件</td><td className={td}>シニア向けの料金</td></tr>
-                  <tr className={tr}><td className={td}>特徴欄に「40代におすすめ」の表示</td><td className={td}>12件</td><td className={td}>「30代におすすめ」は24件</td></tr>
+                  <tr className={tr}><td className={td}>特徴欄に「40代におすすめ」の表示</td><td className={td}>14件</td><td className={td}>「30代におすすめ」は24件</td></tr>
                 </tbody>
               </table>
             </div>
@@ -276,11 +281,11 @@ export default function KnowledgeFukuoka40dai() {
               若年向けプランのある25件について、同じ相談所の年齢条件のないプラン（お試し・平日限定・乗り換えなどの条件付きを除く）のうち1年総額が最も低いものとの差を計算すると、中央値は91,000円でした（−26,400円〜165,000円）。40代の方はこの差額分の割引を受けられないため、20代向けの料金が目立つ相談所では、年齢条件のないプランの料金で比較する必要があります。若年向けプランのほうが高い2件は、サポート内容やお見合い料が異なるプランとの比較です。なお、ブライダル knot のU-29プランはシングルマザーの方も対象としています。
             </p>
             <p>
-              福岡市内の相談所の1年総額（初期費用＋月会費12か月分＋成婚料）は、12月19日の集計で74件の中央値が447,700円、全国22社の中央値399,200円を下回るのは19件でした。区別の料金や相談所ごとの金額は<Link href="/knowledge/fukuoka-yasui/" className={lnk}>福岡の結婚相談所の費用</Link>にまとめています。
+              福岡市内の相談所の1年総額（初期費用＋月会費12か月分＋成婚料）は、12月30日の集計で73件の中央値が451,000円、全国22社の中央値399,200円を下回るのは18件でした。区別の料金や相談所ごとの金額は<Link href="/knowledge/fukuoka-yasui/" className={lnk}>福岡の結婚相談所の費用</Link>にまとめています。
             </p>
-            <h3 className={h3}>「40代におすすめ」と表示している12件の公式サイト</h3>
+            <h3 className={h3}>「40代におすすめ」と表示している相談所の公式サイト</h3>
             <p>
-              特徴欄に「40代におすすめ」と表示している12件について、公式サイトのトップページと料金ページを確認しました。40代専用のプランや40代の料金差、入会年齢の上限を数値で示した記載は、12件とも確認できませんでした。年齢に関する主な記載は次のとおりです。
+              特徴欄に「40代におすすめ」と表示している相談所は、{IBJ_CHECKED}時点で14件です。このうち{CHECKED}時点で表示していた12件について、同日に公式サイトのトップページと料金ページを確認しました（12月30日に表示が加わったMalianca婚活事務所・結びやの2件は、公式サイトを確認していません）。40代専用のプランや40代の料金差、入会年齢の上限を数値で示した記載は、12件とも確認できませんでした。年齢に関する主な記載は次のとおりです。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
@@ -294,7 +299,7 @@ export default function KnowledgeFukuoka40dai() {
                 </tbody>
               </table>
             </div>
-            <p className={src}>出典：<a href={IBJ_CITY_URL} {...ext}>IBJ「福岡県福岡市のおすすめ結婚相談所一覧」</a>と区別の各ページ、各相談所のIBJ掲載ページ（<a href={`${IBJ_SHOP}/22746/`} {...ext}>例：ジュブレ</a>）、表内の各公式サイト（いずれも{CHECKED}確認）。件数と差額は当サイトの集計で、IBJ以外の連盟に加盟する相談所は含みません。IBJの掲載ページには、料金情報が最新ではない可能性がある旨の注記があります。</p>
+            <p className={src}>出典：<a href={IBJ_CITY_URL} {...ext}>IBJ「福岡県福岡市のおすすめ結婚相談所一覧」</a>と区別の各ページ、各相談所のIBJ掲載ページ（<a href={`${IBJ_SHOP}/22746/`} {...ext}>例：ジュブレ</a>、{IBJ_CHECKED}確認）、表内の各公式サイト（{CHECKED}確認）。件数と差額は当サイトの集計で、IBJ以外の連盟に加盟する相談所は含みません。IBJの掲載ページには、料金情報が最新ではない可能性がある旨の注記があります。</p>
           </div>
         </section>
 
@@ -341,7 +346,7 @@ export default function KnowledgeFukuoka40dai() {
           <div className={body}>
             <ul className="list-disc pl-5 space-y-2">
               <li><strong>福岡市の相談所の40代会員の割合・成婚率</strong>：福岡市内の相談所について、40代の会員数や成婚率を公表している例は確認できませんでした。IBJ全体の40代の会員構成は<Link href="/knowledge/40s/" className={lnk}>40代の婚活の現状</Link>、40代女性の成婚率は<Link href="/knowledge/seikonritsu-40dai-josei/" className={lnk}>40代女性の成婚率</Link>に掲載しています。</li>
-              <li><strong>73件すべての公式サイト</strong>：公式サイトを確認したのは「40代におすすめ」と表示している12件のみで、残りの61件はIBJの掲載内容によります。入会年齢の上限は、各相談所の無料相談でご確認ください。</li>
+              <li><strong>73件すべての公式サイト</strong>：公式サイトを確認したのは、{CHECKED}時点で「40代におすすめ」と表示していた12件のみで、残りの61件はIBJの掲載内容によります。入会年齢の上限は、各相談所の無料相談でご確認ください。</li>
               <li><strong>イベントの男女別の年齢条件</strong>：一覧の参加資格欄で集計しており、各イベントの詳細ページで男女別の条件が設けられている場合は反映していません。</li>
               <li><strong>福岡市・北九州市が独自に行う40代向けの結婚支援</strong>：両市の公式サイトを網羅的には確認できていません。</li>
               <li><strong>IBJ以外の連盟と独立系の相談所</strong>：年齢条件を集計していません。県内の相談所は<Link href="/area/fukuoka/" className={lnk}>福岡の結婚相談所一覧</Link>に掲載しています。</li>
