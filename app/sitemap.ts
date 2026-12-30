@@ -241,6 +241,9 @@ const AGENCY_UPDATED: Record<string, string> = {
 for (const s of AGENCY_IBJ_20261117 as string[]) AGENCY_UPDATED[s] = "2026-11-17";
 // 2026-12-03: ハッピーカムカム2店（ブランドレビュー /review/happy-comecome/ への導線・恵比寿の公式情報追加・銀座の公式再確認）
 for (const s of ["結婚相談所ハッピーカムカム恵比寿サロン-7874", "結婚相談所ハッピーカムカム銀座サロン-becd"]) AGENCY_UPDATED[s] = "2026-12-03";
+// 2026-12-30: 直した日にそろえる（神戸店の営業終了と大阪店への統合 12/22、PARTY☆PARTY 神戸 12/5）
+AGENCY_UPDATED["結婚相談所IBJメンバーズ-神戸店-f92b"] = "2026-12-22";
+AGENCY_UPDATED["IBJMatching-神戸-PARTY☆PARTY-b008"] = "2026-12-05";
 // 11/20: スマリッジ 11/19 不正アクセス・サービス一時停止の告知を反映
 UPDATED["/review/smartread"] = "2026-11-20";
 // 2026-11-22: /compare/ FAQ の確認日（旧 10/14 固定）と各レビューの3社比較表の注記を FEE_CHECKED から出す形に変更。
@@ -548,6 +551,15 @@ for (const p of ["/knowledge/omiai-oya"]) UPDATED[p] = "2026-12-29";
 for (const r of ["/review/pitto", "/review/bellroad"]) UPDATED[r] = "2026-12-30";
 // 2026-12-30 朝③: 終了した催しの次回の募集を各公式で確認して反映
 for (const r of ["/knowledge/ichinoseki", "/knowledge/fukui", "/knowledge/takasaki", "/knowledge/gunma", "/knowledge/yokkaichi", "/knowledge/tomakomai", "/knowledge/tochigi", "/knowledge/shiso", "/knowledge/izumo", "/knowledge/toyokawa", "/knowledge/anjo", "/knowledge/kanazawa", "/knowledge"]) UPDATED[r] = "2026-12-30";
+
+// 2026-12-30 12:00成長: 中身を直したのに日付が古いままだったページを、最後に直した日（changes.jsonl）にそろえる
+for (const r of ["/review/komochikon"]) UPDATED[r] = "2026-12-21";
+for (const r of ["/knowledge/20s", "/knowledge/bunkyo", "/knowledge/dairi-konkatsu", "/knowledge/deaiba", "/knowledge/fujieda", "/knowledge/fujisawa", "/knowledge/fukuchiyama", "/knowledge/hachioji", "/knowledge/hakodate", "/knowledge/handa", "/knowledge/higashiosaka", "/knowledge/himeji", "/knowledge/hirakata", "/knowledge/hyogo-deai", "/knowledge/imari", "/knowledge/iwata", "/knowledge/izumisano", "/knowledge/jiyugaoka", "/knowledge/joetsu", "/knowledge/kakogawa", "/knowledge/kasai", "/knowledge/kashihara", "/knowledge/katsushika", "/knowledge/kawagoe", "/knowledge/kawasaki", "/knowledge/keieisha", "/knowledge/kisarazu", "/knowledge/kita", "/knowledge/koshigaya", "/knowledge/koto", "/knowledge/kurobe", "/knowledge/machida", "/knowledge/matsudo", "/knowledge/matsumoto", "/knowledge/miyama", "/knowledge/nagano", "/knowledge/nagasaki", "/knowledge/nakatsu", "/knowledge/narita", "/knowledge/nerima", "/knowledge/niigata", "/knowledge/nyuzen", "/knowledge/obama", "/knowledge/obihiro", "/knowledge/odawara", "/knowledge/oita", "/knowledge/okayama", "/knowledge/okinawa", "/knowledge/saga", "/knowledge/sagamihara", "/knowledge/sakura", "/knowledge/shiga", "/knowledge/shiojiri", "/knowledge/sumida", "/knowledge/takamatsu", "/knowledge/takaoka", "/knowledge/tokorozawa", "/knowledge/tsubame", "/knowledge/tsuchiura", "/knowledge/ueno", "/knowledge/yamanashi", "/knowledge/yamato", "/knowledge/yokosuka"]) UPDATED[r] = "2026-12-23";
+for (const r of ["/knowledge/akita", "/knowledge/hiratsuka", "/knowledge/iwaki", "/knowledge/kagoshima", "/knowledge/kariya", "/knowledge/morioka", "/knowledge/tokushima", "/review/zwei"]) UPDATED[r] = "2026-12-24";
+for (const r of ["/knowledge/iwate", "/knowledge/toyama", "/mens"]) UPDATED[r] = "2026-12-25";
+for (const r of ["/knowledge/20s-deai", "/knowledge/gifu", "/knowledge/kurume", "/knowledge/omiai-saimoushikomi", "/knowledge/saikon", "/knowledge/suzuka"]) UPDATED[r] = "2026-12-26";
+for (const r of ["/knowledge/income-male-1000", "/review/angel", "/review/celebkon", "/review/ensports", "/review/osakekon", "/review/otakon", "/review/partner-agent", "/review/petkon", "/review/photojoy", "/review/pochakon"]) UPDATED[r] = "2026-12-27";
+for (const r of ["/compare/online"]) UPDATED[r] = "2026-12-28";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。
