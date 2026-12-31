@@ -568,6 +568,9 @@ for (const r of ["/compare/online"]) UPDATED[r] = "2026-12-28";
 // 2026-12-30 サブエージェント（mi26rock 承認）: 口コミ3本の料金を公式で再確認し title を【2026年12月】に・フィオーレは title の年月のみ・岡崎/熊谷の終わった催しの title を受付中の内容に・福岡市の IBJ 加盟相談所を再集計（73件）・/knowledge/ の一覧カード
 for (const r of ["/review/en-konkatsu", "/review/mars-cafe", "/review/excellence-aoyama", "/review/fiore", "/knowledge/okazaki", "/knowledge/kumagaya", "/knowledge/fukuoka-yasui", "/knowledge/fukuoka-20dai", "/knowledge/fukuoka-40dai", "/area/fukuoka", "/knowledge"]) UPDATED[r] = "2026-12-30";
 
+// 2027-01-01 0:00受け皿強化③: 子持ち婚（お見合いの日程変更・キャンセルの条件、オンラインお見合い、会員数表示の更新）
+UPDATED["/review/komochikon"] = "2027-01-01";
+
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。
 function agencySlugs(): string[] {

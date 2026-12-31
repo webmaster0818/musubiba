@@ -49,6 +49,8 @@ export const KON_BRANDS: Record<
     eligibility: string;
     /** 確認日（未指定は KON_CHECKED） */
     checked?: string;
+    /** トップの「今月の実績」を個別に取り直した場合の値（未指定は共通の KON_MONTHLY_STAT） */
+    stat?: { activeMembers: number; matchings: number };
     /** よくあるご質問の支払方法の記載（未指定は「クレジットカード」） */
     faqPayment?: string;
   }
@@ -59,6 +61,9 @@ export const KON_BRANDS: Record<
     path: "/review/komochikon/",
     target: "子持ち・子連れの男女（シングルマザー・シングルファザー・離婚歴のある方など）",
     eligibility: "離婚/未婚問わず。1人で子供を育てていること。そして男性は法的に婚姻が可能な独身状態の方かつ定職に就いている方。女性は法的に婚姻が可能な独身状態の方です。",
+    // 2027-01-01 に子持ち婚の /traninfo・/question・/member・/userpolicy・トップと steins.co.jp を再照合（料金・規約・会社情報は一致）。会員数表示は R婚・田舎婚・ピュア婚のトップも同じ値
+    checked: "2027年1月1日",
+    stat: { activeMembers: 118854, matchings: 3772 },
   },
   rkon: {
     name: "R婚",

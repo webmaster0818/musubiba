@@ -8,13 +8,14 @@ import { KON_BRANDS, KON_CHECKED, konUrl } from "@/data/steins-kon";
 // 2026-12-03 新設（受け皿・A8提携：子持ち婚）。料金・規約・会社情報は4ブランド共通のため components/SteinsKonCommon.tsx に置き、
 // このページには子持ち婚に固有の対象・入会資格・口コミの調査結果・ひとり親向けプランとの比較を書く。
 const B = KON_BRANDS.komochikon;
+const CHECKED = B.checked as string; // 公式の再照合日（口コミの調査日は KON_CHECKED のまま）
 const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 const extNofollow = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 export const metadata = {
-  title: "子持ち婚の評判・口コミ・料金｜子連れ・シングル専門の婚活サービスを公式で確認【2026年12月】",
+  title: "子持ち婚の評判・口コミ・料金｜子連れ・シングル専門の婚活サービスを公式で確認【2027年1月】",
   description:
-    "子持ち婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、入会資格、解約条件、会員数表示の注意点を2026年12月3日に公式サイトで確認しました。",
+    "子持ち婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、入会資格、解約条件、お見合いのキャンセル条件、会員数表示の注意点を2027年1月1日に公式サイトで確認しました。",
 };
 
 const overview = {
@@ -22,7 +23,7 @@ const overview = {
   タイプ: "仲人型のオンライン婚活サービス（担当の婚活アドバイザーがお相手を提案）",
   対象: B.target,
   加盟連盟: "公式サイトに連盟加盟の記載なし（自社会員の中から紹介）",
-  会員数: "子持ち婚単独の会員数は非公表（トップの「活動会員数118,792人」は姉妹ブランド4サイトで同じ値）",
+  会員数: "子持ち婚単独の会員数は非公表（トップの「活動会員数118,854人」はR婚・田舎婚・ピュア婚のトップにも同じ値で表示）",
   初期費用: "0円（入会金・登録料なし）",
   月会費: "1ヶ月21,780円／3ヶ月54,780円／6ヶ月98,780円（税込・自動更新）",
   お見合い料: "0円（お茶代は男性負担）",
@@ -41,7 +42,7 @@ const faqs = [
   },
   {
     q: "子持ち婚に入会できるのはどのような人ですか？",
-    a: `よくあるご質問では、入会資格を「${B.eligibility}」と案内しています。離婚の手続き中の方は入会できず、法的に離婚が成立してからの入会となります（${KON_CHECKED}確認）。`,
+    a: `よくあるご質問では、入会資格を「${B.eligibility}」と案内しています。離婚の手続き中の方は入会できず、法的に離婚が成立してからの入会となります（${CHECKED}確認）。`,
   },
   {
     q: "子持ち婚のお相手も全員子どもがいますか？",
@@ -50,6 +51,14 @@ const faqs = [
   {
     q: "子持ち婚の解約方法を教えてください",
     a: "氏名・登録電話番号・登録メールアドレス・現在の会員プランを記載して、サポート窓口のメールアドレス（support@komochikon.jp）に連絡します。会費は自動更新のため、次回更新日の7日前までに連絡する必要があります。中途退会の場合は、契約残額からその20%（2万円以下）を差し引いて精算すると利用規約に定められています。",
+  },
+  {
+    q: "子どもの都合でお見合いの日程を変更できますか？",
+    a: `利用規約第10条では、日程が確定したお見合いは原則として変更・キャンセルができないと定めています。やむを得ない事情がある場合は、お見合い予定日の7日前の24時までに連絡が必要です。合理的な理由のないキャンセルには1件5,500円（税込）の手数料がかかります。会員側の事情で当日にお見合いができなかった場合は、理由にかかわらずキャンセルとみなされます。お子さんの急病が「合理的な理由」に当たるかどうかの基準は規約に記載がないため、事前にサポート窓口へご確認ください（${CHECKED}確認）。`,
+  },
+  {
+    q: "子持ち婚は自宅からオンラインでお見合いできますか？",
+    a: `公式サイトでは、自宅から参加できるオンラインお見合いを案内しています。マイページからお見合い希望を送り、お見合いの成立後に届く担当者の連絡に、オンラインを希望する旨を返信する流れです（${CHECKED}確認）。`,
   },
   {
     q: "子持ち婚は独身証明書の提出が必要ですか？",
@@ -73,7 +82,7 @@ export default function KomochikonReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           子持ち婚の評判・口コミ｜子連れ・シングルマザー・シングルファザー専門の婚活サービスの料金と注意点
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {KON_CHECKED}（料金・入会資格・利用規約・会社情報は{KON_CHECKED}に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CHECKED}（料金・入会資格・利用規約・会社情報は{CHECKED}に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -81,12 +90,12 @@ export default function KomochikonReview() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>どんなサービスか</strong>：子持ち・子連れの男女を対象とする仲人型のオンライン婚活サービスです。運営はシュタインズ株式会社（東京都渋谷区）で、R婚・田舎婚・ピュア婚と同じ会社が運営しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：入会金・お見合い料・成婚料は0円で、<strong>月額21,780円（1ヶ月プラン）〜</strong>の月額制です。6ヶ月プラン98,780円を2回契約した場合の1年総額は<strong>197,560円</strong>です（{KON_CHECKED}公式確認・当サイト算出）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：入会金・お見合い料・成婚料は0円で、<strong>月額21,780円（1ヶ月プラン）〜</strong>の月額制です。6ヶ月プラン98,780円を2回契約した場合の1年総額は<strong>197,560円</strong>です（{CHECKED}公式確認・当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>評判・口コミ</strong>：投稿元を確認できる利用者の口コミは見つかりませんでした。比較記事では「子どもがいる前提で話せる」点と「会員が少ない」点が多く挙げられています（<a href="#reviews" className="underline text-[#A08447]">調査結果</a>）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>注意点</strong>：子持ち婚単独の会員数は公表されていません。独身証明書の提出は任意で、IBJなどの連盟加盟の記載もありません。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>注意点</strong>：子持ち婚単独の会員数は公表されていません。独身証明書の提出は任意で、IBJなどの連盟加盟の記載もありません。日程が確定したお見合いは原則として変更・キャンセルができないため、お子さんの予定を確認してから日時を決める必要があります（<a href="#omiai" className="underline text-[#A08447]">お見合いの条件</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：子どもがいることを最初から理解しているお相手を探したい方、初期費用をかけずに紹介の内容を確かめてから始めたい方に適しています。</span></li>
           </ul>
-          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金・条件は公式サイトの記載にもとづきます（{KON_CHECKED}確認）。ご利用前に、公式サイトにて最新の料金・契約条件をご確認ください。</p>
+          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金・条件は公式サイトの記載にもとづきます（{CHECKED}確認）。ご利用前に、公式サイトにて最新の料金・契約条件をご確認ください。</p>
         </div>
 
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden mb-12">
@@ -112,7 +121,7 @@ export default function KomochikonReview() {
             <p>よくあるご質問の入会資格は次のとおりです。</p>
             <blockquote className="border-l-4 border-[#E5DCCF] bg-[#FAFAF8] px-4 py-3 text-[#2C2C2C]/70">「{B.eligibility}」</blockquote>
             <p>男性には定職に就いていることが求められ、女性には就業の条件がありません。また、離婚の手続き中の方は入会できません（「法的に離婚手続きが完了後、ご入会ください」）。お見合いまでに提出が必須の書類は本人確認書類のみで、独身証明書・収入証明書・学歴証明書は任意です。</p>
-            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("komochikon", "")} {...ext} className="underline">公式トップ</a>・<a href={konUrl("komochikon", "question")} {...ext} className="underline">よくあるご質問</a>・<a href={konUrl("komochikon", "member")} {...ext} className="underline">会員登録について</a>（{KON_CHECKED}確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("komochikon", "")} {...ext} className="underline">公式トップ</a>・<a href={konUrl("komochikon", "question")} {...ext} className="underline">よくあるご質問</a>・<a href={konUrl("komochikon", "member")} {...ext} className="underline">会員登録について</a>（{CHECKED}確認）。</p>
           </div>
         </section>
 
@@ -140,7 +149,29 @@ export default function KomochikonReview() {
               <li>毎月の提案人数やお相手との相性、お見合い・交際・成婚などの成果は保証されません。</li>
             </ul>
             <p>子育てをしながら活動する場合は、提案への回答期限（7日）に間に合うよう、通知を確認する時間をあらかじめ決めておくと進めやすくなります。</p>
-            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("komochikon", "")} {...ext} className="underline">子持ち婚 公式トップ</a>・<a href={konUrl("komochikon", "userpolicy")} {...ext} className="underline">利用規約 第9条</a>（2026年12月21日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("komochikon", "")} {...ext} className="underline">子持ち婚 公式トップ</a>・<a href={konUrl("komochikon", "userpolicy")} {...ext} className="underline">利用規約 第9条</a>（{CHECKED}確認）。</p>
+          </div>
+        </section>
+
+        <section className="mb-12" id="omiai">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">お見合いの日程変更・キャンセルの条件と交際までの流れ</h2>
+          <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <p>子育て中の方が申し込む前に確認しておきたい条件を、公式サイトと利用規約から整理しました。特に、<strong>日程が確定したお見合いは、原則として変更もキャンセルもできません</strong>。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm border border-gray-100 rounded-lg overflow-hidden">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3 min-w-[7rem]">場面</th><th className="px-4 py-3">公式サイト・利用規約の記載</th></tr></thead>
+                <tbody>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">紹介を受ける前</td><td className="px-4 py-3">プロフィール写真（顔写真1枚・全身写真1枚）を掲載していない会員には、お相手が紹介されません</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">日程の調整</td><td className="px-4 py-3">お見合い希望を受けた側が候補日時を3つ挙げ、希望を送った側がその中から選びます。調整はマイページで行います</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">会場</td><td className="px-4 py-3">婚活アドバイザーが選んだホテルラウンジやカフェなど。自宅から参加できるオンラインお見合いもあり、お見合いの成立後に届く担当者の連絡に、希望する旨を返信します</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">変更・キャンセル</td><td className="px-4 py-3">やむを得ない事情がある場合は、お見合い予定日の7日前の24時までに連絡が必要です。合理的な理由のないキャンセルは1件5,500円（税込）で、当日の遅刻や連絡がつかないことなど、会員側の事情でお見合いができなかった場合は、理由にかかわらずキャンセルしたものとみなされます</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">お見合いの後</td><td className="px-4 py-3">交際を希望するかどうかを、翌々日中に電子メールで回答します。当日に連絡先を交換することは認められていません</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">仮交際</td><td className="px-4 py-3">最長180日間です。複数の方との仮交際やお見合いを並行できます。期間内に、終了・延長・成婚退会のいずれかを担当者に連絡します</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>お子さんの急な発熱などで当日に参加できなくなった場合も、規約の文面ではキャンセルとみなされます。ただし、それが手数料のかからない「合理的な理由」に当たるかどうかの基準は書かれていません。有料会員プランに進む前に、サポート窓口へご確認ください。外出の時間を取りにくい場合は、オンラインお見合いを希望する方法もあります。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("komochikon", "userpolicy")} {...ext} className="underline">利用規約 第10条</a>・<a href={konUrl("komochikon", "service")} {...ext} className="underline">サービスについて</a>・<a href={konUrl("komochikon", "question")} {...ext} className="underline">よくあるご質問</a>・<a href="https://komochikon.jp/web_meetings" {...ext} className="underline">オンラインお見合い</a>（{CHECKED}確認）。</p>
           </div>
         </section>
 
@@ -194,7 +225,7 @@ export default function KomochikonReview() {
           <div className="bg-red-50/50 rounded-xl p-6">
             <h3 className="font-medium text-red-800 mb-4 tracking-wider">注意点</h3>
             <ul className="space-y-2">
-              {["子持ち婚単独の会員数が公表されていない", "成婚率62.1%は「2019年度7月時点」の数値で、算出方法の記載がない", "独身証明書・収入証明書の提出は任意", "会費は自動更新で、解約は更新日の7日前までに連絡が必要"].map((c) => (<li key={c} className="text-sm text-[#2C2C2C]/70 flex gap-2"><span className="text-red-400 shrink-0">-</span>{c}</li>))}
+              {["子持ち婚単独の会員数が公表されていない", "成婚率62.1%は「2019年度7月時点」の数値で、算出方法の記載がない", "独身証明書・収入証明書の提出は任意", "会費は自動更新で、解約は更新日の7日前までに連絡が必要", "日程が確定したお見合いは、原則として変更・キャンセルができない"].map((c) => (<li key={c} className="text-sm text-[#2C2C2C]/70 flex gap-2"><span className="text-red-400 shrink-0">-</span>{c}</li>))}
             </ul>
           </div>
         </section>

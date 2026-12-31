@@ -28,8 +28,8 @@ export default function SteinsKonCommon({ current }: { current: KonBrand }) {
   const oneMonth = KON_PLANS[0];
   const isNew = KON_NEW_1214.includes(current);
   const CHECKED = b.checked ?? KON_CHECKED;
-  const STAT = isNew ? KON_MONTHLY_STAT_1214 : KON_MONTHLY_STAT;
-  const TERMS_CHECKED = isNew ? KON_CHECKED_1214 : "2026年12月9日";
+  const STAT = b.stat ?? (isNew ? KON_MONTHLY_STAT_1214 : KON_MONTHLY_STAT);
+  const TERMS_CHECKED = isNew ? KON_CHECKED_1214 : (b.checked ?? "2026年12月9日");
   const newNames = KON_NEW_1214.map((k) => KON_BRANDS[k].name);
 
   return (
