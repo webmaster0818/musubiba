@@ -396,6 +396,8 @@ for (const r of ["/review/fiore", "/knowledge/aomori", "/knowledge/izumo", "/kno
 for (const r of ["/knowledge/okazaki", "/knowledge/sendai", "/knowledge/miki", "/knowledge/ono", "/knowledge/kanazawa", "/knowledge/asahi", "/knowledge/bungotakada", "/knowledge/fujinomiya", "/knowledge/fukui", "/knowledge/gunma", "/knowledge/hokkaido", "/knowledge/kushiro", "/knowledge/ichinomiya", "/knowledge/ichinoseki", "/knowledge/inabe", "/knowledge/kofu", "/knowledge/kumagaya", "/knowledge/kurashiki", "/knowledge/maebashi", "/knowledge/mishima", "/knowledge/mito", "/knowledge/miyazaki", "/knowledge/nagaoka", "/knowledge/numazu", "/knowledge/sasebo", "/knowledge/setagaya", "/knowledge/shimanto", "/knowledge/shiso", "/knowledge/tahara", "/knowledge/takasaki", "/knowledge/tomakomai", "/knowledge/kitami", "/knowledge/tome", "/knowledge/toyooka", "/knowledge/tsukuba", "/knowledge/ueda", "/knowledge/wakayama", "/knowledge/chikugo", "/knowledge/kitakyushu", "/knowledge/nagoya-40dai", "/knowledge/yokkaichi", "/knowledge/marugame", "/knowledge/kochi", "/knowledge/tochigi", "/knowledge/oogata", "/knowledge/tottori", "/knowledge"]) UPDATED[r] = "2026-12-29";
 // 2026-12-31 0:00受け皿強化③: naco-do（のりかえ割の是正・受賞歴・支払い方法・相談の頻度）とみらいゆ（成婚料の支払い時期・お見合いの場所・流れ）
 for (const r of ["/review/naco-do", "/review/mirayu"]) UPDATED[r] = "2026-12-31";
+// 2026-12-31 朝ルーチン③: 高知・四万十に高知県のホームページで募集中のイベントを追記
+for (const r of ["/knowledge/kochi", "/knowledge/shimanto"]) UPDATED[r] = "2026-12-31";
 const STATIC_ROUTES = [
   "", "/faq", "/compare",
   "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/compare/folli-vs-musbell",

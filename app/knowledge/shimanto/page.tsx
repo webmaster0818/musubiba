@@ -37,6 +37,7 @@ const NATSU_URL = `${CITY}/site/kosodate/27396.html`;
 const IWAI_URL = `${CITY}/site/kosodate/7542.html`;
 const WEDDING_URL = `${CITY}/site/kosodate/6620.html`;
 const MARRIAGE_URL = "https://shimantomarriage.my.canva.site/dagaeoe3y5g";
+const KC_EVENT_URL = "https://www.pref.kochi.lg.jp/doc/2026121600088/";
 const KOISHIYO_TOP_URL = "https://www.koishiyo.pref.kochi.lg.jp/";
 const KOISHIYO_MATCHING_URL = "https://www.koishiyo.pref.kochi.lg.jp/matching/index.php";
 const KOISHIYO_ACCESS_URL = "https://www.koishiyo.pref.kochi.lg.jp/matching/access.php";
@@ -163,7 +164,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-04",
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-31",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/shimanto/",
 };
 
@@ -205,7 +206,7 @@ export default function KnowledgeShimanto() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           四万十市の婚活：市の結婚支援センター「しまんとマリッジ」、出会いサポート事業と婚活イベント、婚姻件数と未婚率、県のセンター・民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年12月4日（四万十市の各ページ・実施計画書、しまんとマリッジ公式サイト、こうち出会いサポートセンター公式サイトは同日に確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月31日（次回の催し「占いつき♡ほろよい縁会」を追記）。前回更新: 2026年12月29日（終了した催しの表記を更新）・ 2026年12月4日（四万十市の各ページ・実施計画書、しまんとマリッジ公式サイト、こうち出会いサポートセンター公式サイトは同日に確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から転記・算出）</p>
 
         <CenterStopNotice center="kochi" />
 
@@ -278,7 +279,7 @@ export default function KnowledgeShimanto() {
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">市の婚活イベント（2025〜2026年度）</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              四万十市としまんとマリッジが告知した、2025年度・2026年度の主な婚活イベントは次のとおりです。いずれも開催日を過ぎています。
+              四万十市としまんとマリッジが告知した、2025年度・2026年度の主な婚活イベントは次のとおりです。いずれも開催日を過ぎています。次回の催しは表の下に記載しています。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[680px] text-sm border border-[#E5DCCF]">
@@ -290,6 +291,9 @@ export default function KnowledgeShimanto() {
                 </tbody>
               </table>
             </div>
+            <p>
+              次回の催しとして、しまんとマリッジが主催する「占いつき♡ほろよい縁会」（2027年1月16日（土）17:30〜20:30、概ね40歳〜59歳の男女各10名程度、参加費は男性7,000円・女性5,000円）が、高知県のホームページのイベント掲載ページで募集中となっています（<a href={KC_EVENT_URL} {...ext}>高知県「『こうちで恋しよ!!応援サイト』システムメンテナンス中の婚活イベントについて」（2026年12月28日更新・12月31日確認）</a>）。
+            </p>
             <p>
               市制20周年記念の「恋旅」は、男性は市内在住・在勤の方に限られる一方、女性は集合場所に来られれば住所を問わない募集でした。市の令和8年度の実施計画書（出会いのきっかけ応援事業）では、結婚支援センターが企画する男女各10名程度の小規模イベントを年10回行うほか、専門の講師による事前セミナー（男女別に各2回）と交流イベント、新婚夫婦や交際中のカップルの話を聞くシンポジウム（結婚ポジティブキャンペーン）を予定しています。総事業費は1,614,000円です。
             </p>

@@ -46,6 +46,7 @@ const JOSEI_URL = "https://www.koishiyo.pref.kochi.lg.jp/archive/%E5%85%A5%E4%BC
 const SHUCCHO_URL = "https://www.koishiyo.pref.kochi.lg.jp/archive/%e3%80%9011%e6%9c%88%e3%83%bb12%e6%9c%88%e3%80%91%e3%80%8c%e9%ab%98%e7%9f%a5%e3%81%a7%e6%81%8b%e3%81%97%e3%82%88%e3%83%9e%e3%83%83%e3%83%81%e3%83%b3%e3%82%b0%e3%80%8d%e5%87%ba%e5%bc%b5%e7%99%bb/";
 const EVENT_NEWS_URL = "https://www.koishiyo.pref.kochi.lg.jp/archive/%e3%80%9011%e6%9c%88%e3%83%bb12%e6%9c%88%e3%80%91%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e6%83%85%e5%a0%b1%e2%99%aa%ef%bc%88r7%e3%83%9e%e3%83%83%e3%83%81%e3%83%b3%e3%82%b0%e7%8e%8733%ef%bc%85%ef%bc%89/";
 const EVENT_URL = "https://www.koishiyo.pref.kochi.lg.jp/event/index.php";
+const KC_EVENT_URL = "https://www.pref.kochi.lg.jp/doc/2026121600088/";
 const KONSAPO_URL = "https://www.koishiyo.pref.kochi.lg.jp/konsapo/";
 const KOTSUHI_URL = "https://www.koishiyo.pref.kochi.lg.jp/archive/%E9%AB%98%E7%9F%A5%E7%9C%8C%E5%A9%9A%E6%B4%BB%E4%BA%A4%E9%80%9A%E8%B2%BB%E7%AD%89%E5%8A%A9%E6%88%90%E5%88%B6%E5%BA%A6/";
 const IJU_URL = "https://www.koishiyo.pref.kochi.lg.jp/archive/%E3%80%90%E7%A7%BB%E4%BD%8F%E5%A9%9A%E3%80%91%E3%81%B8%E3%81%AE%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E9%96%8B%E5%A7%8B%EF%BC%88%E9%AB%98%E7%9F%A5%E7%9C%8C%EF%BC%89/";
@@ -116,7 +117,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-22",
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-31",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/kochi/",
 };
 
@@ -149,7 +150,7 @@ export default function KnowledgeKochi() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           高知県で結婚相談所を探す方へ：こうち出会いサポートセンターの料金・入会条件と、市町村の登録料補助、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（終了した催しの表記を更新）。前回更新: 2026年11月22日（料金・入会条件・拠点・実績・市町村の補助は同日にこうち出会いサポートセンター公式サイトと各市町の公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月31日（システムの停止中に高知県のホームページで募集中のイベントを追記）。前回更新: 2026年12月29日（終了した催しの表記を更新）・2026年11月22日（料金・入会条件・拠点・実績・市町村の補助は同日にこうち出会いサポートセンター公式サイトと各市町の公式サイトで確認）</p>
 
         <CenterStopNotice center="kochi" />
 
@@ -265,7 +266,10 @@ export default function KnowledgeKochi() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={EVENT_URL} {...ext}>「高知で恋しよ!!イベント」</a>・<a href={EVENT_NEWS_URL} {...ext}>お知らせ「【11月・12月】イベント情報♪（R7マッチング率33％）」</a>・<a href={KONSAPO_URL} {...ext}>「婚活サポーター」</a>・<a href={KOTSUHI_URL} {...ext}>「令和８年度 高知県婚活交通費等助成制度」</a>・<a href={IJU_URL} {...ext}>「移住婚サポート (交通費助成あり)」</a>（いずれも2026年11月22日確認）。</p>
+            <p>
+              システムの停止中は、イベント情報が高知県のホームページに臨時で掲載されています。2026年12月28日更新の掲載分では、2027年1月16日（土）から2月20日（土）までに開催される10件が募集中です。主催は本山町・高知市・室戸市・仁淀川流域6市町村、しまんとマリッジ、JA高知県と民間の事業者で、対象年齢は「20歳〜29歳」から「概ね40歳〜59歳」まで、参加費は1,000円から7,000円（男性）です。申込みは各主催者のフォームで受け付けています。日程・定員・申込方法は、高知県のイベント掲載ページでご確認ください。
+            </p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={EVENT_URL} {...ext}>「高知で恋しよ!!イベント」</a>・<a href={EVENT_NEWS_URL} {...ext}>お知らせ「【11月・12月】イベント情報♪（R7マッチング率33％）」</a>・<a href={KONSAPO_URL} {...ext}>「婚活サポーター」</a>・<a href={KOTSUHI_URL} {...ext}>「令和８年度 高知県婚活交通費等助成制度」</a>・<a href={IJU_URL} {...ext}>「移住婚サポート (交通費助成あり)」</a>（いずれも2026年11月22日確認）。<a href={KC_EVENT_URL} {...ext}>高知県「『こうちで恋しよ!!応援サイト』システムメンテナンス中の婚活イベントについて」（2026年12月28日更新・12月31日確認）</a>。</p>
           </div>
         </section>
 
