@@ -20,6 +20,7 @@ const WP_RECRUIT_URL = "https://www.mod.go.jp/j/press/wp/wp2025/html/n430101000.
 const WP_PAY_URL = "https://www.mod.go.jp/j/press/wp/wp2025/html/n430103000.html";
 const WP_LIFE_URL = "https://www.mod.go.jp/j/press/wp/wp2025/html/n430104000.html";
 const WP_RETIRE_URL = "https://www.mod.go.jp/j/press/wp/wp2025/html/n430106000.html";
+const CENSUS_T7_URL = "https://www.e-stat.go.jp/stat-search/files?stat_infid=000032266818";
 const SDF_LAW_URL = "https://laws.e-gov.go.jp/law/329AC0000000165";
 const SDF_ORDER_URL = "https://laws.e-gov.go.jp/law/329CO0000000179";
 const SDF_RULE_URL = "https://laws.e-gov.go.jp/law/329M50000002040";
@@ -60,6 +61,10 @@ const faqs = [
   {
     q: "任期制自衛官とは何ですか？",
     a: "陸士長・1士・2士は2年、海と空の士長・1士・2士は3年を任用期間として任用される自衛官です（自衛隊法第36条第1項）。任期満了後も志願すれば、引き続き2年を任用期間として任用されることがあります（同条第4項）。2025年3月31日現在の任期制自衛官は11,995人です（令和7年版防衛白書 資料64）。",
+  },
+  {
+    q: "自衛官の結婚率（既婚率）はわかりますか？",
+    a: "自衛官だけの結婚率・未婚率を示す公表統計は、当サイトでは確認できていません。職業と配偶関係を組み合わせた令和2年国勢調査 抽出詳細集計の第7表では、自衛官は警察官・消防員・警備員などと同じ「保安職業従事者」の区分にまとめられており、自衛官だけの値は掲載されていません（2027年1月1日確認）。そのため本ページでは、自衛官の結婚率を掲載していません。",
   },
   {
     q: "自衛官は公務員ですか？",
@@ -114,7 +119,7 @@ export default function KnowledgeJieikan() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           自衛隊員との婚活｜自衛官の人数・男女比と、結婚前に知っておきたい居住・定年・任期制のルール
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月17日（人数・制度は同日に令和7年版防衛白書とe-Gov法令検索で確認。比率は当サイトによる計算）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2027年1月1日（国勢調査の職業区分を同日に確認。人数・制度は2026年11月17日に令和7年版防衛白書とe-Gov法令検索で確認。比率は当サイトによる計算）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -151,6 +156,22 @@ export default function KnowledgeJieikan() {
               女性自衛官の比率は、2015年3月末の約5.7%から2025年3月末の約9.1%へ上昇しています。防衛省は、2030年度までに全自衛官に占める女性の割合を12%以上とする目標を掲げており、2024年には航空自衛隊が女性自衛官の採用枠を撤廃しました。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={WP_STAFF_URL} target="_blank" rel="noopener noreferrer" className="underline">防衛省「令和7年版防衛白書」資料64 自衛官の定員と現員、自衛官の定員と現員の推移（過去10年間）</a>（2025年3月31日現在。現員の女性は内数）、<a href={WP_WOMEN_URL} target="_blank" rel="noopener noreferrer" className="underline">同 第IV部第3章第3節2「女性の活躍推進のための改革」</a>。いずれも2026年11月17日確認。比率・男性の人数は当サイトによる計算です。</p>
+          </div>
+        </section>
+
+        <section className="mb-12">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">自衛官の結婚率・未婚率について（公表統計で確認できる範囲）</h2>
+          <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <p>
+              結論として、自衛官だけの結婚率（有配偶率）・未婚率を示す公表統計は、当サイトでは確認できていません。防衛白書の資料64（自衛官の定員と現員）には、配偶関係の項目はありません。
+            </p>
+            <p>
+              職業と配偶関係を組み合わせた公表表として、令和2年国勢調査 抽出詳細集計の第7表（男女、年齢、配偶関係、従業上の地位、職業（中分類）別就業者数）があります。当サイトで2027年1月1日に同表の「未婚」のファイルを確認したところ、自衛官を含む区分は「保安職業従事者」の1区分のみで、自衛官だけの行はありませんでした。この区分には警察官・消防員・警備員なども含まれるため、その値を自衛官の未婚率として扱うことは適切でないと判断し、本ページでは掲載していません。
+            </p>
+            <p>
+              年齢別の未婚率は<Link href="/knowledge/tekireiki/" className="text-[#A08447] underline">結婚適齢期と年齢別の未婚率</Link>、同じ区分に含まれる職業については<Link href="/knowledge/keisatsu/" className="text-[#A08447] underline">警察官との婚活</Link>のページで紹介しています。
+            </p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CENSUS_T7_URL} target="_blank" rel="noopener noreferrer" className="underline">総務省統計局「令和2年国勢調査 抽出詳細集計」第7表（未婚）</a>（政府統計の総合窓口 e-Stat・2027年1月1日確認）、<a href={WP_STAFF_URL} target="_blank" rel="noopener noreferrer" className="underline">防衛省「令和7年版防衛白書」資料64</a>（2026年11月17日確認）。</p>
           </div>
         </section>
 

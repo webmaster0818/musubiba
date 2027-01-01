@@ -98,7 +98,8 @@ for (const r of ["/knowledge/single-father", "/knowledge/deaiba", "/knowledge/hy
 // IBJ会員数（110,420名・2026年7月時点 → IBJ公式 111,572名・2026年10月末時点、data/ibj.ts 参照に変更）
 for (const r of ["/review/wellsma", "/review/pitto", "/review/mars-cafe", "/knowledge/renmei", "/compare/ibj-vs-musbell"]) UPDATED[r] = "2026-11-17";
 // 2026-11-17: 競合参考ページ拡張（kwexp）で knowledge に5本追加
-for (const r of ["/knowledge/single-mother", "/knowledge/jieikan", "/knowledge/mie", "/knowledge/ishikawa", "/knowledge/akita", "/knowledge"]) UPDATED[r] = "2026-11-17";
+for (const r of ["/knowledge/single-mother", "/knowledge/mie", "/knowledge/ishikawa", "/knowledge/akita", "/knowledge"]) UPDATED[r] = "2026-11-17";
+UPDATED["/knowledge/jieikan"] = "2027-01-01";
 // 2026-11-18: kaiyaku のスマリッジ行・休会FAQを公式利用規約（2026年10月13日改定版）で再照合し確認日を更新（内容は一致）
 UPDATED["/knowledge/kaiyaku"] = "2026-11-18";
 // 2026-11-18: 競合参考ページ拡張（kwexp）で knowledge に5本追加
