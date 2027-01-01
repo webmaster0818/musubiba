@@ -103,9 +103,9 @@ const reverse = [
 ];
 
 export const metadata: Metadata = {
-  title: "結婚相手といつ出会う？平均は妻24.8歳・夫26.2歳、結婚の約4年半前｜出会った年齢の分布【出生動向基本調査】",
+  title: "何歳で出会う人が多い？結婚相手と出会った年齢は妻22歳・夫25歳が最多、平均は妻24.8歳・夫26.2歳【国の調査】",
   description:
-    "第17回出生動向基本調査（2025年）では、初婚どうしの夫婦が知り合った平均年齢は妻24.8歳・夫26.2歳、平均交際期間は4.47年でした。出会った年齢の分布、結婚年齢から逆算した目安、IBJが公表する成婚相手と出会うまでの日数を整理しています。",
+    "結婚相手と出会った年齢で最も多いのは妻22歳・夫25歳です（第16回出生動向基本調査・当サイト集計）。平均は妻24.8歳・夫26.2歳（第17回・2025年）で、結婚の約4年半前にあたります。年齢別の分布と、結婚年齢から逆算した出会いの目安を掲載しています。",
   alternates: { canonical: "/knowledge/deai-nenrei/" },
 };
 
@@ -141,13 +141,13 @@ const faqJsonLd = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "結婚相手といつ出会う？平均は妻24.8歳・夫26.2歳、結婚の約4年半前｜出会った年齢の分布",
+  headline: "何歳で出会う人が多い？結婚相手と出会った年齢は妻22歳・夫25歳が最多、平均は妻24.8歳・夫26.2歳",
   description:
     "第17回出生動向基本調査の平均知り合い年齢・平均交際期間、第16回調査の集計表から当サイトが集計した出会った年齢の分布と結婚年齢別の交際期間、人口動態統計の平均初婚年齢から逆算した目安、IBJが公表する成婚相手と出会うまでの日数を整理しています。",
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-14",
-  dateModified: "2026-12-14",
+  dateModified: "2027-01-01",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/deai-nenrei/",
 };
 
@@ -171,18 +171,19 @@ export default function KnowledgeDeaiNenrei() {
 
       <article className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
-          結婚相手といつ出会う？平均は妻24.8歳・夫26.2歳、結婚の約4年半前｜出会った年齢の分布と結婚年齢から逆算した目安
+          何歳で出会う人が多い？結婚相手と出会った年齢は妻22歳・夫25歳が最多、平均は妻24.8歳・夫26.2歳
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月14日（統計値は同日に国立社会保障・人口問題研究所「第17回出生動向基本調査 結果の概要」と数値データ、e-Stat の第16回調査の集計表、厚生労働省「令和7(2025)年人口動態統計月報年計（概数）」で確認。IBJのデータは同日に公式サイトで確認。分布・割合・逆算の値は当サイトによる計算）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2027年1月1日（冒頭の構成を変更。統計値は2026年12月14日に国立社会保障・人口問題研究所「第17回出生動向基本調査 結果の概要」と数値データ、e-Stat の第16回調査の集計表、厚生労働省「令和7(2025)年人口動態統計月報年計（概数）」で確認。IBJのデータは同日に公式サイトで確認。分布・割合・逆算の値は当サイトによる計算）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
-            <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />結婚相手と知り合う平均年齢は妻24.8歳・夫26.2歳で、結婚のおよそ4年半前です
+            <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />出会った年齢で最も多いのは妻22歳・夫25歳、平均は妻24.8歳・夫26.2歳です
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚相手と出会った年齢を1歳ごとに数えると、<strong>最も多いのは妻22歳・夫25歳</strong>です。5歳ごとの区分では、妻は20〜24歳（34.6%）、夫は25〜29歳（31.3%）が最も多くなっています（第16回調査・2021年の集計表から当サイトが集計）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>第17回出生動向基本調査（2025年）では、過去5年間に結婚した初婚どうしの夫婦の<strong>平均知り合い年齢は妻24.8歳・夫26.2歳</strong>、平均初婚年齢は妻29.2歳・夫30.6歳、<strong>平均交際期間は4.47年</strong>でした。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚形態によって出会う年齢は大きく異なり、恋愛結婚は妻23.2歳・夫24.6歳、ネットで知り合った結婚は妻28.0歳・夫29.2歳、<strong>見合い結婚（結婚相談所を含む）は妻29.6歳・夫31.2歳</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>第16回調査（2021年）の集計表から当サイトが集計すると、出会った年齢で最も多いのは妻22歳・夫25歳で、<strong>妻の56.2%・夫の43.2%は24歳までに</strong>結婚相手と知り合っていました。30歳以上で知り合った人は妻18.4%・夫25.5%です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>第16回調査（2021年）の集計表から当サイトが集計すると、<strong>妻の56.2%・夫の43.2%は24歳までに</strong>結婚相手と知り合っていました。30歳以上で知り合った人は妻18.4%・夫25.5%です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJの公表データでは、結婚相談所で活動を始めてから成婚相手とお見合いするまでの中央値は<strong>20代で50〜65日、30代で92〜117日</strong>、お見合いから成婚退会までは約4か月です。</span></li>
           </ul>
         </div>

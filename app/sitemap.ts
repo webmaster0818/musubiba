@@ -581,6 +581,8 @@ for (const r of [
 ]) UPDATED[r] = "2027-01-01";
 // 2027-01-01: お見合いの場所 横浜・銀座を公開（noindex を外した）
 for (const r of ["/knowledge/omiai-basho-yokohama", "/knowledge/omiai-basho-ginza", "/area/yokohama", "/area/tokyo"]) UPDATED[r] = "2027-01-01";
+// 2027-01-01 16:00挽回: 「何歳で出会う人が多い」への答え（最頻値・5歳階級）を title・h1・冒頭に
+UPDATED["/knowledge/deai-nenrei"] = "2027-01-01";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。
