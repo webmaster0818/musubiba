@@ -570,6 +570,12 @@ for (const r of ["/review/en-konkatsu", "/review/mars-cafe", "/review/excellence
 
 // 2027-01-01 0:00受け皿強化③: 子持ち婚（お見合いの日程変更・キャンセルの条件、オンラインお見合い、会員数表示の更新）
 UPDATED["/review/komochikon"] = "2027-01-01";
+// 2027-01-01 朝③: ナレソメ予備校の料金改定、12/31 で終わった特典・申込み・申請期限の更新、大垣・加西の申込開始
+for (const r of [
+  "/review/naresome", "/review/minaoshi-madoguchi", "/review/kekkon-hikaku-net", "/review/smartread", "/review/seven",
+  "/knowledge/omotesando", "/knowledge/izumisano", "/knowledge/sendai", "/knowledge/kagoshima", "/knowledge/izumo",
+  "/knowledge/kasai", "/knowledge/ogaki", "/knowledge/shiga", "/knowledge/kashihara", "/knowledge/kumagaya", "/knowledge",
+]) UPDATED[r] = "2027-01-01";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。

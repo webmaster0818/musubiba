@@ -101,7 +101,7 @@ const faqs = [
   },
   {
     q: "橿原市の「かしはら婚活ルーム」はまだ利用できますか？",
-    a: "橿原市は2026年12月17日に、「かしはら婚活ルーム」と「かしはら縁結び制度」を2027年3月31日で終了すると告知しました。婚活ルームは3月まで開かれ、残りの日程は2027年1月9日・2月6日・3月6日です（各日13時30分〜15時、かしはらナビプラザ5階、予約不要）。縁結び制度の新規登録は12月末で終了するため、1月以降は新規の申込みができません。市のページには「新規登録は終了いたしました」との記載もあるため、登録を考えている方は市民協働課（0744-47-0766）にご確認ください。",
+    a: "橿原市は2026年12月17日に、「かしはら婚活ルーム」と「かしはら縁結び制度」を2027年3月31日で終了すると告知しました。婚活ルームは3月まで開かれ、残りの日程は2027年1月9日・2月6日・3月6日です（各日13時30分〜15時、かしはらナビプラザ5階、予約不要）。縁結び制度の新規登録は2026年12月末で終了し、2027年1月以降の婚活ルームでは新規の申込みができません（2027年1月1日確認）。",
   },
   {
     q: "橿原市が主催する婚活イベントはありますか？",
@@ -132,7 +132,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-20",
-  dateModified: "2026-12-20",
+  dateModified: "2027-01-01",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/kashihara/",
 };
 
@@ -188,7 +188,7 @@ export default function KnowledgeKashihara() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           橿原市の婚活の場と費用：市内の結婚相談所4件の料金、市の婚活ルームの終了、市主催イベント5回の実績、婚姻件数と未婚率
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月20日（料金・イベント・制度の有無は、同日に各公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2027年1月1日（縁結び制度の新規登録の終了を市のページで確認）。前回の確認: 2026年12月20日（料金・イベント・制度の有無は、同日に各公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-8">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -196,7 +196,7 @@ export default function KnowledgeKashihara() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>IBJ公式サイトに掲載されている橿原市内の加盟相談所は<strong>4件</strong>で、奈良県内では奈良市（18件）に次いで多い市です。各相談所の公表料金から成婚料込みの1年総額を計算すると、<strong>中央値は477,400円</strong>（420,000円〜510,400円）で、全国22社の中央値399,200円を下回る相談所はありませんでした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の無料の結婚相談の場<strong>「かしはら婚活ルーム」と、無料でお見合いを仲介する「かしはら縁結び制度」は、2027年3月31日で終了</strong>します（2026年12月17日告知）。縁結び制度の新規登録は12月末で終了します。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の無料の結婚相談の場<strong>「かしはら婚活ルーム」と、無料でお見合いを仲介する「かしはら縁結び制度」は、2027年3月31日で終了</strong>します（2026年12月17日告知）。縁結び制度の新規登録は2026年12月末で終了しました。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市主催の婚活イベントは2025年7月〜2026年11月に<strong>5回</strong>開かれ、カップルは<strong>合計{couples}組</strong>成立しました。奈良県の「なら結婚応援団」は会員登録制のマッチングを行っておらず、イベントの情報発信が中心です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>橿原市の婚姻件数は2025年に519件で、2019年より約10.7%減りましたが、県全体（約25.5%減）より減り方は小さく、県内の市では奈良市に次いで2番目に多い件数です。</span></li>
           </ul>
@@ -211,7 +211,7 @@ export default function KnowledgeKashihara() {
                 <tbody>
                   <tr className={tr}><td className={td}><a href={IBJ_CITY_URL} {...ext}>市内のIBJ加盟相談所</a><br />（民間・4件）</td><td className={td}>1年総額の中央値 477,400円（420,000円〜510,400円）</td><td className={td}>各相談所の入会条件による</td><td className={td}>相談所ごとの料金は下の表のとおり</td></tr>
                   <tr className={tr}><td className={td}><a href={ROOM_URL} {...ext}>かしはら婚活ルーム</a><br />（市・かしはら結婚サポーターが相談に対応）</td><td className={td}>無料・予約不要</td><td className={td}>市内在住、または結婚後に市内に住むことに関心があるご本人とご家族</td><td className={td}>2027年3月31日で終了。残りは2027年1月9日・2月6日・3月6日</td></tr>
-                  <tr className={tr}><td className={td}>かしはら縁結び制度<br />（市・お見合いの仲介）</td><td className={td}>無料</td><td className={td}>市内在住、または結婚後に市内に住むことに関心がある20歳以上50歳未満の独身の方</td><td className={td}>新規登録は12月末で終了。制度は2027年3月31日で終了</td></tr>
+                  <tr className={tr}><td className={td}>かしはら縁結び制度<br />（市・お見合いの仲介）</td><td className={td}>無料</td><td className={td}>市内在住、または結婚後に市内に住むことに関心がある20歳以上50歳未満の独身の方</td><td className={td}>新規登録は2026年12月末で終了。制度は2027年3月31日で終了</td></tr>
                   <tr className={tr}><td className={td}><a href={EVENT_R8_URL} {...ext}>市主催の婚活イベント</a><br />（かしはら結婚サポーター）</td><td className={td}>確認できた回は1人1,000円</td><td className={td}>回ごとに年齢を設定（20〜49歳の範囲）</td><td className={td}>直近は2026年11月29日。次回の案内は確認できませんでした</td></tr>
                   <tr className={tr}><td className={td}><a href={NARADEAI_URL} {...ext}>なら結婚応援団</a><br />（奈良県・イベント情報の発信）</td><td className={td}>イベントごとに主催者が設定</td><td className={td}>イベントごとの年齢範囲の独身の方。県外在住の方も参加可</td><td className={td}>募集中13件を掲載。橿原市内の会場はなし</td></tr>
                   <tr className={tr}><td className={td}>民間の結婚相談所<br />（当サイト実査22社）</td><td className={td}>1年総額 125,400円〜807,400円（中央値399,200円）</td><td className={td}>各社の規定による</td><td className={td}><Link href="/knowledge/cost/" className="underline">料金の内訳</Link></td></tr>
@@ -252,7 +252,7 @@ export default function KnowledgeKashihara() {
             <ul className="list-disc pl-5 space-y-2">
               <li>HaRiS mariage の公式サイトでは、代表値とした「大人幸せマリッジプラン」を「30代以上の方のための」プランと説明しています。20代の方は「20代幸せスタートプラン」が案内されています。</li>
               <li>Ring the Bell は公式サイトで、IBJのほかTMS・JBAの3つのお見合いシステムに加盟していると案内しています。</li>
-              <li>さくら咲ク結婚相談所は、公式サイトで「入会金10,000円OFF」のキャンペーン（12月末日まで）を掲載しています。上の表の総額には反映していません。</li>
+              <li>さくら咲ク結婚相談所の「入会金10,000円OFF」のキャンペーンは、公式サイトで期限が12月末日までと案内されていました。2027年1月分の案内は、1月1日時点で掲載されていません。上の表の総額には反映していません。</li>
             </ul>
             <p className={src}>出典：<a href={IBJ_CITY_URL} {...ext}>IBJ「奈良県橿原市のおすすめ結婚相談所一覧」</a>・<a href={IBJ_PREF_URL} {...ext}>IBJ「奈良県の結婚相談所」</a>と各相談所ページ（表内のリンク）、<a href={RTB_PRICE_URL} {...ext}>Ring the Bell「Price」</a>・<a href={HARIS_MENU_URL} {...ext}>HaRiS mariage「メニュー」</a>・<a href={SAKURA_PLAN_URL} {...ext}>さくら咲ク結婚相談所「料金プラン」</a>（いずれも2026年12月20日確認）。件数はIBJの加盟相談所のみで、他の連盟や独立系の相談所は含みません。IBJの掲載ページには「掲載している料金情報は最新ではない可能性があります」と注記されています。1年総額にはお見合い料・オプション費用・更新料を含みません。</p>
           </div>
@@ -272,12 +272,12 @@ export default function KnowledgeKashihara() {
                   <tr className={tr}><td className={td}>対象</td><td className={td}>市内在住、または結婚後に市内に住むことに関心があるご本人とご家族</td><td className={td}>同上の20歳以上50歳未満の独身の方</td></tr>
                   <tr className={tr}><td className={td}>費用</td><td className={td}>無料・事前申込み不要</td><td className={td}>無料（写真付きの身分証明書の写しが必要）</td></tr>
                   <tr className={tr}><td className={td}>会場・時間</td><td className={td} colSpan={2}>橿原市市民活動交流広場（かしはらナビプラザ5階、大和八木駅南側）。原則毎月第1土曜日の13時30分〜15時（1月は9日）。駐車場・駐輪場はありません</td></tr>
-                  <tr className={tr}><td className={td}>今後の予定</td><td className={td}>2027年1月9日・2月6日・3月6日に実施し、3月31日で終了</td><td className={td}>新規登録は12月末で終了。1月以降の婚活ルームでは新規の申込み不可。3月31日で終了</td></tr>
+                  <tr className={tr}><td className={td}>今後の予定</td><td className={td}>2027年1月9日・2月6日・3月6日に実施し、3月31日で終了</td><td className={td}>新規登録は2026年12月末で終了。2027年1月以降の婚活ルームでは新規の申込み不可。3月31日で終了</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              同じページの縁結び制度の欄には「新規登録は終了いたしました」との表示もあり、12月末までの登録の受付の扱いはページ上で判断できませんでした。登録を考えている方は、市民協働課（0744-47-0766）にお問い合わせください。終了後に代わりとなる市の相談窓口の案内は、2026年12月20日時点で掲載されていません。
+              縁結び制度の新規登録は、市のページでも「新規登録は終了いたしました」と案内されています（2027年1月1日確認）。登録済みの方の利用については、市民協働課（0744-47-0766）にお問い合わせください。終了後に代わりとなる市の相談窓口の案内は、2026年12月20日時点で掲載されていません。
             </p>
             <p className={src}>出典：<a href={ROOM_URL} {...ext}>橿原市「『かしはら婚活ルーム』終了のお知らせ」（ページID 2299、2026年12月17日更新）</a>（2026年12月20日確認）。</p>
           </div>
@@ -396,7 +396,6 @@ export default function KnowledgeKashihara() {
           <h2 className={h2}>当サイトで確認できなかった情報</h2>
           <div className={body}>
             <ul className="list-disc pl-5 space-y-2">
-              <li><strong>縁結び制度の新規登録の受付状況</strong>：市のページには「12月末で終了」と「新規登録は終了いたしました」の両方の記載があり、2026年12月20日時点で登録できるかどうかは判断できませんでした。</li>
               <li><strong>婚活ルーム終了後の市の結婚支援</strong>：2027年4月以降の相談窓口やイベントの予定は、市の公式サイトに掲載されていません。</li>
               <li><strong>市主催イベントの次回の開催</strong>：2026年11月29日の回の後の開催予定は確認できませんでした。2025年7月27日と2026年7月19日の回の参加費は、チラシが画像のため確認できていません。</li>
               <li><strong>2026年度の結婚新生活支援補助金</strong>：市の公式サイトで案内を確認できませんでした。</li>

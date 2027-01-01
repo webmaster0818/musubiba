@@ -60,7 +60,7 @@ const mm = { members: 1273, marriages: 267, omiai: 10143 };
 const mmPlan = { budget: 42605508, membersR6: 1427, membersTargetR8: 1770, membersTargetR9: 2200, marriagesR6: 200, marriagesTargetR9: 370 };
 
 // 仙台市 個票（結婚新生活支援事業・結婚支援イベント）
-const shinPlan = { budget: 140920000, households: 553, under29: 363, other: 190, appliedR7: 359, actualR7Dec: 325, rate: 46.3 };
+const shinPlan = { budget: 140920000, households: 553, under29: 363, other: 190, appliedR7: 359, actualR7Dec: 325, rate: 50.2 };
 const eventPlan = { budget: 2030000, participantsR7: 112, participantsTarget: 160, satisfactionR7: 66, pushR7: 64 };
 
 // 人口動態統計（確定数）中巻 総覧 第2表（04宮城県）から転記
@@ -120,7 +120,7 @@ const faqs = [
   },
   {
     q: "仙台市の結婚新生活支援事業はいくら補助されますか？",
-    a: "令和8年度は、夫婦ともに婚姻日の年齢が29歳以下の世帯は上限60万円、それ以外の世帯は上限30万円です。令和8年1月1日から12月31日までに婚姻届が受理され、夫婦ともに39歳以下、令和7年の夫婦の所得の合計が500万円未満、夫婦の双方または一方が仙台市に住民登録していること、夫婦の双方が市指定の講座の受講などを行っていることが主な要件です。申請受付は令和8年12月31日まで（12月に婚姻した世帯は令和9年1月31日まで）で、予算の上限に達し次第終了します。令和8年12月21日時点の予算執行率は46.3%と公表されています。",
+    a: "令和8年度は、夫婦ともに婚姻日の年齢が29歳以下の世帯は上限60万円、それ以外の世帯は上限30万円です。令和8年1月1日から12月31日までに婚姻届が受理され、夫婦ともに39歳以下、令和7年の夫婦の所得の合計が500万円未満、夫婦の双方または一方が仙台市に住民登録していること、夫婦の双方が市指定の講座の受講などを行っていることが主な要件です。令和8年11月30日までに婚姻した世帯の申請受付は令和8年12月31日で終了し、12月に婚姻した世帯は令和9年1月31日まで申請できます。予算の上限に達した場合は、期間中でも受付が終了します。令和8年12月25日時点の予算執行率は50.2%と公表されています。",
   },
   {
     q: "仙台市の婚姻件数はどのくらいですか？",
@@ -147,7 +147,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-06",
-  dateModified: "2026-12-29",
+  dateModified: "2027-01-01",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/sendai/",
 };
 
@@ -187,7 +187,7 @@ export default function KnowledgeSendai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           仙台で婚活をする方へ：県の結婚支援センター「みやマリ！」の料金と実績、仙台市の出会いイベントと結婚新生活支援、婚姻件数と未婚率
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月29日（開催日を過ぎた4件を外し、2027年1〜2月の募集に差し替え。みやマリ！の実績、仙台市の補助の申請期限と予算執行率も同日に各公式サイトで再確認）。前回更新: 2026年12月6日（みやぎ結婚支援センター「みやマリ！」の公式サイト、宮城県の結婚・婚活支援情報と交付金の個票、仙台市の結婚新生活支援事業・出会いイベント・交付金の個票・少子化の状況のページは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2027年1月1日（仙台市の結婚新生活支援事業の受付状況と予算執行率を更新）。前回更新: 2026年12月29日（開催日を過ぎた4件を外し、2027年1〜2月の募集に差し替え。みやマリ！の実績、仙台市の補助の申請期限と予算執行率も同日に各公式サイトで再確認）。前回更新: 2026年12月6日（みやぎ結婚支援センター「みやマリ！」の公式サイト、宮城県の結婚・婚活支援情報と交付金の個票、仙台市の結婚新生活支援事業・出会いイベント・交付金の個票・少子化の状況のページは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -196,7 +196,7 @@ export default function KnowledgeSendai() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>1対1のお見合いを公的な仕組みで探す場合は、仙台市青葉区にある宮城県の<strong>みやぎ結婚支援センター「みやマリ！」</strong>が窓口です。入会登録料は<strong>11,000円で2年間有効（20歳代は5,500円）</strong>、月会費・成婚料はかかりません。会員数は<strong>{mm.members.toLocaleString("ja-JP")}名</strong>、2021年11月のマッチング開始からの成婚退会は<strong>{mm.marriages}組</strong>と掲載されています（2026年11月30日現在）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>2026年12月6日時点で、<strong>仙台市が運営する結婚相談所の案内や、みやマリ！の登録料に対する仙台市の助成は確認できませんでした</strong>。市の出会いイベント「杜の都の縁結び」は、2026年12月12日の回が終了しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>仙台市の<strong>令和8年度結婚新生活支援事業</strong>は、令和8年中に婚姻した39歳以下の夫婦に住居費・引越費用などを補助し、上限は<strong>夫婦ともに29歳以下なら60万円、それ以外は30万円</strong>です。申請受付は<strong>令和8年12月31日まで</strong>（12月婚姻の世帯は令和9年1月31日まで）です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>仙台市の<strong>令和8年度結婚新生活支援事業</strong>は、令和8年中に婚姻した39歳以下の夫婦に住居費・引越費用などを補助し、上限は<strong>夫婦ともに29歳以下なら60万円、それ以外は30万円</strong>です。令和8年11月30日までに婚姻した世帯の申請受付は、令和8年12月31日で終了しました。<strong>令和8年12月に婚姻した世帯は、令和9年1月31日まで申請できます</strong>。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>仙台市の婚姻件数は2019年の<strong>{sendai.m2019.toLocaleString("ja-JP")}件から2024年は{sendai.m2024.toLocaleString("ja-JP")}件</strong>（約{sendaiDrop}%減）です。民間の結婚相談所を探している方は<Link href="/area/sendai/" className="underline">仙台・宮城の結婚相談所一覧</Link>をご覧ください。<Link href="/knowledge/cost/" className="underline">当サイトが料金を確認した22社の1年総額は125,400円〜807,400円（中央値399,200円）</Link>です。</span></li>
           </ul>
         </div>
@@ -321,18 +321,18 @@ export default function KnowledgeSendai() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>講座などの要件</td><td className={td}>夫婦の双方が、市指定のライフデザイン支援講座・プレコンセプションケアに関する講座・共家事・共育て講座の受講、または医療機関での妊娠・出産に関する相談のいずれかを申請年度内に行うこと。「ふたりの未来デザインセミナー」の動画視聴とアンケート回答（1人ずつ）で満たせる</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>補助上限額</td><td className={td}>夫婦ともに婚姻日の年齢が29歳以下の世帯：60万円／それ以外の世帯：30万円</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象費用</td><td className={td}>令和8年4月1日〜12月31日に支払った住宅の賃貸借費用（家賃・共益費は3か月分まで、敷金・礼金・仲介手数料など）、住宅の購入費用（建物代のみ）、リフォーム費用、引越業者等への引越費用。12月に婚姻した世帯は令和9年1月31日までの支払いが対象。住宅手当分は差し引く</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申請</td><td className={td}>電子申請フォームから申請。受付は令和8年7月13日から12月31日まで（12月婚姻の世帯は令和9年1月31日まで）。予算の上限に達し次第終了</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申請</td><td className={td}>電子申請フォームから申請。令和8年11月30日までに婚姻した世帯の受付は終了（令和8年7月13日〜12月31日）。12月に婚姻した世帯は令和9年1月31日まで。予算の上限に達し次第終了</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>問合せ</td><td className={td}>こども若者局こども若者政策課（022-214-8442）</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              仙台市は令和8年12月21日時点の予算執行率を{shinPlan.rate}%と公表しています。市の個票によると、この事業は令和6年度に始まり、令和6年度の実績は申請{shinPlan.households}件・支出1億4,092万円でした。令和8年度は同じ実績をもとに総事業費{shinPlan.budget.toLocaleString("ja-JP")}円・新規{shinPlan.households}世帯（夫婦ともに29歳以下{shinPlan.under29}世帯・その他{shinPlan.other}世帯）を見込んでいます。令和7年度の申請は{shinPlan.appliedR7}世帯の見込み（12月までの実績{shinPlan.actualR7Dec}世帯）です。令和6年度の支出を申請件数で割ると、1世帯あたり約{perHousehold.toLocaleString("ja-JP")}円です（当サイト算出。実際の交付件数とは異なる可能性があります）。
+              仙台市は令和8年12月25日時点の予算執行率を{shinPlan.rate}%と公表しています。市の個票によると、この事業は令和6年度に始まり、令和6年度の実績は申請{shinPlan.households}件・支出1億4,092万円でした。令和8年度は同じ実績をもとに総事業費{shinPlan.budget.toLocaleString("ja-JP")}円・新規{shinPlan.households}世帯（夫婦ともに29歳以下{shinPlan.under29}世帯・その他{shinPlan.other}世帯）を見込んでいます。令和7年度の申請は{shinPlan.appliedR7}世帯の見込み（12月までの実績{shinPlan.actualR7Dec}世帯）です。令和6年度の支出を申請件数で割ると、1世帯あたり約{perHousehold.toLocaleString("ja-JP")}円です（当サイト算出。実際の交付件数とは異なる可能性があります）。
             </p>
             <p>
-              宮城県のページでは、県内19市町が同様の結婚新生活支援を実施していると案内されています。年度ごとに要件が見直されており、令和8年度から夫婦ともに講座の受講などが要件に加わりました。2026年中に婚姻した方は、講座要件を早めに満たし、申請期限の12月31日（12月婚姻の場合は1月31日）までに書類をそろえるのが目安です。
+              宮城県のページでは、県内19市町が同様の結婚新生活支援を実施していると案内されています。年度ごとに要件が見直されており、令和8年度から夫婦ともに講座の受講などが要件に加わりました。2026年12月に婚姻した方は、講座要件を満たしたうえで、申請期限の2027年1月31日までに書類をそろえる必要があります。2027年に婚姻する方向けの事業は、2027年1月1日時点で市の同じページに案内がありません。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CITY_SHINSEIKATSU_URL} {...ext}>仙台市「令和8年度仙台市結婚新生活支援事業」（2026年11月10日更新）</a>・<a href={CITY_SEMINAR_URL} {...ext}>同「ふたりの未来デザインセミナー」</a>・<a href={CITY_SHINSEIKATSU_PDF} {...ext}>同 個票「仙台市結婚新生活支援事業」（PDF）</a>・<a href={PREF_KOFUKIN_URL} {...ext}>宮城県「地域少子化対策重点推進交付金」</a>（いずれも2026年12月6日確認）。令和8年度の予算の残額は確認できませんでした。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CITY_SHINSEIKATSU_URL} {...ext}>仙台市「令和8年度仙台市結婚新生活支援事業」（2027年1月1日更新・同日確認）</a>・<a href={CITY_SEMINAR_URL} {...ext}>同「ふたりの未来デザインセミナー」</a>・<a href={CITY_SHINSEIKATSU_PDF} {...ext}>同 個票「仙台市結婚新生活支援事業」（PDF）</a>・<a href={PREF_KOFUKIN_URL} {...ext}>宮城県「地域少子化対策重点推進交付金」</a>（そのほかは2026年12月6日確認）。令和8年度の予算の残額は確認できませんでした。</p>
           </div>
         </section>
 

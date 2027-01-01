@@ -17,7 +17,7 @@ import { FEES, oneYearTotal, yen } from "@/data/fees";
 // ・1年総額＝初期費用＋月会費×12＋成婚料（お見合いごとの費用は含まない）。当サイト算出（コード内で計算）
 // ・周辺の6件：当サイトの相談所データベース data-agencies-tokyo.json（Googleマップの公開情報、2026-08-18 取得）で所在地が南青山・北青山・神宮前、かつ個別ページがある12件のうち、
 //   所在地を公式（自社またはIBJ）で確認できた8件から、上の表と重複するマリーミー・La.La.塾を除いたもの。確認できなかった4件は掲載しない
-//   料金：ナレソメ予備校 naresome.co.jp/yobiko/plan、サンマリー東京 sunmarry0909.com/course、エクセレンス青山 excellence-aoyama.jp/price.html、ボヌー・シャンス bonheur-chance.com/course、ALL愛NEED all-ai-need.com/plan-2-2
+//   料金：ナレソメ予備校 naresome.co.jp/yobiko/plan/basic（2027-01-01 改定後の値に更新。旧 225,500／14,300／187,000）、サンマリー東京 sunmarry0909.com/course、エクセレンス青山 excellence-aoyama.jp/price.html、ボヌー・シャンス bonheur-chance.com/course、ALL愛NEED all-ai-need.com/plan-2-2
 // ・大手7社の店舗：各社公式の店舗一覧
 // ・都の交流イベント「表参道de縁結び」：東京都のチラシPDF（2026-04-24）とTOKYOふたりSTORYのイベントカレンダー
 // ・TOKYO縁結び：TOKYOふたりSTORY（登録料・入会条件・累計入会申込数・よくあるご質問・会員データPDF・お試し結婚相談）
@@ -99,7 +99,7 @@ const ibjFeeCount = omotesando.filter((s) => s.feeSrc === "IBJ公式").length;
 
 // 最寄りが表参道駅以外の相談所（当サイトのデータベース収録分のうち所在地を公式で確認できたもの）
 const nearby = [
-  { slug: "結婚相談所ナレソメ予備校-4de6", name: "ナレソメ予備校", place: "北青山3丁目", walk: "外苑前駅 徒歩2分", placeUrl: `${IBJ}/17054/`, plan: "Basicプラン", initial: 225500, monthly: 14300, success: 187000, omiai: "2,200円/件（ナレソメ内は無料）", feeUrl: "https://naresome.co.jp/yobiko/plan" },
+  { slug: "結婚相談所ナレソメ予備校-4de6", name: "ナレソメ予備校", place: "北青山3丁目", walk: "外苑前駅 徒歩2分", placeUrl: `${IBJ}/17054/`, plan: "Basicプラン（30歳以上が対象）", initial: 231000, monthly: 17600, success: 198000, omiai: "2,200円/件（ナレソメ内は無料）", feeUrl: "https://naresome.co.jp/yobiko/plan/basic" },
   { slug: "ALL愛NEED-0927", name: "ALL愛NEED", place: "神宮前6丁目", walk: "明治神宮前駅 徒歩2分", placeUrl: `${IBJ}/54675/`, plan: "ベーシックコース", initial: 88000, monthly: 11000, success: 242000, omiai: "0円", feeUrl: "https://all-ai-need.com/plan-2-2/" },
   { slug: "BOOKLove結婚相談所-de79", name: "BOOKLove結婚相談所", place: "神宮前6丁目", walk: "渋谷駅 徒歩3分", placeUrl: `${IBJ}/16500/`, plan: null, initial: 0, monthly: 0, success: 0, omiai: "", feeUrl: "https://tenro-in.com/event/364938/" },
   { slug: "結婚相談所エクセレンス青山-8db1", name: "エクセレンス青山", place: "南青山2丁目", walk: "青山一丁目駅 5番出口 徒歩4分", placeUrl: "https://www.excellence-aoyama.jp/profile.html", plan: "スタンダードコース", initial: 55000, monthly: 7700, success: 220000, omiai: "男性8,800円・女性5,500円/回", feeUrl: "https://www.excellence-aoyama.jp/price.html" },
@@ -181,7 +181,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-16",
-  dateModified: "2026-12-16",
+  dateModified: "2027-01-01",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/omotesando/",
 };
 
@@ -215,7 +215,7 @@ export default function KnowledgeOmotesando() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           表参道の結婚相談所：表参道駅が最寄りの{omotesando.length}件の料金と場所、青山・神宮前の相談所と公的支援
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月16日（相談所の所在地・料金は各社の公式サイトとIBJ公式サイト、公的支援は東京都・港区・渋谷区の公式サイトで同日に確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2027年1月1日（ナレソメ予備校の料金を同日からの新料金に更新）。前回更新: 2026年12月16日（相談所の所在地・料金は各社の公式サイトとIBJ公式サイト、公的支援は東京都・港区・渋谷区の公式サイトで同日に確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -297,7 +297,7 @@ export default function KnowledgeOmotesando() {
           <h2 className={h2}>外苑前・青山一丁目・明治神宮前・渋谷駅側の相談所</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>
-              当サイトに個別ページがあり、南青山・北青山・神宮前の所在地を公式サイトで確認できた相談所のうち、最寄りが表参道駅以外の{nearby.length}件です。料金の選び方と1年総額の計算方法は、上の表と同じです。
+              当サイトに個別ページがあり、南青山・北青山・神宮前の所在地を公式サイトで確認できた相談所のうち、最寄りが表参道駅以外の{nearby.length}件です。料金の選び方と1年総額の計算方法は、上の表と同じです。ただし、ナレソメ予備校は2027年1月1日の改定で、人数限定の勝倉専属を除く全プランが年齢別になったため、30歳以上の方が対象のBasicを載せています（29歳以下の方が対象のU29 Basicは初期費用187,000円・月会費16,500円・成婚料198,000円、1年総額{yen(187000 + 16500 * 12 + 198000)}）。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full min-w-[900px] text-sm border border-[#E5DCCF]">
@@ -325,9 +325,9 @@ export default function KnowledgeOmotesando() {
               </table>
             </div>
             <p>
-              ボヌー・シャンスには入会金0円・月会費10,000円のお試しコースもありますが、2か月以上続ける場合は本入会となるため、表には本入会のコースを載せています。エクセレンス青山のコースごとの違いは<Link href="/review/excellence-aoyama/" className="underline">エクセレンス青山のページ</Link>、2027年1月に料金改定を予定しているナレソメ予備校の新旧料金は<Link href="/review/naresome/" className="underline">ナレソメ予備校の料金</Link>のページで整理しています。
+              ボヌー・シャンスには入会金0円・月会費10,000円のお試しコースもありますが、2か月以上続ける場合は本入会となるため、表には本入会のコースを載せています。エクセレンス青山のコースごとの違いは<Link href="/review/excellence-aoyama/" className="underline">エクセレンス青山のページ</Link>、2027年1月1日に料金を改定したナレソメ予備校の新旧料金は<Link href="/review/naresome/" className="underline">ナレソメ予備校の料金</Link>のページで整理しています。
             </p>
-            <p className={note}>※掲載順は推奨順ではありません。いずれも2026年12月16日に公式サイトで確認。金額は税込です。</p>
+            <p className={note}>※掲載順は推奨順ではありません。ナレソメ予備校の料金は2027年1月1日、そのほかは2026年12月16日に公式サイトで確認。金額は税込です。</p>
           </div>
         </section>
 

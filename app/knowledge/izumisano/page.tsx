@@ -130,7 +130,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-13",
-  dateModified: "2026-12-13",
+  dateModified: "2027-01-01",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/izumisano/",
 };
 
@@ -170,7 +170,7 @@ export default function KnowledgeIzumisano() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           泉佐野市で婚活をする方へ：市公式の婚活マッチングサイト「さの恋」、結婚新生活支援補助金、大阪府の「なにわ縁結び」、婚姻件数と未婚率
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月13日（泉佐野市の「婚活支援について」の各ページと令和8年度実施計画書、さの恋の公式サイト、なにわ縁結びの料金プラン・入会について、大阪府の結婚支援のページは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2027年1月1日（ライフプランセミナーの申込み終了を反映）。前回更新: 2026年12月13日（泉佐野市の「婚活支援について」の各ページと令和8年度実施計画書、さの恋の公式サイト、なにわ縁結びの料金プラン・入会について、大阪府の結婚支援のページは、同日に各公式サイトで確認。婚姻件数は人口動態統計、未婚率は令和2年国勢調査から算出）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -197,7 +197,7 @@ export default function KnowledgeIzumisano() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={SANOKOI_CITY_URL} {...ext}>婚活マッチングサイト「さの恋」</a><br />泉佐野市（サイト運営：株式会社リーディ）</td><td className={td}>AIによるお相手の推薦と、サイト上でのお見合い申込み。お見合いの日程・場所は市の職員が調整</td><td className={td}>今年度（2027年3月31日まで）無料。成婚特典としてさのぽ10万ポイント（条件あり）</td><td className={td}>20歳以上の独身で、泉佐野市に在住・在勤し定住予定の方、または将来泉佐野市への移住を予定している方。スマートフォンまたはパソコンが必要</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={SANOKOI_CITY_URL} {...ext}>市主催の婚活イベント</a><br />泉佐野市</td><td className={td}>独身男女を対象とした出会いの場。令和7年度は婚活バスツアーを2回開催</td><td className={td}>記載なし（イベントごとに異なる）</td><td className={td}>令和8年度は第一弾が終了し、第二弾を今年度中に予定（詳細は未公表）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={SHINSEIKATSU_URL} {...ext}>泉佐野市結婚新生活支援事業</a><br />泉佐野市</td><td className={td}>新婚世帯の住居費（購入費・家賃・敷金・礼金など）と引越し費用を補助</td><td className={td}>上限60万円（夫婦ともに29歳以下）、上限30万円（30〜39歳）</td><td className={td}>夫婦ともに39歳以下、令和7年中の夫婦の所得合計500万円未満、市内の住居への転入（転居）、講座動画の閲覧など</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={SEMINAR_URL} {...ext}>ライフプランセミナー</a><br />泉佐野市・貝塚市（共同開催）</td><td className={td}>ライフプランナーによるグループワーク形式のセミナー</td><td className={td}>無料</td><td className={td}>18〜39歳の市内在住・在勤・在学の方。定員40名（抽選）・申込みは2026年12月31日まで</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={SEMINAR_URL} {...ext}>ライフプランセミナー</a><br />泉佐野市・貝塚市（共同開催）</td><td className={td}>ライフプランナーによるグループワーク形式のセミナー</td><td className={td}>無料</td><td className={td}>18〜39歳の市内在住・在勤・在学の方。定員40名（抽選）。申込みは2026年12月31日で締め切られ、2027年1月7日に抽選が行われます</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={NANIWA_URL} {...ext}>なにわ縁結び</a><br />大阪府・一般社団法人日本結婚相談協会（JBA）</td><td className={td}>JBAマリッジシステムによる条件検索・AIマッチングと、結婚カウンセラーによるオンラインでのサポート</td><td className={td}>登録料38,500円（29歳以下27,500円）・2年間。月会費0円。お見合い料・成婚料は別途</td><td className={td}>20歳以上の独身で、大阪府内に在住・在勤・在学または今後移住する意思のある方</td></tr>
                 </tbody>
               </table>
@@ -255,7 +255,7 @@ export default function KnowledgeIzumisano() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>会場</td><td className={td}>ザ・ジョージアンテラス パーティ会場（泉佐野市りんくう往来北1-16）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>内容</td><td className={td}>貝塚市との共同開催。ソニー生命保険株式会社のライフプランナーを講師に、仮想の家族の進学・住宅購入・生活費などを整理するグループワーク</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象・定員</td><td className={td}>18〜39歳（1987年4月2日〜2009年4月1日生まれ）の市内在住・在勤・在学の方。40名（定員を超える場合は2027年1月7日に抽選）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込み・費用</td><td className={td}>2026年12月1日〜12月31日に申請フォームから。無料</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>申込み・費用</td><td className={td}>2026年12月1日〜12月31日に申請フォームで受付（受付終了）。無料。抽選の結果は、応募者全員にメールで通知されます</td></tr>
                 </tbody>
               </table>
             </div>

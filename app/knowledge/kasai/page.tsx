@@ -66,7 +66,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "加西市が開く婚活イベントはありますか？",
-    a: "加西市・丹波市・多可町の2市1町による合同恋活イベントが、2027年3月7日（日）13時〜16時に多可町の「あすみる」で初めて開かれます。対象は概ね20〜39歳の独身男女で、将来3市町への移住定住を考えている方です。定員は男女各12名（申込多数の場合は抽選）、参加費は無料です。申込期間は2027年1月1日（金）〜2月14日（日）で、申込フォームは1月1日に公開されます（2026年11月28日時点の加西市の案内による）。",
+    a: "加西市・丹波市・多可町の2市1町による合同恋活イベントが、2027年3月7日（日）13時〜16時に多可町の「あすみる」で初めて開かれます。対象は概ね20〜39歳の独身男女で、将来3市町への移住定住を考えている方です。定員は男女各12名（申込多数の場合は抽選）、参加費は無料です。申込期間は2027年1月1日（金）〜2月14日（日）で、加西市のページに申込フォームへのリンクが掲載されています（2027年1月1日確認）。",
   },
   {
     q: "加西市に市営の結婚相談所はありますか？",
@@ -101,7 +101,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-28",
-  dateModified: "2026-11-28",
+  dateModified: "2027-01-01",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/kasai/",
 };
 
@@ -131,14 +131,14 @@ export default function KnowledgeKasai() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           加西市で婚活する方へ：2市1町合同恋活イベント、市内で開かれた婚活の催し、新婚世帯向けの補助制度と民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月28日（加西市の事業・補助制度・統計は同日に加西市公式サイト、県の事業は兵庫県公式サイト、県のセンターのイベントと補助自治体はひょうご出会いサポートセンター公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2027年1月1日（合同恋活イベントの申込期間の開始を反映）。前回の確認: 2026年11月28日（加西市の事業・補助制度・統計は同日に加西市公式サイト、県の事業は兵庫県公式サイト、県のセンターのイベントと補助自治体はひょうご出会いサポートセンター公式サイトで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />加西市の公的な支援は、2市1町の合同恋活イベントと新婚世帯の住まいの補助が中心です
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>加西市・丹波市・多可町の2市1町による<strong>合同恋活イベント</strong>が、<strong>2027年3月7日（日）</strong>に多可町で初めて開かれます。概ね20〜39歳の独身男女が対象で、<strong>男女各12名・参加費無料</strong>、申込みは2027年1月1日〜2月14日です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>加西市・丹波市・多可町の2市1町による<strong>合同恋活イベント</strong>が、<strong>2027年3月7日（日）</strong>に多可町で初めて開かれます。概ね20〜39歳の独身男女が対象で、<strong>男女各12名・参加費無料</strong>、申込期間は<strong>2027年1月1日〜2月14日</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>結婚後の住まいについては、<strong>新婚世帯向け家賃補助（月額上限12,000円・最長36か月・所得制限なし）</strong>と、<strong>結婚新生活支援（上限30万円、夫婦とも29歳以下は60万円）</strong>が用意されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市が運営する1対1の結婚相談窓口と、ひょうご出会いサポートセンターの<strong>登録料補助</strong>は、2026年11月28日時点で確認できませんでした。継続的な紹介を受ける公的な手段は、県のセンター（はばタン会員 年5,000円）が中心です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>市の統計書では、加西市に本籍を置く方の婚姻数は平成27年の626から令和6年の513に、合計特殊出生率は1.35から1.05に下がっています。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜807,400円です。</span></li>
@@ -160,16 +160,16 @@ export default function KnowledgeKasai() {
                   <tr className="border-t border-[#E5DCCF] align-top"><th className={`${th} bg-[#FAF7F2] text-left`}>定員</th><td className={td}>男女各12名（計24名）。申込多数の場合は抽選</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><th className={`${th} bg-[#FAF7F2] text-left`}>内容</th><td className={td}>自己紹介、ミニゲーム大会、1対1トークタイムなど。マッチング結果は当日、個別に封筒でお知らせ（結果の公表なし）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><th className={`${th} bg-[#FAF7F2] text-left`}>参加費</th><td className={td}>無料（飲み物の提供はないため必要に応じて持参）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><th className={`${th} bg-[#FAF7F2] text-left`}>申込期間</th><td className={td}>2027年1月1日（金）〜2月14日（日）。申込フォームは1月1日から公開</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><th className={`${th} bg-[#FAF7F2] text-left`}>申込期間</th><td className={td}>2027年1月1日（金）〜2月14日（日）。加西市のページに掲載の申込フォームから</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><th className={`${th} bg-[#FAF7F2] text-left`}>持参物</th><td className={td}>顔写真付きの本人確認書類（マイナンバーカード・運転免許証など）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><th className={`${th} bg-[#FAF7F2] text-left`}>問合せ先</th><td className={td}>加西市 まちづくり課（0790-42-8706）／丹波市 こども福祉課（0790-88-5750）／多可町 定住促進課（0795-32-4776）</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
-              2026年11月28日時点では申込受付前です。会場は加西市内ではなく多可町の施設です。対象が「移住定住を考えている方」とされているため、3市町以外にお住まいの方も、条件に当てはまるかどうかを問合せ先でご確認のうえお申し込みください。
+              2027年1月1日に申込期間に入りました。会場は加西市内ではなく多可町の施設です。対象が「移住定住を考えている方」とされているため、3市町以外にお住まいの方も、条件に当てはまるかどうかを問合せ先でご確認のうえお申し込みください。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CITY_KOIKATSU_URL} {...ext}>加西市「加西市・丹波市・多可町合同恋活イベントを開催します！！」（2026年11月26日更新）</a>（2026年11月28日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={CITY_KOIKATSU_URL} {...ext}>加西市「加西市・丹波市・多可町合同恋活イベントを開催します！！」（2026年11月26日更新）</a>（2027年1月1日確認）。</p>
           </div>
         </section>
 

@@ -14,13 +14,15 @@ import AuthorBox from "@/components/AuthorBox";
 // 2026-12-28（12:00成長）: 公式9ページを再照合。合同無料相談会（1/30・2/20）を追加し、はじめての窓口の予約フォームに相談内容の欄がない点を是正。
 // 合同無料相談会の記載は 2027-02-20 の開催後に見直す。ウェブ検索と公式YouTubeの確認は 12/17 のまま。
 const CHECKED = "2026年12月28日";
+// 2027-01-01：公式のキャンペーンページは「2026年9月1日〜12月31日」のまま（延長・次回の案内なし）。祝い金の記載を、無料相談の対象期間の終了に合わせて更新
+const CAMPAIGN_CHECKED = "2027年1月1日";
 const SEARCH_CHECKED = "2026年12月17日";
 const BASE = "https://koisapo-college.jp/minaoshi";
 
 export const metadata: Metadata = {
   title: "結婚相談所見直しの窓口・はじめての窓口の口コミ・評判｜運営会社と無料の理由【2026年12月確認】",
   description:
-    "結婚相談所見直しの窓口とはじめての窓口（運営はどちらも株式会社コイサポ）の口コミ・評判を、公式サイトで確認しました。公式「利用者の声」20件の内訳、相談料0円の理由、認定相談所の仕組み、12月末までの祝い金を整理しています。",
+    "結婚相談所見直しの窓口とはじめての窓口（運営はどちらも株式会社コイサポ）の口コミ・評判を、公式サイトで確認しました。公式「利用者の声」20件の内訳、相談料0円の理由、認定相談所の仕組み、2026年12月末で無料相談の対象期間を終えた祝い金の条件を整理しています。",
   alternates: { canonical: "/review/minaoshi-madoguchi/" },
 };
 
@@ -73,8 +75,8 @@ const faqs = [
     a: "公式サイトでは、認定相談所6社と1社8分ずつ話せる「合同無料相談会」を2027年1月30日（土）と2月20日（土）に開催すると案内されています。オンライン（Zoom）で参加費は無料、各日2部制・定員12名、申込みは公式LINEからです（2026年12月28日確認）。",
   },
   {
-    q: "成婚退会祝い金3万円はどのような条件ですか？",
-    a: "公式のキャンペーンページでは、2026年9月1日〜12月31日に無料相談を受け、同社経由で対象の認定相談所に入会し、成婚退会した方に30,000円を贈ると記載されています。期間は無料相談を受ける期間で、12月中に成婚退会する必要はありません。入会期限・申請期限・必要書類などの詳細条件は「正式決定後に反映」とされています（2026年12月28日確認）。",
+    q: "成婚退会祝い金3万円はどのような条件でしたか？",
+    a: "公式のキャンペーンページでは、2026年9月1日〜12月31日に無料相談を受け、同社経由で対象の認定相談所に入会し、成婚退会した方に30,000円を贈ると記載されています。期間は無料相談を受ける期間のため、期間中に相談を受けた方は、2027年以降に成婚退会しても対象です。入会期限・申請期限・必要書類などの詳細条件は「正式決定後に反映」とされています。2027年1月以降に無料相談を受ける方向けの祝い金は、2027年1月1日時点で公式のキャンペーンページに案内がありません。",
   },
 ];
 
@@ -109,7 +111,7 @@ export default function MinaoshiMadoguchiReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           結婚相談所見直しの窓口・はじめての窓口の口コミ・評判｜運営会社と無料で相談できる理由
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CHECKED}（内容は同日に<a href={`${BASE}/`} target="_blank" rel="noopener noreferrer" className="underline">公式サイト</a>で確認）／当ページは提携広告（PR）を含みます</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CAMPAIGN_CHECKED}（祝い金の対象期間の終了を反映。そのほかの内容は{CHECKED}に<a href={`${BASE}/`} target="_blank" rel="noopener noreferrer" className="underline">公式サイト</a>で確認）／当ページは提携広告（PR）を含みます</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -213,7 +215,7 @@ export default function MinaoshiMadoguchiReview() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">1.</span><span><strong>公式に記載されていること</strong>：相談料・紹介料は無料、紹介先の相談所から紹介・入会・成婚に応じた成果報酬は受け取っていない、結婚相談所は運営していない（利用規約第7条・FAQ）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">2.</span><span><strong>公式に記載がないこと</strong>：認定相談所の一覧と現在の認定社数、認定相談所が認定・掲載のために費用を支払うかどうか。認定審査の申込フォームには「今後の集客・ブランディングへの取り組み」を尋ねる項目があります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">3.</span><span><strong>紹介の範囲</strong>：認定相談所以外の相談所についても比較の相談はできますが、同社から直接紹介・取次ぎができるのは認定相談所です（はじめての窓口のFAQ）。自分で候補を持っている場合は、その相談所名を伝えて比較してもらう使い方もできます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">4.</span><span><strong>特典</strong>：2026年9月1日〜12月31日に無料相談を受け、同社経由で認定相談所に入会して成婚退会した方に、成婚退会祝い金30,000円を贈るキャンペーンを実施しています。一部の認定相談所では入会金割引などの優待もあり、併用できると記載されています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">4.</span><span><strong>特典</strong>：成婚退会祝い金30,000円のキャンペーンは、無料相談の対象期間（2026年9月1日〜12月31日）が終わりました。2027年1月以降に相談を受ける方向けの祝い金は案内されていません。一部の認定相談所では、入会金割引などの優待が案内されています（{CAMPAIGN_CHECKED}確認）。</span></li>
           </ol>
           <h3 className="text-base font-medium mb-3 text-[#2C2C2C]">「認定相談所」はどのように選ばれるか</h3>
           <p className={P}>
@@ -242,7 +244,7 @@ export default function MinaoshiMadoguchiReview() {
             </table>
           </div>
           <p className={NOTE}>
-            出典：<a href={`${BASE}/terms`} target="_blank" rel="noopener noreferrer" className="underline">利用規約</a>／<a href={`${BASE}/partner`} target="_blank" rel="noopener noreferrer" className="underline">認定相談所制度</a>／<a href={`${BASE}/campaign`} target="_blank" rel="noopener noreferrer" className="underline">キャンペーン・優待特典</a>／<a href={`${BASE}/godo-sodankai`} target="_blank" rel="noopener noreferrer" className="underline">合同無料相談会</a>（{CHECKED}確認）。祝い金の入会期限・申請期限などの詳細条件は、公式ページで「正式決定後に反映」とされています。
+            出典：<a href={`${BASE}/terms`} target="_blank" rel="noopener noreferrer" className="underline">利用規約</a>／<a href={`${BASE}/partner`} target="_blank" rel="noopener noreferrer" className="underline">認定相談所制度</a>／<a href={`${BASE}/campaign`} target="_blank" rel="noopener noreferrer" className="underline">キャンペーン・優待特典</a>／<a href={`${BASE}/godo-sodankai`} target="_blank" rel="noopener noreferrer" className="underline">合同無料相談会</a>（キャンペーン・優待特典は{CAMPAIGN_CHECKED}、そのほかは{CHECKED}確認）。祝い金の入会期限・申請期限などの詳細条件は、公式ページで「正式決定後に反映」とされています。
           </p>
         </section>
 

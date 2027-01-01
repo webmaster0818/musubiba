@@ -58,7 +58,7 @@ const subsidies = [
   {
     city: "志布志市",
     amount: "入会登録料の全額、初回更新料は5,000円",
-    cond: "市内在住で、会員登録時に20〜39歳の独身の方。令和8年1月1日〜12月31日に会員登録した方",
+    cond: "市内在住で、会員登録時に20〜39歳の独身の方。令和8年1月1日〜12月31日に会員登録した方が対象です（令和9年に登録する方向けの実施は、2027年1月1日時点で案内されていません）",
     url: "https://will424.com/dssupport/",
   },
   {
@@ -137,7 +137,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-11-19",
-  dateModified: "2026-11-19",
+  dateModified: "2027-01-01",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/kagoshima/",
 };
 
@@ -167,7 +167,7 @@ export default function KnowledgeKagoshima() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           鹿児島県の結婚相談所選び：県の「かごしま出会いサポートセンター」の料金・会員登録の条件と、民間の結婚相談所との比較
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月19日（料金・会員登録の条件・利用規約・成婚者数・市町の助成は同日にかごしま出会いサポートセンター公式サイト、鹿児島県公式サイト、各市町の公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2027年1月1日（志布志市の助成の対象期間を再確認）。前回の確認: 2026年11月19日（料金・会員登録の条件・利用規約・成婚者数・市町の助成は同日にかごしま出会いサポートセンター公式サイト、鹿児島県公式サイト、各市町の公式サイトで確認）</p>
 
         <CenterStopNotice center="kagoshima" />
 

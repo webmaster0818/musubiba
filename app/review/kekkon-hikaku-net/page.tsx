@@ -15,6 +15,8 @@ import { feeOf, feeCheckedOn } from "@/data/fees";
 // 2026-12-28（12:00成長）: 公式トップ（ロゴ18社）・FAQ・じげん会社概要・請求フォーム1画面目・おうえんネットを再照合（変更なし）。
 // 婚活支援金は公式ページが 12/25 に 2027年1月分へ更新されたため、12月分（/intro/campaign-202612）と1月分を併記。2/1 以降に見直す。
 const CHECKED = "2026年12月28日";
+// 2027-01-01：支援金ページを再確認（1月分・12/25更新のまま）。12月分の記載を外した
+const CAMPAIGN_CHECKED = "2027年1月1日"; // 婚活支援金の確認日
 const SEARCH_CHECKED = "2026年12月17日"; // ウェブ検索・知恵袋の確認日
 const SITE = "https://kekkon.kuraveil.jp";
 
@@ -111,7 +113,7 @@ export default function KekkonHikakuNetReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           結婚相談所比較ネットの口コミ・評判｜資料一括請求の仕組みと注意点
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CHECKED}（内容は同日に<a href={`${SITE}/`} target="_blank" rel="noopener noreferrer" className="underline">公式サイト</a>で確認）／当ページは提携広告（PR）を含みます</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CAMPAIGN_CHECKED}（婚活支援金の対象期間を2027年1月分に更新。そのほかの内容は{CHECKED}に<a href={`${SITE}/`} target="_blank" rel="noopener noreferrer" className="underline">公式サイト</a>で確認）／当ページは提携広告（PR）を含みます</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -121,7 +123,7 @@ export default function KekkonHikakuNetReview() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>どのようなサービスか</strong>：複数の結婚相談所のパンフレットを無料で一括請求できるサイトです。運営は東証プライム上場の<strong>株式会社じげん</strong>で、公式には「サービス開始から18年間」と記載されています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>請求できる相談所</strong>：公式トップのロゴは<strong>18社</strong>で、うち8社は当サイトでもレビューを掲載しています（<a href="#companies" className="underline text-[#A08447]">一覧</a>）。IBJメンバーズ・オーネットなど、掲載されていない大手もあります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミ・評判</strong>：口コミサイトへの投稿は確認できず、Q&Aサイトに質問が1件ありました。主な関心は請求後の電話で、公式FAQでも<strong>相談所から確認の電話がある場合がある</strong>と案内されています（<a href="#points" className="underline text-[#A08447]">良い点・注意点</a>）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：結婚相談所を数社に絞る前に、料金表やキャンペーンを資料で見比べたい方に適しています。2026年12月中と2027年1月中の請求は、入会・3か月活動などの条件を満たすと婚活支援金（最大10万円）の対象になります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：結婚相談所を数社に絞る前に、料金表やキャンペーンを資料で見比べたい方に適しています。2027年1月中の請求は、入会・3か月活動などの条件を満たすと婚活支援金（最大10万円）の対象になります。</span></li>
           </ul>
           <p className={`${NOTE} mt-4`}>※本ページの内容は公式サイトの表記にもとづきます（{CHECKED}確認）。ご利用前に、公式サイトにて最新情報をご確認ください。</p>
         </div>
@@ -242,7 +244,7 @@ export default function KekkonHikakuNetReview() {
             <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
               <tbody>
                 {[
-                  ["対象期間", "2026年12月1日〜12月31日、または2027年1月1日〜1月31日に資料請求か無料カウンセリング予約をした方（募集ページは月ごとに分かれています）"],
+                  ["対象期間", "2027年1月1日〜1月31日に資料請求か無料カウンセリング予約をした方（募集ページは月ごとに分かれています。2026年12月分の条件は、公式の「過去のキャンペーン情報」に掲載されています）"],
                   ["【A】3万円", "請求日から3か月以内にその相談所へ入会し、1か月以内に入会申請、3か月活動後に申請（資料請求日から7か月以内）"],
                   ["【B】最大7万円", "成婚退会後に成婚レポートを回答・申請（顔写真の掲載可否で金額が変わる）"],
                   ["主な条件", "入会した相談所への初回の問い合わせであること／入会契約書・活動証明の画像の提出／アンケート回答の匿名公開への同意"],
@@ -257,7 +259,7 @@ export default function KekkonHikakuNetReview() {
             </table>
           </div>
           <p className={NOTE}>
-            出典：<a href={`${SITE}/intro/campaign`} target="_blank" rel="noopener noreferrer" className="underline">婚活支援金について（2027年1月分・2026年12月25日更新）</a>／<a href={`${SITE}/intro/campaign-202612`} target="_blank" rel="noopener noreferrer" className="underline">2026年12月分</a>（{CHECKED}確認）。当選しなかった方への通知はないとされています。期間・金額は変わることがあるため、請求前に公式ページでご確認ください。
+            出典：<a href={`${SITE}/intro/campaign`} target="_blank" rel="noopener noreferrer" className="underline">婚活支援金について（2027年1月分・2026年12月25日更新）</a>／<a href={`${SITE}/intro/campaign-202612`} target="_blank" rel="noopener noreferrer" className="underline">2026年12月分（過去のキャンペーン情報）</a>（1月分は{CAMPAIGN_CHECKED}、12月分は{CHECKED}確認）。当選しなかった方への通知はないとされています。期間・金額は変わることがあるため、請求前に公式ページでご確認ください。
           </p>
         </section>
 

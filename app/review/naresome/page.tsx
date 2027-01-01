@@ -25,10 +25,17 @@ import { FEES, feeCheckedOn, feeOf, oneYearTotal, yen } from "@/data/fees";
 // ■ 入会条件：/yobiko/qa（年齢制限・入塾の見送り）、/yobiko/service/flow（必要書類）。会社情報：/company/ 。加盟番号・営業時間・定休日：https://www.ibjapan.com/area/tokyo/17054/
 // ■ 確認できなかったこと：新プランの初期費用の内訳、既存会員への新料金の適用、プラン変更時の差額、休会制度の内容、会員規約の全文、分割払いの可否。
 
-const CHECKED = "2026年12月16日";
+// 2027-01-01：改定日を迎えたため、新プランを主に書き換え。公式の料金ページ（/yobiko/plan/standard・basic・katsukura）・初期費用詳細・お知らせ・ナレソメノート・
+// 活動の流れ・よくあるご質問・特商法表記・会社情報・ファッションコンサル（/studio/fc/）を同日に再取得。新プランの初期費用の内訳が公開されたため追記し、お見合い練習を 11,000→16,500円に是正。
+// 旧プランは公式の料金ページから外れたため、12/16 に確認した値のまま残す（12/31 までに問い合わせた方が 1/31 まで選べるため）。2027-02-01 以降に旧プランの表を整理する。IBJの相談所ページは 12/16 の確認のまま。
+const CHECKED = "2027年1月1日";
+const OLD_CHECKED = "2026年12月16日";
 const URL_NEWS = "https://naresome.co.jp/2026/12/11/1360/";
 const URL_NOTE = "https://naresome.co.jp/note/naresome-plan-revision-202701/";
-const URL_PLAN = "https://naresome.co.jp/yobiko/plan";
+const URL_PLAN = "https://naresome.co.jp/yobiko/plan/standard";
+const URL_PLAN_BASIC = "https://naresome.co.jp/yobiko/plan/basic";
+const URL_PLAN_KATSUKURA = "https://naresome.co.jp/yobiko/plan/katsukura";
+const URL_FASHION = "https://naresome.co.jp/studio/fc/";
 const URL_INITIAL = "https://naresome.co.jp/yobiko/plan/initial-cost";
 const URL_FLOW = "https://naresome.co.jp/yobiko/service/flow";
 const URL_QA = "https://naresome.co.jp/yobiko/qa";
@@ -77,7 +84,7 @@ const pairs: { who: string; from: Plan; to: Plan }[] = [
   { who: "全員（人数限定）", from: current.katsukura, to: next.katsukura },
 ];
 
-// 初期費用の内訳（現行）。入会金55,000円・登録料55,000円は全プラン共通
+// 初期費用の内訳（新プラン。公式「初期費用詳細」）。入会金55,000円・登録料55,000円は全プラン共通
 const ADMISSION = 55000;
 const REGISTER = 55000;
 
@@ -91,39 +98,38 @@ const medianTotal = others.length % 2 ? others[mid].total : (others[mid - 1].tot
 const peerSlugs = ["zwei", "partner-agent", "folli-partner", "sunmarie", "musbell", "ibj-members"];
 const compareRows = [
   ...peerSlugs.map((slug) => ({ name: feeOf(slug).name, href: `/review/${slug}/`, monthly: feeOf(slug).monthlyText, total: oneYearTotal(slug), note: `${feeCheckedOn(slug)}確認` })),
-  ...[current.basic, current.shikkari].map((p) => ({ name: `ナレソメ予備校 ${p.name}（現行）`, href: "", monthly: `月会費${yen(p.monthly)}`, total: total(p, 12, 0), note: `${CHECKED}確認` })),
-  ...[next.basic, next.standard].map((p) => ({ name: `ナレソメ予備校 ${p.name}（新プラン）`, href: "", monthly: `月会費${yen(p.monthly)}`, total: total(p, 12, 0), note: `${CHECKED}確認` })),
+  ...[next.u29Basic, next.basic, next.u29Standard, next.standard].map((p) => ({ name: `ナレソメ予備校 ${p.name}`, href: "", monthly: `月会費${yen(p.monthly)}`, total: total(p, 12, 0), note: `${CHECKED}確認` })),
 ]
   .filter((r): r is typeof r & { total: number } => r.total !== null)
   .sort((a, b) => a.total - b.total);
 
 export const metadata: Metadata = {
-  title: "ナレソメ予備校の料金｜入会金・月会費・成婚料と1年総額、2027年1月改定の新旧プラン比較",
+  title: "ナレソメ予備校の料金｜入会金・月会費・成婚料と1年総額【2027年1月からの新5プラン】",
   description:
-    "ナレソメ予備校の料金を公式サイトで確認しました。現行7プランは月会費14,300〜22,000円、成婚料187,000〜330,000円です。2027年1月1日からの新5プランの料金、現行と新料金のどちらが適用されるかの条件、1年総額、解約時の返金の記載を整理しています。",
+    "ナレソメ予備校の2027年1月1日からの料金を公式サイトで確認しました。新5プランは初期費用187,000〜440,000円（うち入会金55,000円）、月会費16,500〜33,000円、成婚料198,000〜440,000円です。1年総額、旧プランとの差、解約時の返金の記載も整理しています。",
   alternates: { canonical: "/review/naresome/" },
 };
 
 const faqs = [
   {
     q: "ナレソメ予備校の入会金はいくらですか？",
-    a: "現行プランの入会金は全プラン55,000円です。このほかに登録料55,000円と初期活動サポート料がかかり、これらを合わせた初期費用は170,500円〜330,000円です（税込）。2027年1月1日からの新プランの初期費用は187,000円〜440,000円ですが、入会金などの内訳は公式サイトでは確認できませんでした（2026年12月16日時点）。",
+    a: "入会金は全プラン55,000円です。このほかに登録料55,000円と初期活動サポート費がかかり、これらを合わせた初期費用は、U29 Basicの187,000円から勝倉専属の440,000円までです（税込・2027年1月1日確認）。",
   },
   {
-    q: "2027年1月に入会する場合、現行料金は適用されますか？",
-    a: "2026年12月31日23時59分までに無料面談フォームから問い合わせ、2027年1月31日までに入会の意思を表明した場合は、現行プランで申し込めます。基準は入会日ではなく問い合わせの日時です。無料面談が2027年1月以降になっても差し支えなく、意思の表明はメールでも可能とされています。2027年1月1日0時以降に問い合わせた場合は、新プランのみとなります。",
+    q: "2027年1月以降に入会する場合、旧料金は適用されますか？",
+    a: "2027年1月1日0時以降に問い合わせた方は、新プランのみとなります。2026年12月31日23時59分までに無料面談フォームから問い合わせた方は、2027年1月31日までに入会の意思を表明すれば、旧プランでも申し込めると案内されています。基準は入会日ではなく問い合わせの日時です。無料面談が1月以降になっても差し支えなく、意思の表明はメールでも可能とされています。",
   },
   {
     q: "1年活動して成婚した場合の総額はいくらですか？",
-    a: `当サイトの計算では、IBJの他の相談所の会員とのお見合いを10件とした場合、現行のしっかり婚活プランは${yen(total(current.shikkari, 12, 10))}、Basicプランは${yen(total(current.basic, 12, 10))}です。新プランのStandardは${yen(total(next.standard, 12, 10))}、Basicは${yen(total(next.basic, 12, 10))}です。初期費用・月会費12か月分・お見合い料・成婚料の合計で、写真撮影や追加オプションの費用は含みません。`,
+    a: `当サイトの計算では、IBJの他の相談所の会員とのお見合いを10件とした場合、30歳以上の方が対象のStandardは${yen(total(next.standard, 12, 10))}、Basicは${yen(total(next.basic, 12, 10))}、29歳以下の方が対象のU29 Standardは${yen(total(next.u29Standard, 12, 10))}、U29 Basicは${yen(total(next.u29Basic, 12, 10))}です。初期費用・月会費12か月分・お見合い料・成婚料の合計で、写真撮影や追加オプションの費用は含みません。`,
   },
   {
     q: "お見合い料は毎回かかりますか？",
-    a: "ナレソメ予備校の会員同士のお見合いは、現行・新プランとも無料です。IBJの他の相談所の会員とのお見合いは、プランにより1件1,650円または2,200円です。現行の子うさぎプラン・チェリープラン・モテコンサル勝倉プランと、新プランの勝倉専属は、お見合い料が無料です。",
+    a: "ナレソメ予備校の会員同士のお見合いは、全プランで無料です。IBJの他の相談所の会員とのお見合いは、StandardとBasicが1件2,200円、U29 StandardとU29 Basicが1件1,650円です。勝倉専属はお見合い料が無料です。",
   },
   {
-    q: "BasicプランとStandardプラン（しっかり婚活プラン）の違いは何ですか？",
-    a: "主な違いは専任の担当者の有無です。現行のBasicプランには専属プランナーがつかず、週2回の合同相談会などで相談します。月1回のフィードバック面談と担当者へのLINE相談は対象外です。しっかり婚活プランと新プランのStandardには専任の担当者がつきます。1か月に申し込める件数は、Basicが100件、しっかり婚活プランとStandardが120件です。",
+    q: "BasicプランとStandardプランの違いは何ですか？",
+    a: "主な違いは専任の担当者の有無です。Basicには専属プランナーがつかず、週2回の合同相談会で相談します。Standardには専任のプランナーがつき、LINEでの相談と月1回のフィードバック面談が含まれます。1か月に申し込める件数は、Basicが100件、Standardが120件です。U29 BasicとU29 Standardの違いも同じです。",
   },
   {
     q: "途中で解約した場合、返金はありますか？",
@@ -140,12 +146,12 @@ const faqJsonLd = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "ナレソメ予備校の料金｜現行プランと2027年1月からの新プランの比較",
-  description: "ナレソメ予備校の初期費用・月会費・お見合い料・成婚料を公式サイトで確認し、現行と2027年1月改定後の料金、適用条件、1年総額を整理しています。",
+  headline: "ナレソメ予備校の料金｜2027年1月からの新5プランと旧プランとの比較",
+  description: "ナレソメ予備校の初期費用・月会費・お見合い料・成婚料を公式サイトで確認し、2027年1月改定後の料金、旧プランとの差、適用条件、1年総額を整理しています。",
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-12-16",
-  dateModified: "2026-12-16",
+  dateModified: "2027-01-01",
   mainEntityOfPage: "https://mu-su-bi-ba.com/review/naresome/",
 };
 
@@ -200,35 +206,35 @@ export default function NaresomeFee() {
 
       <article className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
-          ナレソメ予備校の料金｜入会金・月会費・成婚料と1年総額（現行と2027年1月からの新プラン）
+          ナレソメ予備校の料金｜入会金・月会費・成婚料と1年総額（2027年1月からの新5プラン）
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CHECKED}（料金は同日に<a href={URL_PLAN} {...ext}>公式の料金プラン</a>と<a href={URL_NEWS} {...ext}>料金改定のお知らせ</a>で確認。金額はすべて税込）／当ページは提携広告（PR）を含みます</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CHECKED}（2027年1月1日の料金改定を反映。新プランの料金は同日に<a href={URL_PLAN} {...ext}>公式の料金プラン</a>と<a href={URL_NEWS} {...ext}>料金改定のお知らせ</a>で確認、旧プランの料金は{OLD_CHECKED}に確認。金額はすべて税込）／当ページは提携広告（PR）を含みます</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
-            <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />2026年12月31日までの問い合わせなら、現行料金と新料金を選べます
+            <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />2027年1月1日以降の問い合わせは、新しい5プランの料金が適用されます
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>現行料金（{currentPlans.length}プラン）</strong>：代表的なしっかり婚活プランは<strong>初期費用242,000円（うち入会金55,000円）・月会費17,600円・成婚料242,000円</strong>です。専任の担当者がつかないBasicプランは初期費用225,500円・月会費14,300円・成婚料187,000円です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>新料金（{nextPlans.length}プラン）</strong>：2027年1月1日以降の問い合わせ分から適用されます。30歳以上のStandardは<strong>初期費用264,000円・月会費18,700円・成婚料264,000円</strong>、Basicは初期費用231,000円・月会費17,600円・成婚料198,000円です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適用の基準は入会日ではなく問い合わせの日時</strong>です。2026年12月31日23時59分までに無料面談フォームから問い合わせ、2027年1月31日までに入会の意思を表明すると、現行プランも選べます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>1年で成婚した場合の総額</strong>（お見合い10件・当サイト計算）は、しっかり婚活プラン{yen(total(current.shikkari, 12, 10))}に対しStandard {yen(total(next.standard, 12, 10))}、現行Basic {yen(total(current.basic, 12, 10))}に対し新Basic {yen(total(next.basic, 12, 10))}です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>30歳以上の方の料金</strong>：専任の担当者がつくStandardは<strong>初期費用264,000円（うち入会金55,000円）・月会費18,700円・成婚料264,000円</strong>、担当者がつかず合同相談会で相談するBasicは初期費用231,000円・月会費17,600円・成婚料198,000円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>29歳以下の方の料金</strong>：U29 Standardは初期費用220,000円・月会費16,500円・成婚料264,000円、U29 Basicは初期費用187,000円・月会費16,500円・成婚料198,000円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>1年で成婚した場合の総額</strong>（お見合い10件・当サイト計算）は、Standard {yen(total(next.standard, 12, 10))}、Basic {yen(total(next.basic, 12, 10))}、U29 Standard {yen(total(next.u29Standard, 12, 10))}、U29 Basic {yen(total(next.u29Basic, 12, 10))}です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>2026年12月31日までに問い合わせた方</strong>は、2027年1月31日までに入会の意思を表明すれば、旧プランも選べます。基準は入会日ではなく、無料面談フォームからの問い合わせの日時です。</span></li>
           </ul>
         </div>
 
         <section className="mb-12">
-          <h2 className={H2}>現行料金と新料金のどちらが適用されるか</h2>
+          <h2 className={H2}>新プランと旧プランのどちらが適用されるか</h2>
           <div className="overflow-x-auto mb-4">
             <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
               <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>無料面談フォームからの問い合わせ日時</th><th className={th}>申し込めるプラン</th><th className={th}>条件</th></tr></thead>
               <tbody>
-                <tr className="border-t border-[#E5DCCF]"><td className={`${td} font-medium`}>2026年12月31日（木）23時59分まで</td><td className={td}>現行プランまたは新プラン</td><td className={td}>現行プランを選ぶ場合は、2027年1月31日（日）までに入会の意思を表明する（メールでも可）</td></tr>
                 <tr className="border-t border-[#E5DCCF]"><td className={`${td} font-medium`}>2027年1月1日（金）0時00分以降</td><td className={td}>新プランのみ</td><td className={td}>—</td></tr>
+                <tr className="border-t border-[#E5DCCF]"><td className={`${td} font-medium`}>2026年12月31日（木）23時59分まで</td><td className={td}>旧プランまたは新プラン</td><td className={td}>旧プランを選ぶ場合は、2027年1月31日（日）までに入会の意思を表明する（メールでも可）</td></tr>
               </tbody>
             </table>
           </div>
           <p className={P}>
-            年内に問い合わせていれば、無料面談が2027年1月以降になっても現行プランで申し込めます。重要事項の説明が1月中に完了しているかどうかは問われません。ただし、公式の例では、12月31日までに問い合わせ、1月15日に無料相談、2月1日に意思を表明した場合は、期限を過ぎているため現行プランでは入会できないとされています。
+            2026年中に問い合わせを済ませた方は、無料面談が2027年1月以降になっても旧プランで申し込めます。重要事項の説明が1月中に完了しているかどうかは問われません。ただし、公式の例では、12月31日までに問い合わせ、1月15日に無料相談、2月1日に意思を表明した場合は、期限を過ぎているため旧プランでは入会できないとされています。
           </p>
           <p className={P}>
             すでに入会している会員の月会費や成婚料が新料金に変わるかどうかは、公式サイトでは確認できませんでした。活動中の方は、担当者または問い合わせ窓口にご確認ください。
@@ -237,41 +243,42 @@ export default function NaresomeFee() {
         </section>
 
         <section className="mb-12">
-          <h2 className={H2}>現行プランの料金（{currentPlans.length}プラン）</h2>
-          <PlanTable plans={currentPlans} />
-          <p className={NOTE}>※税込。申受け（相手からの申し込みを受けること）は全プラン無制限です。お見合い料がかかるプランも、ナレソメ予備校の会員同士のお見合いは無料です。出典：<a href={URL_PLAN} {...ext}>公式「料金プラン」</a>の料金一覧表（{CHECKED}確認）。</p>
+          <h2 className={H2}>新プランの料金（2027年1月から・{nextPlans.length}プラン）</h2>
+          <p className={P}>新プランは「29歳以下か30歳以上か」と「専任の仲人がつくか、合同相談会で相談するか」の2つの軸で整理されています。年齢は入会時点で判定されます。勝倉専属は人数限定の特別プランです。</p>
+          <PlanTable plans={nextPlans} />
+          <p className={NOTE}>※税込。申受け（相手からの申し込みを受けること）は全プラン無制限です。ナレソメ予備校の会員同士のお見合いは全プラン無料です。出典：公式の料金プラン（<a href={URL_PLAN} {...ext}>Standard・U29 Standard</a>、<a href={URL_PLAN_BASIC} {...ext}>Basic・U29 Basic</a>、<a href={URL_PLAN_KATSUKURA} {...ext}>勝倉専属</a>）、<a href={URL_NEWS} {...ext}>料金改定のお知らせ</a>（{CHECKED}確認）。</p>
 
-          <h3 className={H3}>初期費用の内訳（入会金・登録料・初期活動サポート料）</h3>
-          <p className={P}>公式サイトの「初期費用」には、入会金のほかに登録料と初期活動サポート料が含まれます。入会金と登録料は全プラン共通で各55,000円、プランによる差は初期活動サポート料によるものです。</p>
+          <h3 className={H3}>初期費用の内訳（入会金・登録料・初期活動サポート費）</h3>
+          <p className={P}>公式サイトの「初期費用」には、入会金のほかに登録料と初期活動サポート費が含まれます。入会金と登録料は全プラン共通で各55,000円、プランによる差は初期活動サポート費によるものです。</p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full min-w-[620px] text-sm border border-[#E5DCCF]">
-              <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>プラン</th><th className={th}>入会金</th><th className={th}>登録料</th><th className={th}>初期活動サポート料</th><th className={th}>初期費用の合計</th></tr></thead>
+              <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>プラン</th><th className={th}>入会金</th><th className={th}>登録料</th><th className={th}>初期活動サポート費</th><th className={th}>初期費用の合計</th></tr></thead>
               <tbody>
-                {currentPlans.map((p) => (
+                {nextPlans.map((p) => (
                   <tr key={p.name} className="border-t border-[#E5DCCF]"><td className={`${td} font-medium`}>{p.name}</td><td className={td}>{yen(ADMISSION)}</td><td className={td}>{yen(REGISTER)}</td><td className={td}>{yen(p.initial - ADMISSION - REGISTER)}</td><td className={td}>{yen(p.initial)}</td></tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className={NOTE}>※初期活動サポート料には、プロフィールの作成代行料（16,500円。勝倉プランは60,500円）、会員限定コンテンツの発行手数料、ラブスタイル診断の掲載料などが含まれます。専任の担当者がつくプランには活動開始前のスタンバイ面談料も含まれます。出典：<a href={URL_INITIAL} {...ext}>公式「初期費用詳細」</a>（{CHECKED}確認）。</p>
+          <p className={NOTE}>※初期活動サポート費には、婚活プロフィールの作成代行（22,000円。勝倉専属は115,500円）、会員限定コンテンツの発行手数料（22,000円）、ラブスタイル診断の掲載（22,000円）、追加コンテンツの発行手数料などが含まれます。専任の担当者がつくプランには、活動開始前のスタンバイ面談（33,000円。勝倉専属は115,500円）も含まれます。出典：<a href={URL_INITIAL} {...ext}>公式「初期費用詳細」</a>（{CHECKED}確認）。</p>
         </section>
 
         <section className="mb-12">
-          <h2 className={H2}>2027年1月からの新プランの料金（{nextPlans.length}プラン）</h2>
-          <p className={P}>新プランは「29歳以下か30歳以上か」と「専任の仲人がつくか、合同相談会で相談するか」の2つの軸で整理されています。年齢は入会時点で判定されます。勝倉専属は人数限定の特別プランです。</p>
-          <PlanTable plans={nextPlans} />
-          <p className={NOTE}>※税込。ナレソメ予備校の会員同士のお見合いは全プラン無料、申受けは無制限です。新プランの初期費用のうち入会金がいくらかは、公式サイトでは確認できませんでした。現行のドブネズミプランに対応する新プランは、公式の比較表に示されていません。出典：<a href={URL_NEWS} {...ext}>料金改定のお知らせ</a>、<a href={URL_NOTE} {...ext}>ナレソメノートの料金表（画像）</a>（{CHECKED}確認）。</p>
+          <h2 className={H2}>旧プランの料金（2026年12月31日までに問い合わせた方向け・{currentPlans.length}プラン）</h2>
+          <p className={P}>2026年12月31日までに問い合わせ、2027年1月31日までに入会の意思を表明する方が選べるプランです。公式サイトの料金プランのページは新プランに切り替わっているため、{OLD_CHECKED}に確認した金額を載せています。申し込みの前に、担当者に金額をご確認ください。</p>
+          <PlanTable plans={currentPlans} />
+          <p className={NOTE}>※税込。申受けは全プラン無制限です。お見合い料がかかるプランも、ナレソメ予備校の会員同士のお見合いは無料です。初期費用のうち入会金と登録料は、旧プランも各55,000円でした。ドブネズミプランに対応する新プランは、公式の比較表に示されていません。出典：改定前の公式「料金プラン」の料金一覧表（{OLD_CHECKED}確認）。</p>
         </section>
 
         <section className="mb-12">
-          <h2 className={H2}>現行と新プランの総額の比較（7か月・1年）</h2>
+          <h2 className={H2}>旧プランと新プランの総額の比較（7か月・1年）</h2>
           <p className={P}>
             公式サイトは、7か月活動し、ナレソメ予備校以外のIBJ会員とのお見合い10件で成婚した場合の総額を示しています。当サイトでは、同じ組み合わせで活動期間を12か月とした場合も計算しました。
           </p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full min-w-[860px] text-sm border border-[#E5DCCF]">
               <thead>
-                <tr className="bg-[#FAF7F2] text-left"><th className={th}>対象</th><th className={th}>現行 → 新プラン</th><th className={th}>7か月：現行 → 新</th><th className={th}>差額</th><th className={th}>12か月：現行 → 新（当サイト計算）</th><th className={th}>差額</th></tr>
+                <tr className="bg-[#FAF7F2] text-left"><th className={th}>対象</th><th className={th}>旧プラン → 新プラン</th><th className={th}>7か月：旧 → 新</th><th className={th}>差額</th><th className={th}>12か月：旧 → 新（当サイト計算）</th><th className={th}>差額</th></tr>
               </thead>
               <tbody>
                 {pairs.map((r) => (
@@ -288,17 +295,17 @@ export default function NaresomeFee() {
             </table>
           </div>
           <div className="space-y-3 text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            <p>30歳以上の方は、比較したいずれの組み合わせでも現行プランのほうが総額は低くなります。月会費の差があるため、しっかり婚活プランとBasicプランでは活動期間が長くなるほど差が広がります。</p>
-            <p>29歳以下の男性は、新プランのほうが低くなる場合があります。しっかり婚活プランとU29 Standardの比較では、7か月で13,200円、12か月で{yen(total(current.shikkari, 12, 10) - total(next.u29Standard, 12, 10))}、新プランが低い計算です。チェリープランとU29 Standardは7か月では同額ですが、月会費が5,500円異なるため、12か月では新プランが{yen(total(current.cherry, 12, 10) - total(next.u29Standard, 12, 10))}低くなります。年内に問い合わせた場合も新プランを選べるため、両方の見積もりを確認することをおすすめします。</p>
+            <p>30歳以上の方は、比較したいずれの組み合わせでも旧プランのほうが総額は低くなります。月会費の差があるため、しっかり婚活プランとBasicプランでは活動期間が長くなるほど差が広がります。</p>
+            <p>29歳以下の男性は、新プランのほうが低くなる場合があります。しっかり婚活プランとU29 Standardの比較では、7か月で13,200円、12か月で{yen(total(current.shikkari, 12, 10) - total(next.u29Standard, 12, 10))}、新プランが低い計算です。チェリープランとU29 Standardは7か月では同額ですが、月会費が5,500円異なるため、12か月では新プランが{yen(total(current.cherry, 12, 10) - total(next.u29Standard, 12, 10))}低くなります。2026年12月31日までに問い合わせた方は新プランも選べるため、両方の見積もりを確認することをおすすめします。</p>
           </div>
-          <p className={NOTE}>※総額＝初期費用＋月会費×活動月数＋お見合い料×10件＋成婚料。お見合い料が無料のプランは0円で計算しています。7か月の金額は<a href={URL_NOTE} {...ext}>公式の総額比較シミュレーション</a>と一致することを確認しました。活動期間は個人により異なります。公式サイトでは、成婚した会員の活動期間の中央値を6.1か月（2025年7月〜2026年6月の実績）としています。</p>
+          <p className={NOTE}>※総額＝初期費用＋月会費×活動月数＋お見合い料×10件＋成婚料。お見合い料が無料のプランは0円で計算しています。7か月の金額は<a href={URL_NOTE} {...ext}>公式の総額比較シミュレーション</a>と一致することを確認しました（{OLD_CHECKED}確認）。活動期間は個人により異なります。公式サイトでは、成婚した会員の活動期間の中央値を6.1か月（2025年7月〜2026年6月の実績）としています。</p>
         </section>
 
         <section className="mb-12">
-          <h2 className={H2}>専任の担当者がつくプランとBasicの違い</h2>
+          <h2 className={H2}>StandardとBasicの違い</h2>
           <div className="overflow-x-auto mb-4">
             <table className="w-full min-w-[600px] text-sm border border-[#E5DCCF]">
-              <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目（現行プラン）</th><th className={th}>しっかり婚活プランなど</th><th className={th}>Basic・Basic U29</th></tr></thead>
+              <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>項目</th><th className={th}>Standard・U29 Standard</th><th className={th}>Basic・U29 Basic</th></tr></thead>
               <tbody>
                 <tr className="border-t border-[#E5DCCF]"><td className={`${td} font-medium`}>専任プランナー</td><td className={td}>あり</td><td className={td}>なし</td></tr>
                 <tr className="border-t border-[#E5DCCF]"><td className={`${td} font-medium`}>活動中の相談</td><td className={td}>LINE相談（定休日の火曜日とプランナーの公休日を除く）、月1回のフィードバック面談</td><td className={td}>週2回の合同相談会</td></tr>
@@ -308,21 +315,21 @@ export default function NaresomeFee() {
               </tbody>
             </table>
           </div>
-          <p className={P}>Basicから専任の担当者がつくプランへの途中変更は、現行・新プランとも可能とされています。変更時の差額は公式サイトでは確認できませんでした。</p>
-          <h3 className={H3}>追加でかかる主なオプション料金（現行）</h3>
+          <p className={P}>Basic・U29 Basicから、担当プランナーがつくプランへの途中変更は可能とされています。変更時の差額は公式サイトでは確認できませんでした。</p>
+          <h3 className={H3}>追加でかかる主なオプション料金</h3>
           <ul className="space-y-1 text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
             <li>・ファッションコンサル：対面33,000円／オンライン22,000円／LINE対応5,500円</li>
-            <li>・お見合い・デート練習（オンライン1時間・フィードバック付）：11,000円</li>
-            <li>・プランナーとのスポット面談：6,600円（Basic・Basic U29の方はプランの変更が必要）</li>
+            <li>・お見合い・デート練習（オンライン1時間・フィードバック付）：16,500円</li>
+            <li>・プランナーとのスポット面談：6,600円（Basic・U29 Basicの方はプランの変更が必要）</li>
             <li>・学年主任（ゼミ）の追加：1ゼミ 1か月4,400円</li>
           </ul>
-          <p className={NOTE}>出典：<a href={URL_PLAN} {...ext}>公式「料金プラン」</a>、<a href={URL_NOTE} {...ext}>ナレソメノート</a>（{CHECKED}確認）。新プランでのオプション料金は、公式サイトでは確認できませんでした。</p>
+          <p className={NOTE}>出典：<a href={URL_PLAN} {...ext}>公式の料金プラン（Standard）</a>、<a href={URL_PLAN_BASIC} {...ext}>同（Basic）</a>、<a href={URL_FASHION} {...ext}>ファッションコンサル</a>（{CHECKED}確認）。</p>
         </section>
 
         <section className="mb-12">
           <h2 className={H2}>他の結婚相談所との1年総額の比較</h2>
           <p className={P}>
-            他社と条件をそろえるため、ここではお見合い料を除き、「初期費用＋月会費×12か月＋成婚料」で計算しています。当サイトが料金を確認している相談所のうち、3項目の金額がそろう{others.length}社の総額は{yen(others[0].total)}〜{yen(others[others.length - 1].total)}、中央値は{yen(medianTotal)}です。下の表は、そのうち{peerSlugs.length}社とナレソメ予備校の代表的な4プランを、金額の低い順に並べたものです。
+            他社と条件をそろえるため、ここではお見合い料を除き、「初期費用＋月会費×12か月＋成婚料」で計算しています。当サイトが料金を確認している相談所のうち、3項目の金額がそろう{others.length}社の総額は{yen(others[0].total)}〜{yen(others[others.length - 1].total)}、中央値は{yen(medianTotal)}です。下の表は、そのうち{peerSlugs.length}社とナレソメ予備校の4プラン（勝倉専属を除く）を、金額の低い順に並べたものです。
           </p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full min-w-[680px] text-sm border border-[#E5DCCF]">
@@ -371,7 +378,7 @@ export default function NaresomeFee() {
                   ["所在地", "東京都港区北青山3丁目2-5 NH青山ビル5階"],
                   ["加盟連盟", "IBJ（日本結婚相談所連盟）・IBJ公認加盟番号17054"],
                   ["対応地域・面談", "日本全国・オンライン面談可"],
-                  ["営業時間・定休日", "9:00〜22:00・火曜日定休（IBJの相談所ページの記載）"],
+                  ["営業時間・定休日", "9:00〜22:00・火曜日定休（IBJの相談所ページの記載・2026年12月16日確認）"],
                   ["支払方法・期限", "クレジットカード決済・コンビニ決済・銀行振込・口座振替／契約より10日以内（イベントは別途表示）"],
                   ["成婚率", "82.4%（2025年7月〜2026年6月・公式）。退会者のうち成婚退会者の割合で、活動中の会員は母数に含まれません"],
                 ].map(([k, v]) => (
@@ -380,13 +387,13 @@ export default function NaresomeFee() {
               </tbody>
             </table>
           </div>
-          <p className={NOTE}>出典：<a href={URL_COMPANY} {...ext}>株式会社ナレソメ「会社情報」</a>、<a href={URL_COMMERCE} {...ext}>特定商取引法に基づく表記</a>、<a href={URL_IBJ} {...ext}>IBJの相談所ページ</a>、<a href="https://naresome.co.jp/yobiko" {...ext}>ナレソメ予備校 公式サイト</a>（{CHECKED}確認）。成婚率は相談所により計算方法が異なります。見方は<Link href="/knowledge/seikon-ritsu/" className="underline">成婚率の見方</Link>をご覧ください。分割払いの可否は公式サイトでは確認できませんでした。</p>
+          <p className={NOTE}>出典：<a href={URL_COMPANY} {...ext}>株式会社ナレソメ「会社情報」</a>、<a href={URL_COMMERCE} {...ext}>特定商取引法に基づく表記</a>、<a href={URL_IBJ} {...ext}>IBJの相談所ページ</a>（{OLD_CHECKED}確認）、<a href="https://naresome.co.jp/yobiko" {...ext}>ナレソメ予備校 公式サイト</a>（{CHECKED}確認）。成婚率は相談所により計算方法が異なります。見方は<Link href="/knowledge/seikon-ritsu/" className="underline">成婚率の見方</Link>をご覧ください。分割払いの可否は公式サイトでは確認できませんでした。</p>
         </section>
 
         <section className="mb-12">
           <h2 className={H2}>無料面談で確認したい3つの質問</h2>
           <ol className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">1.</span><span><strong>私の場合、現行プランと新プランの総額はそれぞれいくらになりますか</strong>：年齢と性別により、低くなるプランが異なります。想定する活動期間とお見合いの件数を伝えて、両方の見積もりを依頼することをおすすめします。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">1.</span><span><strong>私の場合、総額はいくらになりますか</strong>：想定する活動期間とお見合いの件数を伝えて、見積もりを依頼することをおすすめします。2026年12月31日までに問い合わせた方は、旧プランと新プランのどちらの総額が低くなるかもあわせてご確認ください。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">2.</span><span><strong>数か月で退会した場合、初期費用と月会費はどのように精算されますか</strong>：公式サイトでは精算方法の詳細を確認できないため、契約書の該当箇所を示してもらうと確実です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">3.</span><span><strong>Basicから専任の担当者がつくプランに変更する場合、差額はいくらですか</strong>：費用を抑えて始め、必要に応じて変更する予定の方は、成婚料の変更も含めてご確認ください。</span></li>
           </ol>
