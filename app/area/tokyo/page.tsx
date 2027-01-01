@@ -27,6 +27,8 @@ export default function AreaPage() {
           <Link href="/knowledge/cost/" className="text-[#A08447] underline">→ 料金相場の考え方</Link>
           <span className="mx-2 text-gray-300">|</span>
           <Link href="/compare/" className="text-[#A08447] underline">→ 大手の比較</Link>
+          <span className="mx-2 text-gray-300">|</span>
+          <Link href="/knowledge/omiai-basho-ginza/" className="text-[#A08447] underline">→ 銀座でお見合いをする場所</Link>
         </p>
       </div>
     </main>

@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
 
 // 横浜（みなとみらい・元町）でお見合いに使える場所（会場案内）。2027-01-01 に当サイトが各施設の公式サイトを直接取得して確認したもの（robots.txt を確認・既定のUA）。推測で埋めていない。
-// 施主確認前のため noindex・sitemap 未掲載・既存ページからのリンクなし（2027-01-01 時点）。tomomi-2 の確認後に公開（1587703415171977318）。
-// IBJ のサイトは開いていない。お見合いの場所についての IBJ の案内は大宮のページ（/knowledge/omiai-basho-omiya/）にリンクで済ませる。
+// 2027-01-01 tomomi-2 の確認（1588369031281250384）のあと公開：noindex を外し、sitemap と /knowledge/・エリアページからリンク。
+// IBJ のサイトは開いていない。大宮のページ（未公開）へのリンクと言及は外した（2027-01-01 tomomi-2 指摘）。
 // ■ 掲載した会場
 // ・ヨコハマ グランド インターコンチネンタル ホテル ラウンジ＆バー「マリンブルー」
 //   https://www.icyokohama-grand.com/restaurant/marine_blue/ 〈予約可否 予約可〉〈所在地 神奈川県横浜市西区みなとみらい1-1-1 ヨコハマ グランド インターコンチネンタル ホテル2階〉
@@ -83,7 +83,6 @@ export const metadata: Metadata = {
   description:
     "横浜（みなとみらい・元町）でお見合いに使えるホテルのラウンジ3か所を、公式サイトで確認した駅からの距離・予約の可否・営業時間・席数・料金で比べています。インターコンチネンタルのマリンブルーは予約可・夜まで営業、ベイホテル東急のソマーハウスは駅直結、ニューグランドのザ・カフェは昼の時間帯に注意が必要です。",
   alternates: { canonical: "/knowledge/omiai-basho-yokohama/" },
-  robots: { index: false, follow: true },
 };
 
 const faqs = [
@@ -109,7 +108,7 @@ const faqs = [
   },
   {
     q: "土日に横浜でお見合いをする場合の注意点はありますか？",
-    a: "ソマーハウスは土・日曜日、祝日の利用が2時間制です。ザ・カフェは毎日2時間制です。IBJが目安とする1時間程度のお見合いであれば時間内に収まりますが（大宮のお見合いの場所のページで紹介しています）、混み合う時間帯は席が空くまで待つことがあります。予約できる会場を選ぶか、満席の場合に移る会場を担当のカウンセラーと決めておくと安心です。",
+    a: "ソマーハウスは土・日曜日、祝日の利用が2時間制です。ザ・カフェは毎日2時間制です。1時間程度で会う場合は時間内に収まりますが、混み合う時間帯は席が空くまで待つことがあります。予約できる会場を選ぶか、満席の場合に移る会場を担当のカウンセラーと決めておくと安心です。",
   },
 ];
 
@@ -253,9 +252,6 @@ export default function KnowledgeOmiaiBashoYokohama() {
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <p>本ページには、公式サイトで営業中であることと、所在地・営業時間・席数などを確認できた会場のみを掲載しています。横浜駅の周辺や、みなとみらいのほかのホテルのラウンジは、公式サイトの情報を当サイトで確認できなかったため、{CHECKED}時点では掲載していません。</p>
             <p>口コミや評価点、店内の雰囲気についての評価は掲載していません。期間限定のアフタヌーンティーやプランも掲載の対象外としています。</p>
-            <p>
-              お見合いの場所についての結婚相談所の一般的な案内（ホテルのラウンジが基本であることや、コーヒーチェーン店を避けることなど）は、<Link href="/knowledge/omiai-basho-omiya/" className="text-[#A08447] underline">大宮でお見合いをする場所</Link>のページで紹介しています。
-            </p>
           </div>
         </section>
 
@@ -278,7 +274,6 @@ export default function KnowledgeOmiaiBashoYokohama() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>
           <div className="flex flex-wrap gap-3">
-            <Link href="/knowledge/omiai-basho-omiya/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">大宮でお見合いをする場所</Link>
             <Link href="/knowledge/omiai-warikan/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">お見合いのお茶代と割り勘</Link>
             <Link href="/knowledge/omiai-cancel/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">お見合いのキャンセル料</Link>
             <Link href="/knowledge/omiai-shitsumon/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">お見合いで聞くこと・控える話題</Link>

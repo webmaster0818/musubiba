@@ -488,6 +488,8 @@ const STATIC_ROUTES = [
   "/area/tokyo", "/area/osaka", "/area/yokohama", "/area/nagoya", "/area/fukuoka",
   "/area/sapporo", "/area/sendai", "/area/kyoto", "/area/kobe", "/area/saitama", "/area/chiba",
   "/area/hiroshima", "/area/shizuoka",
+  // 2027-01-01 tomomi-2 確認後に公開（1588369031281250384・施主 mi26rock 12/30「作成してください」）
+  "/knowledge/omiai-basho-yokohama", "/knowledge/omiai-basho-ginza",
 ];
 
 // 2026-12-22 12:00成長: ヒーローマリッジ（IBJ口コミ50件の再集計・公式の成婚インタビュー64本の活動データ集計・公式FAQの成立率・FAQ4問）
@@ -576,6 +578,8 @@ for (const r of [
   "/knowledge/omotesando", "/knowledge/izumisano", "/knowledge/sendai", "/knowledge/kagoshima", "/knowledge/izumo",
   "/knowledge/kasai", "/knowledge/ogaki", "/knowledge/shiga", "/knowledge/kashihara", "/knowledge/kumagaya", "/knowledge",
 ]) UPDATED[r] = "2027-01-01";
+// 2027-01-01: お見合いの場所 横浜・銀座を公開（noindex を外した）
+for (const r of ["/knowledge/omiai-basho-yokohama", "/knowledge/omiai-basho-ginza", "/area/yokohama", "/area/tokyo"]) UPDATED[r] = "2027-01-01";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。

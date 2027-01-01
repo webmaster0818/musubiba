@@ -4,7 +4,9 @@ import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
 
 // 銀座駅周辺でお見合いに使える場所（会場案内）。2027-01-01 に当サイトが各施設の公式サイトを直接取得して確認したもの。推測で埋めていない。
-// tomomi-2 確認前のため noindex・sitemap 未掲載・既存ページからのリンクなし（2027-01-01 時点）。IBJ のサイトは開いていない（お見合いの場所の基準は大宮のページへのリンクで案内）。
+// 2027-01-01 tomomi-2 の確認（1588369031281250384）のあと公開：noindex を外し、sitemap と /knowledge/・エリアページからリンク。IBJ のサイトは開いていない。
+// 2027-01-01 tomomi-2 指摘：エボルタの店舗公式にも〈WEB予約〉リンク（res-reserve.com）と〈10名様以上のご予約は直接お問い合わせください。〉があるため、「予約できるのはオウパセズだけ」と読める所をなくした。
+//   予約サイトは開いていない（喫茶だけで予約できるかは「記載なし」）。大宮のページ（未公開）へのリンクと言及は外した。
 // 取得：kw-expansion/safe_fetch（robots.txt を先に確認・既定のUA・1件ずつ間隔をあけて）。HTMLコメントを除いてから本文を抜き出した。
 // ■ 掲載した会場（公式で営業中と確認できたもの）
 // ・ザ ロイヤルパークキャンバス 銀座8 オールデイダイニング「オウパセズ（Opuses）」
@@ -19,6 +21,7 @@ import AuthorBox from "@/components/AuthorBox";
 //   https://www.gardenhotels.co.jp/ginza-premier/access/ 〈東京メトロ銀座線「銀座駅」A3番出口より徒歩10分〉〈東京メトロ日比谷線「東銀座駅」A1出口より徒歩5分〉〈東京メトロ銀座線「新橋駅」1番出口より徒歩4分〉〈JR「新橋駅」銀座口より徒歩5分〉
 //   https://www.evolta.tokyo/location-ginza_premier.html （店舗の公式。robots.txt は 404＝制限なし）
 //     〈cafe 14:00～16:00 (L.O.15:30)〉〈DRINK LIST 12:00～22:00 (21:30 L.O.) 660円 (税込) 〜〉〈17:30以降は別途10%のサービス料が加算されます。〉
+//     〈RESERVATION〉（WEB予約・res-reserve.com へのリンク）〈10名様以上のご予約は直接お問い合わせください。〉
 //     〈AFTERNOON TEA 14:00～16:00 (15:30 L.O.) SET 4,950円 (税込) 完全予約制〉〈お客様はテーブルを指定できません。〉〈アラカルトをご利用の場合、550円のカバーチャージがかかります。〉
 //     〈香水をつけたお客様の御入店をお断りさせていただく場合がございます。〉〈短パンやスポーツウェア、男性のサンダル…などの軽装はご遠慮いただいております。〉
 //     〈東京メトロ銀座線：銀座駅A3出口より徒歩7分・新橋駅１番出口より徒歩4分〉（ホテルのアクセスのページは銀座駅A3から徒歩10分。両方を書いた）
@@ -60,7 +63,7 @@ const evoltaRows: VenueRow[] = [
   { item: "最寄り駅・出口", value: "新橋駅（銀座線）1番出口から徒歩4分、JR新橋駅 銀座口から徒歩5分、東銀座駅 A1出口から徒歩5分、銀座駅 A3出口から徒歩10分（店舗の公式では徒歩7分）", url: MGH_ACCESS_URL, doc: "アクセス（ホテル公式）・店舗公式" },
   { item: "営業時間", value: "カフェ 14:00～16:00（最終入店15:30）、ディナー 17:30～22:00。ディナーは貸し切りで一般営業のない日あり", url: MGH_RESTAURANT_URL, doc: "レストラン・お知らせ（ホテル公式）" },
   { item: "席数", value: "123席・全席禁煙", url: MGH_RESTAURANT_URL, doc: "レストラン（ホテル公式）" },
-  { item: "予約", value: "テーブルは指定できない。アフタヌーンティー（4,950円）は前日までの完全予約制", url: EVOLTA_URL, doc: "店舗公式" },
+  { item: "予約", value: "店舗の公式ページにWEB予約の窓口がある（10名以上は直接問い合わせ）。テーブルは指定できない。喫茶（カフェの時間帯）だけで予約できるかは記載なし。アフタヌーンティー（4,950円）は前日までの完全予約制", url: EVOLTA_URL, doc: "店舗公式" },
   { item: "飲み物の料金", value: "ドリンク 660円～（税込）。17:30以降は別途サービス料10%。アラカルトの利用は550円のカバーチャージ", url: EVOLTA_URL, doc: "店舗公式" },
   { item: "その他", value: "香水をつけた客の入店を断る場合がある。短パン・スポーツウェア・男性のサンダル・ノースリーブなどの軽装は不可", url: EVOLTA_URL, doc: "店舗公式" },
 ];
@@ -75,20 +78,19 @@ const shiseidoRows: VenueRow[] = [
   { item: "席数", value: "ページに記載なし", url: SHISEIDO_URL, doc: "銀座本店サロン・ド・カフェ" },
 ];
 
-const TITLE = "銀座でお見合いをする場所｜予約できる会場・21時まで使える会場と、駅からの距離の比べ方";
+const TITLE = "銀座でお見合いをする場所｜ホテルの2会場と21時まで使える喫茶店の予約・時間帯・駅からの距離を比べる";
 
 export const metadata: Metadata = {
   title: TITLE,
   description:
-    "銀座駅周辺でお見合いに使える場所を、公式サイトで確認した営業時間・席数・予約の可否・料金で比べています。予約できるホテルのダイニング、15時台に入る必要があるホテルのカフェ、21時まで使える喫茶店の違いと、駅・出口からの距離を整理しました。",
+    "銀座駅周辺でお見合いに使える場所を、公式サイトで確認した営業時間・席数・予約の窓口・料金で比べています。電話とWEBで予約を受け付けるホテルのダイニング、WEB予約の窓口があり15時台に入る必要があるホテルのカフェ、予約不可で21時まで使える喫茶店の違いと、駅・出口からの距離を整理しました。",
   alternates: { canonical: "/knowledge/omiai-basho-ginza/" },
-  robots: { index: false, follow: true },
 };
 
 const faqs = [
   {
     q: "銀座でお見合いの会場を予約することはできますか？",
-    a: "当サイトが公式サイトで確認した会場のうち、ザ ロイヤルパークキャンバス 銀座8のオウパセズ（14階・80席）は、電話とWEBで予約を受け付けています（2027年1月1日確認）。一方、資生堂パーラー 銀座本店サロン・ド・カフェは「ご予約不可店舗」と記載しており、三井ガーデンホテル銀座プレミアのエボルタはテーブルを指定できないと案内しています。",
+    a: "当サイトが公式サイトで確認した会場のうち、ザ ロイヤルパークキャンバス 銀座8のオウパセズ（14階・80席）は、電話とWEBで予約を受け付けています。三井ガーデンホテル銀座プレミアのエボルタ（16階・123席）も、店舗の公式ページにWEB予約の窓口がありますが、テーブルは指定できず、カフェの時間帯に喫茶だけで予約できるかは記載がありません。資生堂パーラー 銀座本店サロン・ド・カフェは「ご予約不可店舗」と記載しています（いずれも2027年1月1日確認）。",
   },
   {
     q: "18時以降に銀座でお見合いをする場合はどこが使えますか？",
@@ -105,10 +107,6 @@ const faqs = [
   {
     q: "三井ガーデンホテル銀座プレミアの16階のラウンジはお見合いに使えますか？",
     a: "同じ16階のバー・ラウンジ「Cocktail KARIN」は、公式サイトで全席喫煙可・20歳未満の入店不可と案内されているため、本ページでは会場として掲載していません。同じ階のエボルタ（全席禁煙・123席）のカフェの時間帯は14時～16時（最終入店15時30分）です。",
-  },
-  {
-    q: "お見合いの場所は、相談所のどのような案内を基準に選べばよいですか？",
-    a: "お見合いの場所についての結婚相談所の一般的な案内（ホテルのラウンジが基本であることや、時間の目安など）は、大宮のお見合いの場所のページで紹介しています。実際の会場は、担当のカウンセラーと相談して決めてください。",
   },
 ];
 
@@ -176,7 +174,7 @@ export default function KnowledgeOmiaiBashoGinza() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>予約して席を確保したい場合</strong>は、ザ ロイヤルパークキャンバス 銀座8の14階「オウパセズ」（80席）が、電話とWEBで予約を受け付けています。お茶の時間帯（TEA）は14時30分～17時30分です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>三井ガーデンホテル銀座プレミア</strong>16階の「エボルタ」は123席・全席禁煙ですが、カフェの時間帯は14時～16時（最終入店15時30分）と短く、テーブルの指定もできません。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>三井ガーデンホテル銀座プレミア</strong>16階の「エボルタ」は123席・全席禁煙で、店舗の公式ページにWEB予約の窓口があります。ただし、カフェの時間帯は14時～16時（最終入店15時30分）と短く、テーブルは指定できません。喫茶だけで予約できるかは記載がありません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>18時以降</strong>は、資生堂パーラー 銀座本店サロン・ド・カフェが火～土曜は21時まで（喫茶のラストオーダー20時30分）営業しています。予約はできず、月曜日（祝日は営業）と年末年始は休みです。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>3会場とも銀座8丁目にあり、<strong>銀座駅からは徒歩5～10分、新橋駅からは徒歩4～7分</strong>です。どちらの駅のどの出口で待ち合わせるかを、先に決めておくと迷いません。</span></li>
           </ul>
@@ -198,7 +196,7 @@ export default function KnowledgeOmiaiBashoGinza() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>会場</th><th className={th}>駅・出口・徒歩</th><th className={th}>お茶に使える時間</th><th className={th}>席数</th><th className={th}>予約</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={OPUSES_URL} target="_blank" rel="noopener noreferrer" className="underline">ザ ロイヤルパークキャンバス 銀座8 オウパセズ（14階）</a></td><td className={td}>銀座駅 A3出口 徒歩5分／JR新橋駅 銀座口 徒歩7分</td><td className={td}>TEA 14:30～17:30</td><td className={td}>80席（最大8名の個室あり）</td><td className={td}>電話・WEBで受付</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={MGH_RESTAURANT_URL} target="_blank" rel="noopener noreferrer" className="underline">三井ガーデンホテル銀座プレミア エボルタ（16階）</a></td><td className={td}>新橋駅（銀座線）1番出口 徒歩4分／東銀座駅 A1出口 徒歩5分／銀座駅 A3出口 徒歩10分</td><td className={td}>カフェ 14:00～16:00（最終入店15:30）</td><td className={td}>123席・全席禁煙</td><td className={td}>テーブルの指定不可</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={MGH_RESTAURANT_URL} target="_blank" rel="noopener noreferrer" className="underline">三井ガーデンホテル銀座プレミア エボルタ（16階）</a></td><td className={td}>新橋駅（銀座線）1番出口 徒歩4分／東銀座駅 A1出口 徒歩5分／銀座駅 A3出口 徒歩10分</td><td className={td}>カフェ 14:00～16:00（最終入店15:30）</td><td className={td}>123席・全席禁煙</td><td className={td}>WEB予約の窓口あり（テーブルの指定は不可・喫茶だけの予約の可否は記載なし）</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><a href={SHISEIDO_URL} target="_blank" rel="noopener noreferrer" className="underline">資生堂パーラー 銀座本店サロン・ド・カフェ（3階）</a></td><td className={td}>銀座駅 徒歩約7分／新橋駅 徒歩約5分</td><td className={td}>火～土 11:00～21:00、日・祝 11:00～20:00（月曜定休・祝日は営業）</td><td className={td}>記載なし</td><td className={td}>受け付けていない</td></tr>
                 </tbody>
               </table>
@@ -208,11 +206,11 @@ export default function KnowledgeOmiaiBashoGinza() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">予約できる会場：ザ ロイヤルパークキャンバス 銀座8「オウパセズ」</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">お茶の時間が長く電話でも予約できる会場：ザ ロイヤルパークキャンバス 銀座8「オウパセズ」</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <VenueTable rows={opusesRows} />
             <ul className="list-disc pl-6 space-y-2">
-              <li>当サイトが確認した3会場のうち、公式サイトで予約の受付（電話・WEB）を案内していたのはこの会場だけです。土日の午後など、混雑が予想される時間に会う場合の候補になります。</li>
+              <li>公式サイトで、電話とWEBの両方で予約を受け付けると案内しています。お茶の時間帯が17時30分まであるため、土日の午後など、混雑が予想される時間に会う場合の候補になります。</li>
               <li>お茶の時間帯（TEA）は14時30分～17時30分です。1時間程度のお見合いであれば、16時30分頃までに始めると、この時間帯に収まります。17時30分からはディナーの時間帯になります。</li>
               <li>公式ページには、お茶の時間帯の飲み物の料金が掲載されていません。予約の際に、飲み物だけで利用できるかと料金を確かめてください。</li>
             </ul>
@@ -226,6 +224,7 @@ export default function KnowledgeOmiaiBashoGinza() {
             <VenueTable rows={evoltaRows} />
             <ul className="list-disc pl-6 space-y-2">
               <li>カフェの時間帯は14時～16時で、最終入店は15時30分です。お見合いに使う場合は、開始時刻を15時頃までにする必要があります。</li>
+              <li>店舗の公式ページにWEB予約の窓口があり、10名以上の予約は直接問い合わせるよう案内しています。テーブルは指定できません。カフェの時間帯に喫茶だけで予約できるかは記載がないため、予約する場合は店舗にご確認ください。</li>
               <li>ドリンクは660円～（税込）で、17時30分以降は別途サービス料10％が加わります。アラカルトを利用する場合は550円のカバーチャージがかかります。</li>
               <li>香水をつけた客の入店を断る場合があると案内しています。お見合いの身だしなみとして香水を使う方は、この点にご注意ください。</li>
               <li>ホテルは、エボルタのディナーを貸し切りにする日（一般営業のない日）をお知らせで案内しています（<a href={MGH_TOP_URL} target="_blank" rel="noopener noreferrer" className="underline">ホテルのお知らせ</a>）。また、店舗の公式ページには年末年始の営業時間を変更するお知らせがあります。利用する日の営業は、事前に店舗へお問い合わせください。</li>
@@ -269,7 +268,7 @@ export default function KnowledgeOmiaiBashoGinza() {
               <li>お茶代の負担と、カウンセラーが同席する場合のお茶代</li>
             </ul>
             <p>
-              お見合いの場所についての相談所の一般的な案内は<Link href="/knowledge/omiai-basho-omiya/" className="text-[#A08447] underline">大宮のお見合いの場所</Link>、お茶代の扱いは<Link href="/knowledge/omiai-warikan/" className="text-[#A08447] underline">お見合いのお茶代と割り勘</Link>、当日の遅刻・キャンセルの扱いは<Link href="/knowledge/omiai-cancel/" className="text-[#A08447] underline">お見合いのキャンセル料</Link>のページで紹介しています。東京都内の結婚相談所は<Link href="/area/tokyo/" className="text-[#A08447] underline">東京の結婚相談所一覧</Link>に掲載しています。
+              お茶代の扱いは<Link href="/knowledge/omiai-warikan/" className="text-[#A08447] underline">お見合いのお茶代と割り勘</Link>、当日の遅刻・キャンセルの扱いは<Link href="/knowledge/omiai-cancel/" className="text-[#A08447] underline">お見合いのキャンセル料</Link>のページで紹介しています。東京都内の結婚相談所は<Link href="/area/tokyo/" className="text-[#A08447] underline">東京の結婚相談所一覧</Link>に掲載しています。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">※営業時間・料金・席数は変わることがあります。ご利用前に、各施設の公式サイトにて最新情報をご確認ください。</p>
           </div>
@@ -278,7 +277,6 @@ export default function KnowledgeOmiaiBashoGinza() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>
           <div className="flex flex-wrap gap-3">
-            <Link href="/knowledge/omiai-basho-omiya/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">大宮のお見合いの場所</Link>
             <Link href="/knowledge/omiai-warikan/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">お見合いのお茶代と割り勘</Link>
             <Link href="/knowledge/omiai-cancel/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">お見合いのキャンセル料</Link>
             <Link href="/knowledge/omiai-temiyage/" className="text-sm border border-[#A08447] text-[#A08447] rounded-full px-5 py-2 hover:bg-[#FAF7F2]">お見合いの手土産</Link>
