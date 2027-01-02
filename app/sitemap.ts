@@ -585,6 +585,8 @@ for (const r of ["/knowledge/omiai-basho-yokohama", "/knowledge/omiai-basho-ginz
 UPDATED["/knowledge/deai-nenrei"] = "2027-01-01";
 // 2027-01-02 朝③: 鈴鹿（募集中8件に差し替え）・金沢（1/11 の催しの受付終了）・セブン（LINE特典が 1/1 付に更新・料金一致）
 for (const r of ["/knowledge/suzuka", "/knowledge/kanazawa", "/review/seven"]) UPDATED[r] = "2027-01-02";
+// 2027-01-02 施主承認8番: naco-do・エンジェル・サンマリエ・IBJメンバーズから口コミサイト（みん評）の点数・件数・内訳・集計を削除
+for (const r of ["/review/naco-do", "/review/angel", "/review/sunmarie", "/review/ibj-members"]) UPDATED[r] = "2027-01-02";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。

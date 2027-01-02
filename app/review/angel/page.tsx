@@ -10,7 +10,7 @@ const ext = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 export const metadata = {
   title: "エンジェル（恋愛・結婚情報サービス）の評判・料金｜性格分析で紹介する婚活サービスを公式で確認【2026年12月確認】",
   description:
-    "性格分析（AIPC分析）でお相手を紹介する恋愛・結婚情報サービス「エンジェル」（株式会社カンキョーアイ）の料金（月額1,980円〜・初月無料・税込）、入会資格と審査、解約・返金のルール、休会・退会の手続き、運営会社を2026年12月27日に公式サイトで確認しました。みん評の口コミ21件の内訳も当サイトで集計しています。",
+    "性格分析（AIPC分析）でお相手を紹介する恋愛・結婚情報サービス「エンジェル」の料金（月額1,980円〜・初月無料・税込）、入会資格と審査、解約・返金のルール、休会・退会の手続き、運営会社を2026年12月27日に公式サイトで確認しました。自動更新の締切日（プラン終了月の25日）も掲載しています。",
 };
 
 const overview: Record<string, string> = {
@@ -52,7 +52,7 @@ export default function AngelReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           エンジェル（恋愛・結婚情報サービス）の評判・料金｜性格分析でお相手を紹介する婚活サイトの特徴と注意点
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: {CHECKED}（料金・入会資格・特定商取引法の表示・会社案内を{CHECKED}に<a href="https://www.angelclub.jp/" {...ext} className="underline">公式サイト</a>で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2027年1月2日（料金・入会資格・特定商取引法の表示・会社案内を{CHECKED}に<a href="https://www.angelclub.jp/" {...ext} className="underline">公式サイト</a>で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -137,24 +137,10 @@ export default function AngelReview() {
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">会社案内の社長メッセージには「エンジェルを運営して早18年」「30,000組を超える会員様のご成婚」、サービスのページには「創業から26年間」と記載されています。いずれも掲載時期や算出方法の記載はなく、当サイトでは確認できていません。</p>
           <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">出典：<a href="https://www.angelclub.jp/company/" {...ext} className="underline">会社案内</a>・<a href="https://www.angelclub.jp/service/" {...ext} className="underline">エンジェルのサービス</a>・<a href="https://www.angelclub.jp/news/" {...ext} className="underline">ニュース</a>（{CHECKED}確認）。なお、当サイトは利用者の口コミを独自に集めていません。</p>
         </section>
-        <section className="mb-12" id="reviews">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">エンジェルの評判・口コミ（みん評の投稿を当サイトで集計）</h2>
+        <section className="mb-12" id="contract">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">エンジェルの契約で事前に確認したい点</h2>
           <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <p>当サイトは利用者の口コミを独自に集めていません。ここでは、口コミサイト「みん評」のエンジェルのページに掲載されている投稿を、当サイトが{CHECKED}に全件読んで集計した結果を紹介します。みん評の表示は総合評価2.76・口コミ21件です。なお、評価のある20件の単純平均は3.05で、みん評の表示とは算出方法が異なると考えられます。</p>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm border border-gray-100 rounded-lg overflow-hidden">
-                <thead><tr className="bg-[#FAF7F2]"><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">投稿年</th><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">件数</th><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">満足度の内訳</th></tr></thead>
-                <tbody>
-                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3">2020年</td><td className="px-4 py-3">9件</td><td className="px-4 py-3">5点：3件・4点：5件・2点：1件</td></tr>
-                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3">2021〜2022年</td><td className="px-4 py-3">7件</td><td className="px-4 py-3">4点：3件・1点：4件</td></tr>
-                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3">2023〜2026年</td><td className="px-4 py-3">5件</td><td className="px-4 py-3">5点：1件・1点：3件・無評価：1件</td></tr>
-                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3">合計</td><td className="px-4 py-3">21件</td><td className="px-4 py-3">5点：4件・4点：8件・2点：1件・1点：7件・無評価：1件</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <p>4点以上の12件のうち、10件が性格分析にもとづく紹介や相性に、5件が料金の安さに触れていました。2点以下と無評価の9件では、会員が少ない・希望に合う紹介が少ないという内容が5件、退会手続きの手間（書留での郵送、退会届が届かないなど）が5件、一括払いや自動更新への不満が2件、紹介がなかったという内容が1件でした（1件の投稿に複数の内容を含みます）。4点以上の投稿の多くは2020年のもので、2023年以降の5件のうち4件は1点または無評価です。</p>
-            <p>公式の記載と照らし合わせると、月額1,980円は12ヶ月プランを一括23,760円で支払った場合の1ヶ月あたりの額です。契約プラン終了月の25日までに変更しなければ同じプランで自動更新され、途中で退会しても払い戻しはありません。退会は、所定の退会届を入手して送る手続きです。不満の声の一部は、こうした契約条件を事前に把握しておくことで避けられる内容と当サイトでは考えています。</p>
-            <p className="text-xs text-[#2C2C2C]/50">出典：<a href="https://minhyo.jp/angelclub" {...ext} className="underline">みん評「エンジェルの口コミ・評判」</a>（{CHECKED}確認。総合評価と件数はみん評の表示、年別・内容別の件数は当サイトの集計）。口コミは個人の投稿で、内容の真偽は当サイトでは確認していません。みん評は、サイトの性質上、厳しい声が多くなると注記しています。</p>
+            <p>公式の記載では、月額1,980円は12ヶ月プランを一括23,760円で支払った場合の1ヶ月あたりの額です。契約プラン終了月の25日までに変更しなければ同じプランで自動更新され、途中で退会しても払い戻しはありません。退会は、所定の退会届を入手して送る手続きです。入会前に、プランの期間と更新の締切日、退会の手順を確認しておくことをおすすめします（{CHECKED}確認）。</p>
           </div>
         </section>
 

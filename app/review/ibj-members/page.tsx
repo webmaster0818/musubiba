@@ -95,7 +95,7 @@ const faqs = [
   },
   {
     q: "IBJメンバーズの悪い口コミにはどのような内容がありますか？",
-    a: "オリコン顧客満足度調査に掲載されたIBJメンバーズの利用者コメント21件のうち、「気になる点」は6件です。当サイトで分類すると、担当者からの働きかけが少ない・サポートを十分に受けられなかったという内容が3件、お見合いが成立しにくい・会える人数が少なかったという内容が3件でした（2026年12月22日確認）。料金に触れたコメントはありませんが、同じ調査の項目別得点では「コストパフォーマンス」が63.9点と8項目の中で最も低くなっています。みん評では、2024年以降の投稿35件のうち、サポートが受け身・定型的という内容が17件、費用が高い・見合わないという内容が17件（うち2件は結果には満足しているという内容）、希望に合う相手と会えない・お見合いが成立しないという内容が12件でした（2026年12月22日確認。1件に複数の論点がある場合は重複して集計）。",
+    a: "オリコン顧客満足度調査に掲載されたIBJメンバーズの利用者コメント21件のうち、「気になる点」は6件です。当サイトで分類すると、担当者からの働きかけが少ない・サポートを十分に受けられなかったという内容が3件、お見合いが成立しにくい・会える人数が少なかったという内容が3件でした（2026年12月22日確認）。料金に触れたコメントはありませんが、同じ調査の項目別得点では「コストパフォーマンス」が63.9点と8項目の中で最も低くなっています。",
   },
   {
     q: "IBJメンバーズに割引制度はありますか？",
@@ -181,18 +181,6 @@ const REVIEW_EXTRA = {
   ]
 };
 
-// 2026-12-22: みん評（headless で閲覧）の2024年1月以降47件のうち、本文なし3・パーティーのみ4・加盟店/連盟全体5を除く35件を当サイトで分類
-const MINHYO_THEMES = [
-  { good: false, theme: "サポートが受け身・定型的", count: 17, desc: "返答が事務的・定型的だった、返信が遅い、日程調整のほかに助言がなかったという内容" },
-  { good: false, theme: "費用が高い・見合わない", count: 17, desc: "サポートや成果に対して費用が高いという内容（うち2件は、費用は高いが結果に満足しているという内容）" },
-  { good: false, theme: "希望に合う相手と会えない・成立しない", count: 12, desc: "申し込んでもお見合いが成立しない、希望の条件に合う方と会えなかったという内容" },
-  { good: false, theme: "入会相談・勧誘への不満", count: 5, desc: "その日のうちの契約を勧められた、相談時の言葉づかいや態度が気になったという内容" },
-  { good: false, theme: "判断を急かされた・助言が強い", count: 3, desc: "交際の継続やお相手の選択について、助言の仕方が負担だったという内容" },
-  { good: false, theme: "お茶代などは男性負担という慣習", count: 3, desc: "お見合いやデートの費用を男性が負担する考え方が古いと感じたという内容" },
-  { good: true, theme: "身元が確認されている安心感", count: 4, desc: "年収や独身であることなど、お相手の情報が正確で安心できたという内容" },
-  { good: true, theme: "成婚した・担当者に感謝している", count: 3, desc: "半年で成婚退会した、短期間で結婚相手と出会えたという内容" },
-];
-
 export default function IbjMembersReview() {
   return (
     <>
@@ -203,7 +191,7 @@ export default function IbjMembersReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           IBJメンバーズの口コミ・評判｜料金・成婚の定義・加盟店との違いを公式情報で確認
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月22日（神戸店の営業終了・大阪店への統合、会員数、会員の年収と入会審査の公表値を公式サイトで確認し、みん評の投稿の集計を追加。料金を{feeCheckedOn("ibj-members")}に公式の料金ページで再確認・変更なし。2026年12月7日に公式サイトで確認し、改定後の金額に更新。のりかえ割・お見合い後の流れ・婚約実績を2026年11月20日に公式サイトで確認。入会条件は2026年12月4日の公式サイトのリニューアルに合わせて更新。オリコンの利用者コメント21件のテーマ別集計を追加）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2027年1月2日（2026年12月22日に神戸店の営業終了・大阪店への統合、会員数、会員の年収と入会審査の公表値を公式サイトで確認。料金を{feeCheckedOn("ibj-members")}に公式の料金ページで再確認・変更なし。2026年12月7日に公式サイトで確認し、改定後の金額に更新。のりかえ割・お見合い後の流れ・婚約実績を2026年11月20日に公式サイトで確認。入会条件は2026年12月4日の公式サイトのリニューアルに合わせて更新。オリコンの利用者コメント21件のテーマ別集計を追加）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -213,7 +201,7 @@ export default function IbjMembersReview() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>運営・形態</strong>：結婚相談所の連盟「IBJ」を運営する株式会社IBJ（東証プライム上場）の<strong>直営の結婚相談所</strong>です。全国9店舗（神戸店は2026年12月末で営業を終了し、大阪店へ統合）で、IBJの登録会員111,442名（2026年11月時点）からお相手を探せます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：登録料33,000円＋活動サポート費275,000円＋月会費18,700円＋成婚料275,000円（税込・{feeCheckedOn("ibj-members")}公式確認）。<strong>1年で婚約・成婚退会した場合の総額目安は約80.7万円</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>入会条件</strong>：男性25〜44歳・女性20〜39歳（年収250万円以上）。男性は店舗のエリアと年代に応じた年収基準（400万〜650万円以上）があります。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミの傾向</strong>：オリコンの利用者コメント21件では、担当者の助言・対応を評価する内容が5件と最も多い一方、「気になる点」6件はサポートが受け身だったという内容3件、お見合いが成立しにくかったという内容3件に分かれます（<a href="#review-themes" className="underline text-[#A08447]">テーマ別の集計</a>）。みん評の2024年以降の投稿35件では、サポートが受け身・定型的という内容と、費用が高いという内容がそれぞれ17件で最多です（<a href="#minhyo-themes" className="underline text-[#A08447]">みん評の集計</a>）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミの傾向</strong>：オリコンの利用者コメント21件では、担当者の助言・対応を評価する内容が5件と最も多い一方、「気になる点」6件はサポートが受け身だったという内容3件、お見合いが成立しにくかったという内容3件に分かれます（<a href="#review-themes" className="underline text-[#A08447]">テーマ別の集計</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>実績の表記</strong>：成婚の定義は「婚約」で、成婚退会者の割合は1/2以上（2025年1〜12月の主要コース実績）です。公式サイトの「成婚率No.1」は、日本マーケティングリサーチ機構による2024年8月の主要8社を対象とした調査（公開情報と関係者へのヒアリングにもとづく比較）が根拠として注記されています。</span></li>
           </ul>
           <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※料金は公式「料金・費用」ページで2026年12月7日に、会員数は公式サイト（会員データ・実績の各ページ）で2026年12月22日に、入会条件は公式「よくあるご質問」で2026年12月4日に確認した掲載値です。最新の条件は公式サイトおよび無料カウンセリングでご確認ください。</p>
@@ -388,40 +376,9 @@ export default function IbjMembersReview() {
           <ul className="space-y-1 text-xs text-[#2C2C2C]/60 leading-relaxed">
             <li>※出典：<a href="https://life.oricon.co.jp/rank_marriage/company/loungemembers/" target="_blank" rel="nofollow noopener noreferrer" className="underline">オリコン顧客満足度 IBJメンバーズ 結婚相談所の評判・口コミ</a>（調査全体の回答者3,922人。2026年12月22日に確認）。分類は当サイトによるもので、コメントの本文は転載していません。</li>
             <li>※回答者の内訳は30代が15件と最も多く、20代1件・40代4件・60代以上1件です。件数が少ないため、傾向は目安としてご覧ください。</li>
-            <li>※口コミサイト「みん評」の投稿は、次の項目で別に集計しています。</li>
           </ul>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mt-4">
-            集計からは、担当者の助言を評価する声が多い一方で、「決まった面談がなく自分のペースで活動できる」という評価と「自分から動かないと助言がない」という不満が同じ特徴の裏表になっていることがわかります。また、お見合いが成立しにくいという声はいずれも男性からで、年収などの条件面に触れたものもあります。無料カウンセリングでは、面談の頻度（定期面談の有無）と、ご自身の年齢・年収に近い会員のお見合い成立状況を確認しておくことをおすすめします。
-          </p>
-        </section>
-
-        <section id="minhyo-themes" className="mb-12 scroll-mt-20">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">みん評の投稿をテーマ別に集計（2024年以降・2026年12月22日確認）</h2>
-          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            口コミサイト「みん評」のIBJメンバーズのページには、2026年12月22日時点で152件の投稿があります。このうち2024年1月以降の47件を当サイトが全件確認しました。本文のない3件、婚活パーティーだけについての4件、加盟店やIBJ連盟全体についてと読み取れる5件を除いた35件を、テーマ別に分類しています。1件に複数の論点がある場合は、それぞれのテーマで数えています。
-          </p>
-          <div className="overflow-x-auto mb-4">
-            <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
-              <thead>
-                <tr className="bg-[#F5F0EB]">
-                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">テーマ</th>
-                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C] whitespace-nowrap">件数</th>
-                  <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">内容の傾向</th>
-                </tr>
-              </thead>
-              <tbody>
-                {MINHYO_THEMES.map((t) => (
-                  <tr key={t.theme} className={t.good ? "border-t border-gray-50" : "border-t border-gray-50 bg-red-50/40"}><td className="px-4 py-3">{t.theme}</td><td className="px-4 py-3 whitespace-nowrap">{t.count}件</td><td className="px-4 py-3">{t.desc}</td></tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <ul className="space-y-1 text-xs text-[#2C2C2C]/60 leading-relaxed">
-            <li>※出典：<a href="https://minhyo.jp/loungemembers" target="_blank" rel="nofollow noopener noreferrer" className="underline">みん評 IBJメンバーズの口コミ・評判</a>（2026年12月22日確認）。分類は当サイトによるもので、投稿の本文は転載していません。投稿者が実際に利用したかどうかは、当サイトでは確認できません。</li>
-            <li>※投稿には、2026年12月の料金改定・入会基準の改定より前の利用についての内容が含まれます。</li>
-          </ul>
-          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mt-4">
-            みん評は批判的な投稿が大半を占めており、「良い点」が15件、「気になる点」が6件のオリコンとは傾向が大きく異なります。一方で、担当者のサポートが受け身・定型的という指摘と、お見合いが成立しにくいという指摘は、どちらの媒体にも見られます。無料カウンセリングでは、担当者からの連絡の頻度、返信までの日数、1ヶ月に申し込める人数、休日の連絡先を具体的に確認し、当日に契約を決めずに他社と比較されることをおすすめします。お見合いの取り消しにかかる費用は<Link href="/knowledge/omiai-cancel/" className="text-[#A08447] underline">お見合いのキャンセル料の比較</Link>で解説しています。
+            集計からは、担当者の助言を評価する声が多い一方で、「決まった面談がなく自分のペースで活動できる」という評価と「自分から動かないと助言がない」という不満が同じ特徴の裏表になっていることがわかります。また、お見合いが成立しにくいという声はいずれも男性からで、年収などの条件面に触れたものもあります。無料カウンセリングでは、面談の頻度（定期面談の有無）と、ご自身の年齢・年収に近い会員のお見合い成立状況を確認しておくことをおすすめします。お見合いの取り消しにかかる費用は<Link href="/knowledge/omiai-cancel/" className="text-[#A08447] underline">お見合いのキャンセル料の比較</Link>で解説しています。
           </p>
         </section>
 
