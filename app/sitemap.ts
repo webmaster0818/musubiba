@@ -587,6 +587,8 @@ UPDATED["/knowledge/deai-nenrei"] = "2027-01-01";
 for (const r of ["/knowledge/suzuka", "/knowledge/kanazawa", "/review/seven", "/knowledge/ichinomiya"]) UPDATED[r] = "2027-01-02";
 // 2027-01-02 施主承認8番: naco-do・エンジェル・サンマリエ・IBJメンバーズから口コミサイト（みん評）の点数・件数・内訳・集計を削除
 for (const r of ["/review/naco-do", "/review/angel", "/review/sunmarie", "/review/ibj-members"]) UPDATED[r] = "2027-01-02";
+// 2027-01-02 16:00挽回: 転勤族の独身率（転勤開始時の未婚割合・JILPT 図表3-2-19）
+UPDATED["/knowledge/tenkin"] = "2027-01-02";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。
