@@ -19,7 +19,7 @@ const overview = {
   name: "IBJメンバーズ",
   type: "ハイブリッド型（株式会社IBJ直営）",
   members: "111,442名（2026年11月時点・IBJ登録会員数）",
-  area: "全国9店舗（東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・神戸・福岡）。神戸店は2026年12月末で営業を終了し、2027年1月から大阪店へ統合",
+  area: "全国8店舗（東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・福岡）。神戸店は2026年12月末で営業を終了し、2027年1月から大阪店へ統合すると案内",
   initialFee: "308,000円（登録料33,000円＋活動サポート費275,000円）",
   monthlyFee: "18,700円",
   matchingFee: "275,000円",
@@ -57,7 +57,7 @@ const pros = [
 const cons = [
   "初期費用308,000円は当サイト掲載24社の中で最も高い水準（サポート内容との比較で判断）",
   "成婚料275,000円が発生する（婚約まで至った場合のみ）",
-  "店舗は9店舗で首都圏・主要都市中心（通える範囲の店舗の有無は要確認）。神戸店は2026年12月末で営業を終了し、2027年1月から大阪店へ統合されます",
+  "店舗は8店舗で首都圏・主要都市中心（通える範囲の店舗の有無は要確認）。神戸店は2026年12月末で営業を終了しました",
 ];
 
 const fees = [
@@ -110,8 +110,8 @@ const faqs = [
     a: "公式の実績ページでは「1日に約6組が婚約しています」と表示されています。算出方法は、2025年1月〜12月の成婚退会者数を期間の日数で割ったものと注記されています（2026年11月20日確認）。成婚の定義は婚約です。",
   },
   {
-    q: "IBJメンバーズの神戸店はいつまで営業していますか？",
-    a: "公式サイトのお知らせ「神戸店 統合のご案内（2027年1月より）」によると、神戸店の営業は2026年12月末までで、2027年1月より大阪店へ統合されます。統合後の店舗は東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・福岡の8店舗となる見込みです。兵庫県で入会を検討されている方は、大阪店への通いやすさや、統合後の担当者・面談の方法を無料カウンセリングで確認されることをおすすめします（2026年12月22日確認）。",
+    q: "IBJメンバーズの神戸店は営業していますか？",
+    a: "公式サイトのお知らせ「神戸店 統合のご案内（2027年1月より）」によると、神戸店は2026年12月末で営業を終了し、2027年1月より大阪店へ統合すると案内されています。統合後の店舗は東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・福岡の8店舗です。兵庫県で入会を検討されている方は、大阪店への通いやすさや、統合後の担当者・面談の方法を無料カウンセリングで確認されることをおすすめします（2026年12月22日確認）。",
   },
   {
     q: "IBJメンバーズでお見合いをキャンセルすると違約金はかかりますか？",
@@ -198,7 +198,7 @@ export default function IbjMembersReview() {
             <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />IBJメンバーズとは（運営・料金・入会条件・口コミの傾向）
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>運営・形態</strong>：結婚相談所の連盟「IBJ」を運営する株式会社IBJ（東証プライム上場）の<strong>直営の結婚相談所</strong>です。全国9店舗（神戸店は2026年12月末で営業を終了し、大阪店へ統合）で、IBJの登録会員111,442名（2026年11月時点）からお相手を探せます。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>運営・形態</strong>：結婚相談所の連盟「IBJ」を運営する株式会社IBJ（東証プライム上場）の<strong>直営の結婚相談所</strong>です。全国8店舗（神戸店は2026年12月末で営業を終了し、大阪店へ統合すると案内）で、IBJの登録会員111,442名（2026年11月時点）からお相手を探せます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：登録料33,000円＋活動サポート費275,000円＋月会費18,700円＋成婚料275,000円（税込・{feeCheckedOn("ibj-members")}公式確認）。<strong>1年で婚約・成婚退会した場合の総額目安は約80.7万円</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>入会条件</strong>：男性25〜44歳・女性20〜39歳（年収250万円以上）。男性は店舗のエリアと年代に応じた年収基準（400万〜650万円以上）があります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミの傾向</strong>：オリコンの利用者コメント21件では、担当者の助言・対応を評価する内容が5件と最も多い一方、「気になる点」6件はサポートが受け身だったという内容3件、お見合いが成立しにくかったという内容3件に分かれます（<a href="#review-themes" className="underline text-[#A08447]">テーマ別の集計</a>）。</span></li>
@@ -302,7 +302,7 @@ export default function IbjMembersReview() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">※出典：IBJメンバーズ公式「よくあるご質問」（2026年12月4日確認、12月22日に再確認し変更なし）。神戸店の営業は2026年12月末までです。年収は昨年度1年間の収入が対象です。基準に満たない場合でも資産3,000万円以上の方は対象となり、男性のパート・アルバイトは対象外です。入会資格を満たさない場合は無料カウンセリングにも案内できないとされています。必要書類は身分証明書・独身証明書・収入証明書・最終学歴証明書などです。公式の会員データ（2026年1月1日時点）では、男性の90.2%が年収500万円以上、70.8%が600万円以上、大学卒以上は男性88.6%・女性82.4%と公表されています。オリコンの「気になる点」には、年収などの条件面で会える人が少なかったという男性の声もあるため、基準ぎりぎりの方は無料カウンセリングで活動見込みを確認されることをおすすめします。</p>
+          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">※出典：IBJメンバーズ公式「よくあるご質問」（2026年12月4日確認、12月22日に再確認し変更なし）。神戸店は2026年12月末で営業を終了しました。年収は昨年度1年間の収入が対象です。基準に満たない場合でも資産3,000万円以上の方は対象となり、男性のパート・アルバイトは対象外です。入会資格を満たさない場合は無料カウンセリングにも案内できないとされています。必要書類は身分証明書・独身証明書・収入証明書・最終学歴証明書などです。公式の会員データ（2026年1月1日時点）では、男性の90.2%が年収500万円以上、70.8%が600万円以上、大学卒以上は男性88.6%・女性82.4%と公表されています。オリコンの「気になる点」には、年収などの条件面で会える人が少なかったという男性の声もあるため、基準ぎりぎりの方は無料カウンセリングで活動見込みを確認されることをおすすめします。</p>
         </section>
 
         <section className="mb-12">
@@ -326,7 +326,7 @@ export default function IbjMembersReview() {
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">出会える会員</td><td className="px-4 py-3 text-center" colSpan={2}>同じIBJネットワーク（111,442名・2026年11月時点）</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">料金体系</td><td className="px-4 py-3 text-center">全店共通（初期費用308,000円・月会費18,700円・成婚料275,000円）</td><td className="px-4 py-3 text-center">相談所ごとに異なる</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">サポート</td><td className="px-4 py-3 text-center">カウンセラー約60人担当制・婚約までフルサポート</td><td className="px-4 py-3 text-center">仲人の個性・少人数担当など相談所ごとに特色</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">店舗</td><td className="px-4 py-3 text-center">全国9店舗（主要都市。2027年1月に神戸店が大阪店へ統合）</td><td className="px-4 py-3 text-center">全国各地に多数</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">店舗</td><td className="px-4 py-3 text-center">全国8店舗（主要都市。神戸店は2026年12月末で営業を終了）</td><td className="px-4 py-3 text-center">全国各地に多数</td></tr>
               </tbody>
             </table>
           </div>

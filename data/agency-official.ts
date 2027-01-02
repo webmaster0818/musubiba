@@ -268,7 +268,7 @@ export const AGENCY_OFFICIAL: Record<string, AgencyOfficial> = {
   "結婚相談所IBJメンバーズ-神戸店-f92b": {
     checkedAt: "2026-12-22",
     note: {
-      value: "公式サイトのお知らせによると、神戸店の営業は2026年12月末までで、2027年1月より大阪店へ統合されます。所在地はJR三ノ宮駅から徒歩3分の「井門三宮ビル」9階です。",
+      value: "公式サイトのお知らせによると、神戸店は2026年12月末で営業を終了し、2027年1月より大阪店へ統合すると案内されています。営業していたのは、JR三ノ宮駅から徒歩3分の「井門三宮ビル」9階でした。",
       sourceUrl: "https://www.loungemembers.com/newstopics/ejLFhZ6O",
     },
     fees: {
