@@ -583,8 +583,8 @@ for (const r of [
 for (const r of ["/knowledge/omiai-basho-yokohama", "/knowledge/omiai-basho-ginza", "/area/yokohama", "/area/tokyo"]) UPDATED[r] = "2027-01-01";
 // 2027-01-01 16:00挽回: 「何歳で出会う人が多い」への答え（最頻値・5歳階級）を title・h1・冒頭に
 UPDATED["/knowledge/deai-nenrei"] = "2027-01-01";
-// 2027-01-02 朝③: 鈴鹿（募集中8件に差し替え）・金沢（1/11 の催しの受付終了）・セブン（LINE特典が 1/1 付に更新・料金一致）
-for (const r of ["/knowledge/suzuka", "/knowledge/kanazawa", "/review/seven"]) UPDATED[r] = "2027-01-02";
+// 2027-01-02 朝③: 鈴鹿（募集中8件に差し替え）・金沢（1/11 の催しの受付終了）・セブン（LINE特典が 1/1 付に更新・料金一致）・一宮（いち婚第2弾「応募は1月3日まで」。12:00 の lastmod-check で漏れを追加）
+for (const r of ["/knowledge/suzuka", "/knowledge/kanazawa", "/review/seven", "/knowledge/ichinomiya"]) UPDATED[r] = "2027-01-02";
 // 2027-01-02 施主承認8番: naco-do・エンジェル・サンマリエ・IBJメンバーズから口コミサイト（みん評）の点数・件数・内訳・集計を削除
 for (const r of ["/review/naco-do", "/review/angel", "/review/sunmarie", "/review/ibj-members"]) UPDATED[r] = "2027-01-02";
 
