@@ -70,6 +70,9 @@ export const KON_BRANDS: Record<
     site: "https://rkon.jp/",
     path: "/review/rkon/",
     target: "中高年の男女",
+    // 2027-01-03 に R婚・田舎婚・ピュア婚の /traninfo・/question・/member・/success・/service・/userpolicy・トップと steins.co.jp を再照合（料金・規約・会社情報は一致）。会員数表示は子持ち婚のトップも同じ値
+    checked: "2027年1月3日",
+    stat: { activeMembers: 118867, matchings: 3614 },
     eligibility: "男性は法的に婚姻が可能な独身状態の方かつ定職に就いている方。女性は法的に婚姻が可能な独身状態の方です。",
   },
   inakakon: {
@@ -77,6 +80,8 @@ export const KON_BRANDS: Record<
     site: "https://inakakon.jp/",
     path: "/review/inakakon/",
     target: "地方（田舎）に住む男性と、地方（田舎）への移住を希望する女性",
+    checked: "2027年1月3日",
+    stat: { activeMembers: 118867, matchings: 3614 },
     eligibility: "田舎（地方）在住、もしくは地方（田舎）への移住を希望していること。そして男性は法的に婚姻が可能な独身状態の方かつ定職に就いている方。女性は法的に婚姻が可能な独身状態の方です。",
   },
   purekon: {
@@ -84,6 +89,8 @@ export const KON_BRANDS: Record<
     site: "https://purekon.jp/",
     path: "/review/purekon/",
     target: "恋愛経験が少ない男女",
+    checked: "2027年1月3日",
+    stat: { activeMembers: 118867, matchings: 3614 },
     eligibility: "恋愛経験が少ないこと。そして男性は法的に婚姻が可能な独身状態の方かつ定職に就いている方。女性は法的に婚姻が可能な独身状態の方です。",
   },
   // 2026-12-14 追加（5サイトの /traninfo・/price・/question・/userpolicy・トップを取得し、子持ち婚と突き合わせて料金・規約・特商法表示が共通であることを確認）

@@ -8,14 +8,15 @@ import { KON_BRANDS, KON_CHECKED, konUrl } from "@/data/steins-kon";
 // 2026-12-03 新設（受け皿・A8提携：ピュア婚）。料金・規約・会社情報は4ブランド共通のため components/SteinsKonCommon.tsx に置き、
 // このページにはピュア婚に固有の対象（恋愛経験が少ない男女）・入会資格・口コミの調査結果・交際経験の統計（/knowledge/20s/ の掲載値）を書く。
 const B = KON_BRANDS.purekon;
+const OFFICIAL_CHECKED = "2027年1月3日"; // 公式サイトの再照合日。KON_CHECKED は比較記事を調べた日
 const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 const extNofollow = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 const JNFS_URL = "https://www.ipss.go.jp/ps-doukou/j/doukou16/doukou16_gaiyo.asp";
 
 export const metadata = {
-  title: "ピュア婚の評判・口コミ・料金｜恋愛経験が少ない男女専門の婚活サービスを公式で確認【2026年12月】",
+  title: "ピュア婚の評判・口コミ・料金｜恋愛経験が少ない男女専門の婚活サービスを公式で確認【2027年1月】",
   description:
-    "ピュア婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、入会資格「恋愛経験が少ないこと」の扱い、解約条件を2026年12月23日に公式サイトで確認しました。",
+    "ピュア婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、入会資格「恋愛経験が少ないこと」の扱い、無料で利用できる範囲、解約条件を2027年1月3日に公式サイトで確認しました。",
 };
 
 const overview = {
@@ -23,7 +24,7 @@ const overview = {
   タイプ: "仲人型のオンライン婚活サービス（担当の婚活アドバイザーがお相手を提案）",
   対象: B.target,
   加盟連盟: "公式サイトに連盟加盟の記載なし（自社会員の中から紹介）",
-  会員数: "ピュア婚単独の会員数は非公表（トップの「活動会員数118,792人」は姉妹ブランド4サイトで同じ値。2026年12月3日確認時点）",
+  会員数: "ピュア婚単独の会員数は非公表（トップの「活動会員数118,867人」は姉妹ブランド4サイトで同じ値。2027年1月3日確認時点）",
   初期費用: "0円（入会金・登録料なし）",
   月会費: "1ヶ月21,780円／3ヶ月54,780円／6ヶ月98,780円（税込・自動更新）",
   お見合い料: "0円（お茶代は男性負担）",
@@ -38,7 +39,7 @@ const faqs = [
   },
   {
     q: "「恋愛経験が少ない」とはどの程度のことですか？",
-    a: `よくあるご質問の入会資格は「${B.eligibility}」で、「恋愛経験が少ない」の具体的な基準（交際人数・交際期間など）や確認の方法は記載されていません（${KON_CHECKED}確認）。交際経験が全くない方だけのサービスではないと考えられるため、お相手の経験の程度は、紹介後のやり取りや担当の婚活アドバイザーを通じて確認されることをおすすめします。`,
+    a: `よくあるご質問の入会資格は「${B.eligibility}」で、「恋愛経験が少ない」の具体的な基準（交際人数・交際期間など）や確認の方法は記載されていません（${OFFICIAL_CHECKED}確認）。交際経験が全くない方だけのサービスではないと考えられるため、お相手の経験の程度は、紹介後のやり取りや担当の婚活アドバイザーを通じて確認されることをおすすめします。`,
   },
   {
     q: "ピュア婚の料金は総額いくらですか？",
@@ -54,11 +55,15 @@ const faqs = [
   },
   {
     q: "交際が始まるまでに、費用はどのくらいかかりますか？",
-    a: "公式トップに掲載されているカップル3組の「交際成立まで」の期間は3〜5ヶ月です。3ヶ月以内であれば3ヶ月プラン1回の54,780円、4〜5ヶ月を1つのプランでまかなう場合は6ヶ月プラン1回の98,780円が目安になります（税込・当サイト算出）。お見合いのお茶代と、交際開始後も会員を続ける場合の会費は別にかかります。交際の成立は保証されていません（利用規約第9条・2026年12月23日確認）。",
+    a: "公式トップに掲載されているカップル3組の「交際成立まで」の期間は3〜5ヶ月です。3ヶ月以内であれば3ヶ月プラン1回の54,780円、4〜5ヶ月を1つのプランでまかなう場合は6ヶ月プラン1回の98,780円が目安になります（税込・当サイト算出）。お見合いのお茶代と、交際開始後も会員を続ける場合の会費は別にかかります。交際の成立は保証されていません（利用規約第9条・2027年1月3日確認）。",
+  },
+  {
+    q: "ピュア婚は無料でどこまで利用できますか？",
+    a: "会員登録、プロフィールの作成、担当仲人からのお相手の紹介までは無料です。お見合いを希望する段階で、有料会員プラン（1ヶ月21,780円〜・税込）への変更が必要になります。無料会員に契約期間の定めはなく、いつでも退会できます（利用規約第5条・第8条、2027年1月3日確認）。",
   },
   {
     q: "写真を載せずに活動できますか？",
-    a: "よくあるご質問には、写真を掲載していない会員にはお相手を紹介していないと記載されています。顔写真1枚と全身写真1枚を掲載できるため、登録前に用意しておくと活動を始めやすくなります（2026年12月23日確認）。",
+    a: "よくあるご質問には、写真を掲載していない会員にはお相手を紹介していないと記載されています。顔写真1枚と全身写真1枚を掲載できるため、登録前に用意しておくと活動を始めやすくなります（2027年1月3日確認）。",
   },
 ];
 
@@ -78,7 +83,7 @@ export default function PurekonReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           ピュア婚の評判・口コミ｜恋愛経験が少ない男女専門の婚活サービスの料金と注意点
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月23日（料金・入会資格・利用規約・会社情報は2026年12月23日に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2027年1月3日（料金・入会資格・利用規約・会社情報は2027年1月3日に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -86,12 +91,12 @@ export default function PurekonReview() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>どんなサービスか</strong>：恋愛経験が少ない男女を対象とする仲人型のオンライン婚活サービスです。運営はシュタインズ株式会社（東京都渋谷区）で、子持ち婚・R婚・田舎婚と同じ会社が運営しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：入会金・お見合い料・成婚料は0円で、<strong>月額21,780円（1ヶ月プラン）〜</strong>の月額制です。6ヶ月プラン98,780円を2回契約した場合の1年総額は<strong>197,560円</strong>です（{KON_CHECKED}公式確認・当サイト算出）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：入会金・お見合い料・成婚料は0円で、<strong>月額21,780円（1ヶ月プラン）〜</strong>の月額制です。6ヶ月プラン98,780円を2回契約した場合の1年総額は<strong>197,560円</strong>です（{OFFICIAL_CHECKED}公式確認・当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>入会資格</strong>：「恋愛経験が少ないこと」が条件ですが、具体的な基準や確認方法は公式サイトに記載されていません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>評判・口コミ</strong>：投稿元を確認できる利用者の口コミは見つかりませんでした。比較記事では「同じ状況の会員が多く安心できる」点と「会員数が少ない」「紹介を待つだけ」という点が挙げられています（<a href="#reviews" className="underline text-[#A08447]">調査結果</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：交際経験の少なさを気にせずに婚活を始めたい方、担当者からの提案を受けながら進めたい方に適しています。自分で多くのお相手を検索したい方には向きにくい可能性があります。</span></li>
           </ul>
-          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金・条件は公式サイトの記載にもとづきます（{KON_CHECKED}確認）。ご利用前に、公式サイトにて最新の料金・契約条件をご確認ください。</p>
+          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金・条件は公式サイトの記載にもとづきます（{OFFICIAL_CHECKED}確認）。ご利用前に、公式サイトにて最新の料金・契約条件をご確認ください。</p>
         </div>
 
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden mb-12">
@@ -117,7 +122,7 @@ export default function PurekonReview() {
             <p>よくあるご質問の入会資格は次のとおりです。</p>
             <blockquote className="border-l-4 border-[#E5DCCF] bg-[#FAFAF8] px-4 py-3 text-[#2C2C2C]/70">「{B.eligibility}」</blockquote>
             <p>「恋愛経験が少ない」の基準（交際人数・交際期間など）や、入会時の確認方法は記載されていません。お見合いまでに提出が必須の書類は本人確認書類のみで、独身証明書・収入証明書・学歴証明書は任意です。</p>
-            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("purekon", "")} {...ext} className="underline">公式トップ</a>・<a href={konUrl("purekon", "question")} {...ext} className="underline">よくあるご質問</a>・<a href={konUrl("purekon", "member")} {...ext} className="underline">入会条件・資格</a>（{KON_CHECKED}確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("purekon", "")} {...ext} className="underline">公式トップ</a>・<a href={konUrl("purekon", "question")} {...ext} className="underline">よくあるご質問</a>・<a href={konUrl("purekon", "member")} {...ext} className="underline">入会条件・資格</a>（{OFFICIAL_CHECKED}確認）。</p>
           </div>
         </section>
 
@@ -161,7 +166,27 @@ export default function PurekonReview() {
               </table>
             </div>
             <p>3組とも年齢差は2〜4歳で、交際成立までの期間は3〜5ヶ月です。それぞれの交際経験の有無は記載されていません。会員全体の年齢層は20代〜40代が中心、男女比は約5:5と案内されています。</p>
-            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("purekon", "question")} {...ext} className="underline">よくあるご質問</a>・<a href={konUrl("purekon", "service")} {...ext} className="underline">サービスについて</a>・<a href={konUrl("purekon", "userpolicy")} {...ext} className="underline">利用規約 第9条・第10条</a>・<a href={`${B.site}web_meetings`} {...ext} className="underline">オンラインお見合い導入のお知らせ</a>・<a href={konUrl("purekon", "")} {...ext} className="underline">公式トップ</a>（2026年12月23日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("purekon", "question")} {...ext} className="underline">よくあるご質問</a>・<a href={konUrl("purekon", "service")} {...ext} className="underline">サービスについて</a>・<a href={konUrl("purekon", "userpolicy")} {...ext} className="underline">利用規約 第9条・第10条</a>・<a href={`${B.site}web_meetings`} {...ext} className="underline">オンラインお見合い導入のお知らせ</a>・<a href={konUrl("purekon", "")} {...ext} className="underline">公式トップ</a>（2027年1月3日確認）。</p>
+          </div>
+        </section>
+
+        <section className="mb-12" id="free">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">無料会員のまま利用できる範囲と、有料会員が必要になる段階</h2>
+          <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <p>ピュア婚は、お見合いを希望するお相手が見つかるまでは無料で利用できます。利用規約第5条に定められた会員種別ごとの内容は次のとおりです。初めての婚活で費用をかける時期を迷う場合の目安になります。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[580px] text-sm border border-gray-100 rounded-lg overflow-hidden">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">段階</th><th className="px-4 py-3">無料会員</th><th className="px-4 py-3">有料会員</th></tr></thead>
+                <tbody>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">登録・プロフィール</td><td className="px-4 py-3">会員登録、マイページの開設、プロフィールシートの作成ができます</td><td className="px-4 py-3">同じ</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">お相手の紹介</td><td className="px-4 py-3">担当仲人からお相手の紹介を受けられます</td><td className="px-4 py-3">ほかの会員への優先的な紹介があります</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">お見合い</td><td className="px-4 py-3">申し込みには有料会員への変更が必要です</td><td className="px-4 py-3">会場の手配と調整、担当仲人による活動のサポートを受けられます</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">交際・成婚</td><td className="px-4 py-3">対象外</td><td className="px-4 py-3">お見合い後の連絡先の交換、仮交際の手続きと支援、成婚退会の手続きを受けられます</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>無料会員には契約期間の定めがなく、いつでも退会できます。有料会員になると、選んだプランの期間分の会費を一括で支払い、その後は自動更新となります。また、利用規約第9条では毎月の提案人数は保証されていません。有料会員へ変更する前に、無料会員の期間に紹介されたお相手の人数や希望条件との一致を確かめておくと、必要なプランの期間を判断しやすくなります。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("purekon", "userpolicy")} {...ext} className="underline">利用規約 第5条・第6条・第8条・第9条</a>（{OFFICIAL_CHECKED}確認）。</p>
           </div>
         </section>
 
@@ -182,7 +207,7 @@ export default function PurekonReview() {
             </div>
             <p>投稿元を確認できる口コミが見つからなかったため、当サイトでは口コミの本文を評価の根拠としては扱っていません。比較記事に共通する論点のうち、「紹介を待つ形式」は、担当の婚活アドバイザーがお相手を提案するという公式のサービス説明（「機械によるオートマッチングは行っておりません」）と一致しています。</p>
             <p>なお、比較記事の中には月あたりの料金を19,800円・16,600円・14,980円と記載しているものがあります。公式の税込支払額（21,780円・54,780円・98,780円）を月数で割ると21,780円・18,260円・約16,463円となるため、比較記事の金額は税抜の値とみられます。料金は公式サイトの税込表記でご確認ください。</p>
-            <p className="text-xs text-[#2C2C2C]/50">※みん評などの口コミサイトは今回確認できていません。口コミが見つかった場合は、投稿元と取得日を付けて追記します。</p>
+            <p className="text-xs text-[#2C2C2C]/50">※口コミが見つかった場合は、投稿元と取得日を付けて追記します。</p>
           </div>
         </section>
 

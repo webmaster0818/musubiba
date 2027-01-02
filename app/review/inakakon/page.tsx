@@ -9,13 +9,14 @@ import { KON_BRANDS, KON_CHECKED, konUrl } from "@/data/steins-kon";
 // このページには田舎婚に固有の対象（地方在住の男性と移住希望の女性）・入会資格・口コミの調査結果・自治体の移住婚支援との違いを書く。
 // 自治体の制度の値は当サイトの /knowledge/kochi/・/knowledge/tokushima/ の掲載値（各ページの確認日つき）を参照し、ここでは金額を直書きしない。
 const B = KON_BRANDS.inakakon;
+const OFFICIAL_CHECKED = "2027年1月3日"; // 公式サイトの再照合日。KON_CHECKED は比較記事を調べた日
 const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 const extNofollow = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 export const metadata = {
-  title: "田舎婚の評判・口コミ・料金｜地方在住の男性と移住希望の女性の婚活サービスを公式で確認【2026年12月】",
+  title: "田舎婚の評判・口コミ・料金｜地方在住の男性と移住希望の女性の婚活サービスを公式で確認【2027年1月】",
   description:
-    "田舎婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、入会資格、自治体の移住婚支援との違い、解約条件を2026年12月23日に公式サイトで確認しました。",
+    "田舎婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、入会資格、自治体の移住婚支援との違い、提案地域の範囲、解約条件を2027年1月3日に公式サイトで確認しました。",
 };
 
 const overview = {
@@ -23,12 +24,12 @@ const overview = {
   タイプ: "仲人型のオンライン婚活サービス（担当の婚活アドバイザーがお相手を提案）",
   対象: B.target,
   加盟連盟: "公式サイトに連盟加盟の記載なし（自社会員の中から紹介）",
-  会員数: "田舎婚単独の会員数は非公表（トップの「活動会員数118,792人」は姉妹ブランド4サイトで同じ値。2026年12月3日確認時点）",
+  会員数: "田舎婚単独の会員数は非公表（トップの「活動会員数118,867人」は姉妹ブランド4サイトで同じ値。2027年1月3日確認時点）",
   初期費用: "0円（入会金・登録料なし）",
   月会費: "1ヶ月21,780円／3ヶ月54,780円／6ヶ月98,780円（税込・自動更新）",
   お見合い料: "0円（お茶代は男性負担）",
   成婚料: "0円",
-  対応エリア: "オンライン（利用規約第9条では、お相手を提案する地域は原則として運営会社が指定する地域範囲とされ、範囲外に住む会員は毎月の紹介人数が保証されません。指定範囲と「地方」「田舎」の定義は公式サイトに記載なし。2026年12月9日確認）",
+  対応エリア: "オンライン（利用規約第9条では、お相手を提案する地域は原則として運営会社が指定する地域範囲とされ、範囲外に住む会員は毎月の紹介人数が保証されません。指定範囲と「地方」「田舎」の定義は公式サイトに記載なし。2027年1月3日確認）",
 };
 
 const faqs = [
@@ -38,11 +39,15 @@ const faqs = [
   },
   {
     q: "田舎婚は、地方在住の男性と移住を希望する女性しか利用できませんか？",
-    a: `公式トップでは「地方（田舎）に住む男性と都市部（都会）から地方（田舎）に移住したい女性を繋ぐ専門婚活サービス」と説明しています。一方、よくあるご質問の入会資格は「${B.eligibility}」で、性別による区別はありません（${KON_CHECKED}確認）。地方在住の女性や移住を希望する男性が利用できるかは、無料登録の際にご確認ください。`,
+    a: `公式トップでは「地方（田舎）に住む男性と都市部（都会）から地方（田舎）に移住したい女性を繋ぐ専門婚活サービス」と説明しています。一方、よくあるご質問の入会資格は「${B.eligibility}」で、性別による区別はありません（${OFFICIAL_CHECKED}確認）。地方在住の女性や移住を希望する男性が利用できるかは、無料登録の際にご確認ください。`,
   },
   {
     q: "田舎婚の料金は総額いくらですか？",
     a: "公式サイトの料金（税込）は、1ヶ月プラン21,780円・3ヶ月プラン54,780円・6ヶ月プラン98,780円で、入会金・お見合い料・成婚料はかかりません。6ヶ月プランを2回契約して1年で成婚した場合の総額は197,560円です（当サイト算出）。遠方のお相手と対面で会う場合の交通費は、料金とは別に自己負担となります。",
+  },
+  {
+    q: "どの地域のお相手を紹介してもらえますか？",
+    a: "公式サイトに、紹介の対象となる地域の一覧や、地域別の会員数は掲載されていません。利用規約第9条では、お相手を提案する地域は原則として運営会社が指定する地域範囲とし、範囲外に住む方には毎月の紹介人数を保証しないと定めています。お見合いを申し込むまでは無料で利用できるため、お住まいの地域と移住を希望する地域が対象になるかを、有料会員になる前にご確認ください（2027年1月3日確認）。",
   },
   {
     q: "遠方のお相手とはどのように会いますか？",
@@ -54,7 +59,7 @@ const faqs = [
   },
   {
     q: "農業や漁業に従事していても利用できますか？",
-    a: "公式トップでは、農業や漁業などの第一次産業に従事していて多忙な男性を対象に挙げており、カップルの掲載例にも37歳の専業農家の男性が含まれています（2026年12月23日確認）。男性の入会資格は「法的に婚姻が可能な独身状態の方かつ定職に就いている方」です。自営の場合の収入証明書類の扱いは、無料登録の際にご確認ください。",
+    a: "公式トップでは、農業や漁業などの第一次産業に従事していて多忙な男性を対象に挙げており、カップルの掲載例にも37歳の専業農家の男性が含まれています（2027年1月3日確認）。男性の入会資格は「法的に婚姻が可能な独身状態の方かつ定職に就いている方」です。自営の場合の収入証明書類の扱いは、無料登録の際にご確認ください。",
   },
 ];
 
@@ -74,7 +79,7 @@ export default function InakakonReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           田舎婚の評判・口コミ｜地方在住の男性と移住を希望する女性の婚活サービスの料金と注意点
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月23日（料金・入会資格・利用規約・会社情報は2026年12月23日に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2027年1月3日（料金・入会資格・利用規約・会社情報は2027年1月3日に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -82,12 +87,12 @@ export default function InakakonReview() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>どんなサービスか</strong>：地方に住む男性と、都市部から地方への移住を希望する女性をつなぐ仲人型のオンライン婚活サービスです。運営はシュタインズ株式会社（東京都渋谷区）で、子持ち婚・R婚・ピュア婚と同じ会社が運営しています。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：入会金・お見合い料・成婚料は0円で、<strong>月額21,780円（1ヶ月プラン）〜</strong>の月額制です。6ヶ月プラン98,780円を2回契約した場合の1年総額は<strong>197,560円</strong>です（{KON_CHECKED}公式確認・当サイト算出）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：入会金・お見合い料・成婚料は0円で、<strong>月額21,780円（1ヶ月プラン）〜</strong>の月額制です。6ヶ月プラン98,780円を2回契約した場合の1年総額は<strong>197,560円</strong>です（{OFFICIAL_CHECKED}公式確認・当サイト算出）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>評判・口コミ</strong>：投稿元を確認できる利用者の口コミは見つかりませんでした。比較記事では「移住が前提なので話が進めやすい」点と「選べる相手が少ない」点が挙げられています（<a href="#reviews" className="underline text-[#A08447]">調査結果</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>自治体の支援との違い</strong>：県や市町村の結婚支援センターには、2年1万円程度で登録できる窓口や、移住希望者の来県交通費を助成する制度があります。田舎婚は民間の月額制サービスで、お相手を提案する地域は原則として運営会社が指定する範囲です（利用規約第9条・<a href="#public" className="underline text-[#A08447]">比較</a>）。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：移住先の地域をまだ決めていない方、地方暮らしを前提にしたお相手を全国から探したい方に適しています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：地方での暮らしや移住を前提に、担当者の提案を受けながらお相手を探したい方に適しています。お相手を全国から自由に探せるとは限らないため、希望する地域が提案の対象になるかを、無料会員のうちに確認することをおすすめします。</span></li>
           </ul>
-          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金・条件は公式サイトの記載にもとづきます（{KON_CHECKED}確認）。ご利用前に、公式サイトにて最新の料金・契約条件をご確認ください。</p>
+          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金・条件は公式サイトの記載にもとづきます（{OFFICIAL_CHECKED}確認）。ご利用前に、公式サイトにて最新の料金・契約条件をご確認ください。</p>
         </div>
 
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden mb-12">
@@ -113,7 +118,7 @@ export default function InakakonReview() {
             <p>よくあるご質問の入会資格は次のとおりです。</p>
             <blockquote className="border-l-4 border-[#E5DCCF] bg-[#FAFAF8] px-4 py-3 text-[#2C2C2C]/70">「{B.eligibility}」</blockquote>
             <p>入会資格の記載には性別による区別がなく、トップページの「男性」「女性」の説明と表現が異なります。また、「地方」「田舎」に当たる地域の範囲は定義されていません。ご自身の居住地や移住希望先が対象になるかは、無料登録の際に確認されることをおすすめします。</p>
-            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("inakakon", "")} {...ext} className="underline">公式トップ</a>・<a href={konUrl("inakakon", "question")} {...ext} className="underline">よくあるご質問</a>（{KON_CHECKED}確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("inakakon", "")} {...ext} className="underline">公式トップ</a>・<a href={konUrl("inakakon", "question")} {...ext} className="underline">よくあるご質問</a>（{OFFICIAL_CHECKED}確認）。</p>
           </div>
         </section>
 
@@ -127,7 +132,7 @@ export default function InakakonReview() {
                 <tbody>
                   <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">お相手の提案</td><td className="px-4 py-3">同時に提案されるのは3名まで。7日以内に回答しない場合、提案が取り消されることがある（第9条）</td><td className="px-4 py-3">農繁期など連絡が取りにくい時期は、提案の停止を申し出ることもできます</td></tr>
                   <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">お見合いの申込みへの返事</td><td className="px-4 py-3">最長30日。過ぎると自動的に見送り（第9条）</td><td className="px-4 py-3">返事を待つ間に、交通手段と費用を調べておくと日程を決めやすくなります</td></tr>
-                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">日程の確定後</td><td className="px-4 py-3">原則として再調整・キャンセルはできない。やむを得ない事情の場合は、お見合い予定日の7日前の24時までに連絡（第10条）</td><td className="px-4 py-3">交通の予約は、日程の確定後に取る方が安全です</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">日程の確定後</td><td className="px-4 py-3">原則として再調整・キャンセルはできない。やむを得ない事情の場合は、お見合い予定日の7日前の24時までに連絡。期限内に連絡した場合も、キャンセル手数料の規定は適用される（第10条）</td><td className="px-4 py-3">交通の予約は、日程の確定後に取る方が安全です。事情があって変更する場合に手数料がかかるかは、連絡の際に確認してください</td></tr>
                   <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">合理的な理由のないキャンセル</td><td className="px-4 py-3">1件につき5,500円（税込）。当日の遅刻や場所の間違いでお見合いができなかった場合も、キャンセルとみなされる（第10条）</td><td className="px-4 py-3">長距離の移動では、列車や飛行機の遅れを見込んだ到着時刻にしておくことをおすすめします</td></tr>
                   <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">悪天候・災害</td><td className="px-4 py-3">会社の判断で中止になる場合があり、このときキャンセル手数料はかからない（第10条）</td><td className="px-4 py-3">雪や台風の時期は、担当の婚活アドバイザーに早めに相談してください</td></tr>
                   <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 min-w-[120px]">お見合い後の回答</td><td className="px-4 py-3">お見合いの翌々日中に電子メールで回答（第10条）</td><td className="px-4 py-3">回答期限が短いため、会話の内容や確認したい点をお見合いの当日に書き留めておくと判断しやすくなります</td></tr>
@@ -148,7 +153,7 @@ export default function InakakonReview() {
               </table>
             </div>
             <p>3組のうち1組は、男性が専業農家です。住んでいる地域や、結婚後にどちらが移住したかの記載はありません。会員全体については、男女比が約5:5、年齢層は20代〜40代が中心と案内されています。移住を希望する方の人数や、地域別の会員数は公表されていません。</p>
-            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("inakakon", "userpolicy")} {...ext} className="underline">利用規約 第9条・第10条</a>・<a href={`${B.site}web_meetings`} {...ext} className="underline">オンラインお見合い導入のお知らせ</a>・<a href={konUrl("inakakon", "")} {...ext} className="underline">公式トップ</a>（2026年12月23日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("inakakon", "userpolicy")} {...ext} className="underline">利用規約 第9条・第10条</a>・<a href={`${B.site}web_meetings`} {...ext} className="underline">オンラインお見合い導入のお知らせ</a>・<a href={konUrl("inakakon", "")} {...ext} className="underline">公式トップ</a>（2027年1月3日確認）。</p>
           </div>
         </section>
 
@@ -188,7 +193,7 @@ export default function InakakonReview() {
             </div>
             <p>投稿元を確認できる口コミが見つからなかったため、当サイトでは口コミの本文を評価の根拠としては扱っていません。比較記事の悪い口コミのうち、移住後の近所付き合いや交通の不便さは、サービスではなく地方での暮らしに関する内容です。移住先の生活環境は、自治体の移住相談窓口などで事前に確認されることをおすすめします。</p>
             <p>なお、比較記事の中には月あたりの料金を19,800円・16,600円・14,980円と記載しているものがあります。公式の税込支払額（21,780円・54,780円・98,780円）を月数で割ると21,780円・18,260円・約16,463円となるため、比較記事の金額は税抜の値とみられます。料金は公式サイトの税込表記でご確認ください。</p>
-            <p className="text-xs text-[#2C2C2C]/50">※みん評などの口コミサイトは今回確認できていません。口コミが見つかった場合は、投稿元と取得日を付けて追記します。</p>
+            <p className="text-xs text-[#2C2C2C]/50">※口コミが見つかった場合は、投稿元と取得日を付けて追記します。</p>
           </div>
         </section>
 

@@ -589,6 +589,8 @@ for (const r of ["/knowledge/suzuka", "/knowledge/kanazawa", "/review/seven", "/
 for (const r of ["/review/naco-do", "/review/angel", "/review/sunmarie", "/review/ibj-members"]) UPDATED[r] = "2027-01-02";
 // 2027-01-02 16:00挽回: 転勤族の独身率（転勤開始時の未婚割合・JILPT 図表3-2-19）
 UPDATED["/knowledge/tenkin"] = "2027-01-02";
+// 2027-01-03 0:00受け皿強化: R婚・田舎婚・ピュア婚（公式再照合・再婚の条件・提案地域の是正・無料会員の範囲）
+for (const r of ["/review/rkon", "/review/inakakon", "/review/purekon"]) UPDATED[r] = "2027-01-03";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。
