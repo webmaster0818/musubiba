@@ -583,6 +583,8 @@ for (const r of [
 for (const r of ["/knowledge/omiai-basho-yokohama", "/knowledge/omiai-basho-ginza", "/area/yokohama", "/area/tokyo"]) UPDATED[r] = "2027-01-01";
 // 2027-01-01 16:00挽回: 「何歳で出会う人が多い」への答え（最頻値・5歳階級）を title・h1・冒頭に
 UPDATED["/knowledge/deai-nenrei"] = "2027-01-01";
+// 2027-01-02 朝③: 鈴鹿（募集中8件に差し替え）・金沢（1/11 の催しの受付終了）・セブン（LINE特典が 1/1 付に更新・料金一致）
+for (const r of ["/knowledge/suzuka", "/knowledge/kanazawa", "/review/seven"]) UPDATED[r] = "2027-01-02";
 
 // 店舗ページと同じ DB_PREFS・同じ条件(口コミ3件以上)で列挙する。
 // 以前は都道府県を9つ手書きしていたため、京都・宮城・広島・静岡の店舗ページが漏れていた。

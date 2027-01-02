@@ -66,7 +66,7 @@ const ichikonEvents = [
     no: "第2弾",
     name: "スイーツ de 恋はじめ",
     date: "2027年1月16日（土）",
-    status: "受付中",
+    status: "応募は1月3日まで",
     place: "オリナス一宮",
     age: "23〜35歳",
     capacity: 56,
