@@ -12,7 +12,8 @@ import AuthorBox from "@/components/AuthorBox";
 // 2026-12-17（12:00成長）: 12/9 施行の改定後の利用規約（/terms）・ガイドライン（/guideline）で確認し直し、中止時の返金・振替の失効・詐称の違約金・アプリ必須を反映。
 // パーティーランク（/party_rank）・お誘い機能（/info/osasoi.html）を追加。参加費は初参加向け一覧（関東・全50ページ 1,349件）とオンライン一覧（66件）の
 // 通常価格（早割・初参加価格の適用前）を当サイトで全件集計（12/17 取得・開催日 12/17〜1/31）。
-// 決算説明資料（11/…pdf）の参加者数・開催本数も 12/17 に再照合（一致）。みん評の件数は 12/17 も 353件。
+// 決算説明資料（11/…pdf）の参加者数・開催本数も 12/17 に再照合（一致）。
+// 2027-01-02: 規約で目的外の利用が禁止されている口コミサイト（件数・傾向の要約・出典）を外した（mi26rock 1/2「はい」・tomomi-2 1588888486084346030）。ほかの IBJ の内容は変えていない。
 
 const CHECKED = "2026年12月17日";
 const OFFICIAL = "https://www.partyparty.jp";
@@ -133,7 +134,7 @@ export default function IbjMatchingReview() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>どんなサービスか</strong>：東証プライム上場の株式会社IBJが運営する婚活パーティーです。「PARTY☆PARTY」から名称を変更しました。半個室スタイルの会場で全員と1対1で話す形式が中心で、オンラインのマッチングもあります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>規模</strong>：IBJの決算説明資料によると、パーティー参加者数は2025年が{fmt(KPI.y2025.total)}人、2026年1〜9月が{fmt(p26q3)}人で、前年同期比{pct(p26q3, p25q3)}%増でした（<a href="#scale" className="underline text-[#A08447]">詳細</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：会員登録・月会費は無料で、参加費はパーティーごとに異なり、関東の1,349件の中央値は<strong>男性5,400円・女性2,000円</strong>です（当サイト集計・<a href="#price" className="underline text-[#A08447]">詳細</a>）。初参加の方は、対象のパーティーで男性3,000円・女性0円です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミ・評判</strong>：第三者の口コミサイトでは「真剣な参加者が多い」という声と、「直前に参加条件が緩和された」「男女の人数が告知と違った」という声の両方が見られます（<a href="#reviews" className="underline text-[#A08447]">詳細</a>）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミ・評判</strong>：会場8か所のGoogleマップ口コミ件数（当サイトの店舗データ）と、男女の人数についての公式の注意点を掲載しています（<a href="#reviews" className="underline text-[#A08447]">詳細</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：月会費をかけずに、まず出会いの数を増やしたい方に適しています。独身証明書の提出は原則不要で条件は自己申告のため、書類で確認された相手を求める方は結婚相談所との併用をおすすめします。</span></li>
           </ul>
           <p className={`${NOTE} mt-4`}>※本ページの料金・条件は公式サイトの公表情報にもとづきます（{CHECKED}確認）。利用規約とガイドラインは、2026年12月9日施行の改定後の内容で確認しました。お申し込み前に、各パーティーのページで最新の条件をご確認ください。</p>
@@ -326,27 +327,9 @@ export default function IbjMatchingReview() {
         </section>
 
         <section className="mb-12" id="reviews">
-          <h2 className={H2}>IBJ Matching の口コミ・評判（傾向）</h2>
-          <div className="grid sm:grid-cols-2 gap-4 mb-4">
-            <div className="border border-[#E5DCCF] rounded-xl p-5">
-              <p className="text-sm font-medium text-[#A08447] mb-2">良い口コミの傾向</p>
-              <ul className="space-y-1.5 text-sm text-[#2C2C2C]/80 leading-relaxed list-disc pl-5">
-                <li>結婚を真剣に考えている参加者が多いという声</li>
-                <li>パーティーをきっかけに交際・結婚したという声</li>
-                <li>条件の合うパーティーを選べば出会いにつながるという声</li>
-              </ul>
-            </div>
-            <div className="border border-[#E5DCCF] rounded-xl p-5">
-              <p className="text-sm font-medium text-[#A08447] mb-2">気になる口コミの傾向</p>
-              <ul className="space-y-1.5 text-sm text-[#2C2C2C]/80 leading-relaxed list-disc pl-5">
-                <li>開催直前に参加条件（年齢・年収など）が緩和されたという声</li>
-                <li>男女の参加人数が告知と違ったという声</li>
-                <li>年収などが自己申告で、確認されていない点を不安視する声</li>
-              </ul>
-            </div>
-          </div>
+          <h2 className={H2}>IBJ Matching の口コミ・評判</h2>
           <p className={P}>
-            男女の人数差について、公式FAQでは「男女比は±2~3名様までになるよう徹底管理」としつつ、募集締め切り後のキャンセルによっては例外があるとしています。改定後のガイドラインでも、表示された人数や男女比は当日の参加人数を保証するものではなく、直前のキャンセルにより最少開催人数を下回って開催する場合があると明記されています。申し込み人数の事前開示も行っていないため、人数を重視する方は、この点を踏まえてお申し込みください。
+            男女の人数について、公式FAQでは「男女比は±2~3名様までになるよう徹底管理」としつつ、募集締め切り後のキャンセルによっては例外があるとしています。改定後のガイドラインでも、表示された人数や男女比は当日の参加人数を保証するものではなく、直前のキャンセルにより最少開催人数を下回って開催する場合があると明記されています。申し込み人数の事前開示も行っていないため、人数を重視する方は、この点を踏まえてお申し込みください。
           </p>
           <h3 className="text-base font-medium mb-3 text-[#2C2C2C]">会場ごとのGoogleマップ口コミ件数（当サイトの店舗ページ）</h3>
           <div className="overflow-x-auto mb-4">
@@ -368,7 +351,7 @@ export default function IbjMatchingReview() {
             </table>
           </div>
           <p className={NOTE}>
-            口コミの出典（本文は転載せず、傾向のみを要約しています）：<a href="https://minhyo.jp/partyparty" target="_blank" rel="noopener noreferrer nofollow" className={A}>みん評「PARTY☆PARTY」</a>（{CHECKED}確認時点で353件の投稿。同サイトは厳しい意見が集まりやすい旨を明記しています）。会場の口コミ件数は当サイトの店舗データ（2026年8月調査）の値で、8会場の合計は{fmt(VENUES.reduce((s, v) => s + v[2], 0))}件です。当サイトでは各媒体の評価点は転記していません。
+            会場の口コミ件数は当サイトの店舗データ（2026年8月調査）の値で、8会場の合計は{fmt(VENUES.reduce((s, v) => s + v[2], 0))}件です。当サイトでは各媒体の評価点は転記していません。
           </p>
         </section>
 
@@ -407,7 +390,6 @@ export default function IbjMatchingReview() {
           <ul className="space-y-2 text-xs text-[#2C2C2C]/65 leading-relaxed">
             <li>・IBJ Matching 公式サイト「よくある質問」「お約束」「パーティーの種類」「パーティーランクとは」「お誘い機能とは」「利用規約」「ガイドライン」「特定商取引法に基づく表記」「初めての方向けパーティー」（partyparty.jp・{CHECKED}確認）</li>
             <li>・株式会社IBJ「会社概要」・2026年12月期 第3四半期 決算説明資料（{CHECKED}確認）・「沿革」・2024年12月期 決算説明資料（2026年12月5日確認）</li>
-            <li>・みん評「PARTY☆PARTY」（{CHECKED}確認）</li>
             <li>・会場のGoogleマップ口コミ件数：当サイトの店舗データ（2026年8月調査）</li>
           </ul>
         </section>
